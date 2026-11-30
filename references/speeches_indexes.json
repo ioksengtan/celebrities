@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-11-28"
+    "updated_date": "2026-11-30"
   },
   "topic_index": [
     {
@@ -157,13 +157,20 @@
     },
     {
       "topic": "accelerated computing",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2024-001",
           "speaker": "jensen_huang",
           "event": "GTC 2024 Keynote",
           "date": "2024-03-18",
+          "type": "keynote"
+        },
+        {
+          "id": "JH-2025-002",
+          "speaker": "jensen_huang",
+          "event": "GTC 2025 Washington D.C. Keynote",
+          "date": "2025-10-28",
           "type": "keynote"
         }
       ]
@@ -2326,6 +2333,32 @@
           "type": "interview"
         }
       ]
+    },
+    {
+      "topic": "physical AI",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2025-002",
+          "speaker": "jensen_huang",
+          "event": "GTC 2025 Washington D.C. Keynote",
+          "date": "2025-10-28",
+          "type": "keynote"
+        }
+      ]
+    },
+    {
+      "topic": "open models",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2025-002",
+          "speaker": "jensen_huang",
+          "event": "GTC 2025 Washington D.C. Keynote",
+          "date": "2025-10-28",
+          "type": "keynote"
+        }
+      ]
     }
   ],
   "timeline_index": [
@@ -3348,6 +3381,13 @@
       "event": "XTC AI:360 Summit 開場對談",
       "date": "2026-11-19",
       "quote": "It may be more like the industrial revolution and the birth of electricity."
+    },
+    {
+      "id": "JH-2025-002",
+      "speaker": "jensen_huang",
+      "event": "GTC 2025 Washington D.C. Keynote",
+      "date": "2025-10-28",
+      "quote": "AI is not a tool. AI is work."
     }
   ],
   "length_index": {

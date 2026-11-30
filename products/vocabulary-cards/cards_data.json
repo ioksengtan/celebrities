@@ -983,7 +983,7 @@
     "event": "Prime Video India Fireside Chat",
     "date": "2020-01-16"
   },
-{
+  {
     "id": 71,
     "cat": "quote",
     "rarity": "rare",
@@ -1164,5 +1164,47 @@
     "speaker": "ak",
     "event": "The Peterman Pod 訪談",
     "date": "2026-11-23"
+  },
+  {
+    "id": 84,
+    "cat": "quote",
+    "rarity": "legendary",
+    "term": "AI Is Not a Tool. AI Is Work.",
+    "zh": "AI 不是工具，AI 就是工作",
+    "def_en": "Jensen Huang’s framing at GTC Washington, D.C.: AI no longer just helps people use software—it does the work itself, which calls for a new kind of computing.",
+    "def_zh": "黃仁勳在 GTC 華府場的核心說法：AI 不只是讓人使用的軟體工具，而是自己就能完成工作，因此需要全新的運算架構。",
+    "quote": "AI is not a tool. AI is work.",
+    "context": "語錄 JH-2025-002-Q01。文字據 NVIDIA 官方部落格 GTC Washington, D.C. 現場報導（host_page_note），未對影片校聽、無時間碼。",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28"
+  },
+  {
+    "id": 85,
+    "cat": "ai",
+    "rarity": "rare",
+    "term": "Extreme Codesign",
+    "zh": "極致協同設計",
+    "def_en": "Designing chips, systems, software, models and applications together at the same time, so the whole AI factory is optimized and the cost of AI keeps falling.",
+    "def_zh": "把晶片、系統、軟體、模型與應用同時一起設計，讓整座 AI 工廠整體最佳化、持續壓低 AI 的成本。",
+    "quote": "The solution: “extreme codesign,” Huang said.",
+    "context": "NVIDIA 官方部落格 GTC Washington, D.C. 現場報導的轉述段落（引號內只有 extreme codesign 兩字為講者原話）；未對影片校聽、無時間碼。",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28"
+  },
+  {
+    "id": 86,
+    "cat": "biz",
+    "rarity": "rare",
+    "term": "The Treasure of Our Company",
+    "zh": "公司的寶藏",
+    "def_en": "How Jensen Huang describes NVIDIA’s CUDA-X libraries: the software ecosystem, not just the chips, is the company’s most valuable asset.",
+    "def_zh": "黃仁勳形容 CUDA-X 軟體函式庫的說法：NVIDIA 最珍貴的資產是軟體生態系，而不只是晶片。",
+    "quote": "This really is the treasure of our company.",
+    "context": "語錄 JH-2025-002-Q03。文字據 NVIDIA 官方部落格 GTC Washington, D.C. 現場報導（host_page_note），未對影片校聽、無時間碼。",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28"
   }
 ]

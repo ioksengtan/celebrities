@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-11-30（黃仁勳 GTC 華府場主題演講 JH-2025-002 導讀與語錄）
+
+- 從尚未處理的場次（沒有導讀、沒有語錄）中挑出 `JH-2025-002`：NVIDIA GTC Washington, D.C. 主題演講，2025-10-28 美東 12:00，Walter E. Washington Convention Center。
+- **出處追查**：原始出處是主辦方 NVIDIA 官方部落格現場報導頁 https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ 與 NVIDIA 官方 YouTube 影片 https://www.youtube.com/watch?v=lQHK61IDFH4 。原 `transcript_url` 指向第三方轉寫站 singjupost.com，而且網址標題是三月的 GTC 2025，不是華府場，已改設 `null`；本場未找到官方逐字稿。
+- **收 5 則語錄**（`JH-2025-002-Q01`…`Q05`），英文取自官方部落格以引號呈現的原話，已用程式比對逐字一致。`source_type: host_page_note`，標示「據 NVIDIA 官方部落格現場報導」，`status: pending_human_check`。
+- **待人工處理**：YouTube 本輪擋下自動化存取（導向 google.com/sorry），所以沒有對影片校聽、沒有時間碼，片長 75 分鐘也沒有核對。建議對影片校聽後補時間碼，再決定是否升級為 verified。
+- 依避開政治議題原則，不收政治語句；部落格「This virtual cycle」疑為 virtuous cycle 之誤記，不收。
+- 導讀 `references/editorials/JH-2025-002.md`（含英文學習小筆記與中文短摘要），短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 84–86（AI Is Not a Tool. AI Is Work.／Extreme Codesign／The Treasure of Our Company）排 2026-11-30；名人詞彙 id 212–216（fragile、essentially、general-purpose、be dedicated to、treasure）排 2026-12-01。`orchestrate` 已有卡 198，改收 fragile。內容驗證通過（EE 216 張、Keynote 86 張）。
+
+---
+
 ## 2026-11-28（Alan Kay《The Peterman Pod》訪談場次 AK-2026-001 入庫）
 
 - 新增講者 `alan_kay`（本庫新講者；代碼 `ak`，色票淺 `#7B3F96`／深 `#E0A6F0`）的場次 `AK-2026-001`：Ryan Peterman 的節目 The Peterman Pod 第 E076 集，官方影片 https://www.youtube.com/watch?v=GR9i8o4FwGw ，頁面標題〈Alan Kay (Turing Award Winner): Xerox PARC, Steve Jobs, Dijkstra〉；集數頁 https://www.developing.dev/p/e076-alan-kay 與 Apple Podcasts 另用〈Alan Kay: Steve Jobs, Xerox PARC, Marijuana〉，記為 `alternate_title`。

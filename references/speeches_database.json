@@ -9,7 +9,7 @@
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-11-28"
+    "updated_date": "2026-11-30"
   },
   "speakers": {
     "jensen_huang": {
@@ -291,23 +291,38 @@
       "speaker": "jensen_huang",
       "date": "2025-10-28",
       "event": "GTC 2025 Washington D.C. Keynote",
-      "location": "Washington D.C.",
+      "location": "Washington D.C.（Walter E. Washington Convention Center）",
       "type": "keynote",
       "duration_minutes": 75,
       "topics": [
         "AI infrastructure",
-        "ecosystem expansion"
+        "ecosystem expansion",
+        "accelerated computing",
+        "physical AI",
+        "open models"
       ],
-      "key_quotes": [],
-      "transcript_url": "https://singjupost.com/transcript-nvidia-ceo-jensen-huangs-keynote-at-gtc-2025/",
-      "video_url": "",
+      "key_quotes": [
+        "JH-2025-002-Q01",
+        "JH-2025-002-Q02",
+        "JH-2025-002-Q03",
+        "JH-2025-002-Q04",
+        "JH-2025-002-Q05"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=lQHK61IDFH4",
       "language": "en",
       "word_count_estimate": 10000,
       "product_tags": [
         "keynote",
         "policy",
         "ecosystem"
-      ]
+      ],
+      "official_blog_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+      "editorial_path": "references/editorials/JH-2025-002.md",
+      "source_type": "host_page_note",
+      "verification_status": "pending_human_check",
+      "notes_zh": "原始出處（2026-11-30 追查）：主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/（2025-10-28 刊出、2025-11-14 更新）頁內明載主題演講於 2025-10-28（星期二）美東 12:00 在 Walter E. Washington Convention Center 舉行；官方影片為 NVIDIA YouTube 頻道〈NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang〉https://www.youtube.com/watch?v=lQHK61IDFH4（oEmbed 確認頻道 NVIDIA）。原 transcript_url 指向第三方轉寫站 singjupost.com，且網址標題是 GTC 2025（三月聖荷西）而非華府場，非原始出處，已移除改設 null；本場未找到官方逐字稿。語錄 5 則取自官方部落格以引號呈現的黃仁勳原話（host_page_note，pending_human_check），未對影片校聽、無時間碼。duration_minutes 75 為既有估計，本輪因 YouTube 擋自動化存取未能核對片長。依避開政治議題原則，不收部落格中涉及「foreign technology」「making America great again」等政治語句；部落格「This virtual cycle is now spinning」疑為 virtuous cycle 之誤記，亦不收。",
+      "processed_date": "2026-11-30"
     },
     {
       "id": "JH-2026-001",
