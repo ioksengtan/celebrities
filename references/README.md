@@ -119,3 +119,12 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - 時間戳記索引（只存語錄編號、時間碼、官方影片定位連結，無逐字稿文字）：`transcripts/AK-2026-001.txt`；繁體中文導讀：`editorials/AK-2026-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `AK-2026-001`。
 - 詞彙卡排程：金句 id 81–83 排 2026-11-29，名人詞彙 id 207–211 排 2026-11-30，接續既有排程、不改動已排的 2026-11-28／2026-11-29。
 - 單場頁：`products/core/speech.html?id=AK-2026-001`（顯示 2 則語錄與時間碼）。
+
+## 黃仁勳 GTC Washington, D.C. 主題演講導讀與語錄（2026-11-30）
+
+- `JH-2025-002`（既有場次，先前沒有語錄與導讀）：NVIDIA GTC Washington, D.C. 主題演講，2025-10-28（星期二）美東 12:00，Walter E. Washington Convention Center。原始出處為主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉 https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ （2025-10-28 刊出、2025-11-14 更新，存於新欄位 `official_blog_url`）與 NVIDIA 官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4 （oEmbed 確認頻道 NVIDIA）。
+- **出處更正**：原 `transcript_url` 指向第三方轉寫站 singjupost.com，網址標題是三月聖荷西的 GTC 2025，不是華府場，因此改設 `null`。本場未找到官方逐字稿。
+- **收 5 則語錄**（`JH-2025-002-Q01`…`Q05`）：英文取自官方部落格以引號呈現的黃仁勳原話，已用程式比對逐字一致。`source_type` 為 `host_page_note`，卡片標示「據 NVIDIA 官方部落格現場報導」，`status` 為 `pending_human_check`（同類先例 `SN-2026-001-Q02`、`Q06`）。YouTube 本輪擋下自動化存取，未對影片校聽、無時間碼，因此沒有建立時間戳記索引檔；片長沿用既有估計 75 分鐘、未核對。
+- 依避開政治議題原則，不收「foreign technology」「making America great again」等語句；部落格「This virtual cycle」疑為 virtuous cycle 之誤記，不收。
+- 導讀：`editorials/JH-2025-002.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2025-002`。`topics` 新增 accelerated computing、physical AI、open models，並同步主題、語錄、講者索引；總場次不變（51）。
+- 詞彙卡排程：金句 id 84–86 排 2026-11-30，名人詞彙 id 212–216（fragile、essentially、general-purpose、be dedicated to、treasure）排 2026-12-01，接續既有排程、不改動已排日期。`orchestrate` 已是既有卡 198，未重複新增。

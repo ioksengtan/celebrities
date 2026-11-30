@@ -2654,5 +2654,110 @@
     "source_type": "platform_auto_captions",
     "status": "verified",
     "verification_note": "來源為本場唯一使用的字幕：YouTube 平台自動產生字幕，本場未找到官方逐字稿。本句為該自動字幕的逐字子字串，只去掉句首填充詞 um 與重複的 it（字幕為「it it's」），未改字。時間碼取自官方頁「字幕記錄」面板該字幕段的起點 33:22（=2002 秒；影片定位 https://www.youtube.com/watch?v=GR9i8o4FwGw&t=2002s），面板 33:22 段原文為「um, in America, if you get rich, it it's equated with being smart,」，續 33:30 段「but you can get rich by just being clever.」與 33:33 段「It's not the same thing as intelligence and knowledge.」；前一段 33:16 為「was just another demo as far as we were concerned. You know, Steve,」，不收入引文。平台自動字幕可標 verified 的依據：本檔既有 JB-2015-001-Q01（source_type 同為 platform_auto_captions 且 status 為 verified）為同類先例。由專案經理在瀏覽器內肉眼抄錄並對照面板截圖（33:41 一帶，涵蓋 33:16–33:55 各段；截圖存於倉庫外，不提交）；未下載影片、音訊或字幕檔，未請求 timedtext，未使用第三方轉寫站。對照的是官方頁面板自動字幕、未對影片全片校聽；時間碼為字幕段起點，非逐詞對齊（timestamp_precision=caption_segment_start）。"
+  },
+  {
+    "quote_id": "JH-2025-002-Q01",
+    "speech_id": "JH-2025-002",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28",
+    "quote": "AI is not a tool. AI is work. For the first time, technology is now able to do work and help us be more productive.",
+    "quote_lang": "en",
+    "quote_zh": "AI 不是工具，AI 就是工作本身。科技第一次能夠自己做事，幫助我們變得更有生產力。",
+    "why_notable_zh": "整場主軸的一句話：過去軟體是給人用的工具，現在 AI 自己就能完成工作。黃仁勳用這個「從工具到工作者」的轉變，解釋為什麼需要全新的運算架構（AI 工廠），也會帶來新的職業與產業。",
+    "tags": [
+      "AI 工廠",
+      "工作",
+      "生產力"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致。官方頁把本句分成兩段引號，中間夾「Huang declared」；本庫依原順序直接相連，未改字，且不含官方頁其後「This shift — from tools to AI workers —…」一句（該句較像撰稿整理）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2025-002-Q02",
+    "speech_id": "JH-2025-002",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28",
+    "quote": "We invented this computing model because we wanted to solve problems that general-purpose computers could not.",
+    "quote_lang": "en",
+    "quote_zh": "我們發明這種運算模式，是因為想解決通用電腦解決不了的問題。",
+    "why_notable_zh": "開場回顧 NVIDIA 的起點：CPU 效能不再隨 Dennard scaling 穩定成長後，NVIDIA 在循序運算的 CPU 旁加上平行運算的 GPU，也就是「加速運算」。這句話交代了公司三十年的路線。",
+    "tags": [
+      "加速運算",
+      "GPU",
+      "創業初衷"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2025-002-Q03",
+    "speech_id": "JH-2025-002",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28",
+    "quote": "This really is the treasure of our company.",
+    "quote_lang": "en",
+    "quote_zh": "這真的是我們公司的寶藏。",
+    "why_notable_zh": "他說的「寶藏」不是晶片，而是 CUDA-X 軟體函式庫（深度學習、資料科學、最佳化、計算微影、量子運算等）。這反映 NVIDIA 的護城河在於軟硬體整合的生態系，不只是硬體。",
+    "tags": [
+      "CUDA-X",
+      "軟體生態系",
+      "護城河"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2025-002-Q04",
+    "speech_id": "JH-2025-002",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28",
+    "quote": "The factory is essentially a robot that’s orchestrating robots to build things that are robotic.",
+    "quote_lang": "en",
+    "quote_zh": "工廠本質上就是一個機器人，指揮著許多機器人，去打造本身也是機器人的產品。",
+    "why_notable_zh": "談實體 AI 與數位孿生時的繞口令式金句：未來的工廠從上到下都是機器人，軟體量大到必須先在數位孿生裡模擬，否則幾乎不可能運作。",
+    "tags": [
+      "實體 AI",
+      "數位孿生",
+      "製造業"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2025-002-Q05",
+    "speech_id": "JH-2025-002",
+    "speaker": "jh",
+    "event": "GTC 2025 Washington D.C. Keynote",
+    "date": "2025-10-28",
+    "quote": "We are dedicated to this, and the reason for that is because science needs it, researchers need it, startups need it and companies need it.",
+    "quote_lang": "en",
+    "quote_zh": "我們全力投入這件事，原因是科學需要它、研究人員需要它、新創需要它、企業也需要它。",
+    "why_notable_zh": "講到 NVIDIA 持續釋出開放模型與資料集（Nemotron、Cosmos、Isaac GR00T、Clara）時的承諾，現場報以熱烈掌聲。用排比句說明開放模型的受益者有哪些人。",
+    "tags": [
+      "開放模型",
+      "開源",
+      "承諾"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
   }
 ]
