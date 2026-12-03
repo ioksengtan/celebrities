@@ -136,5 +136,5 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - **出處**：主要出處為委員會聽證會頁（存於新欄位 `hearing_url`）與官方書面證詞 PDF（`written_testimony_url`）。影片時間點來源為 C-SPAN 全場節目頁（`video_url`）字幕面板。Tech Policy Press 媒體整理逐字稿只列為參考（`reference_transcript_url`）。正式印刷紀錄尚未公布，`transcript_url` 為 `null`。
 - **收 8 則語錄**（`JH-2026-008-Q01`…`Q08`，皆 `verified`）：Q01–Q06 出自口頭開場，用字以官方書面證詞為準（`official_transcript`，標示「據委員會官方書面證詞」）；Q07、Q08 出自問答，依 C-SPAN 字幕用字（`platform_auto_captions`，標示「據 C-SPAN 未校正字幕」）。時間碼為字幕段落起點（`caption_segment_start`）：Q01–Q05 16:50、Q06 22:43、Q07 26:59、Q08 1:51:47。
 - 時間戳記索引（只存語錄編號、時間碼與說明，無逐字稿文字）：`transcripts/JH-2026-008.txt`；繁體中文導讀：`editorials/JH-2026-008.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2026-008`。`topics` 新增 export controls、national security、chip smuggling、geopolitics，並同步主題、時間軸（新增 2026-12）、類型、產品標籤、語錄、長度與講者索引。
-- 詞彙卡排程：金句 id 87–89 排 2026-12-01，名人詞彙 id 217–221（diversion、comply、smuggling、due diligence、imperative）排 2026-12-02，接續既有排程、不改動已排日期。
+- 詞彙卡排程：金句 id 87–89 排 2026-12-04，名人詞彙 id 217–221（diversion、comply、smuggling、due diligence、imperative）排 2026-12-04，接續既有排程、不改動已排日期。
 - 單場頁：`products/core/speech.html?id=JH-2026-008`（顯示 8 則語錄）。

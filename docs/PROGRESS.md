@@ -12,7 +12,7 @@
 - **收 8 則語錄**（`JH-2026-008-Q01`…`Q08`，皆 `verified`）：Q01–Q06 用字以官方書面證詞原文為準（`official_transcript`）；Q07、Q08 依 C-SPAN 字幕用字（`platform_auto_captions`）。時間碼為字幕段落起點：Q01–Q05 16:50、Q06 22:43、Q07 26:59、Q08 1:51:47。書面證詞中關於私生活的段落不收。
 - **待補**：書面證詞印刷頁碼（目前以全文段落序標定）、聽證會正式印刷紀錄、全場長度（`duration_minutes` 暫設 `null`）；`word_count_estimate` 9000 為概估。
 - 導讀 `references/editorials/JH-2026-008.md`、時間戳記索引 `references/transcripts/JH-2026-008.txt`，短摘要列入 `prod001_summary_zh_draft.json`。
-- 詞彙卡：金句 id 87–89（No Company Alone Can Stop Smuggling／America’s National Security Comes First／NVIDIA’s Place in Geopolitics）排 2026-12-01；名人詞彙 id 217–221（diversion、comply、smuggling、due diligence、imperative）排 2026-12-02。內容驗證通過（Executive English 221 張、Keynote Lexicon 89 張）。
+- 詞彙卡：金句 id 87–89（No Company Alone Can Stop Smuggling／America’s National Security Comes First／NVIDIA’s Place in Geopolitics）排 2026-12-04；名人詞彙 id 217–221（diversion、comply、smuggling、due diligence、imperative）排 2026-12-04。內容驗證通過（Executive English 221 張、Keynote Lexicon 89 張）。
 
 ---
 
