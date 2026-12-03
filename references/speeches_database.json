@@ -1,15 +1,15 @@
 {
   "metadata": {
     "created_date": "2026-09-06",
-    "time_range": "2001-05 to 2026-11",
-    "total_entries": 51,
+    "time_range": "2001-05 to 2026-12",
+    "total_entries": 52,
     "categories": [
       "keynote",
       "interview",
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-11-30"
+    "updated_date": "2026-12-04"
   },
   "speakers": {
     "jensen_huang": {
@@ -33,7 +33,8 @@
         "JH-2026-004",
         "JH-2026-005",
         "JH-2026-006",
-        "JH-2026-007"
+        "JH-2026-007",
+        "JH-2026-008"
       ]
     },
     "elon_musk": {
@@ -1696,6 +1697,49 @@
       "verification_status": "transcript_text_verified",
       "imported_date": "2026-11-28",
       "notes_zh": "原始場次：Ryan Peterman 的節目 The Peterman Pod 第 E076 集，訪問圖靈獎得主 Alan Kay（官方說明欄稱他在 Xerox PARC 開創個人電腦；SPEAKERS 的 title／company 即採此官方說法）。YouTube 觀看頁標題〈Alan Kay (Turing Award Winner): Xerox PARC, Steve Jobs, Dijkstra〉；集數頁 https://www.developing.dev/p/e076-alan-kay 與 Apple Podcasts 另用標題〈Alan Kay: Steve Jobs, Xerox PARC, Marijuana〉，記為 alternate_title，兩者為同一集。日期：本片於 2026-11-23 發布（觀看頁顯示 2026年11月23日）；錄製日期與錄製地點皆不明，location 留空，date_note_zh 記「錄製日期不明」並顯示於單場頁 meta 行。機器欄位 date 採已核實的發布日 2026-11-23（非錄製日），date_kind 為 publish，頁面顯示「2026年11月23日發布」。片長 3940 秒（播放器顯示 1:05:39），進位記 66 分鐘。對談者 Ryan Peterman 列於 interlocutor 欄位，非本庫講者，語錄只收 Alan Kay。本場未找到官方逐字稿；字幕採 YouTube 官方頁「字幕記錄」面板的平台自動字幕，source_type 誠實標 platform_auto_captions，不標 official_transcript。據此收錄 2 則只屬 Alan Kay 的語錄：AK-2026-001-Q01（33:42＝2022s，談 Steve Jobs：《財星》一句話評語、indomitable、not timid）與 AK-2026-001-Q02（33:22＝2002s，談在美國有錢常被等同聰明，但精明不等於智慧與知識）。兩則皆接續 Alan Kay 講述 Steve Jobs 參訪 Xerox PARC 的段落；33:36 主持人問 Apple 若 Steve Jobs 懂技術是否會更好，Q01 的回答以「Yes, absolutely.」開頭（引文不含此句）。語錄文字為該平台自動字幕的逐字子字串：Q01 只把重複的「when he when he」縮成一次；Q02 只去掉句首 um 與重複的 it（「it it's」）。時間碼為各語錄所在字幕段的段起點（非逐詞對齊），由專案經理在瀏覽器內肉眼抄錄、並對照面板截圖（33:41 一帶，涵蓋 33:16–33:55 各段）；未下載影片、音訊或字幕檔，未請求 YouTube timedtext，未使用第三方轉寫站。背景：Alan Kay 在 Q01 提到的《財星》評語，見 Fortune 2008-03-05 Peter Elkind〈The trouble with Steve Jobs〉（https://fortune.com/2008/03/05/the-trouble-with-steve-jobs/ ），該文只引用「Steve understands desire」一句；本庫只把它當編輯解說的背景出處，不另建場次或語錄。verification_status 為 transcript_text_verified：2 則已對官方頁面板自動字幕逐字核對為子字串，但時間碼僅到字幕段起點、且未對影片全片校聽，非 fully verified。平台自動字幕可標 verified 的依據：本庫既有 JB-2015-001-Q01（source_type 同為 platform_auto_captions 且 status 為 verified）為同類先例。word_count_estimate 9500 為依片長概估，非逐字計數。入庫 2026-11-28（台北時間）。本庫只存時間戳記索引，不存逐字稿文字。"
+    },
+    {
+      "id": "JH-2026-008",
+      "speaker": "jensen_huang",
+      "date": "2026-12-03",
+      "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+      "location": "Washington D.C.（哈特參議院辦公大樓 216 室）",
+      "type": "interview",
+      "duration_minutes": null,
+      "topics": [
+        "export controls",
+        "national security",
+        "chip smuggling",
+        "geopolitics"
+      ],
+      "key_quotes": [
+        "JH-2026-008-Q01",
+        "JH-2026-008-Q02",
+        "JH-2026-008-Q03",
+        "JH-2026-008-Q04",
+        "JH-2026-008-Q05",
+        "JH-2026-008-Q06",
+        "JH-2026-008-Q07",
+        "JH-2026-008-Q08"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593",
+      "language": "en",
+      "word_count_estimate": 9000,
+      "product_tags": [
+        "policy",
+        "geopolitics",
+        "senate hearing"
+      ],
+      "hearing_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "written_testimony_url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+      "reference_transcript_url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "transcript_path": "references/transcripts/JH-2026-008.txt",
+      "editorial_path": "references/editorials/JH-2026-008.md",
+      "source_type": "official_transcript",
+      "verification_status": "transcript_text_verified",
+      "imported_date": "2026-12-04",
+      "notes_zh": "美國參議院銀行、住宅及都市事務委員會聽證會，2026-12-03（星期四）上午 10:00（美東時間），Washington D.C. 哈特參議院辦公大樓 216 室，公開會議、混合形式。證人僅黃仁勳一人（NVIDIA 總裁兼執行長）；主席 Tim Scott，首席少數黨成員 Elizabeth Warren。type：本場是國會聽證會證詞，理想上應標 testimony，但現有演講庫類別（metadata.categories）只有 keynote、interview、panel、town_hall，內容驗證工具也沒有 testimony，因此依既有類別標 interview（宣誓證詞加委員問答），未新增類別。主要出處：委員會聽證會頁 https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls （正式名稱、時間、地點、證人、委員名單）與官方書面證詞 PDF https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf （列入紀錄的開場全文）。影片時間點來源：C-SPAN 全場節目頁 https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593 的字幕面板（未校正的隱藏式字幕），於 2026-12-04 07:37（台北時間）以字幕面板目視核對；委員會官方 Webcast 頁為舊版 Flash 播放器，無法用來對時間點。參考：Tech Policy Press 媒體整理逐字稿 https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/ （作者 Justin Hendrix，2026-12-03 發布，自述為自動產生、可能有錯），只作定位參考，不是正式出處，本庫不轉貼其內容。正式印刷紀錄尚未公布，transcript_url 設 null。收 8 則語錄 JH-2026-008-Q01…Q08：Q01–Q06 取自口頭開場，用字以官方書面證詞原文為準（source_type official_transcript），時間點為 C-SPAN 字幕段落起點（Q01–Q05 皆為 16:50 開場陳述段落、Q06 為 22:43）；Q07（26:59，主席 Tim Scott 第一輪提問）與 Q08（1:51:47，參議員 Cynthia Lummis 提問）不在書面證詞中，依 C-SPAN 字幕用字（source_type platform_auto_captions）。verification_status 為 transcript_text_verified：時間碼僅到字幕段落起點、未對影片全片校聽，非 fully verified。書面證詞中關於私生活的段落不收。duration_minutes 設 null：全場長度尚未核對（C-SPAN 時間軸至少到 1:51:47）；word_count_estimate 9000 為依問答時間的概估，非逐字計數。本庫只存時間戳記索引，不存逐字稿文字。入庫 2026-12-04（台北時間）。"
     }
   ]
 }

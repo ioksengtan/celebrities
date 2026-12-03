@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-04（黃仁勳美國參議院聽證會證詞 JH-2026-008 入庫）
+
+- 新增場次 `JH-2026-008`：美國參議院銀行、住宅及都市事務委員會聽證會「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」，2026-12-03 上午 10:00（美東時間），Washington D.C. 哈特參議院辦公大樓 216 室，證人僅黃仁勳一人。總場次 51 → 52。
+- **type 決定**：本場是國會聽證會證詞，原本希望標 `testimony`，但現有演講庫類別（`metadata.categories`：keynote、interview、panel、town_hall）沒有 testimony，`tools/validate-content.mjs` 也沒有這個值，因此改標 `interview`（宣誓證詞加委員問答），未新增類別、未改驗證工具。
+- **出處**：主要出處為委員會聽證會頁 https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls 與官方書面證詞 PDF https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf 。影片時間點來源為 C-SPAN 全場節目頁字幕面板（未校正的隱藏式字幕）。Tech Policy Press 媒體整理逐字稿只列為參考，不採其用字。
+- **收 8 則語錄**（`JH-2026-008-Q01`…`Q08`，皆 `verified`）：Q01–Q06 用字以官方書面證詞原文為準（`official_transcript`）；Q07、Q08 依 C-SPAN 字幕用字（`platform_auto_captions`）。時間碼為字幕段落起點：Q01–Q05 16:50、Q06 22:43、Q07 26:59、Q08 1:51:47。書面證詞中關於私生活的段落不收。
+- **待補**：書面證詞印刷頁碼（目前以全文段落序標定）、聽證會正式印刷紀錄、全場長度（`duration_minutes` 暫設 `null`）；`word_count_estimate` 9000 為概估。
+- 導讀 `references/editorials/JH-2026-008.md`、時間戳記索引 `references/transcripts/JH-2026-008.txt`，短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 87–89（No Company Alone Can Stop Smuggling／America’s National Security Comes First／NVIDIA’s Place in Geopolitics）排 2026-12-01；名人詞彙 id 217–221（diversion、comply、smuggling、due diligence、imperative）排 2026-12-02。內容驗證通過（Executive English 221 張、Keynote Lexicon 89 張）。
+
+---
+
 ## 2026-11-30（黃仁勳 GTC 華府場主題演講 JH-2025-002 導讀與語錄）
 
 - 從尚未處理的場次（沒有導讀、沒有語錄）中挑出 `JH-2025-002`：NVIDIA GTC Washington, D.C. 主題演講，2025-10-28 美東 12:00，Walter E. Washington Convention Center。

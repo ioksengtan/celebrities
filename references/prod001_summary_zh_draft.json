@@ -260,5 +260,21 @@
     ],
     "draft_note": "繁體中文導讀；活動日期、地點與發表內容依主辦方 NVIDIA 官方部落格現場報導頁。語錄文字取自該頁以引號呈現的黃仁勳原話（host_page_note），可能經輕度編輯；本場未找到官方逐字稿，官方影片本輪無法自動開啟，未校聽、無時間碼，非 verified。政治相關語句不收、不展開。",
     "char_count": 420
+  },
+  {
+    "speech_id": "JH-2026-008",
+    "summary_zh": "2026 年 12 月 3 日，NVIDIA 總裁兼執行長黃仁勳以唯一證人身分，出席美國參議院銀行、住宅及都市事務委員會的公開聽證會「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」，主題是監督美國的出口管制。他在宣誓後的開場說，美國必須贏得全球人工智慧競賽，並提出三條原則：全世界的人工智慧基礎建設應建立在美國技術上、美國應最先取得最先進的晶片、開放模型對創新很重要；無論政策結果如何，政策由政府決定，NVIDIA 的責任是完全遵守。談到走私，他說沒有任何一家公司能獨自阻止走私，轉運不可接受；在主席提問時也坦言，他相信裝有 NVIDIA 晶片的電腦正在被走私。他也自省，直到最近才看清公司在地緣政治中的位置。本場收 8 則語錄（JH-2026-008-Q01…Q08）。",
+    "based_on": [
+      "official_written_testimony",
+      "official_hearing_page",
+      "platform_auto_captions"
+    ],
+    "source_urls": [
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+      "https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593"
+    ],
+    "draft_note": "繁體中文導讀；聽證會名稱、日期、地點與證人依委員會聽證會頁，開場內容與 Q01–Q06 用字依官方書面證詞。Q07、Q08 依 C-SPAN 全場字幕面板（未校正的隱藏式字幕）用字，時間碼為字幕段落起點，未對影片全片校聽。Tech Policy Press 媒體整理逐字稿只作參考。書面證詞中關於私生活的段落不收、不展開。",
+    "char_count": 382
   }
 ]

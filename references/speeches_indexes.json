@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created_date": "2026-09-06",
-    "total_speeches": 51,
+    "total_speeches": 52,
     "index_types": [
       "topic_index",
       "timeline_index",
@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-11-30"
+    "updated_date": "2026-12-04"
   },
   "topic_index": [
     {
@@ -2359,6 +2359,58 @@
           "type": "keynote"
         }
       ]
+    },
+    {
+      "topic": "export controls",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-008",
+          "speaker": "jensen_huang",
+          "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-03",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "national security",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-008",
+          "speaker": "jensen_huang",
+          "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-03",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "chip smuggling",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-008",
+          "speaker": "jensen_huang",
+          "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-03",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "geopolitics",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-008",
+          "speaker": "jensen_huang",
+          "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-03",
+          "type": "interview"
+        }
+      ]
     }
   ],
   "timeline_index": [
@@ -2825,6 +2877,18 @@
       ]
     },
     {
+      "month": "2026-12",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-008",
+          "speaker": "jensen_huang",
+          "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "type": "interview"
+        }
+      ]
+    },
+    {
       "month": "unknown",
       "count": 1,
       "speeches": [
@@ -2887,7 +2951,8 @@
         "SN-2026-001",
         "SN-2026-002",
         "RH-2026-001",
-        "AK-2026-001"
+        "AK-2026-001",
+        "JH-2026-008"
       ],
       "panel": [
         "EM-2026-002",
@@ -2901,7 +2966,7 @@
     },
     "counts": {
       "keynote": 10,
-      "interview": 36,
+      "interview": 37,
       "panel": 3,
       "town_hall": 2
     }
@@ -2936,7 +3001,8 @@
         "JH-2025-002",
         "SA-2026-005",
         "SP-2025-001",
-        "SP-2026-001"
+        "SP-2026-001",
+        "JH-2026-008"
       ],
       "ecosystem": [
         "JH-2025-002"
@@ -3034,7 +3100,8 @@
       ],
       "geopolitics": [
         "JH-2026-007",
-        "EM-2026-007"
+        "EM-2026-007",
+        "JH-2026-008"
       ],
       "podcast": [
         "EM-2025-001",
@@ -3227,6 +3294,9 @@
       ],
       "applied intelligence": [
         "SN-2026-002"
+      ],
+      "senate hearing": [
+        "JH-2026-008"
       ]
     },
     "counts": {
@@ -3235,7 +3305,7 @@
       "AI infrastructure": 1,
       "agentic AI": 2,
       "token economics": 1,
-      "policy": 4,
+      "policy": 5,
       "ecosystem": 1,
       "consumer": 1,
       "CES": 1,
@@ -3253,7 +3323,7 @@
       "market": 1,
       "demand": 1,
       "strategy": 3,
-      "geopolitics": 2,
+      "geopolitics": 3,
       "podcast": 2,
       "politics": 1,
       "robots": 2,
@@ -3304,7 +3374,8 @@
       "town_hall": 1,
       "AI": 8,
       "research": 1,
-      "applied intelligence": 1
+      "applied intelligence": 1,
+      "senate hearing": 1
     }
   },
   "special_speeches": [
@@ -3388,6 +3459,13 @@
       "event": "GTC 2025 Washington D.C. Keynote",
       "date": "2025-10-28",
       "quote": "AI is not a tool. AI is work."
+    },
+    {
+      "id": "JH-2026-008",
+      "speaker": "jensen_huang",
+      "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+      "date": "2026-12-03",
+      "quote": "But I have come to recognize that no company alone can stop smuggling. It is too complex."
     }
   ],
   "length_index": {
@@ -3481,7 +3559,7 @@
       ]
     },
     "medium": {
-      "count": 21,
+      "count": 22,
       "speeches": [
         {
           "id": "JH-2026-001",
@@ -3608,6 +3686,12 @@
           "speaker": "alan_kay",
           "event": "Alan Kay (Turing Award Winner): Xerox PARC, Steve Jobs, Dijkstra（The Peterman Pod 第 E076 集）",
           "word_count": 9500
+        },
+        {
+          "id": "JH-2026-008",
+          "speaker": "jensen_huang",
+          "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "word_count": 9000
         }
       ]
     },
@@ -3730,7 +3814,7 @@
         "agentic AI",
         "inference"
       ],
-      "total_speeches": 10,
+      "total_speeches": 11,
       "entries": [
         "JH-2024-001",
         "JH-2025-001",
@@ -3741,7 +3825,8 @@
         "JH-2026-004",
         "JH-2026-005",
         "JH-2026-006",
-        "JH-2026-007"
+        "JH-2026-007",
+        "JH-2026-008"
       ]
     },
     "elon_musk": {

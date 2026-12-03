@@ -1206,5 +1206,47 @@
     "speaker": "jh",
     "event": "GTC 2025 Washington D.C. Keynote",
     "date": "2025-10-28"
+  },
+  {
+    "id": 87,
+    "cat": "quote",
+    "rarity": "legendary",
+    "term": "No Company Alone Can Stop Smuggling",
+    "zh": "沒有任何一家公司能夠獨自阻止走私",
+    "def_en": "Jensen Huang’s admission before the Senate Banking Committee: even with strong internal checks, a single company cannot stop chip smuggling by itself.",
+    "def_zh": "黃仁勳在參議院銀行委員會聽證會上的判斷：公司內部機制再完整，也無法單獨阻止晶片走私。",
+    "quote": "But I have come to recognize that no company alone can stop smuggling. It is too complex.",
+    "context": "語錄 JH-2026-008-Q04。文字依委員會官方書面證詞（段落 14）；口頭開場時間點 16:50（C-SPAN 字幕段落起點）。",
+    "speaker": "jh",
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-03"
+  },
+  {
+    "id": 88,
+    "cat": "quote",
+    "rarity": "rare",
+    "term": "America’s National Security Comes First",
+    "zh": "美國的國家安全放在第一位",
+    "def_en": "How Jensen Huang closes his policy principles: the U.S. government sets policy, and NVIDIA’s job is to comply fully.",
+    "def_zh": "黃仁勳收束開場原則的一句：政策由美國政府決定，NVIDIA 的責任是完全遵守。",
+    "quote": "Whatever the policy outcome, the U.S. government sets policy, and NVIDIA’s responsibility is to comply fully. America’s national security comes first.",
+    "context": "語錄 JH-2026-008-Q03。文字依委員會官方書面證詞（段落 10）；口頭開場時間點 16:50（C-SPAN 字幕段落起點）。",
+    "speaker": "jh",
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-03"
+  },
+  {
+    "id": 89,
+    "cat": "quote",
+    "rarity": "rare",
+    "term": "NVIDIA’s Place in Geopolitics",
+    "zh": "NVIDIA 在地緣政治中的位置",
+    "def_en": "Jensen Huang’s self-reflection: focused on engineering and building the business, he did not see clearly enough, until recently, where NVIDIA stands in geopolitics.",
+    "def_zh": "黃仁勳的自省：長期專注工程與打造事業，直到最近都還不夠清楚地看見 NVIDIA 在地緣政治中的位置。",
+    "quote": "I have been devoted to engineering and building a world-leading technology business and did not see clearly enough, until recently, NVIDIA’s place in geopolitics.",
+    "context": "語錄 JH-2026-008-Q06。文字依委員會官方書面證詞（段落 22）；口頭開場時間點 22:43（C-SPAN 字幕段落起點）。",
+    "speaker": "jh",
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-03"
   }
 ]
