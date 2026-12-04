@@ -19,6 +19,7 @@ products/
   vocabulary-cards/               金句（Keynote Lexicon）詞彙卡（週邊）
   general-vocab/                  名人詞彙（Executive English）CEFR 詞彙卡（週邊）
   screen-english/                 追劇英語（Screen English）美劇／休閒影片口語詞彙卡（週邊，種子階段）
+  word-of-the-day/                每日一字（Word of the Day）每天一個詞的完整詞條（週邊）
   quiz-blocks/                    答題方塊（Quiz Blocks）題庫無關主題的落下方塊問答小遊戲
 
 docs/
@@ -29,7 +30,7 @@ docs/
 
 - **語錄牆（站首頁）**：https://ioksengtan.github.io/celebrities/
 - **單場演講**：https://ioksengtan.github.io/celebrities/products/core/speech.html
-- 週邊： [金句（Keynote Lexicon）](products/vocabulary-cards/keynote-lexicon.html) · [名人詞彙（Executive English）](products/general-vocab/executive-english.html)
+- 週邊： [金句（Keynote Lexicon）](products/vocabulary-cards/keynote-lexicon.html) · [名人詞彙（Executive English）](products/general-vocab/executive-english.html) · [每日一字（Word of the Day）](products/word-of-the-day/word-of-the-day.html)
 
 核心產品是語錄／演講正文。牆只顯示 `verified`，並排除 `content_review_flags` 與 hold 場次。詳見 [`products/core/README.md`](products/core/README.md)。
 
@@ -39,6 +40,7 @@ docs/
 - ✅ **語錄牆＋單場演講**薄片已上 Pages 根目錄（見上）
 - ✅ 金句（Keynote Lexicon）MVP 已完成，見 [`products/vocabulary-cards`](products/vocabulary-cards)
 - ✅ 名人詞彙（Executive English，一般英語 CEFR 詞彙卡）第一版已完成，見 [`products/general-vocab`](products/general-vocab)
+- ✅ 每日一字（Word of the Day）第一波 14 個字（2026-12-07 至 2026-12-20），見 [`products/word-of-the-day`](products/word-of-the-day)
 - 🧪 追劇英語（Screen English，美劇／休閒影片口語詞彙卡）種子階段（6 張卡，2 個來源），未連首頁，見 [`products/screen-english`](products/screen-english)
 - 🧪 答題方塊（Quiz Blocks，落下方塊問答小遊戲）第一刀完成、題庫無關主題，未連首頁，見 [`products/quiz-blocks`](products/quiz-blocks)
 - ⬜ 其他候選產品（長導讀、時間軸可視化、每日一句、主題深度分析、演講比較）尚未開始

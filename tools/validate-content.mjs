@@ -512,9 +512,147 @@ if (!Array.isArray(quotesIndex)) {
   });
 }
 
+// ---- 每日一字（Word of the Day）----
+const wotdSchema = schema.wordOfTheDay;
+const wotdLabel = "products/word-of-the-day";
+const wotdEntries = JSON.parse(fs.readFileSync(path.join(root, wotdSchema.dataFile), "utf8"));
+const wotdSchedule = JSON.parse(fs.readFileSync(path.join(root, wotdSchema.scheduleFile), "utf8"));
+const wotdPage = fs.readFileSync(path.join(root, wotdSchema.pageFile), "utf8");
+const speechesDb = JSON.parse(fs.readFileSync(path.join(root, "references/speeches_database.json"), "utf8"));
+const speechIds = new Set((speechesDb.speeches || []).map(speech => speech.id));
+const quotesById = new Map((Array.isArray(quotesIndex) ? quotesIndex : []).map(quote => [quote.quote_id, quote]));
+const executiveById = new Map(executive.cards.map(card => [card.id, card]));
+const nonEmpty = value => typeof value === "string" && value.trim() !== "";
+const normalizeSpaces = value => String(value).replace(/\s+/g, " ").trim();
+
+function wotdEntryIssues(entry, label) {
+  const issues = [];
+  const add = message => issues.push(`${label}: ${message}`);
+  wotdSchema.required.forEach(field => {
+    if (entry[field] === undefined || entry[field] === null || entry[field] === "") add(`缺少 ${field}`);
+  });
+  ["card_word", "word", "pos", "zh"].forEach(field => { if (!nonEmpty(entry[field])) add(`${field} 必須是非空字串`); });
+  if (!wotdSchema.cefr.includes(entry.cefr)) add(`CEFR 必須是 ${wotdSchema.cefr.join("、")}，實際 ${entry.cefr}`);
+  const card = executiveById.get(entry.executive_english_id);
+  if (!card) add(`找不到名人詞彙卡 id ${entry.executive_english_id}`);
+  else {
+    if (card.word !== entry.card_word) add(`card_word「${entry.card_word}」與名人詞彙卡「${card.word}」不一致`);
+    if (card.cefr !== entry.cefr) add(`CEFR ${entry.cefr} 與名人詞彙卡 ${card.cefr} 不一致`);
+    const pron = entry.pronunciation || {};
+    if ((pron.kk || "") !== (card.kk || "")) add("KK 音標必須與名人詞彙卡一致（卡上為空就留空）");
+    if ((pron.kk_source || "") !== (card.kk_source || "")) add("kk_source 必須與名人詞彙卡一致");
+  }
+  const pron = entry.pronunciation || {};
+  wotdSchema.pronunciationRequired.forEach(field => {
+    if (!pron[field] || (Array.isArray(pron[field]) && !pron[field].length)) add(`pronunciation 缺少 ${field}`);
+  });
+  const min = wotdSchema.minimums;
+  Object.keys(min).forEach(field => {
+    if (!Array.isArray(entry[field]) || entry[field].length < min[field]) add(`${field} 至少需要 ${min[field]} 筆`);
+  });
+  (entry.senses || []).forEach((sense, i) => { if (!nonEmpty(sense.pos) || !nonEmpty(sense.zh) || !nonEmpty(sense.en)) add(`第 ${i + 1} 個義項缺 pos／zh／en`); });
+  const etymology = entry.etymology || {};
+  if (!nonEmpty(etymology.text_zh) || !Array.isArray(etymology.sources) || !etymology.sources.length || !nonEmpty(etymology.checked_on)) add("字源需有說明、來源與查證日期");
+  [...(pron.sources || []), ...(etymology.sources || [])].forEach(source => {
+    if (!nonEmpty(source.label) || !/^https:\/\//.test(source.url || "")) add("來源需有 label 與 https 網址");
+  });
+  (entry.collocations || []).forEach((item, i) => { if (!nonEmpty(item.phrase) || !nonEmpty(item.zh)) add(`第 ${i + 1} 個搭配缺 phrase／zh`); });
+  (entry.word_family || []).forEach((item, i) => { if (!nonEmpty(item.form) || !nonEmpty(item.pos) || !nonEmpty(item.zh)) add(`第 ${i + 1} 個字族詞形缺 form／pos／zh`); });
+  [...(entry.synonyms || []), ...(entry.antonyms || [])].forEach((item, i) => { if (!nonEmpty(item.word) || !nonEmpty(item.zh) || !nonEmpty(item.diff_zh)) add(`第 ${i + 1} 個同義／反義字缺 word／zh／diff_zh`); });
+  (entry.pitfalls || []).forEach((item, i) => { if (!nonEmpty(item.title_zh) || !nonEmpty(item.text_zh)) add(`第 ${i + 1} 個誤用說明缺 title_zh／text_zh`); });
+  // 名人原句：必須與語錄牆已查證的句子逐字相同。
+  const quoteTexts = [];
+  (entry.celebrity_quotes || []).forEach(item => {
+    const source = quotesById.get(item.quote_id);
+    if (!source) { add(`名人原句 ${item.quote_id} 不在 references/quotes_index.json`); return; }
+    if (source.status !== "verified") add(`名人原句 ${item.quote_id} 的 status 不是 verified`);
+    ["quote", "quote_zh", "speech_id", "speaker", "event", "date", "source_url"].forEach(field => {
+      if (item[field] !== source[field]) add(`名人原句 ${item.quote_id} 的 ${field} 與語錄牆不一致`);
+    });
+    if ((item.timestamp || null) !== (source.timestamp || null)) add(`名人原句 ${item.quote_id} 的時間點與語錄牆不一致`);
+    if ((item.timestamp_precision || null) !== (source.timestamp_precision || null)) add(`名人原句 ${item.quote_id} 的時間點精度與語錄牆不一致`);
+    if ((item.source_type || null) !== (source.source_type || null)) add(`名人原句 ${item.quote_id} 的 source_type 與語錄牆不一致`);
+    if (!speechIds.has(item.speech_id)) add(`名人原句 ${item.quote_id} 的場次 ${item.speech_id} 不在演講庫`);
+    if (!nonEmpty(item.speaker_name) || !nonEmpty(item.speaker_zh)) add(`名人原句 ${item.quote_id} 缺講者姓名`);
+    quoteTexts.push(normalizeSpaces(source.quote).toLowerCase());
+  });
+  // 生活例句：8 至 10 句，每句附中文，且不得混入名人原句。
+  const { min: exMin, max: exMax } = wotdSchema.examples;
+  if (!Array.isArray(entry.examples) || entry.examples.length < exMin || entry.examples.length > exMax) {
+    add(`生活例句必須 ${exMin} 至 ${exMax} 句（實際 ${Array.isArray(entry.examples) ? entry.examples.length : 0}）`);
+  }
+  const seenExamples = new Set();
+  (entry.examples || []).forEach((item, i) => {
+    if (!nonEmpty(item.en) || !nonEmpty(item.zh) || !nonEmpty(item.focus_zh)) { add(`第 ${i + 1} 句例句缺 en／zh／focus_zh`); return; }
+    if (!/[\u4e00-\u9fff]/.test(item.zh)) add(`第 ${i + 1} 句例句的中文翻譯沒有中文字`);
+    const key = normalizeSpaces(item.en).toLowerCase();
+    if (seenExamples.has(key)) add(`第 ${i + 1} 句例句重複`);
+    seenExamples.add(key);
+    quoteTexts.forEach(text => { if (key.includes(text) || text.includes(key)) add(`第 ${i + 1} 句例句與名人原句重疊，生活例句不可含名人原句`); });
+  });
+  const quiz = entry.quiz || {};
+  if (!nonEmpty(quiz.question) || !nonEmpty(quiz.explanation_zh)) add("小測驗缺題目或解說");
+  if (!Array.isArray(quiz.options) || quiz.options.length !== wotdSchema.quizOptions || !quiz.options.every(nonEmpty)) add(`小測驗必須有 ${wotdSchema.quizOptions} 個非空選項`);
+  if (!Number.isInteger(quiz.answer_index) || quiz.answer_index < 0 || quiz.answer_index >= (quiz.options || []).length) add("小測驗 answer_index 無效");
+  return issues;
+}
+
+if (!Array.isArray(wotdEntries)) {
+  errors.push(`${wotdLabel}: entries.json 必須是陣列`);
+} else {
+  const entryIds = new Set();
+  const entryWords = new Set();
+  const entryCardIds = new Set();
+  wotdEntries.forEach((entry, index) => {
+    const label = `${wotdLabel}/entries.json 第 ${index + 1} 筆（${entry && entry.word}）`;
+    wotdEntryIssues(entry, label).forEach(issue => errors.push(issue));
+    if (!Number.isInteger(entry.id) || entry.id <= 0) errors.push(`${label}: 無效 id`);
+    if (entryIds.has(entry.id)) errors.push(`${label}: id 重複`);
+    entryIds.add(entry.id);
+    if (index > 0 && entry.id !== wotdEntries[index - 1].id + 1) errors.push(`${label}: id 不是連續編號`);
+    const wordKey = String(entry.word || "").toLocaleLowerCase();
+    if (entryWords.has(wordKey)) errors.push(`${label}: 單字重複`);
+    entryWords.add(wordKey);
+    if (entryCardIds.has(entry.executive_english_id)) errors.push(`${label}: 名人詞彙卡 id 重複使用`);
+    entryCardIds.add(entry.executive_english_id);
+  });
+  // 每日行程：每天恰好 1 個條目，且 14 個字不重複排在不同日子。
+  scheduleIssues(wotdSchedule, wotdEntries, schema.dailySchedule.wordOfTheDay.size, `${wotdLabel}/daily_schedule.json`).forEach(issue => errors.push(issue));
+  const scheduledOnce = new Map();
+  Object.keys(wotdSchedule).filter(key => !key.startsWith("_")).forEach(date => {
+    (wotdSchedule[date] || []).forEach(id => {
+      if (scheduledOnce.has(id)) errors.push(`${wotdLabel}/daily_schedule.json: 條目 ${id} 同時排在 ${scheduledOnce.get(id)} 與 ${date}`);
+      scheduledOnce.set(id, date);
+    });
+  });
+  const wotdDates = Object.keys(wotdSchedule).filter(key => !key.startsWith("_")).sort();
+  wotdDates.forEach((date, i) => {
+    if (i > 0) {
+      const gap = (Date.parse(`${date}T00:00:00Z`) - Date.parse(`${wotdDates[i - 1]}T00:00:00Z`)) / 86400000;
+      if (gap !== 1) errors.push(`${wotdLabel}/daily_schedule.json: ${wotdDates[i - 1]} 與 ${date} 之間有空檔（每日一字應天天都有）`);
+    }
+  });
+}
+if (!wotdPage.includes('fetch("./entries.json")') || !wotdPage.includes('fetch("./daily_schedule.json")')) {
+  errors.push(`${wotdSchema.pageFile}: 未載入 entries.json 與 daily_schedule.json`);
+}
+if (!wotdPage.includes("isViewableDailyDate")) errors.push(`${wotdSchema.pageFile}: 必須用 LearningCore.isViewableDailyDate 擋掉未到日期`);
+if (/dailySelection\(|ensureDailyPack\(|Math\.random/.test(wotdPage)) errors.push(`${wotdSchema.pageFile}: 每日一字不可用隨機或日期種子抽字`);
+// 自我測試：驗證規則本身真的會擋錯誤資料。
+if (Array.isArray(wotdEntries) && wotdEntries.length) {
+  const broken = JSON.parse(JSON.stringify(wotdEntries[0]));
+  broken.examples = broken.examples.slice(0, 5);
+  broken.celebrity_quotes[0].quote = broken.celebrity_quotes[0].quote + "（改過）";
+  broken.examples[0].en = wotdEntries[0].celebrity_quotes[0].quote;
+  const brokenIssues = wotdEntryIssues(broken, "自我測試").join("\n");
+  if (!brokenIssues.includes("生活例句必須")) errors.push("每日一字驗證：例句少於 8 句時應回報錯誤");
+  if (!brokenIssues.includes("與語錄牆不一致")) errors.push("每日一字驗證：名人原句與語錄牆不一致時應回報錯誤");
+  if (!brokenIssues.includes("與名人原句重疊")) errors.push("每日一字驗證：例句含名人原句時應回報錯誤");
+}
+
 if (errors.length) {
   console.error(`內容驗證失敗（${errors.length} 項）：`);
   errors.forEach(error => console.error(`- ${error}`));
   process.exit(1);
 }
-console.log(`內容驗證通過：Executive English ${executive.cards.length} 張；Keynote Lexicon ${keynote.cards.length} 張；Screen English ${screen.cards.length} 張；間隔複習規則正常。`);
+console.log(`內容驗證通過：Executive English ${executive.cards.length} 張；Keynote Lexicon ${keynote.cards.length} 張；Screen English ${screen.cards.length} 張；每日一字 ${wotdEntries.length} 個字；間隔複習規則正常。`);
