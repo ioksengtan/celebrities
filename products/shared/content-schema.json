@@ -50,7 +50,19 @@
     "minDays": 14,
     "keynoteLexicon": { "size": 3 },
     "executiveEnglish": { "size": 5 },
-    "screenEnglish": { "size": 3 }
+    "screenEnglish": { "size": 3 },
+    "wordOfTheDay": { "size": 1 }
+  },
+  "wordOfTheDay": {
+    "dataFile": "products/word-of-the-day/entries.json",
+    "scheduleFile": "products/word-of-the-day/daily_schedule.json",
+    "pageFile": "products/word-of-the-day/word-of-the-day.html",
+    "cefr": ["B2", "C1"],
+    "examples": { "min": 8, "max": 10 },
+    "quizOptions": 3,
+    "required": ["id", "executive_english_id", "card_word", "word", "pos", "cefr", "zh", "pronunciation", "senses", "etymology", "collocations", "word_family", "synonyms", "celebrity_quotes", "examples", "pitfalls", "quiz"],
+    "pronunciationRequired": ["ipa_uk", "ipa_us", "notes_zh", "sources", "checked_on"],
+    "minimums": { "senses": 1, "collocations": 3, "word_family": 3, "synonyms": 2, "celebrity_quotes": 1, "pitfalls": 2 }
   },
   "progressSync": {
     "fields": ["v", "d", "o"],

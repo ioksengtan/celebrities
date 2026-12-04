@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>每日一字 · Word of the Day · celebrities</title>
+  <meta name="description" content="每天只學一個英文詞，但學得很全面：發音、義項、字源、字族、名人原句與 8 至 10 句生活例句。">
+  <meta property="og:title" content="每日一字 · Word of the Day">
+  <meta property="og:description" content="每天一個詞，從名人真實用語出發，把一個字學透。">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="word-of-the-day.html">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../core/site.css">
+  <style>
+    .wotd { overflow-wrap: anywhere; word-break: break-word; }
+    .wotd *, .wotd *::before, .wotd *::after { min-width: 0; }
+    .w-hero { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--card-shadow); padding: 20px 18px 18px; margin-bottom: 18px; }
+    .w-date { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .06em; color: var(--accent); font-weight: 600; margin: 0 0 6px; }
+    .w-word { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: clamp(34px, 11vw, 52px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 6px; }
+    .w-zh { font-size: 18px; font-weight: 600; margin: 0 0 12px; }
+    .w-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .w-badge { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--bg); }
+    .w-badge.cefr { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); }
+    .w-sec { margin: 0 0 24px; }
+    .w-sec > h2 { font-family: "Fraunces", Georgia, serif; font-size: 21px; margin: 0 0 4px; letter-spacing: -0.01em; }
+    .w-sec > .w-sub { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+    .w-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 12px; box-shadow: var(--card-shadow); }
+    .w-card + .w-card { margin-top: 10px; }
+    .w-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+    .w-label { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; flex: none; }
+    .w-ipa { font-family: "Noto Sans", "Public Sans", "IBM Plex Mono", sans-serif; font-size: 17px; }
+    .w-note { color: var(--muted); font-size: 13.5px; line-height: 1.6; margin: 8px 0 0; }
+    .w-speak { font: inherit; font-weight: 600; font-size: 13px; min-height: 40px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; margin-top: 10px; }
+    .w-speak[hidden] { display: none; }
+    .w-sense { display: grid; grid-template-columns: 1.7em 1fr; gap: 2px 8px; }
+    .w-sense .no { font-family: "IBM Plex Mono", monospace; color: var(--accent); font-weight: 600; }
+    .w-sense .pos { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; color: var(--muted); }
+    .w-sense .zh { font-weight: 600; font-size: 15.5px; }
+    .w-sense .en { color: var(--muted); font-size: 13.5px; }
+    .w-quote { border-left: 4px solid var(--accent); }
+    .w-quote[data-speaker="jh"]{ border-left-color: var(--jh); } .w-quote[data-speaker="em"]{ border-left-color: var(--em); }
+    .w-quote[data-speaker="sp"]{ border-left-color: var(--sp); } .w-quote[data-speaker="mz"]{ border-left-color: var(--mz); }
+    .w-quote[data-speaker="sn"]{ border-left-color: var(--sn); } .w-quote[data-speaker="jb"]{ border-left-color: var(--jb); }
+    .w-quote[data-speaker="es"]{ border-left-color: var(--es); } .w-quote[data-speaker="rh"]{ border-left-color: var(--rh); }
+    .w-quote[data-speaker="ak"]{ border-left-color: var(--ak); }
+    .w-quote .en { font-family: "Fraunces", Georgia, serif; font-size: 17px; font-weight: 500; line-height: 1.45; margin: 0 0 6px; }
+    .w-quote .zh { color: var(--muted); font-size: 14.5px; margin: 0 0 8px; }
+    .w-quote .meta { font-size: 12.5px; color: var(--muted); line-height: 1.6; margin: 0 0 8px; }
+    .w-quote .meta b { color: var(--ink); }
+    .w-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .w-links a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 8px 12px; min-height: 40px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+    .w-links a.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    ol.w-examples { list-style: none; counter-reset: ex; padding: 0; margin: 0; }
+    ol.w-examples li { counter-increment: ex; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px 10px 44px; position: relative; margin-bottom: 8px; }
+    ol.w-examples li::before { content: counter(ex); position: absolute; left: 14px; top: 11px; font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--accent); }
+    ol.w-examples .en { font-size: 16px; line-height: 1.5; margin: 0 0 2px; }
+    ol.w-examples .zh { color: var(--muted); font-size: 14.5px; margin: 0 0 6px; }
+    .w-focus { display: inline-block; font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--muted); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; }
+    .w-pairs { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .w-pairs li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+    .w-pairs .term { font-weight: 700; font-size: 16px; }
+    .w-pairs .zh { color: var(--muted); font-size: 14px; margin-left: 6px; }
+    .w-pairs .diff { color: var(--muted); font-size: 13.5px; margin: 4px 0 0; }
+    .w-family .form { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 18px; }
+    .w-family .pos { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; color: var(--muted); margin-left: 6px; }
+    .w-family .ipa { font-size: 13.5px; color: var(--muted); margin: 2px 0 0; }
+    .w-src { font-size: 12.5px; color: var(--muted); margin: 8px 0 0; line-height: 1.6; }
+    .w-src a { color: var(--ink); }
+    .w-warn { font-size: 13px; background: var(--accent-soft); border-radius: 10px; padding: 8px 10px; margin: 8px 0 0; }
+    .w-quiz-q { font-size: 16px; font-weight: 600; margin: 0 0 10px; }
+    .w-opt { display: block; width: 100%; text-align: left; font: inherit; font-size: 15px; min-height: 46px; padding: 10px 14px; margin: 0 0 8px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+    .w-opt.good { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+    .w-opt.bad { border-style: dashed; opacity: .75; }
+    .w-explain { margin: 10px 0 0; font-size: 14px; line-height: 1.65; }
+    .w-empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 14px; padding: 22px 16px; text-align: center; color: var(--muted); line-height: 1.7; }
+    .w-nav { display: flex; gap: 8px; margin: 0 0 14px; flex-wrap: wrap; }
+    .w-nav a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 8px 12px; min-height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); display: inline-flex; align-items: center; }
+    .w-nav a[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+    .w-archive { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+    .w-archive li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 14px; }
+    .w-archive li.locked { color: var(--muted); border-style: dashed; }
+    .w-archive .d { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--muted); }
+    .w-archive a { font-weight: 700; text-decoration: none; }
+    .w-archive li.current { border-color: var(--accent); background: var(--accent-soft); }
+    @media (max-width: 480px) { .wrap { width: calc(100% - 24px); } main { padding-top: 18px; } }
+  </style>
+</head>
+<body class="page-wotd">
+  <a class="skip" href="#main">跳到內容</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="../../index.html">celebrities <span>演講英語</span></a>
+      <nav aria-label="主要導覽">
+        <a href="../../index.html">首頁</a>
+        <a href="../core/quotes-wall.html">語錄牆</a>
+        <a href="../core/speech.html">單場演講</a>
+        <a class="peripheral" href="../vocabulary-cards/keynote-lexicon.html">金句 <span class="nav-en">Keynote Lexicon</span></a>
+        <a class="peripheral" href="../general-vocab/executive-english.html">名人詞彙 <span class="nav-en">Executive English</span></a>
+        <a class="peripheral" href="word-of-the-day.html" aria-current="page">每日一字 <span class="nav-en">Word of the Day</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap wotd">
+    <div class="page-head">
+      <p class="kicker">Word of the Day · 每日一字</p>
+      <h1>每日一字</h1>
+      <p>每天只學一個詞，但把它學透：發音、義項、字源、字族、名人原句與 8 至 10 句例句。</p>
+    </div>
+    <div id="status" class="w-empty" role="status">正在讀取今天的字…</div>
+    <div id="nav" class="w-nav" hidden></div>
+    <article id="entry" hidden></article>
+    <section class="w-sec" id="archive-sec" hidden>
+      <h2>往日回顧</h2>
+      <p class="w-sub">已公布的日子可以回頭翻；還沒到的日子顯示「尚未公布」。</p>
+      <ul id="archive" class="w-archive"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap"><span>真實演講 · 雙語內容 · 每天一個字</span><a href="../core/quotes-wall.html">瀏覽已核實語錄</a></div></footer>
+
+  <script src="../shared/learning-core.js"></script>
+  <script>
+  (async () => {
+    const LC = window.LearningCore;
+    const SOURCE_TYPE_ZH = {
+      official_transcript: "官方逐字稿或書面證詞", publisher_auto_transcript: "出版者自動逐字稿", platform_auto_captions: "平台自動字幕",
+      broadcaster_unofficial_transcript: "電視台非官方逐字稿", user_provided_transcript: "使用者提供的逐字稿", host_page_note: "主辦方頁面摘錄"
+    };
+    const PRECISION_ZH = { caption_word_alignment: "字幕逐詞對齊", caption_segment_start: "字幕段落起點", transcript_segment: "逐字稿段落" };
+    const POS_ZH = { noun: "名詞", verb: "動詞", adjective: "形容詞", adverb: "副詞" };
+    const el = (tag, attrs, ...kids) => {
+      const node = document.createElement(tag);
+      Object.entries(attrs || {}).forEach(([k, v]) => {
+        if (v === null || v === undefined || v === false) return;
+        if (k === "text") node.textContent = v;
+        else if (k === "class") node.className = v;
+        else node.setAttribute(k, v === true ? "" : v);
+      });
+      kids.flat().forEach(kid => { if (kid !== null && kid !== undefined) node.append(kid.nodeType ? kid : document.createTextNode(String(kid))); });
+      return node;
+    };
+    const $ = id => document.getElementById(id);
+    const statusBox = $("status");
+
+    function showMessage(text) { statusBox.hidden = false; statusBox.textContent = text; }
+
+    let entries, schedule;
+    try {
+      const [er, sr] = await Promise.all([fetch("./entries.json"), fetch("./daily_schedule.json")]);
+      if (!er.ok || !sr.ok) throw new Error("HTTP " + er.status + "／" + sr.status);
+      entries = await er.json();
+      schedule = LC.normalizeSchedule(await sr.json());
+    } catch (error) {
+      showMessage("讀取失敗，請稍後再試。（" + error.message + "）");
+      return;
+    }
+
+    const today = LC.localDate();
+    const dates = Object.keys(schedule).sort();
+    const viewable = dates.filter(d => LC.isViewableDailyDate(d, today));
+    const param = new URLSearchParams(location.search).get("date");
+    let target = today;
+    if (param && /^\d{4}-\d{2}-\d{2}$/.test(param)) target = param;
+
+    renderArchive(dates, viewable, target, today);
+
+    if (!LC.isViewableDailyDate(target, today)) {
+      showMessage(target + " 的字尚未公布。公布日當天再來看看。");
+      return;
+    }
+    const ids = LC.scheduledIds(schedule, target);
+    const entry = LC.scheduledCards(entries, ids)[0];
+    if (!entry) {
+      const next = dates.find(d => d > today);
+      showMessage(target === today
+        ? (next ? "今天（" + today + "）還沒有排字。下一個公布日是 " + next + "。" : "今天（" + today + "）還沒有排字。")
+        : target + " 沒有排字。");
+      return;
+    }
+    renderEntry(entry, target, viewable);
+
+    function renderEntry(entry, date, viewableDates) {
+      document.title = entry.word + " · 每日一字 · celebrities";
+      statusBox.hidden = true;
+      const root = $("entry");
+      root.hidden = false;
+      root.textContent = "";
+
+      const idx = viewableDates.indexOf(date);
+      const nav = $("nav");
+      nav.hidden = false; nav.textContent = "";
+      const prev = idx > 0 ? viewableDates[idx - 1] : null;
+      const next = idx >= 0 && idx < viewableDates.length - 1 ? viewableDates[idx + 1] : null;
+      nav.append(
+        el("a", { href: prev ? "?date=" + prev : "#", "aria-disabled": prev ? null : "true", text: "← 前一天" }),
+        el("a", { href: "?date=" + (viewableDates[viewableDates.length - 1] || date), text: "回到最新的一天", "aria-disabled": date === viewableDates[viewableDates.length - 1] ? "true" : null }),
+        el("a", { href: next ? "?date=" + next : "#", "aria-disabled": next ? null : "true", text: "後一天 →" })
+      );
+
+      // Hero
+      root.append(el("section", { class: "w-hero" },
+        el("p", { class: "w-date", text: date + (date === today ? " · 今天" : "") }),
+        el("h2", { class: "w-word", text: entry.word, lang: "en" }),
+        el("p", { class: "w-zh", text: entry.zh }),
+        el("div", { class: "w-badges" },
+          el("span", { class: "w-badge", text: POS_ZH[entry.pos] || entry.pos }),
+          el("span", { class: "w-badge cefr", text: "CEFR " + entry.cefr }),
+          el("span", { class: "w-badge", text: "名人詞彙第 " + entry.executive_english_id + " 號" }))));
+
+      // Pronunciation
+      const p = entry.pronunciation;
+      const pron = el("section", { class: "w-sec" }, el("h2", { text: "發音" }),
+        el("div", { class: "w-card" },
+          el("div", { class: "w-row" }, el("span", { class: "w-label", text: "英式" }), el("span", { class: "w-ipa", text: p.ipa_uk })),
+          el("div", { class: "w-row" }, el("span", { class: "w-label", text: "美式" }), el("span", { class: "w-ipa", text: p.ipa_us })),
+          p.kk ? el("div", { class: "w-row" }, el("span", { class: "w-label", text: "卡片 KK" }), el("span", { class: "w-ipa", text: p.kk })) : null,
+          el("p", { class: "w-note", text: p.notes_zh }),
+          (() => {
+            const b = el("button", { class: "w-speak", type: "button", hidden: true, text: "🔊 聽美式發音" });
+            if ("speechSynthesis" in window) {
+              b.hidden = false;
+              b.addEventListener("click", () => {
+                const u = new SpeechSynthesisUtterance(entry.word);
+                u.lang = "en-US"; window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+              });
+            }
+            return b;
+          })(),
+          sources(p.sources, "音標查證：", p.checked_on)));
+      root.append(pron);
+
+      // Senses
+      root.append(section("義項", entry.senses.length + " 個意思", entry.senses.map((s, i) =>
+        el("div", { class: "w-card w-sense" },
+          el("span", { class: "no", text: String(i + 1) }),
+          el("div", {}, el("div", { class: "pos", text: s.pos }), el("div", { class: "zh", text: s.zh }), el("div", { class: "en", lang: "en", text: s.en }))))));
+
+      // Celebrity quotes
+      root.append(section("名人原句", "已查證，照抄原文；共 " + entry.celebrity_quotes.length + " 句", entry.celebrity_quotes.map(q => {
+        const ts = q.timestamp
+          ? "時間點 " + q.timestamp + "（" + (PRECISION_ZH[q.timestamp_precision] || "時間碼") + "）"
+          : "此句來自文字稿，沒有時間點";
+        return el("div", { class: "w-card w-quote", "data-speaker": q.speaker },
+          el("p", { class: "en", lang: "en", text: "「" + q.quote + "」" }),
+          el("p", { class: "zh", text: q.quote_zh }),
+          el("p", { class: "meta" },
+            el("b", { text: q.speaker_zh + "（" + q.speaker_name + "）" }), " · " + q.date + " · 場次 " + q.speech_id, el("br"),
+            q.event, el("br"), ts + " · 來源類型：" + (SOURCE_TYPE_ZH[q.source_type] || "文字稿")),
+          el("div", { class: "w-links" },
+            el("a", { class: "primary", href: "../core/speech.html?id=" + encodeURIComponent(q.speech_id), text: "看這場演講" }),
+            el("a", { href: q.source_url, target: "_blank", rel: "noopener noreferrer", text: "原文出處" }),
+            el("a", { href: "../general-vocab/executive-english.html#card-" + entry.executive_english_id, text: "名人詞彙卡" })));
+      })));
+
+      // Examples
+      const ol = el("ol", { class: "w-examples" }, entry.examples.map(x =>
+        el("li", {}, el("p", { class: "en", lang: "en", text: x.en }), el("p", { class: "zh", text: x.zh }), el("span", { class: "w-focus", text: x.focus_zh }))));
+      root.append(el("section", { class: "w-sec" }, el("h2", { text: "生活例句（" + entry.examples.length + " 句）" }),
+        el("p", { class: "w-sub", text: "不含名人原句；涵蓋各義項、常見搭配、正式與口語，以及不同詞形。" }), ol));
+
+      // Collocations
+      root.append(section("常見搭配", "", [el("ul", { class: "w-pairs" }, entry.collocations.map(c =>
+        el("li", {}, el("span", { class: "term", lang: "en", text: c.phrase }), el("span", { class: "zh", text: c.zh }))))]));
+
+      // Family
+      root.append(section("字族", "同一字根的其他詞形", entry.word_family.map(f =>
+        el("div", { class: "w-card w-family" },
+          el("div", {}, el("span", { class: "form", lang: "en", text: f.form }), el("span", { class: "pos", text: f.pos })),
+          el("div", { text: f.zh }),
+          (f.ipa_uk || f.ipa_us) ? el("div", { class: "ipa", text: "英 " + (f.ipa_uk || "—") + "　美 " + (f.ipa_us || "—") }) : null,
+          f.note_zh ? el("div", { class: "w-note", text: f.note_zh }) : null))));
+
+      // Synonyms / Antonyms
+      const pairList = items => el("ul", { class: "w-pairs" }, items.map(s =>
+        el("li", {}, el("span", { class: "term", lang: "en", text: s.word }), el("span", { class: "zh", text: s.zh }), el("p", { class: "diff", text: s.diff_zh }))));
+      root.append(section("同義字的細微差異", "", [pairList(entry.synonyms)]));
+      if (entry.antonyms.length) root.append(section("反義字或對比字", "", [pairList(entry.antonyms)]));
+
+      // Etymology
+      const et = entry.etymology;
+      root.append(section("字源", "", [el("div", { class: "w-card" },
+        el("p", { text: et.text_zh, style: "margin:0;line-height:1.75" }),
+        et.uncertain_zh ? el("p", { class: "w-warn", text: "不確定之處：" + et.uncertain_zh }) : null,
+        sources(et.sources, "字源查證：", et.checked_on))]));
+
+      // Pitfalls
+      root.append(section("常見誤用與易混字", "", entry.pitfalls.map(x =>
+        el("div", { class: "w-card" }, el("div", { style: "font-weight:700;margin-bottom:4px", text: x.title_zh }), el("div", { style: "color:var(--muted);font-size:14px;line-height:1.65", text: x.text_zh })))));
+
+      // Quiz
+      const qz = entry.quiz;
+      const box = el("div", { class: "w-card" }, el("p", { class: "w-quiz-q", lang: "en", text: qz.question }));
+      const explain = el("p", { class: "w-explain", hidden: true });
+      const buttons = qz.options.map((opt, i) => {
+        const b = el("button", { class: "w-opt", type: "button", text: String.fromCharCode(65 + i) + ". " + opt });
+        b.addEventListener("click", () => {
+          buttons.forEach((x, j) => { x.disabled = true; x.classList.toggle("good", j === qz.answer_index); if (j === i && j !== qz.answer_index) x.classList.add("bad"); });
+          explain.hidden = false;
+          explain.textContent = (i === qz.answer_index ? "答對了。" : "正解是 " + String.fromCharCode(65 + qz.answer_index) + "。") + qz.explanation_zh;
+        });
+        return b;
+      });
+      box.append(...buttons, explain);
+      root.append(section("小測驗", "1 題", [box]));
+    }
+
+    function section(title, sub, children) {
+      const s = el("section", { class: "w-sec" }, el("h2", { text: title }));
+      if (sub) s.append(el("p", { class: "w-sub", text: sub }));
+      children.forEach(c => s.append(c));
+      return s;
+    }
+    function sources(list, prefix, checkedOn) {
+      const p = el("p", { class: "w-src" }, prefix);
+      (list || []).forEach((s, i) => { if (i) p.append("；"); p.append(el("a", { href: s.url, target: "_blank", rel: "noopener noreferrer", text: s.label })); });
+      if (checkedOn) p.append("（查於 " + checkedOn + "）");
+      return p;
+    }
+    function renderArchive(allDates, viewableDates, current, today) {
+      const sec = $("archive-sec"); const ul = $("archive");
+      sec.hidden = false; ul.textContent = "";
+      const byId = new Map(entries.map(e => [e.id, e]));
+      allDates.forEach(d => {
+        const ok = LC.isViewableDailyDate(d, today);
+        const e = byId.get((schedule[d] || [])[0]);
+        const li = el("li", { class: (ok ? "" : "locked") + (d === current && ok ? " current" : "") },
+          el("span", { class: "d", text: d }),
+          ok && e ? el("a", { href: "?date=" + d, text: e.word + "　" + e.zh }) : el("span", { text: "尚未公布" }));
+        ul.append(li);
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

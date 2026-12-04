@@ -1,0 +1,3681 @@
+[
+  {
+    "id": 1,
+    "executive_english_id": 183,
+    "card_word": "adversity",
+    "word": "adversity",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "逆境；困境",
+    "pronunciation": {
+      "ipa_uk": "/ədˈvɜː.sə.ti/",
+      "ipa_us": "/ədˈvɝː.sə.t̬i/",
+      "kk": "ædˈvɝsɪti",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音都在第二個音節 -ver-。英式第二音節不捲舌，美式要捲舌；美式詞尾的 t 常讀成輕快的閃音（標成 t̬）。第一音節在日常口語中是很輕的 /ə/。卡片上的 KK 把第一音節標成 æ，與劍橋詞典的國際音標略有出入，並列時以兩者分別呈現，不互相改寫。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：adversity",
+          "url": "https://dictionary.cambridge.org/dictionary/english/adversity"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "逆境、困境：持續一段時間、讓人難捱的處境，不一定是單一事件",
+        "en": "a hard period or situation that is difficult to live through"
+      },
+      {
+        "pos": "noun",
+        "zh": "一次挫折或不幸（可數，較少見，常用複數）",
+        "en": "a single piece of bad luck or hardship; usually plural, adversities"
+      }
+    ],
+    "etymology": {
+      "text_zh": "adversity 約在西元 1200 年前後進入英語，來自古法文 adversite／aversite，再往上是拉丁文 adversitas（對立、反對）。形容詞 adversus 的意思是「轉向對面的、對立的」，它是動詞 advertere「轉向」的過去分詞：ad- 表示「朝向」，vertere 表示「轉」。後來「對著你來」的意思慢慢變成「敵對、不利」，於是 adversity 就是處境對你不利。同一條字根也長出 adverse、adversary。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：adversity",
+          "url": "https://www.etymonline.com/word/adversity"
+        },
+        {
+          "label": "Online Etymology Dictionary：adverse",
+          "url": "https://www.etymonline.com/word/adverse"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "face / meet adversity",
+        "zh": "面對逆境"
+      },
+      {
+        "phrase": "in the face of adversity",
+        "zh": "在逆境面前（固定說法）"
+      },
+      {
+        "phrase": "overcome / rise above adversity",
+        "zh": "克服、走出逆境"
+      },
+      {
+        "phrase": "a time / year of adversity",
+        "zh": "一段逆境時期"
+      },
+      {
+        "phrase": "adversity and success",
+        "zh": "逆境與成功（貝佐斯原句的對舉）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "adversity",
+        "pos": "noun",
+        "zh": "逆境",
+        "ipa_uk": "/ədˈvɜː.sə.ti/",
+        "ipa_us": "/ədˈvɝː.sə.t̬i/",
+        "note_zh": ""
+      },
+      {
+        "form": "adverse",
+        "pos": "adjective",
+        "zh": "不利的、有害的（多放在名詞前）",
+        "ipa_uk": "/ˈæd.vɜːs/ 或 /ədˈvɜːs/",
+        "ipa_us": "/ædˈvɝːs/",
+        "note_zh": "adverse effects、adverse weather"
+      },
+      {
+        "form": "adversely",
+        "pos": "adverb",
+        "zh": "不利地",
+        "ipa_uk": "/ˈæd.vɜːs.li/ 或 /ədˈvɜːs.li/",
+        "ipa_us": "/ædˈvɝːs.li/",
+        "note_zh": "adversely affect"
+      },
+      {
+        "form": "adversary",
+        "pos": "noun",
+        "zh": "對手、敵手（指人，不是困境本身）",
+        "ipa_uk": "/ˈæd.və.sər.i/",
+        "ipa_us": "/ˈæd.vɚ.ser.i/",
+        "note_zh": ""
+      },
+      {
+        "form": "adversarial",
+        "pos": "adjective",
+        "zh": "對立的、對抗式的",
+        "ipa_uk": "/ˌæd.vəˈseə.ri.əl/",
+        "ipa_us": "/ˌæd.vɚˈser.i.əl/",
+        "note_zh": "常見於法律與談判語境"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "hardship",
+        "zh": "困苦",
+        "diff_zh": "強調日子過得苦、條件很硬，常跟生活或物質有關。"
+      },
+      {
+        "word": "misfortune",
+        "zh": "不幸",
+        "diff_zh": "偏向「碰上的壞運氣」，事件感較強。"
+      },
+      {
+        "word": "setback",
+        "zh": "挫折",
+        "diff_zh": "一次暫時的退步，通常預期還能再前進；比 adversity 短也輕。"
+      },
+      {
+        "word": "ordeal",
+        "zh": "嚴酷的考驗",
+        "diff_zh": "又長又折磨，語氣比 adversity 更重。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "prosperity",
+        "zh": "興盛",
+        "diff_zh": "順遂、富足的狀態。"
+      },
+      {
+        "word": "good fortune",
+        "zh": "好運",
+        "diff_zh": "運氣好；貝佐斯原句把 adversity 與 success 對舉，但 success 不是嚴格的反義字。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JB-2017-002-Q01",
+        "speech_id": "JB-2017-002",
+        "speaker": "jb",
+        "speaker_name": "Jeff Bezos",
+        "speaker_zh": "貝佐斯",
+        "event": "Q&A with Students at the Opening of the Apollo Exhibit, The Museum of Flight",
+        "date": "2017-05-20",
+        "timestamp": "20:25",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=7quzqqnz13s&t=1225s",
+        "quote": "I guess my advice on adversity and uh success would be to be proud not of your gifts but of your hard work and your choices",
+        "quote_zh": "我對逆境與成功的建議是：不要為你的天賦驕傲，而要為你的努力和選擇驕傲。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many founders face adversity in the first year, when the product is still rough and cash is tight.",
+        "zh": "許多創業者第一年就會面對逆境：產品還很粗糙，現金也很緊。",
+        "focus_zh": "義項 1｜搭配 face adversity｜口語"
+      },
+      {
+        "en": "In the face of adversity, she kept the team together and still shipped the update on time.",
+        "zh": "面對逆境時，她把團隊凝聚在一起，還是準時把更新交了出去。",
+        "focus_zh": "義項 1｜搭配 in the face of adversity｜中性"
+      },
+      {
+        "en": "The annual report describes how the firm overcame adversity after the supply-chain shock.",
+        "zh": "年報描述了公司在供應鏈衝擊之後，如何克服逆境。",
+        "focus_zh": "義項 1｜搭配 overcome adversity｜正式書面"
+      },
+      {
+        "en": "He has lived through several adversities, including a failed startup and a sudden illness.",
+        "zh": "他經歷過好幾次困境，包括新創失敗，也生過一場急病。",
+        "focus_zh": "義項 2｜可數複數 adversities｜中性"
+      },
+      {
+        "en": "Honestly, that year of adversity taught me more than any course I ever took.",
+        "zh": "說真的，那一年的逆境教我的，比我上過的任何課都多。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Adverse weather forced the airport to cancel the evening flights.",
+        "zh": "惡劣天氣迫使機場取消了晚間班機。",
+        "focus_zh": "詞形 adverse｜搭配 adverse weather｜正式"
+      },
+      {
+        "en": "The delay adversely affected our launch schedule.",
+        "zh": "這次延誤對我們的上市時程造成不利影響。",
+        "focus_zh": "詞形 adversely｜搭配 adversely affected｜正式"
+      },
+      {
+        "en": "In the final she treated her old teammate as a worthy adversary, not as someone to fear.",
+        "zh": "決賽裡，她把舊隊友當成值得敬重的對手，而不是讓人害怕的人。",
+        "focus_zh": "詞形 adversary｜中性偏口語"
+      },
+      {
+        "en": "The negotiation became unnecessarily adversarial, and both sides stopped listening.",
+        "zh": "談判變得不必要地對立，雙方都不再聽對方說話。",
+        "focus_zh": "詞形 adversarial｜商務與法律語境"
+      },
+      {
+        "en": "Don't thank luck alone when things go well, and don't blame only luck when you meet adversity.",
+        "zh": "事情順利時，別只感謝運氣；遇到逆境時，也別把一切都怪到運氣頭上。",
+        "focus_zh": "義項 1｜對比順利與逆境｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "adversity 與 diversity",
+        "text_zh": "長得很像。diversity 是「多樣性」，意思完全不同。"
+      },
+      {
+        "title_zh": "adversity 與 adversary",
+        "text_zh": "同一個字根，但前者是「困境」，後者是「對手這個人」。要說「我在公司的對手」，用 adversary，不能用 adversity。"
+      },
+      {
+        "title_zh": "adverse 與 averse",
+        "text_zh": "最常寫錯的一組。adverse 形容「對事情不利的作用」（adverse effects）；averse 形容「人心裡排斥」，後面常接 to（be averse to risk）。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Some people are ______ to taking risks, even when the data is clear.",
+      "options": [
+        "adverse",
+        "averse",
+        "adversity"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "這裡要說「有些人排斥冒險」，用 be averse to。adverse 是「不利的」，後面直接接名詞（adverse effects）；adversity 是名詞「逆境」，文法上放不進這個空格。"
+    }
+  },
+  {
+    "id": 2,
+    "executive_english_id": 167,
+    "card_word": "frontier",
+    "word": "frontier",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "前沿；邊界；邊疆",
+    "pronunciation": {
+      "ipa_uk": "/ˈfrʌn.tɪə(r)/ 或 /frʌnˈtɪə(r)/",
+      "ipa_us": "/frʌnˈtɪr/",
+      "kk": "frənˈtɪr",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "英式有兩種重音（第一或第二音節），美式只有第二音節 -tier。英式詞尾括號裡的 r 只有在後面接母音開頭的字時才會讀出。卡片上的 KK 為 frənˈtɪr，與美式相近，只是第一音節的母音標法不同。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：frontier",
+          "url": "https://dictionary.cambridge.org/dictionary/english/frontier"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "國境、邊界線（英式用法較常見；美式常說 border）",
+        "en": "the line where one country ends and another begins"
+      },
+      {
+        "pos": "noun",
+        "zh": "（美國歷史）拓荒的邊疆，指有人開始定居的邊緣地帶",
+        "en": "the edge of settled land, especially in the history of the western United States"
+      },
+      {
+        "pos": "noun",
+        "zh": "（比喻）前沿、最前線：知識、技術或能力快要推進到的位置",
+        "en": "the furthest point that knowledge, skill or technology has reached"
+      },
+      {
+        "pos": "noun used before another noun",
+        "zh": "前沿的、尖端的（放在名詞前當修飾，如 frontier model）",
+        "en": "describing work or products at that furthest point"
+      }
+    ],
+    "etymology": {
+      "text_zh": "英語 frontier 約在 1400 年前後出現，來自古法文 frontiere。法文原本指軍隊的最前排，接著指面對敵人的要塞，後來才變成「國境」。它是從 front（額頭、前面）長出來的，最後可追到拉丁文 frons「額頭、前額」。所以 frontier 的原意是「面向對方的那一面」，後來比喻成「面向未知的最前線」。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：frontier",
+          "url": "https://www.etymonline.com/word/frontier"
+        },
+        {
+          "label": "Online Etymology Dictionary：front",
+          "url": "https://www.etymonline.com/word/front"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "cross the frontier",
+        "zh": "越過邊界"
+      },
+      {
+        "phrase": "a frontier town",
+        "zh": "邊境（或邊疆）城鎮"
+      },
+      {
+        "phrase": "at the frontier of …",
+        "zh": "站在……的最前線"
+      },
+      {
+        "phrase": "push back the frontiers of …",
+        "zh": "把……的邊界往前推"
+      },
+      {
+        "phrase": "the frontier between A and B",
+        "zh": "A 與 B 之間的分際"
+      },
+      {
+        "phrase": "frontier model / frontier research",
+        "zh": "前沿模型／前沿研究"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "frontier",
+        "pos": "noun",
+        "zh": "前沿、邊界",
+        "ipa_uk": "/ˈfrʌn.tɪə(r)/",
+        "ipa_us": "/frʌnˈtɪr/",
+        "note_zh": ""
+      },
+      {
+        "form": "front",
+        "pos": "noun / verb / adjective",
+        "zh": "前面；面對；前面的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "frontier 的來源"
+      },
+      {
+        "form": "frontal",
+        "pos": "adjective",
+        "zh": "正面的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "frontal attack"
+      },
+      {
+        "form": "confront",
+        "pos": "verb",
+        "zh": "面對、當面對質",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "con-（一起）＋front，臉對臉"
+      },
+      {
+        "form": "affront",
+        "pos": "noun / verb",
+        "zh": "冒犯、當面侮辱",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "forefront",
+        "pos": "noun",
+        "zh": "最前線、最重要的位置",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "at the forefront of …"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "border",
+        "zh": "邊界",
+        "diff_zh": "最口語、最通用，指兩國或兩區之間的線。"
+      },
+      {
+        "word": "boundary",
+        "zh": "界線",
+        "diff_zh": "偏抽象，指範圍的邊緣，不一定是國界。"
+      },
+      {
+        "word": "cutting edge",
+        "zh": "尖端",
+        "diff_zh": "比喻最新技術，語氣偏商業與新聞。"
+      },
+      {
+        "word": "forefront",
+        "zh": "最前線",
+        "diff_zh": "強調「站在最前面的位置」，不是一條線。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "interior",
+        "zh": "內地、內陸",
+        "diff_zh": "遠離邊界的內部。"
+      },
+      {
+        "word": "mainstream",
+        "zh": "主流",
+        "diff_zh": "比喻用法中，與「前沿」相對的是已被大眾接受的做法。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2025-001-q01",
+        "speech_id": "SP-2025-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "Bloomberg Tech Summit",
+        "date": "2025-06-05",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://singjupost.com/transcript-of-sundar-pichai-on-future-of-ai-antitrust-and-privacy/",
+        "quote": "I think 2.5 was a real breakthrough in terms of capabilities and it's at the frontier of where the models are.",
+        "quote_zh": "我認為 2.5 在能力上是真正的突破，已處於模型前沿。"
+      },
+      {
+        "quote_id": "MZ-2025-001-Q08",
+        "speech_id": "MZ-2025-001",
+        "speaker": "mz",
+        "speaker_name": "Mark Zuckerberg",
+        "speaker_zh": "祖克柏",
+        "event": "CNBC Report",
+        "date": "2025-07-30",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q2/META-Q2-2025-Earnings-Call-Transcript.pdf",
+        "quote": "I've just gotten a little bit more convinced around the ability for small talent-dense teams to be the optimal configuration for driving frontier research. ... For the leading research on superintelligence, you really want the smallest group that can hold the whole thing in their head.",
+        "quote_zh": "我更相信：小型、人才密度高的團隊，才是推動前沿研究的最佳配置。……對超智慧的領先研究，你真正要的是能把整件事裝進腦子裡的最小群體。"
+      },
+      {
+        "quote_id": "JH-2026-006-Q02",
+        "speech_id": "JH-2026-006",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "CNBC Mad Money Interview",
+        "date": "2026-08-26",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/08/26/cnbc-transcript-nvidia-founder-ceo-jensen-huang-speaks-with-cnbcs-jim-cramer-on-mad-money-today.html",
+        "quote": "We are fungible, meaning that you can use Nvidia across the entire life cycle of AI, from data processing, pre-training, post-training, all the way to deploying the AI agents. ... We literally run every single model. We're the only company that I know that runs every single frontier model, every closed model, every open model.",
+        "quote_zh": "我們是可互換的：你可以在人工智慧全生命週期用輝達——從資料處理、預訓練、後訓練一路到部署代理人。……我們幾乎跑每一個模型；就我所知，我們是唯一能跑每一個前沿、封閉與開源模型的公司。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Border guards at the frontier checked every passport.",
+        "zh": "邊境守衛檢查了每一本護照。",
+        "focus_zh": "義項 1｜國境"
+      },
+      {
+        "en": "The river forms the frontier between the two countries.",
+        "zh": "這條河是兩國之間的邊界。",
+        "focus_zh": "義項 1｜搭配 frontier between"
+      },
+      {
+        "en": "Many families moved west to settle the frontier in the 1800s.",
+        "zh": "十九世紀有許多家庭往西遷移，到邊疆開墾。",
+        "focus_zh": "義項 2｜美國拓荒歷史"
+      },
+      {
+        "en": "The film is about the hardships of frontier life.",
+        "zh": "這部電影描寫邊疆生活的艱辛。",
+        "focus_zh": "義項 2｜搭配 frontier life｜修飾名詞"
+      },
+      {
+        "en": "Her lab works at the frontier of battery research.",
+        "zh": "她的實驗室站在電池研究的最前線。",
+        "focus_zh": "義項 3｜搭配 at the frontier of"
+      },
+      {
+        "en": "Space is often called the final frontier.",
+        "zh": "太空常被稱為最後的疆界。",
+        "focus_zh": "義項 3｜固定說法"
+      },
+      {
+        "en": "The study pushes back the frontiers of what we know about sleep.",
+        "zh": "這項研究把我們對睡眠的認識往前推了一大步。",
+        "focus_zh": "義項 3｜搭配 push back the frontiers｜正式"
+      },
+      {
+        "en": "Frontier research is expensive, and most experiments fail.",
+        "zh": "前沿研究很燒錢，多數實驗都會失敗。",
+        "focus_zh": "義項 4｜搭配 frontier research｜口語"
+      },
+      {
+        "en": "The company wants to stay on the technological frontier, not just keep up.",
+        "zh": "這家公司想站在技術前沿，而不只是跟上。",
+        "focus_zh": "義項 3｜搭配 technological frontier｜商務"
+      },
+      {
+        "en": "There is a thin frontier between confidence and arrogance.",
+        "zh": "自信與傲慢之間只隔著一條細線。",
+        "focus_zh": "義項 3｜搭配 frontier between｜比喻"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "frontier、border、boundary 怎麼挑",
+        "text_zh": "談國境日常用 border；談抽象範圍用 boundary；frontier 多了「邊疆、未知的前線」的味道，適合寫知識或技術的最前面。"
+      },
+      {
+        "title_zh": "frontier 不是 frontline",
+        "text_zh": "frontline 是戰事的前線（或第一線工作者），語氣緊張；frontier 是「再往前就是未知」。"
+      },
+      {
+        "title_zh": "frontier 與 frontage",
+        "text_zh": "frontage 是房子或商店面向街道的那一面，兩字長得像，但完全無關。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The lab is working at the ______ of battery technology.",
+      "options": [
+        "frontier",
+        "frontage",
+        "frontal"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "at the frontier of …「站在……的最前線」是固定搭配。frontage 是臨街的那一面，frontal 是形容詞「正面的」，都不能放在 at the ___ of 這個位置。"
+    }
+  },
+  {
+    "id": 3,
+    "executive_english_id": 196,
+    "card_word": "diffusion",
+    "word": "diffusion",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "擴散；普及",
+    "pronunciation": {
+      "ipa_uk": "/dɪˈfjuː.ʒən/",
+      "ipa_us": "/dɪˈfjuː.ʒən/",
+      "kk": "dɪˈfjuʒən",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二個音節 -fu-。-sion 讀 /ʒən/，和 vision 的 -sion 一樣。英式與美式在劍橋詞典中標法相同。注意動詞 diffuse 是 /dɪˈfjuːz/，形容詞 diffuse 是 /dɪˈfjuːs/，尾音不同。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：diffusion",
+          "url": "https://dictionary.cambridge.org/dictionary/english/diffusion"
+        },
+        {
+          "label": "Cambridge Dictionary：diffuse",
+          "url": "https://dictionary.cambridge.org/dictionary/english/diffuse"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "（物理、化學）擴散：分子從濃的地方慢慢散到淡的地方",
+        "en": "the gradual mixing of particles from a crowded place to a less crowded one"
+      },
+      {
+        "pos": "noun",
+        "zh": "（社會、經濟）傳播、普及：想法、技術或做法在群體中傳開",
+        "en": "the spread of ideas, technology or practices through a population"
+      },
+      {
+        "pos": "noun",
+        "zh": "（光學）漫射：讓光線散開變柔和",
+        "en": "the scattering of light so that it looks softer"
+      }
+    ],
+    "etymology": {
+      "text_zh": "diffusion 經古法文傳入英語，源頭是拉丁文 diffusio「傾倒出去、四散」。它來自動詞 diffundere：dis-（向四面八方）加 fundere「倒、澆」。fundere 再往上可追到原始印歐語「倒」的字根 *gheu-。所以字面意思就是「向各個方向倒出去」，這也是為什麼同一條字根還能長出 fuse、confuse、refuse、infuse 等字。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：diffusion",
+          "url": "https://www.etymonline.com/word/diffusion"
+        },
+        {
+          "label": "Online Etymology Dictionary：diffuse",
+          "url": "https://www.etymonline.com/word/diffuse"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "diffusion of technology / innovation",
+        "zh": "技術、創新的擴散"
+      },
+      {
+        "phrase": "rate of diffusion / diffusion rate",
+        "zh": "擴散速度"
+      },
+      {
+        "phrase": "cultural diffusion",
+        "zh": "文化擴散"
+      },
+      {
+        "phrase": "by diffusion",
+        "zh": "藉由擴散"
+      },
+      {
+        "phrase": "broad / wide diffusion",
+        "zh": "廣泛的擴散"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "diffusion",
+        "pos": "noun",
+        "zh": "擴散；普及",
+        "ipa_uk": "/dɪˈfjuː.ʒən/",
+        "ipa_us": "/dɪˈfjuː.ʒən/",
+        "note_zh": ""
+      },
+      {
+        "form": "diffuse",
+        "pos": "verb",
+        "zh": "（使）擴散、散播",
+        "ipa_uk": "/dɪˈfjuːz/",
+        "ipa_us": "/dɪˈfjuːz/",
+        "note_zh": "diffuse knowledge"
+      },
+      {
+        "form": "diffuse",
+        "pos": "adjective",
+        "zh": "擴散的、不集中的；（文章）散漫不清的",
+        "ipa_uk": "/dɪˈfjuːs/",
+        "ipa_us": "/dɪˈfjuːs/",
+        "note_zh": "a diffuse light"
+      },
+      {
+        "form": "diffused",
+        "pos": "adjective / past participle",
+        "zh": "已擴散的、漫射的",
+        "ipa_uk": "/dɪˈfjuːzd/",
+        "ipa_us": "/dɪˈfjuːzd/",
+        "note_zh": ""
+      },
+      {
+        "form": "diffuser",
+        "pos": "noun",
+        "zh": "擴散器、柔光器、擴香器",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "fuse / confuse / infuse / refuse",
+        "pos": "verb",
+        "zh": "熔合／使混淆／灌注／拒絕",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同樣來自拉丁文 fundere「倒」"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "spread",
+        "zh": "擴散、傳開",
+        "diff_zh": "最口語、最通用，什麼東西傳開都能用。"
+      },
+      {
+        "word": "dissemination",
+        "zh": "傳播",
+        "diff_zh": "偏正式，多半是有意識地把資訊散布出去。"
+      },
+      {
+        "word": "proliferation",
+        "zh": "激增、擴散",
+        "diff_zh": "數量快速增加，常帶負面語氣（武器擴散）。"
+      },
+      {
+        "word": "adoption",
+        "zh": "採用",
+        "diff_zh": "指個人或組織真的開始使用；diffusion 看的是整個群體的傳開過程。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "concentration",
+        "zh": "集中",
+        "diff_zh": "聚在一個地方。"
+      },
+      {
+        "word": "containment",
+        "zh": "遏制",
+        "diff_zh": "把東西限制在一個範圍內不讓它散開。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "ES-2026-001-Q03",
+        "speech_id": "ES-2026-001",
+        "speaker": "es",
+        "speaker_name": "Eric Schmidt",
+        "speaker_zh": "施密特",
+        "event": "Inside Blackstone: Former Google CEO Eric Schmidt: The Road to Superintelligence",
+        "date": "2026-09-29",
+        "timestamp": "11:27",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "official_transcript",
+        "source_url": "https://www.youtube.com/watch?v=PSbUom-p1hU&t=687s",
+        "quote": "So, the diffusion rate is different from the invention rate.",
+        "quote_zh": "所以，擴散的速度和發明的速度是兩回事。"
+      },
+      {
+        "quote_id": "SN-2026-002-Q04",
+        "speech_id": "SN-2026-002",
+        "speaker": "sn",
+        "speaker_name": "Satya Nadella",
+        "speaker_zh": "納德拉",
+        "event": "Satya Nadella and Young Sohn on What AI Makes Possible（XTC AI:360 Summit 開場對談）",
+        "date": "2026-11-19",
+        "timestamp": "08:17",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=K5OtollKubk&t=497s",
+        "quote": "For me this is about the broad diffusion throughout the economy… faster, better, on more equal terms than the previous industrial era.",
+        "quote_zh": "對我來說，重點是（AI）在整個經濟中的廣泛擴散——比上一個工業時代更快、更好、也更平等。"
+      },
+      {
+        "quote_id": "SN-UNDATED-001-Q02",
+        "speech_id": "SN-UNDATED-001",
+        "speaker": "sn",
+        "speaker_name": "Satya Nadella",
+        "speaker_zh": "納德拉",
+        "event": "Satya Nadella on the AI Doomer Slowdown, Microsoft’s Master Plan & Who Wins AI",
+        "date": null,
+        "timestamp": "11:31",
+        "timestamp_precision": "transcript_segment",
+        "source_type": "user_provided_transcript",
+        "source_url": "https://www.youtube.com/watch?v=hdcsTeCFE0I&t=691s",
+        "quote": "there's already a massive model overhang, right? I mean, um capability overhang in the sense of the models are very good except the broad diffusion uh requires a lot of things, right?",
+        "quote_zh": "已經有大量的模型能力過剩（capability overhang）：模型本身很強，但要廣泛擴散還需要很多條件。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Oxygen moves from the lungs into the blood by diffusion.",
+        "zh": "氧氣透過擴散，從肺進入血液。",
+        "focus_zh": "義項 1｜搭配 by diffusion｜科學"
+      },
+      {
+        "en": "A drop of ink spreads through the water by slow diffusion.",
+        "zh": "一滴墨水靠緩慢擴散散開到水中。",
+        "focus_zh": "義項 1｜口語化的科學描述"
+      },
+      {
+        "en": "The diffusion of smartphones changed how people shop.",
+        "zh": "智慧型手機的普及改變了人們購物的方式。",
+        "focus_zh": "義項 2｜搭配 diffusion of … ｜中性"
+      },
+      {
+        "en": "Economists study the diffusion of new technology across industries.",
+        "zh": "經濟學家研究新技術如何在各產業之間擴散。",
+        "focus_zh": "義項 2｜搭配 diffusion of technology｜正式"
+      },
+      {
+        "en": "The diffusion of good practice across hospitals is slow.",
+        "zh": "好的做法在各醫院之間擴散得很慢。",
+        "focus_zh": "義項 2｜正式"
+      },
+      {
+        "en": "Cultural diffusion carried tea from China to the rest of the world.",
+        "zh": "文化擴散把茶從中國帶到了世界各地。",
+        "focus_zh": "義項 2｜搭配 cultural diffusion"
+      },
+      {
+        "en": "A softbox gives soft light through diffusion.",
+        "zh": "柔光箱透過漫射讓光線變得柔和。",
+        "focus_zh": "義項 3｜攝影與光學"
+      },
+      {
+        "en": "The factory's smoke diffused slowly across the valley.",
+        "zh": "工廠的煙慢慢擴散到整個山谷。",
+        "focus_zh": "詞形 diffuse（動詞）｜中性"
+      },
+      {
+        "en": "The report's argument was so diffuse that nobody could summarize it.",
+        "zh": "這份報告的論點太散，沒有人能摘要出來。",
+        "focus_zh": "詞形 diffuse（形容詞）｜正式批評"
+      },
+      {
+        "en": "The diffusion rate of electric cars depends on charging stations.",
+        "zh": "電動車的普及速度取決於充電站。",
+        "focus_zh": "義項 2｜搭配 diffusion rate｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "diffuse 與 defuse",
+        "text_zh": "defuse 是「拆除引信、化解（危機、緊張）」；diffuse 是「散開」。標準寫法是 defuse the tension，不過有些詞典也收了 diffuse the tension 的用法，考試和正式文章以 defuse 為宜。"
+      },
+      {
+        "title_zh": "diffusion 與 adoption",
+        "text_zh": "adoption 看的是「個人或公司開始採用」；diffusion 看的是整個群體從少數人用到多數人用的傳開過程，兩者不是同一件事。"
+      },
+      {
+        "title_zh": "diffusion 是不可數名詞",
+        "text_zh": "一般說 the diffusion of technology，不說 a diffusion。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Oxygen moves into the blood by ______.",
+      "options": [
+        "diffusion",
+        "confusion",
+        "diffuse"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "by 後面要接名詞，by diffusion「藉由擴散」是固定搭配。confusion 是「混亂」；diffuse 是動詞或形容詞，不能直接接在 by 後面當名詞。"
+    }
+  },
+  {
+    "id": 4,
+    "executive_english_id": 169,
+    "card_word": "legacy",
+    "word": "legacy",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "遺產；遺留下來的影響；舊有的",
+    "pronunciation": {
+      "ipa_uk": "/ˈleɡ.ə.si/",
+      "ipa_us": "/ˈleɡ.ə.si/",
+      "kk": "ˈlɛgəsɪ",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一個音節 leg-。第一個母音是短的 /e/（像 head），不是 /iː/。英式與美式在劍橋詞典中標法相同。複數 legacies 讀 /ˈleɡ.ə.siz/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：legacy",
+          "url": "https://dictionary.cambridge.org/dictionary/english/legacy"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "遺產：有人過世後留給你的錢或財物（可數）",
+        "en": "money or property left to someone after a person dies"
+      },
+      {
+        "pos": "noun",
+        "zh": "遺留下來的影響或傳承：過去的成就、做法，或事件留下的後果（好壞都可以）",
+        "en": "something that continues because of what happened or what someone did earlier"
+      },
+      {
+        "pos": "adjective before a noun",
+        "zh": "舊有的、老舊的：指仍在使用、但來自較早時代的技術或系統",
+        "en": "describing technology or systems that still exist but belong to an earlier time"
+      }
+    ],
+    "etymology": {
+      "text_zh": "legacy 在 14 世紀末進入英語（legacie），經中世紀拉丁文 legatia「使節的職位」，源頭是拉丁文 legatus「受委任的使者、代表」。legatus 是動詞 legare 的過去分詞，legare 的意思包括「派人出使、委派、遺贈」。「遺贈」這條線就慢慢變成「留下來的東西」，再延伸成留下來的影響。Online Etymology Dictionary 指出 legare 可能與 lex「契約、法律」有關，這點是推測，不是定論。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：legacy",
+          "url": "https://www.etymonline.com/word/legacy"
+        },
+        {
+          "label": "Online Etymology Dictionary：legate",
+          "url": "https://www.etymonline.com/word/legate"
+        }
+      ],
+      "uncertain_zh": "legare 與 lex 的關係，原詞條寫的是 possibly，這裡照樣只當推測。",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "leave a legacy",
+        "zh": "留下遺產／影響"
+      },
+      {
+        "phrase": "a legacy of …",
+        "zh": "……的後遺症或傳承"
+      },
+      {
+        "phrase": "a lasting legacy",
+        "zh": "長久的影響"
+      },
+      {
+        "phrase": "legacy system / legacy code",
+        "zh": "老舊系統／舊程式碼"
+      },
+      {
+        "phrase": "legacy media",
+        "zh": "傳統媒體"
+      },
+      {
+        "phrase": "receive a legacy from …",
+        "zh": "從……繼承一筆遺產"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "legacy",
+        "pos": "noun / adjective",
+        "zh": "遺產；遺留的影響；舊有的",
+        "ipa_uk": "/ˈleɡ.ə.si/",
+        "ipa_us": "/ˈleɡ.ə.si/",
+        "note_zh": "複數 legacies"
+      },
+      {
+        "form": "legate",
+        "pos": "noun",
+        "zh": "（古羅馬或教廷的）使節、代表",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "legacy 的來源"
+      },
+      {
+        "form": "legation",
+        "pos": "noun",
+        "zh": "公使館、使節團",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "delegate",
+        "pos": "noun / verb",
+        "zh": "代表；委派、授權",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "de-（往下）＋ legare"
+      },
+      {
+        "form": "allege",
+        "pos": "verb",
+        "zh": "（尚未證實地）指稱",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "與 legare 相關的詞，Online Etymology Dictionary 的 legate 詞條列出"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "inheritance",
+        "zh": "遺產、繼承物",
+        "diff_zh": "最直接的「從上一代接到的錢或東西」，也可指遺傳特質。"
+      },
+      {
+        "word": "heritage",
+        "zh": "文化遺產、傳承",
+        "diff_zh": "常用在文化、歷史、民族層面（heritage site），範圍比 legacy 大。"
+      },
+      {
+        "word": "bequest",
+        "zh": "遺贈",
+        "diff_zh": "法律用語，指遺囑裡明確指定留給某人的財產，最正式。"
+      },
+      {
+        "word": "tradition",
+        "zh": "傳統",
+        "diff_zh": "還在延續的做法，不一定來自某個具體的人或事件。"
+      }
+    ],
+    "antonyms": [],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2026-001-q03",
+        "speech_id": "SP-2026-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "AI Impact Summit 2026",
+        "date": "2026-02-19",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+        "quote": "We are on the cusp of hyperprogress and new discoveries that can help emerging economies leapfrog legacy gaps.",
+        "quote_zh": "我們正站在超速進展與新發現的臨界點，可幫助新興經濟體躍過舊有落差。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She received a small legacy from her aunt.",
+        "zh": "她從姑姑那裡得到一筆小額遺產。",
+        "focus_zh": "義項 1｜搭配 receive a legacy"
+      },
+      {
+        "en": "The architect hoped to leave a lasting legacy for the city.",
+        "zh": "這位建築師希望為城市留下長久的影響。",
+        "focus_zh": "義項 2｜搭配 leave a lasting legacy｜正面"
+      },
+      {
+        "en": "The war left a legacy of mistrust between the two towns.",
+        "zh": "戰爭在兩個城鎮之間留下了互不信任的後遺症。",
+        "focus_zh": "義項 2｜搭配 a legacy of …｜負面"
+      },
+      {
+        "en": "Many banks still run legacy systems from the 1990s.",
+        "zh": "許多銀行仍在使用 1990 年代的老舊系統。",
+        "focus_zh": "義項 3｜搭配 legacy systems"
+      },
+      {
+        "en": "Our legacy code is hard to test and even harder to change.",
+        "zh": "我們的舊程式碼很難測試，更難修改。",
+        "focus_zh": "義項 3｜搭配 legacy code｜口語"
+      },
+      {
+        "en": "Legacy media companies are experimenting with podcasts.",
+        "zh": "傳統媒體公司正在嘗試做播客。",
+        "focus_zh": "義項 3｜搭配 legacy media｜新聞"
+      },
+      {
+        "en": "He wants to be remembered for his legacy of kindness, not his salary.",
+        "zh": "他希望人們記得的是他留下的善意，而不是他的薪水。",
+        "focus_zh": "義項 2｜正面｜口語"
+      },
+      {
+        "en": "Her father's legacy of hard work shaped how she runs the shop.",
+        "zh": "父親留下的勤奮傳統，影響了她經營店面的方式。",
+        "focus_zh": "義項 2｜家庭與傳承"
+      },
+      {
+        "en": "Cleaning up the legacy of past mistakes will take years.",
+        "zh": "要清掉過去錯誤留下的後果，需要好幾年。",
+        "focus_zh": "義項 2｜負面｜正式"
+      },
+      {
+        "en": "The bridge is part of the city's industrial legacy.",
+        "zh": "這座橋是這座城市工業遺產的一部分。",
+        "focus_zh": "義項 2｜搭配 industrial legacy｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "legacy 不一定是好的",
+        "text_zh": "在科技與商業裡，legacy system 帶著「舊、難維護」的意思，有點負面；但 a legacy of kindness 又是正面。要看上下文。"
+      },
+      {
+        "title_zh": "legacy 與 inheritance、heritage",
+        "text_zh": "legacy 可以指具體的遺產，也可以指抽象的影響；inheritance 偏具體的財物；heritage 偏文化與歷史的整體傳承。"
+      },
+      {
+        "title_zh": "legacy 與 legend 無關",
+        "text_zh": "兩字長得像，但 legend 是「傳說、傳奇人物」。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The old billing software is a ______ system that nobody wants to touch.",
+      "options": [
+        "legacy",
+        "legend",
+        "legible"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "legacy system 是「舊有的系統」。legend 是傳說，legible 是「字跡清晰、可讀的」，都不能這樣修飾 system。"
+    }
+  },
+  {
+    "id": 5,
+    "executive_english_id": 207,
+    "card_word": "indomitable",
+    "word": "indomitable",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "不屈不撓的；壓不垮的",
+    "pronunciation": {
+      "ipa_uk": "/ɪnˈdɒm.ɪ.tə.bəl/",
+      "ipa_us": "/ɪnˈdɑː.mə.t̬ə.bəl/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二個音節 -dom-。英式讀 /ɒ/（像 hot），美式讀 /ɑː/（像 father）。美式中間的 t 常讀成輕快的閃音（標成 t̬）。卡片上目前沒有 KK 音標（卡池對這個字留空），此處不另補。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：indomitable",
+          "url": "https://dictionary.cambridge.org/dictionary/english/indomitable"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "（人、精神、意志）不屈不撓的：很堅強、勇敢，而且很難被打敗或嚇倒",
+        "en": "strong, brave and determined, and very hard to defeat or frighten"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（較文學）難以馴服的、無法征服的",
+        "en": "impossible to tame or conquer (the older, more literal sense)"
+      }
+    ],
+    "etymology": {
+      "text_zh": "indomitable 在 1630 年代進入英語，來自晚期拉丁文 indomitabilis「無法馴服的」：in-（不）加上 domitare，domitare 是 domare「馴服、制伏」的加強形。最早它指野獸之類「馴不了」，大約到 1830 年才廣泛用來形容人「不肯被打倒」。同一個來源還出現在 daunt（使膽怯）、undaunted（毫不畏懼）、dauntless（無所畏懼）。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：indomitable",
+          "url": "https://www.etymonline.com/word/indomitable"
+        },
+        {
+          "label": "Online Etymology Dictionary：daunt",
+          "url": "https://www.etymonline.com/word/daunt"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "an indomitable spirit",
+        "zh": "不屈的精神"
+      },
+      {
+        "phrase": "indomitable will / courage",
+        "zh": "不屈的意志／勇氣"
+      },
+      {
+        "phrase": "the indomitable human spirit",
+        "zh": "人類不屈的精神"
+      },
+      {
+        "phrase": "an indomitable presence",
+        "zh": "壓不垮的存在感"
+      },
+      {
+        "phrase": "indomitable energy",
+        "zh": "不衰的精力"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "indomitable",
+        "pos": "adjective",
+        "zh": "不屈不撓的",
+        "ipa_uk": "/ɪnˈdɒm.ɪ.tə.bəl/",
+        "ipa_us": "/ɪnˈdɑː.mə.t̬ə.bəl/",
+        "note_zh": ""
+      },
+      {
+        "form": "indomitably",
+        "pos": "adverb",
+        "zh": "不屈不撓地",
+        "ipa_uk": "/ɪnˈdɒm.ɪ.tə.bli/",
+        "ipa_us": "/ɪnˈdɑː.mə.t̬ə.bli/",
+        "note_zh": ""
+      },
+      {
+        "form": "daunt",
+        "pos": "verb",
+        "zh": "使膽怯、使氣餒",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同源：domitare"
+      },
+      {
+        "form": "undaunted",
+        "pos": "adjective",
+        "zh": "毫不畏懼的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "dauntless",
+        "pos": "adjective",
+        "zh": "無所畏懼的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unyielding",
+        "zh": "不肯讓步的",
+        "diff_zh": "重點是不退讓、不鬆口，不一定是勇敢。"
+      },
+      {
+        "word": "resilient",
+        "zh": "有韌性的",
+        "diff_zh": "被打倒後能恢復；indomitable 是根本不被打倒的感覺。"
+      },
+      {
+        "word": "unconquerable",
+        "zh": "無法征服的",
+        "diff_zh": "常指外在對手或山、國家等，不太用在人的性格上。"
+      },
+      {
+        "word": "relentless",
+        "zh": "毫不鬆懈的",
+        "diff_zh": "持續施壓、不停手，有時帶負面（無情的）。"
+      },
+      {
+        "word": "tenacious",
+        "zh": "堅持不放的",
+        "diff_zh": "像緊抓不放，偏「死咬住目標」。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "timid",
+        "zh": "膽怯的",
+        "diff_zh": "缺乏勇氣、不敢出手（原句裡艾倫·凱把兩個字對舉）。"
+      },
+      {
+        "word": "submissive",
+        "zh": "順從的",
+        "diff_zh": "容易屈服於他人。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "AK-2026-001-Q01",
+        "speech_id": "AK-2026-001",
+        "speaker": "ak",
+        "speaker_name": "Alan Kay",
+        "speaker_zh": "艾倫·凱",
+        "event": "Alan Kay (Turing Award Winner): Xerox PARC, Steve Jobs, Dijkstra（The Peterman Pod 第 E076 集）",
+        "date": "2026-11-23",
+        "timestamp": "33:42",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=GR9i8o4FwGw&t=2022s",
+        "quote": "When Fortune magazine asked me to give them a sentence about Steve, I said, \"Steve understands desire.\" And the other thing is he was indomitable. When he wanted something to happen, he would shoot anybody in the knees to get there. And many people are timid out in the business world. And he was not timid.",
+        "quote_zh": "《財星》雜誌請我用一句話形容賈伯斯時，我說：「Steve 懂得人的慾望。」另一點是他百折不撓。只要他想讓某件事發生，他不惜朝任何人的膝蓋開槍也要達成（比喻不擇手段）。商場上很多人畏首畏尾，而他從不膽怯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Despite three failed startups, her indomitable spirit never faded.",
+        "zh": "即使創業失敗了三次，她的不屈精神從未消退。",
+        "focus_zh": "義項 1｜搭配 indomitable spirit"
+      },
+      {
+        "en": "The team's indomitable will carried them through the storm.",
+        "zh": "全隊不屈的意志帶著他們撐過風暴。",
+        "focus_zh": "義項 1｜搭配 indomitable will"
+      },
+      {
+        "en": "He faced the illness with indomitable cheerfulness.",
+        "zh": "他以不被擊倒的開朗面對疾病。",
+        "focus_zh": "義項 1｜搭配抽象名詞"
+      },
+      {
+        "en": "The coach was an indomitable presence on the sideline.",
+        "zh": "那位教練在場邊是一股壓不垮的力量。",
+        "focus_zh": "義項 1｜搭配 indomitable presence"
+      },
+      {
+        "en": "Few people have the indomitable energy it takes to start a company at sixty.",
+        "zh": "很少人有六十歲還去創業所需的那種不衰的精力。",
+        "focus_zh": "義項 1｜口語偏書面"
+      },
+      {
+        "en": "The villagers indomitably rebuilt their houses after every flood.",
+        "zh": "村民每次淹水之後，都不屈不撓地重建房子。",
+        "focus_zh": "詞形 indomitably｜副詞"
+      },
+      {
+        "en": "An indomitable sense of humor kept the patient going.",
+        "zh": "一種壓不垮的幽默感支撐著病人。",
+        "focus_zh": "義項 1｜搭配 sense of humor"
+      },
+      {
+        "en": "Many novels celebrate the indomitable human spirit.",
+        "zh": "許多小說歌頌人類不屈的精神。",
+        "focus_zh": "義項 1｜搭配 human spirit｜正式"
+      },
+      {
+        "en": "Everyone admired her indomitable courage during the long negotiation.",
+        "zh": "在漫長的談判裡，大家都佩服她的不屈勇氣。",
+        "focus_zh": "義項 1｜搭配 indomitable courage"
+      },
+      {
+        "en": "Critics called the old general indomitable, but his soldiers called him stubborn.",
+        "zh": "評論者說老將軍不屈不撓，他的士兵卻說他固執。",
+        "focus_zh": "義項 1｜對比褒貶｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "indomitable 通常是稱讚，但有時帶一點嚇人",
+        "text_zh": "艾倫·凱用它形容賈伯斯「想要某件事發生時，什麼都擋不住」，同一段話裡也說他不惜朝人膝蓋開槍（比喻）。語氣是佩服中帶著強悍。"
+      },
+      {
+        "title_zh": "indomitable 與 indefatigable",
+        "text_zh": "indefatigable 是「不知疲倦的」，重點是體力與耐力；indomitable 是「不被打倒」，重點是意志。"
+      },
+      {
+        "title_zh": "重音在 -dom-",
+        "text_zh": "常見錯誤是把重音放在第一音節。念 in-DOM-i-ta-ble。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Even after losing her job, she kept an ______ attitude.",
+      "options": [
+        "indomitable",
+        "indebted",
+        "indolent"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "indomitable 表示「不被打倒」，最能描述失業後仍保持的態度。indebted 是「欠人情或欠債的」；indolent 是「懶散的」，意思相反。"
+    }
+  },
+  {
+    "id": 6,
+    "executive_english_id": 164,
+    "card_word": "constraint",
+    "word": "constraint",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "限制；制約因素",
+    "pronunciation": {
+      "ipa_uk": "/kənˈstreɪnt/",
+      "ipa_us": "/kənˈstreɪnt/",
+      "kk": "kənˈstrent",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二個音節 -straint。第一音節 con- 很輕，幾乎是 /kən/。英式與美式在劍橋詞典中標法相同。卡片上的 KK 為 kənˈstrent，同樣把雙母音 /eɪ/ 標成 e，兩者讀音一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：constraint",
+          "url": "https://dictionary.cambridge.org/dictionary/english/constraint"
+        },
+        {
+          "label": "Cambridge Dictionary：constrain",
+          "url": "https://dictionary.cambridge.org/dictionary/english/constrain"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "限制、制約因素：讓你不能想做什麼就做什麼的條件，如預算、時間、規定",
+        "en": "something that limits what you can do or how far something can go"
+      },
+      {
+        "pos": "noun",
+        "zh": "約束、拘束（對行為或感情的壓抑；without constraint＝毫無拘束）",
+        "en": "a feeling of being held back, or the holding back of a feeling"
+      },
+      {
+        "pos": "noun",
+        "zh": "（技術、數學）約束條件：寫進系統或問題裡、解答必須遵守的條件",
+        "en": "a condition written into a system or problem that every solution must respect"
+      }
+    ],
+    "etymology": {
+      "text_zh": "constraint 在 14 世紀末進入英語，來自古法文 constreinte「束縛、強迫」。往上是拉丁文 constringere「綁緊、捆在一起」：con-（一起）加 stringere「拉緊」。所以字面意思就是「被拉緊、被綁住」。動詞 constrain 在 14 世紀初就經古法文 constreindre 傳入英語，同樣來自這條字根。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：constraint",
+          "url": "https://www.etymonline.com/word/constraint"
+        },
+        {
+          "label": "Online Etymology Dictionary：constrain",
+          "url": "https://www.etymonline.com/word/constrain"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "budget / time constraints",
+        "zh": "預算、時間的限制"
+      },
+      {
+        "phrase": "under constraints",
+        "zh": "在限制之下"
+      },
+      {
+        "phrase": "a constraint on …",
+        "zh": "對……的限制"
+      },
+      {
+        "phrase": "without constraint",
+        "zh": "毫無拘束"
+      },
+      {
+        "phrase": "supply constraints",
+        "zh": "供給面的限制"
+      },
+      {
+        "phrase": "technical / legal constraints",
+        "zh": "技術、法律上的限制"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "constraint",
+        "pos": "noun",
+        "zh": "限制、約束",
+        "ipa_uk": "/kənˈstreɪnt/",
+        "ipa_us": "/kənˈstreɪnt/",
+        "note_zh": ""
+      },
+      {
+        "form": "constrain",
+        "pos": "verb",
+        "zh": "限制、約束",
+        "ipa_uk": "/kənˈstreɪn/",
+        "ipa_us": "/kənˈstreɪn/",
+        "note_zh": "常用被動：be constrained by …"
+      },
+      {
+        "form": "constrained",
+        "pos": "adjective",
+        "zh": "受限的、不自然的",
+        "ipa_uk": "/kənˈstreɪnd/",
+        "ipa_us": "/kənˈstreɪnd/",
+        "note_zh": "a constrained voice"
+      },
+      {
+        "form": "restrain / restraint",
+        "pos": "verb / noun",
+        "zh": "抑制、克制／克制",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "re-（回）＋ stringere"
+      },
+      {
+        "form": "strain",
+        "pos": "verb / noun",
+        "zh": "拉緊、勉強；壓力",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "經古法文 estreindre，同一字根"
+      },
+      {
+        "form": "strict / stringent / constrict",
+        "pos": "adjective / adjective / verb",
+        "zh": "嚴格的／嚴格的、緊縮的／勒緊",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "都是 stringere「拉緊」的後代"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "limitation",
+        "zh": "限制",
+        "diff_zh": "最中性、泛指什麼做不到。"
+      },
+      {
+        "word": "restriction",
+        "zh": "限制（人為規定）",
+        "diff_zh": "多半是規則或規定造成的，例如限速。"
+      },
+      {
+        "word": "restraint",
+        "zh": "克制",
+        "diff_zh": "偏「自己或外力把行為壓下來」，也用在感情與行為。"
+      },
+      {
+        "word": "bottleneck",
+        "zh": "瓶頸",
+        "diff_zh": "指整個流程裡最卡住的那一環，比 constraint 更具體。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "freedom",
+        "zh": "自由",
+        "diff_zh": "沒有限制。"
+      },
+      {
+        "word": "latitude",
+        "zh": "迴旋餘地",
+        "diff_zh": "在規則內的彈性空間。"
+      },
+      {
+        "word": "flexibility",
+        "zh": "彈性",
+        "diff_zh": "可以調整、不被綁死。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-003-Q05",
+        "speech_id": "JH-2026-003",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "GTC 2026 Keynote",
+        "date": "2026-03-16",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.investing.com/news/transcripts/nvidia-at-gtc-2026-ai-expansion-and-strategic-partnerships-93CH-4564073",
+        "quote": "AI factory revenues are equal to tokens per watt. With power constraints, every unused watt is revenue lost.",
+        "quote_zh": "AI 工廠營收等於每瓦 token 數；在電力受限下，每一瓦沒用到的電都是損失的營收。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Money is the biggest constraint on this project.",
+        "zh": "資金是這個專案最大的限制。",
+        "focus_zh": "義項 1｜搭配 constraint on …｜口語"
+      },
+      {
+        "en": "We designed the app under tight time constraints.",
+        "zh": "我們在很緊的時間限制下設計了這個應用程式。",
+        "focus_zh": "義項 1｜搭配 time constraints"
+      },
+      {
+        "en": "Budget constraints forced the school to cancel the trip.",
+        "zh": "預算限制迫使學校取消了旅行。",
+        "focus_zh": "義項 1｜搭配 budget constraints｜新聞"
+      },
+      {
+        "en": "The software must work within the constraints of older phones.",
+        "zh": "這套軟體必須在舊手機的限制內運作。",
+        "focus_zh": "義項 3｜技術語境"
+      },
+      {
+        "en": "She spoke freely, without constraint.",
+        "zh": "她毫無拘束地暢所欲言。",
+        "focus_zh": "義項 2｜搭配 without constraint｜正式"
+      },
+      {
+        "en": "A constraint can actually boost creativity.",
+        "zh": "限制反而可能激發創意。",
+        "focus_zh": "義項 1｜可數單數｜口語"
+      },
+      {
+        "en": "The scheduling tool lets you add constraints, like no meetings before ten.",
+        "zh": "排程工具可以加上限制條件，例如十點前不開會。",
+        "focus_zh": "義項 3｜產品功能說明"
+      },
+      {
+        "en": "Supply constraints kept prices high through the winter.",
+        "zh": "供給受限讓價格整個冬天都居高不下。",
+        "focus_zh": "義項 1｜搭配 supply constraints｜經濟"
+      },
+      {
+        "en": "Their growth was constrained by a lack of skilled workers.",
+        "zh": "他們的成長受到缺乏技術工人的限制。",
+        "focus_zh": "詞形 constrained｜被動式"
+      },
+      {
+        "en": "There are legal and ethical constraints on how data can be used.",
+        "zh": "資料可以怎麼使用，受到法律與倫理的約束。",
+        "focus_zh": "義項 1｜搭配 constraints on｜正式"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "constraint、restriction、restraint",
+        "text_zh": "constraint 是造成限制的「條件或因素」（預算、時間）；restriction 多半是人為訂的規則；restraint 偏「克制」，常指行為或感情上收斂。"
+      },
+      {
+        "title_zh": "constraint 與 constrain",
+        "text_zh": "constraint 是名詞，constrain 是動詞，被動式很常見：be constrained by …。空格若前面有 be 動詞，通常要用 constrained。"
+      },
+      {
+        "title_zh": "介系詞",
+        "text_zh": "「對……的限制」用 constraint on …；「在……限制內」用 within the constraints of …。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Time is a major ______ on what we can deliver.",
+      "options": [
+        "constraint",
+        "constrain",
+        "constrained"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "a major ___ 需要名詞，所以用 constraint。constrain 是動詞，constrained 是形容詞（或動詞過去式），都不能放在 a major 後面。"
+    }
+  },
+  {
+    "id": 7,
+    "executive_english_id": 197,
+    "card_word": "ambient",
+    "word": "ambient",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "周遭的；環境式的；無所不在的",
+    "pronunciation": {
+      "ipa_uk": "/ˈæm.bi.ənt/",
+      "ipa_us": "/ˈæm.bi.ənt/",
+      "kk": "ˈæmbiənt",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一個音節 am-。後面三個音節要清楚分開：am-bi-ent。英式與美式在劍橋詞典中標法相同，卡片上的 KK 為 ˈæmbiənt，兩者一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：ambient",
+          "url": "https://dictionary.cambridge.org/dictionary/english/ambient"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "周圍的、環境的：指某個地方本來就有的溫度、光線、聲音等",
+        "en": "existing in the surrounding area, such as temperature, light or noise"
+      },
+      {
+        "pos": "adjective",
+        "zh": "營造氣氛的：形容輕柔的背景音樂、燈光，讓人覺得放鬆",
+        "en": "creating a soft, relaxing atmosphere in the background"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（科技）隨處可得的、融入環境的：不用特別操作，像空氣一樣存在（ambient computing）",
+        "en": "available everywhere around you without effort, like technology built into the setting"
+      },
+      {
+        "pos": "noun",
+        "zh": "（音樂）氛圍音樂（口語常說 ambient）",
+        "en": "a style of calm background music"
+      }
+    ],
+    "etymology": {
+      "text_zh": "ambient 在 1590 年代進入英語，來自拉丁文 ambiens（現在分詞）「繞著走的」，動詞是 ambire「繞行、到處走動」。ambire 由 amb-（周圍）加 ire（走）組成，所以字面意思是「繞著周圍走的東西」，也就是「圍繞在四周的」。同一條字根還長出 ambition：古羅馬的候選人要四處走動拉票，所以叫 ambitio。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：ambient",
+          "url": "https://www.etymonline.com/word/ambient"
+        },
+        {
+          "label": "Online Etymology Dictionary：ambi-／*ambhi-",
+          "url": "https://www.etymonline.com/word/*ambhi-"
+        }
+      ],
+      "uncertain_zh": "ambition 的字源（拉票時四處走動）出自記憶中的詞典說法，這次沒有逐條開啟 ambition 詞條核對，採用前建議再看一次。",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "ambient temperature",
+        "zh": "環境溫度、室溫"
+      },
+      {
+        "phrase": "ambient light / lighting",
+        "zh": "環境光線、氛圍燈光"
+      },
+      {
+        "phrase": "ambient noise",
+        "zh": "環境噪音"
+      },
+      {
+        "phrase": "ambient music / sound",
+        "zh": "氛圍音樂／環境音"
+      },
+      {
+        "phrase": "ambient computing",
+        "zh": "環境運算"
+      },
+      {
+        "phrase": "ambient intelligence",
+        "zh": "環境智慧"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "ambient",
+        "pos": "adjective / noun",
+        "zh": "周遭的；氛圍音樂",
+        "ipa_uk": "/ˈæm.bi.ənt/",
+        "ipa_us": "/ˈæm.bi.ənt/",
+        "note_zh": ""
+      },
+      {
+        "form": "ambience / ambiance",
+        "pos": "noun",
+        "zh": "氣氛、氛圍",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "兩種拼法都有；ambiance 較接近法文拼法"
+      },
+      {
+        "form": "ambit",
+        "pos": "noun",
+        "zh": "（正式）範圍、領域",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "within the ambit of the law"
+      },
+      {
+        "form": "ambition",
+        "pos": "noun",
+        "zh": "抱負、野心",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同字根"
+      },
+      {
+        "form": "ambiguous",
+        "pos": "adjective",
+        "zh": "含糊的、有歧義的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "amb- 在此是「兩邊」的意思，與 ambient 的「周圍」是相近字根"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "surrounding",
+        "zh": "周遭的",
+        "diff_zh": "最口語；surrounding area 是周邊地區。"
+      },
+      {
+        "word": "background",
+        "zh": "背景的",
+        "diff_zh": "background noise 比 ambient noise 更口語；ambient 多了「整體環境」的科學味。"
+      },
+      {
+        "word": "environmental",
+        "zh": "環境的",
+        "diff_zh": "範圍更廣，可以是自然環境、污染等議題。"
+      },
+      {
+        "word": "atmospheric",
+        "zh": "氣氛的",
+        "diff_zh": "偏描寫情緒氛圍，也有「大氣的」意思。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "directional",
+        "zh": "有方向性的",
+        "diff_zh": "聲音或光從特定方向來，而不是均勻散在四周。"
+      },
+      {
+        "word": "localized",
+        "zh": "局部的",
+        "diff_zh": "只出現在特定位置。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SN-2026-002-Q05",
+        "speech_id": "SN-2026-002",
+        "speaker": "sn",
+        "speaker_name": "Satya Nadella",
+        "speaker_zh": "納德拉",
+        "event": "Satya Nadella and Young Sohn on What AI Makes Possible（XTC AI:360 Summit 開場對談）",
+        "date": "2026-11-19",
+        "timestamp": "09:45",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=K5OtollKubk&t=585s",
+        "quote": "Computing itself may disappear into the background because you will now have intelligence that is available in an ambient way.",
+        "quote_zh": "運算本身可能會隱入背景，因為你現在會擁有一種以環境方式（無所不在）隨時可用的智能。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Keep the medicine at ambient temperature, away from sunlight.",
+        "zh": "藥品請存放在室溫下，避免陽光直射。",
+        "focus_zh": "義項 1｜搭配 ambient temperature｜說明書"
+      },
+      {
+        "en": "The camera adjusts to the ambient light automatically.",
+        "zh": "相機會自動配合環境光線調整。",
+        "focus_zh": "義項 1｜搭配 ambient light｜產品說明"
+      },
+      {
+        "en": "Ambient noise in the cafe made the call hard to hear.",
+        "zh": "咖啡廳裡的環境噪音讓通話很難聽清楚。",
+        "focus_zh": "義項 1｜搭配 ambient noise｜口語"
+      },
+      {
+        "en": "I study with ambient music, no lyrics.",
+        "zh": "我讀書時聽氛圍音樂，沒有歌詞的。",
+        "focus_zh": "義項 2｜搭配 ambient music"
+      },
+      {
+        "en": "She prefers ambient to rock when she works.",
+        "zh": "她工作時比較喜歡聽氛圍音樂，而不是搖滾。",
+        "focus_zh": "義項 4｜名詞用法｜口語"
+      },
+      {
+        "en": "Ambient computing aims to make devices fade into the background.",
+        "zh": "環境運算的目標，是讓裝置隱入背景。",
+        "focus_zh": "義項 3｜搭配 ambient computing｜科技"
+      },
+      {
+        "en": "The hotel lobby has soft, ambient lighting.",
+        "zh": "飯店大廳的燈光柔和，營造出氛圍。",
+        "focus_zh": "義項 2｜搭配 ambient lighting"
+      },
+      {
+        "en": "Ambient air pollution is measured at stations across the city.",
+        "zh": "全市各測站都會量測周遭空氣污染。",
+        "focus_zh": "義項 1｜搭配 ambient air｜環境科學"
+      },
+      {
+        "en": "A smart speaker listens for its wake word in the ambient sound of your home.",
+        "zh": "智慧喇叭會在家中的環境聲音裡聽取喚醒詞。",
+        "focus_zh": "義項 1／3｜科技與生活"
+      },
+      {
+        "en": "Check the ambient humidity before you store the instruments.",
+        "zh": "存放樂器前，先確認環境濕度。",
+        "focus_zh": "義項 1｜搭配 ambient humidity｜實用"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "ambient 是形容詞，ambience／ambiance 是名詞",
+        "text_zh": "說「餐廳的氣氛」用 the ambience of the restaurant；ambient 要接名詞（ambient lighting）。"
+      },
+      {
+        "title_zh": "ambient 的「室溫」不是「舒適」",
+        "text_zh": "ambient temperature 只是「周遭本來的溫度」，不保證舒適；實驗室或藥品說明書裡常指約定的室溫範圍。"
+      },
+      {
+        "title_zh": "ambient 與 ambivalent、ambiguous",
+        "text_zh": "三個字開頭很像，ambivalent 是「心情矛盾的」，ambiguous 是「含糊的」，和 ambient 的「周遭」無關。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Store the vaccine at ______ temperature.",
+      "options": [
+        "ambient",
+        "ambiguous",
+        "ambitious"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "ambient temperature「周遭溫度、室溫」是固定搭配。ambiguous 是含糊的，ambitious 是野心勃勃的，都不能形容溫度。"
+    }
+  },
+  {
+    "id": 8,
+    "executive_english_id": 50,
+    "card_word": "abundance",
+    "word": "abundance",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "大量；豐富；富足",
+    "pronunciation": {
+      "ipa_uk": "/əˈbʌn.dəns/",
+      "ipa_us": "/əˈbʌn.dəns/",
+      "kk": "əˈbʌndəns",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二個音節 -bun-，/ʌ/ 像 cup。第一音節 a- 很輕。英式與美式在劍橋詞典中標法相同，卡片上的 KK 為 əˈbʌndəns，兩者一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：abundance",
+          "url": "https://dictionary.cambridge.org/dictionary/english/abundance"
+        },
+        {
+          "label": "Cambridge Dictionary：abundant",
+          "url": "https://dictionary.cambridge.org/dictionary/english/abundant"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "大量、豐富：某樣東西多到綽綽有餘（an abundance of …，不可數或搭配複數名詞）",
+        "en": "a very large amount of something, more than enough"
+      },
+      {
+        "pos": "noun",
+        "zh": "富足、富裕：生活不虞匱乏的狀態（live in abundance，較正式）",
+        "en": "a state of having plenty, so that nothing is lacking"
+      },
+      {
+        "pos": "noun",
+        "zh": "（科學）豐度：某種元素、物種相對的數量",
+        "en": "the relative amount of something, such as an element or a species"
+      }
+    ],
+    "etymology": {
+      "text_zh": "abundance 在 14 世紀中進入英語，經古法文 abondance，源頭是拉丁文 abundantia「充滿、富足」。它來自動詞 abundare「滿出來、溢出來」：ab-（離開）加 undare「起浪」，undare 又從 unda「波浪」而來。所以字面意思像水滿到「一波一波漫出來」。同一條字根還有 redundant、inundate（淹沒）、undulate（起伏如波浪）。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：abundance",
+          "url": "https://www.etymonline.com/word/abundance"
+        },
+        {
+          "label": "Online Etymology Dictionary：abound",
+          "url": "https://www.etymonline.com/word/abound"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "an abundance of …",
+        "zh": "大量的……"
+      },
+      {
+        "phrase": "in abundance",
+        "zh": "大量地（固定說法，不加冠詞）"
+      },
+      {
+        "phrase": "a life of abundance",
+        "zh": "富足的生活"
+      },
+      {
+        "phrase": "relative abundance",
+        "zh": "相對豐度"
+      },
+      {
+        "phrase": "abundance mindset",
+        "zh": "富足心態"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "abundance",
+        "pos": "noun",
+        "zh": "大量、富足",
+        "ipa_uk": "/əˈbʌn.dəns/",
+        "ipa_us": "/əˈbʌn.dəns/",
+        "note_zh": ""
+      },
+      {
+        "form": "abundant",
+        "pos": "adjective",
+        "zh": "大量的、充足的",
+        "ipa_uk": "/əˈbʌn.dənt/",
+        "ipa_us": "/əˈbʌn.dənt/",
+        "note_zh": "abundant sunshine"
+      },
+      {
+        "form": "abundantly",
+        "pos": "adverb",
+        "zh": "充分地、明顯地",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "abundantly clear＝再清楚不過"
+      },
+      {
+        "form": "abound",
+        "pos": "verb",
+        "zh": "大量存在、充斥",
+        "ipa_uk": "/əˈbaʊnd/",
+        "ipa_us": "/əˈbaʊnd/",
+        "note_zh": "後面常接 in／with"
+      },
+      {
+        "form": "overabundance",
+        "pos": "noun",
+        "zh": "過剩",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "redundant / inundate / undulate",
+        "pos": "adjective / verb / verb",
+        "zh": "多餘的／淹沒／起伏",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同樣來自 unda「波浪」"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "plenty",
+        "zh": "許多、充足",
+        "diff_zh": "最口語；plenty of 後面接什麼都行。"
+      },
+      {
+        "word": "profusion",
+        "zh": "繁茂、大量",
+        "diff_zh": "帶一種「到處都是」的畫面感，常描寫花草或色彩。"
+      },
+      {
+        "word": "wealth",
+        "zh": "豐富",
+        "diff_zh": "抽象東西的多，如 a wealth of information；也可指財富。"
+      },
+      {
+        "word": "glut",
+        "zh": "過剩",
+        "diff_zh": "多到賣不掉、用不完，帶負面。"
+      },
+      {
+        "word": "affluence",
+        "zh": "富裕",
+        "diff_zh": "偏社會或個人物質生活的富有。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "scarcity",
+        "zh": "稀少、匱乏",
+        "diff_zh": "數量不夠，常用在資源。"
+      },
+      {
+        "word": "shortage",
+        "zh": "短缺",
+        "diff_zh": "暫時的不足，常用在供應。"
+      },
+      {
+        "word": "dearth",
+        "zh": "缺乏",
+        "diff_zh": "較正式、書面的「很少」。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "EM-2026-006-q01",
+        "speech_id": "EM-2026-006",
+        "speaker": "em",
+        "speaker_name": "Elon Musk",
+        "speaker_zh": "馬斯克",
+        "event": "The Economist Interview",
+        "date": "2026-07-23",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://sozai.app/transcript/elon-musk-economist-interview-2026/",
+        "quote": "The most likely outcome is an age of amazing abundance where anyone can have anything they can think of.",
+        "quote_zh": "最可能的結果是一個驚人豐裕的時代，任何人都能擁有他們想得到的一切。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The valley has an abundance of fresh water.",
+        "zh": "山谷裡有豐沛的淡水。",
+        "focus_zh": "義項 1｜搭配 an abundance of ｜中性"
+      },
+      {
+        "en": "There was an abundance of food at the wedding.",
+        "zh": "婚宴上食物多到吃不完。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Wildflowers grow in abundance after the spring rain.",
+        "zh": "春雨過後，野花大量盛開。",
+        "focus_zh": "義項 1｜搭配 in abundance"
+      },
+      {
+        "en": "We have an abundance of volunteers but too few leaders.",
+        "zh": "我們志工很多，領導者卻太少。",
+        "focus_zh": "義項 1｜辦公室口語"
+      },
+      {
+        "en": "After the harvest, the village lived in abundance for a few months.",
+        "zh": "收成之後，村子過了幾個月富足的日子。",
+        "focus_zh": "義項 2｜搭配 live in abundance"
+      },
+      {
+        "en": "The abundance of choices left her exhausted.",
+        "zh": "選擇太多讓她筋疲力盡。",
+        "focus_zh": "義項 1｜抽象名詞"
+      },
+      {
+        "en": "Scientists track the relative abundance of each fish species.",
+        "zh": "科學家追蹤各種魚類的相對數量。",
+        "focus_zh": "義項 3｜搭配 relative abundance｜科學"
+      },
+      {
+        "en": "Sunlight is abundant in this region, so solar panels make sense.",
+        "zh": "這個地區陽光充足，所以裝太陽能板很合理。",
+        "focus_zh": "詞形 abundant｜形容詞"
+      },
+      {
+        "en": "Rumors abound whenever a company stays silent.",
+        "zh": "公司一沉默，謠言就滿天飛。",
+        "focus_zh": "詞形 abound｜動詞"
+      },
+      {
+        "en": "An abundance mindset sees a good idea as something to share, not guard.",
+        "zh": "富足心態把好點子當成可分享的東西，而不是要守住的東西。",
+        "focus_zh": "義項 2｜搭配 abundance mindset｜商業與自我成長"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "in abundance 不加冠詞",
+        "text_zh": "正確是 in abundance，不是 in an abundance 或 in the abundance。"
+      },
+      {
+        "title_zh": "abundance、abundant、abundantly 詞性不同",
+        "text_zh": "名詞 abundance 常配 of；形容詞 abundant 直接放名詞前或 be 動詞後（Food is abundant）；副詞 abundantly 常見於 abundantly clear。"
+      },
+      {
+        "title_zh": "abundance 不一定是好事",
+        "text_zh": "在某些語境「過量」會帶負面：an abundance of caution＝過度謹慎。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Wildflowers grew ______ after the rain.",
+      "options": [
+        "in abundance",
+        "in abundant",
+        "abundance of"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "in abundance 是固定說法，「大量地」。in abundant 少了名詞，abundance of 後面必須再接名詞，放在這裡文法不通。"
+    }
+  },
+  {
+    "id": 9,
+    "executive_english_id": 204,
+    "card_word": "metacognition",
+    "word": "metacognition",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "後設認知",
+    "pronunciation": {
+      "ipa_uk": "/ˌmet.ə.kɒɡˈnɪʃ.ən/",
+      "ipa_us": "/ˌmet̬.ə.kɑːɡˈnɪʃ.ən/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在 -ni-（第四音節），次重音在第一音節 met-。英式 -cog- 讀 /ɒ/，美式讀 /ɑː/；美式 meta 中間的 t 常讀成閃音（標成 t̬）。卡片上目前沒有 KK 音標（卡池對這個字留空），此處不另補。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：metacognition",
+          "url": "https://dictionary.cambridge.org/dictionary/english/metacognition"
+        },
+        {
+          "label": "Cambridge Dictionary：cognition",
+          "url": "https://dictionary.cambridge.org/dictionary/english/cognition"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "對自己如何思考、學習的認識（知道自己擅長什麼、容易卡在哪裡）",
+        "en": "knowing how your own thinking and learning work"
+      },
+      {
+        "pos": "noun",
+        "zh": "對自己思考過程的監控與調整（檢查自己懂不懂、要不要換方法）",
+        "en": "watching and adjusting your own thinking while you work on something"
+      }
+    ],
+    "etymology": {
+      "text_zh": "metacognition 由兩部分組成：meta- 來自希臘文，這裡是「在……之上、關於……本身」的意思；cognition 來自拉丁文 cognoscere「認識、得知」。合起來就是「關於認知的認知」，也就是「想想自己怎麼想」。這個詞通常被歸功於心理學家約翰·弗拉維爾（John Flavell），多半標示在 1970 年代中期。",
+      "sources": [
+        {
+          "label": "Etymology Explorer：metacognition",
+          "url": "https://etymologyexplorer.com/word/English/metacognition"
+        },
+        {
+          "label": "Wiktionary：metacognition",
+          "url": "https://en.wiktionary.org/wiki/metacognition"
+        }
+      ],
+      "uncertain_zh": "「弗拉維爾提出、約 1976 年」是依教育文獻與詞源網站的說法；沒有對照一手論文，也沒有 Online Etymology Dictionary 條目可核對，採用前建議補一手出處。",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "metacognitive skills / strategies",
+        "zh": "後設認知技能、策略"
+      },
+      {
+        "phrase": "develop / build metacognition",
+        "zh": "培養後設認知"
+      },
+      {
+        "phrase": "metacognition and learning",
+        "zh": "後設認知與學習"
+      },
+      {
+        "phrase": "metacognitive awareness",
+        "zh": "後設認知的覺察"
+      },
+      {
+        "phrase": "metacognitive monitoring",
+        "zh": "後設認知的自我監控"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "metacognition",
+        "pos": "noun",
+        "zh": "後設認知",
+        "ipa_uk": "/ˌmet.ə.kɒɡˈnɪʃ.ən/",
+        "ipa_us": "/ˌmet̬.ə.kɑːɡˈnɪʃ.ən/",
+        "note_zh": ""
+      },
+      {
+        "form": "metacognitive",
+        "pos": "adjective",
+        "zh": "後設認知的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "metacognitive strategies"
+      },
+      {
+        "form": "cognition",
+        "pos": "noun",
+        "zh": "認知",
+        "ipa_uk": "/kɒɡˈnɪʃ.ən/",
+        "ipa_us": "/kɑːɡˈnɪʃ.ən/",
+        "note_zh": ""
+      },
+      {
+        "form": "cognitive",
+        "pos": "adjective",
+        "zh": "認知的",
+        "ipa_uk": "/ˈkɒɡ.nə.tɪv/",
+        "ipa_us": "/ˈkɑːɡ.nə.t̬ɪv/",
+        "note_zh": "cognitive skills"
+      },
+      {
+        "form": "recognize",
+        "pos": "verb",
+        "zh": "認出、承認",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "re-（再）＋ cognoscere"
+      },
+      {
+        "form": "cognizant / incognito",
+        "pos": "adjective / adjective",
+        "zh": "意識到的／隱姓埋名的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同一字根"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "self-awareness",
+        "zh": "自我覺察",
+        "diff_zh": "範圍更廣，常指對自己情緒、個性、優缺點的認識，不限於思考。"
+      },
+      {
+        "word": "reflection",
+        "zh": "反思",
+        "diff_zh": "事後回頭想一想，偏過程與經驗。"
+      },
+      {
+        "word": "introspection",
+        "zh": "內省",
+        "diff_zh": "向內觀察自己的想法與感受，偏心理描述。"
+      },
+      {
+        "word": "self-monitoring",
+        "zh": "自我監控",
+        "diff_zh": "比較具體，指做事時隨時檢查自己的進度與理解。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "automatic thinking",
+        "zh": "自動化思考",
+        "diff_zh": "不假思索、憑直覺反應，沒有回頭檢查自己。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "RH-2026-001-Q03",
+        "speech_id": "RH-2026-001",
+        "speaker": "rh",
+        "speaker_name": "Reid Hoffman",
+        "speaker_zh": "霍夫曼",
+        "event": "How to Future-Proof Your Career and Become AI-Native | Reid Hoffman（Masters of Scale Summit 2026 對談）",
+        "date": "2026-11-14",
+        "timestamp": "22:45",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=US3zcEQ3hCc&t=1365s",
+        "quote": "The things that we add in is kind of context awareness, metacognition. Are we playing the right game?",
+        "quote_zh": "我們（人類）加進去的，是一種情境覺察、後設認知：我們是不是在玩對的那場遊戲？"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Good readers use metacognition: they notice when they stop understanding.",
+        "zh": "好的閱讀者會運用後設認知：一旦讀不懂，自己會察覺。",
+        "focus_zh": "義項 2｜教育語境"
+      },
+      {
+        "en": "Teachers can train metacognition by asking students how they solved a problem.",
+        "zh": "老師可以請學生說明解題過程，藉此訓練後設認知。",
+        "focus_zh": "義項 1｜搭配 train metacognition"
+      },
+      {
+        "en": "Metacognition helps you decide when to change your study method.",
+        "zh": "後設認知幫助你判斷何時該換讀書方法。",
+        "focus_zh": "義項 2｜口語"
+      },
+      {
+        "en": "Her metacognitive skills are strong; she always checks whether her plan is working.",
+        "zh": "她的後設認知能力很強，總會檢查計畫行不行得通。",
+        "focus_zh": "詞形 metacognitive｜搭配 metacognitive skills"
+      },
+      {
+        "en": "Writing a short learning journal builds metacognition.",
+        "zh": "寫簡短的學習日誌，可以培養後設認知。",
+        "focus_zh": "義項 1｜搭配 build metacognition"
+      },
+      {
+        "en": "Experts tend to have better metacognition than beginners because they know what they do not know.",
+        "zh": "專家的後設認知通常比新手好，因為他們知道自己不知道什麼。",
+        "focus_zh": "義項 1｜比較句"
+      },
+      {
+        "en": "Without metacognition, extra study time can be wasted.",
+        "zh": "沒有後設認知，多花的讀書時間可能白費。",
+        "focus_zh": "義項 2｜口語"
+      },
+      {
+        "en": "In meetings, he uses a bit of metacognition and asks, are we solving the right problem?",
+        "zh": "開會時他會用一點後設認知，問一句：我們是不是在解對的問題？",
+        "focus_zh": "義項 2｜工作場合"
+      },
+      {
+        "en": "Children's metacognition grows as they learn to explain their own thinking.",
+        "zh": "孩子的後設認知，會隨著他們學會說明自己的想法而成長。",
+        "focus_zh": "義項 1｜教育與發展"
+      },
+      {
+        "en": "The app asks you to rate your confidence before it shows the answer, a simple metacognition exercise.",
+        "zh": "這個應用程式會在顯示答案前，請你先評估自己的把握度，是簡單的後設認知練習。",
+        "focus_zh": "義項 2｜產品功能"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "metacognition 不是「冥想」",
+        "text_zh": "它講的是「想一想自己怎麼想、怎麼學」，不是靜坐，也不是單純想得很多。"
+      },
+      {
+        "title_zh": "不要拆成 meta 加 cognition 就以為是網路用語的 meta",
+        "text_zh": "這裡的 meta- 是「關於自身」的字首；社群或遊戲常說的 meta（主流戰術）是另一個用法。"
+      },
+      {
+        "title_zh": "metacognition 與 cognition",
+        "text_zh": "cognition 是思考、記憶、理解這些認知活動本身；metacognition 是「管理與觀察這些活動」的那一層。"
+      }
+    ],
+    "quiz": {
+      "question": "下列哪一個最像是在運用後設認知？",
+      "options": [
+        "把單字表背十遍",
+        "讀到一半發現沒看懂，停下來換個方法重讀",
+        "把閱讀速度加快一倍"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "後設認知是「監控並調整自己的思考」。第二個選項裡的人先察覺自己沒看懂，再決定換方法，正是這種能力。背十遍與加快速度是學習動作，不涉及對自己思考的監控。"
+    }
+  },
+  {
+    "id": 10,
+    "executive_english_id": 202,
+    "card_word": "agency",
+    "word": "agency",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "能動性；機構；代理",
+    "pronunciation": {
+      "ipa_uk": "/ˈeɪ.dʒən.si/",
+      "ipa_us": "/ˈeɪ.dʒən.si/",
+      "kk": "ˈedʒənsɪ",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一個音節 A-，讀長母音 /eɪ/（像 day）。英式與美式在劍橋詞典中標法相同。卡片上的 KK 為 ˈedʒənsɪ，兩者讀音一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：agency",
+          "url": "https://dictionary.cambridge.org/dictionary/english/agency"
+        },
+        {
+          "label": "Cambridge Dictionary：agentic",
+          "url": "https://dictionary.cambridge.org/dictionary/english/agentic"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "機構、代辦處、代理公司（travel agency、government agency、advertising agency）",
+        "en": "an organization that provides a service or acts for others, or a government department"
+      },
+      {
+        "pos": "noun",
+        "zh": "能動性、自主行動的能力：覺得自己能做選擇並影響結果（不可數）",
+        "en": "the ability to act independently and make your own choices"
+      },
+      {
+        "pos": "noun",
+        "zh": "（正式）憑藉、作用：through the agency of …＝藉由……的力量",
+        "en": "the power or action through which something is done (formal)"
+      }
+    ],
+    "etymology": {
+      "text_zh": "agency 約在 1650 年代進入英語，意思是「有作用的運作」，來自中世紀拉丁文 agentia。agentia 是從拉丁文 agens（有效力的、起作用的）造出來的名詞；agens 又是動詞 agere「推動、驅動、做」的現在分詞。agere 的最早源頭是原始印歐語表示「驅趕、帶動」的字根 *ag-。agent、agenda（要做的事）、act、action 都是同一條字根的後代。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：agency",
+          "url": "https://www.etymonline.com/word/agency"
+        },
+        {
+          "label": "Online Etymology Dictionary：agent",
+          "url": "https://www.etymonline.com/word/agent"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "a sense of agency",
+        "zh": "自主感、能動感"
+      },
+      {
+        "phrase": "have / lack agency",
+        "zh": "有／缺乏能動性"
+      },
+      {
+        "phrase": "human agency",
+        "zh": "人的能動性"
+      },
+      {
+        "phrase": "a government / federal agency",
+        "zh": "政府機構、聯邦機構"
+      },
+      {
+        "phrase": "a travel / advertising agency",
+        "zh": "旅行社／廣告公司"
+      },
+      {
+        "phrase": "through the agency of …",
+        "zh": "藉由……的力量"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "agency",
+        "pos": "noun",
+        "zh": "機構；能動性",
+        "ipa_uk": "/ˈeɪ.dʒən.si/",
+        "ipa_us": "/ˈeɪ.dʒən.si/",
+        "note_zh": ""
+      },
+      {
+        "form": "agent",
+        "pos": "noun",
+        "zh": "代理人、經紀人、特務；起作用的東西",
+        "ipa_uk": "/ˈeɪ.dʒənt/",
+        "ipa_us": "/ˈeɪ.dʒənt/",
+        "note_zh": "a travel agent、a cleaning agent"
+      },
+      {
+        "form": "agentic",
+        "pos": "adjective",
+        "zh": "具有代理能力的；能自主採取行動的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "近年在人工智慧與心理學中常見的新詞"
+      },
+      {
+        "form": "agenda",
+        "pos": "noun",
+        "zh": "議程、待辦事項",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "拉丁文「必須被做的事」"
+      },
+      {
+        "form": "act / action / actor",
+        "pos": "verb / noun / noun",
+        "zh": "行動／行動／演員",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同一字根 agere"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "autonomy",
+        "zh": "自主",
+        "diff_zh": "偏「不受別人控制、自己說了算」，常用於組織、個人或國家。"
+      },
+      {
+        "word": "self-determination",
+        "zh": "自決",
+        "diff_zh": "常見於政治與心理學，強調自己決定自己的方向。"
+      },
+      {
+        "word": "initiative",
+        "zh": "主動性",
+        "diff_zh": "重點在「先動手開始做」，不是有沒有選擇權。"
+      },
+      {
+        "word": "empowerment",
+        "zh": "賦權",
+        "diff_zh": "常是別人（制度或上級）給予的能力；agency 是內在的感覺與能力。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "helplessness",
+        "zh": "無助",
+        "diff_zh": "覺得做什麼都沒用。"
+      },
+      {
+        "word": "passivity",
+        "zh": "被動",
+        "diff_zh": "只等事情發生，不主動出手。"
+      },
+      {
+        "word": "powerlessness",
+        "zh": "無力感",
+        "diff_zh": "缺乏影響結果的力量。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2025-001-Q02",
+        "speech_id": "JH-2025-001",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "GTC 2025 Keynote",
+        "date": "2025-03-19",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.rev.com/transcripts/gtc-keynote-with-nvidia-ceo-jensen-huang",
+        "quote": "We call it agentic AI. Agentic AI basically means that you have an AI that has agency. It can perceive, and understand the context of the circumstance. It can reason, very importantly, it can reason about how to answer, or how to solve a problem, and it can plan an action, it can plan, and take action.",
+        "quote_zh": "我們稱之為 agentic AI。意思是 AI 具有能動性：能感知並理解情境脈絡，能推理如何作答或解題，並能規劃、採取行動。"
+      },
+      {
+        "quote_id": "RH-2026-001-Q01",
+        "speech_id": "RH-2026-001",
+        "speaker": "rh",
+        "speaker_name": "Reid Hoffman",
+        "speaker_zh": "霍夫曼",
+        "event": "How to Future-Proof Your Career and Become AI-Native | Reid Hoffman（Masters of Scale Summit 2026 對談）",
+        "date": "2026-11-14",
+        "timestamp": "02:17",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=US3zcEQ3hCc&t=137s",
+        "quote": "Agency is a mindset… it can be your agent too, it can be expansion of your agency.",
+        "quote_zh": "能動性是一種心態……它也可以成為你的代理，可以是你能動性的延伸。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "We booked the trip through a travel agency.",
+        "zh": "我們透過旅行社訂了這趟旅行。",
+        "focus_zh": "義項 1｜搭配 travel agency｜生活"
+      },
+      {
+        "en": "A federal agency is investigating the accident.",
+        "zh": "一個聯邦機構正在調查這起意外。",
+        "focus_zh": "義項 1｜搭配 federal agency｜新聞"
+      },
+      {
+        "en": "She works for a small advertising agency in Taipei.",
+        "zh": "她在台北一家小型廣告公司工作。",
+        "focus_zh": "義項 1｜搭配 advertising agency"
+      },
+      {
+        "en": "Giving students choices gives them a sense of agency.",
+        "zh": "讓學生有選擇，能給他們自主感。",
+        "focus_zh": "義項 2｜搭配 a sense of agency｜教育"
+      },
+      {
+        "en": "Many patients feel they have no agency in a hospital.",
+        "zh": "很多病人覺得自己在醫院裡沒有自主權。",
+        "focus_zh": "義項 2｜搭配 have no agency"
+      },
+      {
+        "en": "Having agency means you can act, not just react.",
+        "zh": "有能動性，代表你能主動出手，而不只是被動反應。",
+        "focus_zh": "義項 2｜口語解釋"
+      },
+      {
+        "en": "The fire was put out through the agency of a passing truck driver.",
+        "zh": "一位路過的卡車司機出手，火才被撲滅。",
+        "focus_zh": "義項 3｜搭配 through the agency of｜正式"
+      },
+      {
+        "en": "Online tools can expand your agency, but they can also take it away.",
+        "zh": "線上工具能擴大你的能動性，也可能把它奪走。",
+        "focus_zh": "義項 2｜中性"
+      },
+      {
+        "en": "Agentic software can plan steps and act without waiting for each instruction.",
+        "zh": "具代理能力的軟體可以規劃步驟並採取行動，不必等每一道指令。",
+        "focus_zh": "詞形 agentic｜科技語境"
+      },
+      {
+        "en": "The agency's director resigned after the audit.",
+        "zh": "這個機構的主管在稽核後請辭。",
+        "focus_zh": "義項 1｜新聞"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "兩個完全不同的義項",
+        "text_zh": "「機構」可數（an agency, agencies）；「能動性」不可數（agency 前面不加 an）。看上下文判斷，不要把人名後面的 agency 當成 agent（人）。"
+      },
+      {
+        "title_zh": "agent 與 agency",
+        "text_zh": "agent 是「代理人、經紀人」這個人；agency 是「代辦處、機構」或抽象的能動性。"
+      },
+      {
+        "title_zh": "agentic 是新詞",
+        "text_zh": "不一定每本詞典都有收；在一般文章或寫作中，若讀者不熟悉，可以加一句說明「能自主採取行動的」。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Giving employees more choices strengthens their sense of ______.",
+      "options": [
+        "agency",
+        "agent",
+        "agenda"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "a sense of agency 是固定說法，「自主感」。agent 是人，agenda 是議程，都不能放進 a sense of ___。"
+    }
+  },
+  {
+    "id": 11,
+    "executive_english_id": 182,
+    "card_word": "endeavor",
+    "word": "endeavor",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "努力；（需要努力的）事業",
+    "pronunciation": {
+      "ipa_uk": "/enˈdev.ə(r)/",
+      "ipa_us": "/enˈdev.ɚ/",
+      "kk": "ɪnˈdɛvɚ",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二個音節 -dev-。英式拼成 endeavour，美式拼成 endeavor，兩者讀音在劍橋詞典中相同。美式結尾的 r 要捲舌（/ɚ/）；英式結尾的 r 只有後面接母音開頭的字才讀出。卡片上的 KK 為 ɪnˈdɛvɚ，與美式一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：endeavour",
+          "url": "https://dictionary.cambridge.org/dictionary/english/endeavour"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "（認真的）努力、嘗試：為了達成某個目標付出的力氣",
+        "en": "a serious effort to achieve something"
+      },
+      {
+        "pos": "noun",
+        "zh": "（需要努力的）事業、活動：科學、創業、公益等較大的投入（常用 endeavors）",
+        "en": "a serious activity or project that needs sustained effort"
+      },
+      {
+        "pos": "verb",
+        "zh": "（正式）努力、設法：endeavor to do something",
+        "en": "to try hard to do something (formal)"
+      }
+    ],
+    "etymology": {
+      "text_zh": "endeavor 在 15 世紀初進入英語，意思是「為達成目的所下的功夫」。它字面上來自片語 put (oneself) in dever，「把自己放進本分之中」，也就是「把它當成自己的責任」，是古法文 mettre en deveir 的部分直譯。dever／devoir 指「責任」，來自拉丁文 debere「欠、應該」。debt（債）、due（應給的、到期的）、duty（責任）是同一條字根的親戚。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：endeavor",
+          "url": "https://www.etymonline.com/word/endeavor"
+        }
+      ],
+      "uncertain_zh": "",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "a business / scientific endeavor",
+        "zh": "商業、科學的事業"
+      },
+      {
+        "phrase": "in all your future endeavors",
+        "zh": "在你未來所有的努力中（祝福語）"
+      },
+      {
+        "phrase": "endeavor to + verb",
+        "zh": "盡力去做"
+      },
+      {
+        "phrase": "best endeavors",
+        "zh": "盡了最大努力"
+      },
+      {
+        "phrase": "a creative / collaborative endeavor",
+        "zh": "創作、合作的事業"
+      },
+      {
+        "phrase": "every endeavor",
+        "zh": "每一項投入"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "endeavor / endeavour",
+        "pos": "noun / verb",
+        "zh": "努力；努力去做",
+        "ipa_uk": "/enˈdev.ə(r)/",
+        "ipa_us": "/enˈdev.ɚ/",
+        "note_zh": "美式 endeavor，英式 endeavour"
+      },
+      {
+        "form": "endeavored / endeavoring",
+        "pos": "verb forms",
+        "zh": "努力過／正在努力",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "debt",
+        "pos": "noun",
+        "zh": "債務",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同字根 debere「欠」"
+      },
+      {
+        "form": "due",
+        "pos": "adjective",
+        "zh": "應給的、到期的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同字根"
+      },
+      {
+        "form": "duty",
+        "pos": "noun",
+        "zh": "責任、職責",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同字根"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "effort",
+        "zh": "努力",
+        "diff_zh": "最通用；可指一次用力，不一定針對一件大事。"
+      },
+      {
+        "word": "attempt",
+        "zh": "嘗試",
+        "diff_zh": "重點是「試了，結果未知」，不強調付出多少。"
+      },
+      {
+        "word": "undertaking",
+        "zh": "承擔的大事",
+        "diff_zh": "正式，指一件被接下來、需要時間與資源的任務。"
+      },
+      {
+        "word": "venture",
+        "zh": "（有風險的）事業",
+        "diff_zh": "帶冒險或創業的味道，通常指做生意。"
+      },
+      {
+        "word": "pursuit",
+        "zh": "追求的事",
+        "diff_zh": "指追著某個目標或興趣在做的事，如 intellectual pursuits。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "idleness",
+        "zh": "閒散",
+        "diff_zh": "什麼也不做。"
+      },
+      {
+        "word": "inaction",
+        "zh": "不作為",
+        "diff_zh": "該行動卻沒有行動。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JB-2017-001-Q01",
+        "speech_id": "JB-2017-001",
+        "speaker": "jb",
+        "speaker_name": "Jeff Bezos",
+        "speaker_zh": "貝佐斯",
+        "event": "SATELLITE 2017 Keynote",
+        "date": "2017-03-07",
+        "timestamp": "01:30",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=WNcXhPIwA58&t=90s",
+        "quote": "there's a military phrase that I especially love and it says slow is smooth and smooth is fast and I have seen that in every endeavor I've ever been in",
+        "quote_zh": "有句我特別喜歡的軍中說法：慢就是穩，穩就是快。我在參與過的每一項事業中都看到這個道理。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Every new endeavor starts with a lot of doubt.",
+        "zh": "每一項新事業一開始都伴隨很多懷疑。",
+        "focus_zh": "義項 2｜搭配 new endeavor"
+      },
+      {
+        "en": "Starting a bakery was her first business endeavor.",
+        "zh": "開麵包店是她第一次做生意。",
+        "focus_zh": "義項 2｜搭配 business endeavor"
+      },
+      {
+        "en": "Scientific endeavor depends on people checking each other's work.",
+        "zh": "科學這項事業，有賴人們互相檢驗彼此的工作。",
+        "focus_zh": "義項 2｜抽象名詞｜正式"
+      },
+      {
+        "en": "We wish you well in all your future endeavors.",
+        "zh": "祝你未來所做的一切都順利。",
+        "focus_zh": "義項 2｜搭配 future endeavors｜祝福語"
+      },
+      {
+        "en": "Despite our best endeavors, the repair took three weeks.",
+        "zh": "儘管我們盡了全力，修理還是花了三週。",
+        "focus_zh": "義項 1｜搭配 best endeavors｜正式"
+      },
+      {
+        "en": "The company will endeavor to reply within two working days.",
+        "zh": "公司會盡力在兩個工作天內回覆。",
+        "focus_zh": "義項 3｜動詞 endeavor to｜客服用語"
+      },
+      {
+        "en": "He endeavored to stay calm during the interview.",
+        "zh": "他在面試時努力保持冷靜。",
+        "focus_zh": "義項 3｜過去式 endeavored"
+      },
+      {
+        "en": "Volunteer endeavors like this depend on neighbors showing up.",
+        "zh": "像這樣的志工行動，要靠鄰居們出面參與。",
+        "focus_zh": "義項 2｜口語偏書面"
+      },
+      {
+        "en": "Any creative endeavor needs time to fail.",
+        "zh": "任何創作型的事業，都需要有可以失敗的時間。",
+        "focus_zh": "義項 2｜搭配 creative endeavor"
+      },
+      {
+        "en": "In British English you would spell it endeavour.",
+        "zh": "在英式英文裡，這個字要拼成 endeavour。",
+        "focus_zh": "拼字差異｜說明句"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "endeavor 比 try 正式",
+        "text_zh": "日常對話多用 try；endeavor 常見於書面、正式說明、祝福與新聞。小事用它會顯得太隆重。"
+      },
+      {
+        "title_zh": "endeavor to + 原形動詞",
+        "text_zh": "動詞用法接 to，例如 endeavor to improve；不接 of 或 for。"
+      },
+      {
+        "title_zh": "拼字",
+        "text_zh": "美式 endeavor、英式 endeavour，同一篇文章裡要統一；名詞與動詞拼法相同。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：We wish you success in all your future ______.",
+      "options": [
+        "endeavors",
+        "endeavoring",
+        "endeavorly"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "in all your future ___ 需要複數名詞，所以用 endeavors。endeavoring 是動詞現在分詞，endeavorly 不是正確的字。"
+    }
+  },
+  {
+    "id": 12,
+    "executive_english_id": 166,
+    "card_word": "mature",
+    "word": "mature",
+    "pos": "adjective",
+    "cefr": "B2",
+    "zh": "成熟的；已發展完備的",
+    "pronunciation": {
+      "ipa_uk": "/məˈtʃʊə(r)/",
+      "ipa_us": "/məˈtʃʊr/",
+      "kk": "məˈtʃʊr",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二個音節 -ture。-tu- 讀成 /tʃʊ/（像 chew 加上 oo）。劍橋詞典美式另收一種 /məˈtʃɔːr/。英式結尾的 r 只有後面接母音開頭的字才讀出。卡片上的 KK 為 məˈtʃʊr，與美式一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：mature",
+          "url": "https://dictionary.cambridge.org/dictionary/english/mature"
+        },
+        {
+          "label": "Cambridge Dictionary：maturity",
+          "url": "https://dictionary.cambridge.org/dictionary/english/maturity"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "（人）成熟的：心智、情緒或行為像大人，處事穩重",
+        "en": "behaving in a sensible, adult way; fully grown"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（產業、技術、市場）成熟的：已發展到穩定階段、成長放緩",
+        "en": "fully developed and no longer changing quickly, as a market or technology"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（食物、飲品）熟成的：放置一段時間讓風味變好",
+        "en": "aged long enough to develop flavor, such as cheese or wine"
+      },
+      {
+        "pos": "verb",
+        "zh": "成熟、發育；（債券、保單）到期",
+        "en": "to become fully developed; for a bond or policy, to reach its end date"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（婉轉）成人的：mature content＝含成人主題的內容",
+        "en": "suitable only for adults, as in mature themes"
+      }
+    ],
+    "etymology": {
+      "text_zh": "mature 來自拉丁文 maturus「成熟的、適時的、早的」，經動詞 maturare「使成熟」進入英語。核心意思是「果實熟了」，「適時」與「早」是從「在對的時間到了」發展出來的。Wiktionary 把它的更早源頭追到原始印歐語表示「成熟」的字根 *meh₂-，這部分屬於重建的推測。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：mature",
+          "url": "https://www.etymonline.com/word/mature"
+        },
+        {
+          "label": "Wiktionary：maturus",
+          "url": "https://en.wiktionary.org/wiki/maturus"
+        }
+      ],
+      "uncertain_zh": "原始印歐語字根 *meh₂- 是第二手來源（Wiktionary）的重建說法，不是 Online Etymology Dictionary 摘錄。",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "mature for one's age",
+        "zh": "就年紀而言很成熟"
+      },
+      {
+        "phrase": "a mature market / industry",
+        "zh": "成熟市場、成熟產業"
+      },
+      {
+        "phrase": "mature technology",
+        "zh": "成熟技術"
+      },
+      {
+        "phrase": "mature themes / content",
+        "zh": "成人主題、內容"
+      },
+      {
+        "phrase": "mature into …",
+        "zh": "成長為……"
+      },
+      {
+        "phrase": "a bond matures",
+        "zh": "債券到期"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "mature",
+        "pos": "adjective / verb",
+        "zh": "成熟的；成熟、到期",
+        "ipa_uk": "/məˈtʃʊə(r)/",
+        "ipa_us": "/məˈtʃʊr/",
+        "note_zh": ""
+      },
+      {
+        "form": "maturity",
+        "pos": "noun",
+        "zh": "成熟（度）；（金融）到期日",
+        "ipa_uk": "/məˈtʃʊə.rə.ti/",
+        "ipa_us": "/məˈtʃʊr.ə.t̬i/",
+        "note_zh": "maturity date"
+      },
+      {
+        "form": "immature",
+        "pos": "adjective",
+        "zh": "不成熟的、幼稚的",
+        "ipa_uk": "/ˌɪm.əˈtʃʊə(r)/",
+        "ipa_us": "/ˌɪm.əˈtʃʊr/",
+        "note_zh": "美式另收 /ˌɪm.əˈtʃɚ/"
+      },
+      {
+        "form": "premature",
+        "pos": "adjective",
+        "zh": "過早的、早產的",
+        "ipa_uk": "/ˈprem.ə.tʃə(r)/ 或 /ˌprem.əˈtʃʊə(r)/",
+        "ipa_us": "/ˌpriː.məˈtʃʊr/",
+        "note_zh": "premature optimization"
+      },
+      {
+        "form": "maturation",
+        "pos": "noun",
+        "zh": "成熟的過程",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "較正式、科學用語"
+      },
+      {
+        "form": "maturely",
+        "pos": "adverb",
+        "zh": "成熟地",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "handle it maturely"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "grown-up",
+        "zh": "大人的",
+        "diff_zh": "口語，帶孩子口吻，也可作名詞。"
+      },
+      {
+        "word": "adult",
+        "zh": "成年的",
+        "diff_zh": "偏年齡事實，不一定表示心智成熟。"
+      },
+      {
+        "word": "ripe",
+        "zh": "熟了的",
+        "diff_zh": "主要用在水果；also 時機成熟（the time is ripe）。"
+      },
+      {
+        "word": "developed",
+        "zh": "已發展的",
+        "diff_zh": "指經濟或產業已有基礎，與 mature 在市場語境相近。"
+      },
+      {
+        "word": "seasoned",
+        "zh": "經驗老到的",
+        "diff_zh": "形容人身經百戰；也可用於調味過的食物。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "immature",
+        "zh": "不成熟的",
+        "diff_zh": "心智或行為不夠成熟。"
+      },
+      {
+        "word": "childish",
+        "zh": "幼稚的",
+        "diff_zh": "帶貶義，指行為像小孩。"
+      },
+      {
+        "word": "nascent",
+        "zh": "剛萌芽的",
+        "diff_zh": "形容市場或技術剛開始成形，與 mature 相對。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-003-Q03",
+        "speech_id": "JH-2026-003",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "GTC 2026 Keynote",
+        "date": "2026-03-16",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.investing.com/news/transcripts/nvidia-at-gtc-2026-ai-expansion-and-strategic-partnerships-93CH-4564073",
+        "quote": "Tokens are the new commodity, and like all commodities, once it reaches an inflection, once it becomes mature or it becomes maturing, it will segment into different parts.",
+        "quote_zh": "Token 就是新的大宗商品；如同所有商品，一旦到達拐點、開始成熟，就會細分成不同層級。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She is mature for her age.",
+        "zh": "她比同齡人成熟。",
+        "focus_zh": "義項 1｜搭配 mature for one's age"
+      },
+      {
+        "en": "It was a mature decision to apologize first.",
+        "zh": "先道歉是個成熟的決定。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "The smartphone market is mature, so growth has slowed.",
+        "zh": "智慧型手機市場已趨成熟，成長放緩。",
+        "focus_zh": "義項 2｜搭配 mature market｜商業"
+      },
+      {
+        "en": "Mature technologies are usually cheaper and more reliable than new ones.",
+        "zh": "成熟技術通常比新技術便宜，也更可靠。",
+        "focus_zh": "義項 2｜搭配 mature technology"
+      },
+      {
+        "en": "This cheese has been matured for eighteen months.",
+        "zh": "這款起司熟成了十八個月。",
+        "focus_zh": "義項 3｜被動式 matured"
+      },
+      {
+        "en": "The sapling will mature into a large tree in about fifteen years.",
+        "zh": "這棵樹苗大約十五年後會長成大樹。",
+        "focus_zh": "義項 4｜動詞 mature into"
+      },
+      {
+        "en": "The bond matures in 2030.",
+        "zh": "這檔債券在 2030 年到期。",
+        "focus_zh": "義項 4｜金融｜搭配 matures"
+      },
+      {
+        "en": "The film contains mature themes and is not suitable for young children.",
+        "zh": "這部電影含有成人主題，不適合年幼孩子。",
+        "focus_zh": "義項 5｜搭配 mature themes"
+      },
+      {
+        "en": "After a few years, their rivalry matured into respect.",
+        "zh": "幾年後，他們的對立轉成了互相尊重。",
+        "focus_zh": "義項 4｜抽象成長"
+      },
+      {
+        "en": "Premature optimization is a common mistake in software projects.",
+        "zh": "過早最佳化是軟體專案裡常見的錯誤。",
+        "focus_zh": "詞形 premature｜科技與工作"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "mature 形容人要小心",
+        "text_zh": "說某人 a mature woman（成熟的女士）在某些語境是婉轉說法，可能暗指年紀較長，甚至帶成人意味；形容性格時直接說 emotionally mature 比較清楚。"
+      },
+      {
+        "title_zh": "mature content＝成人內容",
+        "text_zh": "在影音平台的分級裡，mature 指不適合兒童，不是「品質成熟」。"
+      },
+      {
+        "title_zh": "技術或市場 mature 不是 old",
+        "text_zh": "mature 是「已發展完備、穩定」，常帶中性甚至正面的意思；old 只強調時間。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The market for basic smartphones is ______, so prices keep falling.",
+      "options": [
+        "mature",
+        "immature",
+        "premature"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "基礎款手機市場已發展到穩定階段，所以用 mature。immature 是「不成熟的」，premature 是「過早的」，意思都不符。"
+    }
+  },
+  {
+    "id": 13,
+    "executive_english_id": 114,
+    "card_word": "exhilaration",
+    "word": "exhilaration",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "興奮；振奮",
+    "pronunciation": {
+      "ipa_uk": "/ɪɡˌzɪl.əˈreɪ.ʃən/",
+      "ipa_us": "/ɪɡˌzɪl.əˈreɪ.ʃən/",
+      "kk": "ɪgzɪlɚˈeʃən",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "主重音在 -ra-（第四音節），次重音在 -zil-（第二音節）。注意開頭 ex- 讀 /ɪɡz/，不是 /eks/，h 不發音。英式與美式在劍橋詞典中標法相同。卡片上的 KK 為 ɪgzɪlɚˈeʃən，與劍橋標法略有差異，但兩者的重音位置一致。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：exhilaration",
+          "url": "https://dictionary.cambridge.org/dictionary/english/exhilaration"
+        },
+        {
+          "label": "Cambridge Dictionary：exhilarate",
+          "url": "https://dictionary.cambridge.org/dictionary/english/exhilarate"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "令人心情振奮、心跳加速的喜悅，常來自刺激或成就（常搭配 rush of exhilaration）",
+        "en": "a feeling of great happiness, excitement and energy"
+      },
+      {
+        "pos": "noun",
+        "zh": "（較少見）令人精神一振的作用或過程",
+        "en": "the lifting of spirits caused by something thrilling or fresh"
+      }
+    ],
+    "etymology": {
+      "text_zh": "exhilarate 在 1530 年代進入英語，來自拉丁文 exhilarare「使高興、使振作」。這個動詞由 ex-（這裡是加強語氣，「徹底」）加 hilarare「使快樂」組成，hilarare 來自 hilaris「歡樂的」，而拉丁文 hilaris 又是向希臘文 hilaros「歡樂的」借來的。所以 exhilaration 與 hilarious（爆笑的）、hilarity（歡鬧）是同一個家族。名詞 exhilaration 是由這個動詞派生出來的。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：exhilarate",
+          "url": "https://www.etymonline.com/word/exhilarate"
+        }
+      ],
+      "uncertain_zh": "名詞 exhilaration 首次出現的年代，這次沒有查到可靠數字，所以不寫年代。",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "a rush / surge of exhilaration",
+        "zh": "一陣興奮"
+      },
+      {
+        "phrase": "the exhilaration of …",
+        "zh": "……帶來的振奮"
+      },
+      {
+        "phrase": "feel exhilaration",
+        "zh": "感到振奮"
+      },
+      {
+        "phrase": "a mixture of exhilaration and fear",
+        "zh": "振奮與害怕交織"
+      },
+      {
+        "phrase": "sheer exhilaration",
+        "zh": "純粹的亢奮"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "exhilaration",
+        "pos": "noun",
+        "zh": "振奮、興奮",
+        "ipa_uk": "/ɪɡˌzɪl.əˈreɪ.ʃən/",
+        "ipa_us": "/ɪɡˌzɪl.əˈreɪ.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "exhilarate",
+        "pos": "verb",
+        "zh": "使振奮、使興奮",
+        "ipa_uk": "/ɪɡˈzɪl.ə.reɪt/",
+        "ipa_us": "/ɪɡˈzɪl.ə.reɪt/",
+        "note_zh": "多用被動：be exhilarated by …"
+      },
+      {
+        "form": "exhilarating",
+        "pos": "adjective",
+        "zh": "令人振奮的",
+        "ipa_uk": "/ɪɡˈzɪl.ə.reɪ.tɪŋ/",
+        "ipa_us": "/ɪɡˈzɪl.ə.reɪ.t̬ɪŋ/",
+        "note_zh": "描述事物"
+      },
+      {
+        "form": "exhilarated",
+        "pos": "adjective",
+        "zh": "感到振奮的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "描述人"
+      },
+      {
+        "form": "hilarious",
+        "pos": "adjective",
+        "zh": "爆笑的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "同一個家族"
+      },
+      {
+        "form": "hilarity",
+        "pos": "noun",
+        "zh": "歡鬧、哄堂大笑",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "elation",
+        "zh": "興高采烈",
+        "diff_zh": "偏心情飄起來的高興，不一定有刺激成分。"
+      },
+      {
+        "word": "thrill",
+        "zh": "一陣興奮",
+        "diff_zh": "短暫、強烈的刺激感，常是身體反應。"
+      },
+      {
+        "word": "euphoria",
+        "zh": "極度愉悅",
+        "diff_zh": "更強烈、有點不真實，也用在醫學或藥物語境。"
+      },
+      {
+        "word": "excitement",
+        "zh": "興奮",
+        "diff_zh": "最通用；也可能帶緊張或期待，不一定是快樂。"
+      },
+      {
+        "word": "joy",
+        "zh": "喜悅",
+        "diff_zh": "偏溫暖、純粹的快樂，沒有刺激成分。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "dejection",
+        "zh": "沮喪",
+        "diff_zh": "心情低落。"
+      },
+      {
+        "word": "despondency",
+        "zh": "灰心",
+        "diff_zh": "失去希望的低落。"
+      },
+      {
+        "word": "boredom",
+        "zh": "無聊",
+        "diff_zh": "提不起勁。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "EM-2026-006-q05",
+        "speech_id": "EM-2026-006",
+        "speaker": "em",
+        "speaker_name": "Elon Musk",
+        "speaker_zh": "馬斯克",
+        "event": "The Economist Interview",
+        "date": "2026-07-23",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://sozai.app/transcript/elon-musk-economist-interview-2026/",
+        "quote": "I've gone from exhilaration to terror regarding AI.",
+        "quote_zh": "關於 AI，我從興奮轉到恐懼。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "She felt a rush of exhilaration as the roller coaster dropped.",
+        "zh": "雲霄飛車俯衝時，她感到一陣振奮。",
+        "focus_zh": "義項 1｜搭配 a rush of exhilaration"
+      },
+      {
+        "en": "The exhilaration of finishing her first marathon lasted for days.",
+        "zh": "跑完第一場馬拉松的亢奮感持續了好幾天。",
+        "focus_zh": "義項 1｜搭配 the exhilaration of …"
+      },
+      {
+        "en": "There is a special exhilaration in launching something new.",
+        "zh": "推出新東西有一種特別的振奮。",
+        "focus_zh": "義項 1｜工作與創業"
+      },
+      {
+        "en": "Mountain biking down the slope was exhilarating.",
+        "zh": "騎登山車衝下山坡真是令人振奮。",
+        "focus_zh": "詞形 exhilarating｜口語"
+      },
+      {
+        "en": "The cold morning air exhilarated him.",
+        "zh": "清晨的冷空氣讓他精神一振。",
+        "focus_zh": "詞形 exhilarate｜動詞"
+      },
+      {
+        "en": "Exhilarated by the applause, the band played another song.",
+        "zh": "被掌聲鼓舞得興致高昂，樂團又多演了一首歌。",
+        "focus_zh": "詞形 exhilarated｜分詞開頭"
+      },
+      {
+        "en": "His exhilaration turned to anxiety when he saw the price.",
+        "zh": "他一看到價格，興奮就變成了焦慮。",
+        "focus_zh": "義項 1｜對比情緒"
+      },
+      {
+        "en": "Sailing in strong wind is both exhilarating and a little scary.",
+        "zh": "在強風中航行既令人振奮，又有一點可怕。",
+        "focus_zh": "詞形 exhilarating｜搭配 and scary"
+      },
+      {
+        "en": "The team celebrated with a mixture of exhilaration and exhaustion.",
+        "zh": "團隊帶著振奮與疲憊交織的心情慶祝。",
+        "focus_zh": "義項 1｜搭配 a mixture of … and …｜正式"
+      },
+      {
+        "en": "Learning a new language can bring moments of real exhilaration.",
+        "zh": "學一種新語言，有時會帶來真正振奮的時刻。",
+        "focus_zh": "義項 2｜生活"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "exhilarating 與 hilarious 不一樣",
+        "text_zh": "兩者同源，但 exhilarating 是「令人振奮、心跳加速」，不一定好笑；hilarious 才是「爆笑的」。"
+      },
+      {
+        "title_zh": "exhilarated 與 exhilarating",
+        "text_zh": "人感到 exhilarated；事物令人 exhilarating。例如 I was exhilarated by the ride／The ride was exhilarating。"
+      },
+      {
+        "title_zh": "拼字與發音",
+        "text_zh": "exhilaration 的 x 後面有 h（x-h），發音卻是 /ɪɡˌzɪl/，h 不發音；很多人拼成 exilaration。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The ride was so ______ that we immediately got back in line.",
+      "options": [
+        "exhilarating",
+        "exhilarated",
+        "exhilaration"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "The ride was so ___ 要用形容詞描述「這趟遊樂設施」，所以用 exhilarating（令人振奮的）。exhilarated 是形容人的感受，exhilaration 是名詞，放進空格文法不對。"
+    }
+  },
+  {
+    "id": 14,
+    "executive_english_id": 100,
+    "card_word": "norms",
+    "word": "norm",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "常規；規範；常態",
+    "pronunciation": {
+      "ipa_uk": "/nɔːm/（複數 /nɔːmz/）",
+      "ipa_us": "/nɔːrm/（複數 /nɔːrmz/）",
+      "kk": "nɔrmz",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "只有一個音節。英式 /ɔː/ 之後不讀 r；美式要把 r 讀出來（/ɔːr/）。複數 norms 在詞尾加 /z/。卡片上的 KK 為 nɔrmz（複數形），與美式一致。本日以單數 norm 當標題字，因為句子中常用複數 norms；卡池收的詞條是 norms。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：norm",
+          "url": "https://dictionary.cambridge.org/dictionary/english/norm"
+        }
+      ],
+      "checked_on": "2026-12-05"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "（社會）規範、常規：一個群體裡大家默認該怎麼做的不成文規則（多用複數）",
+        "en": "an unwritten rule about how people in a group are expected to behave"
+      },
+      {
+        "pos": "noun",
+        "zh": "常態、標準：the norm＝一般人或事情的普遍狀況",
+        "en": "what is usual or typical"
+      },
+      {
+        "pos": "noun",
+        "zh": "（統計、教育）常模：用來比較個別分數的參照標準",
+        "en": "a reference standard drawn from a large group, used to compare individual scores"
+      }
+    ],
+    "etymology": {
+      "text_zh": "norm 在 19 世紀才進入英語，經法文 norme，源頭是拉丁文 norma「木匠用的直角尺、規矩、模式」。直角尺是用來檢查東西有沒有「合規」的工具，所以逐漸引申成「準則」。norma 本身的來源不確定：有一種說法認為它向希臘文 gnomon（也是一種直角尺）借來，可能經由伊特拉斯坎語，但這只是推測。normal、normalize、enormous（原意是「出了常軌的」）都是同一個家族。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：norm",
+          "url": "https://www.etymonline.com/word/norm"
+        },
+        {
+          "label": "Online Etymology Dictionary：normal",
+          "url": "https://www.etymonline.com/word/normal"
+        }
+      ],
+      "uncertain_zh": "norma 與希臘文 gnomon 的關係是推測，原詞條與其他詞源網站都標示不確定。",
+      "checked_on": "2026-12-05"
+    },
+    "collocations": [
+      {
+        "phrase": "social norms",
+        "zh": "社會規範"
+      },
+      {
+        "phrase": "cultural norms",
+        "zh": "文化規範"
+      },
+      {
+        "phrase": "the norm",
+        "zh": "常態、普遍狀況"
+      },
+      {
+        "phrase": "set / establish a norm",
+        "zh": "建立規範"
+      },
+      {
+        "phrase": "break / challenge a norm",
+        "zh": "打破、挑戰常規"
+      },
+      {
+        "phrase": "below / above the norm",
+        "zh": "低於／高於常模"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "norm",
+        "pos": "noun",
+        "zh": "規範；常態；常模",
+        "ipa_uk": "/nɔːm/",
+        "ipa_us": "/nɔːrm/",
+        "note_zh": ""
+      },
+      {
+        "form": "normal",
+        "pos": "adjective",
+        "zh": "正常的、一般的",
+        "ipa_uk": "/ˈnɔː.məl/",
+        "ipa_us": "/ˈnɔːr.məl/",
+        "note_zh": ""
+      },
+      {
+        "form": "normative",
+        "pos": "adjective",
+        "zh": "規範性的（說應該怎樣）",
+        "ipa_uk": "/ˈnɔː.mə.tɪv/",
+        "ipa_us": "/ˈnɔːr.mə.t̬ɪv/",
+        "note_zh": "與 descriptive（描述性的）相對"
+      },
+      {
+        "form": "normalize",
+        "pos": "verb",
+        "zh": "使正常化、使成為常態",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "abnormal",
+        "pos": "adjective",
+        "zh": "異常的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": ""
+      },
+      {
+        "form": "enormous",
+        "pos": "adjective",
+        "zh": "巨大的",
+        "ipa_uk": "",
+        "ipa_us": "",
+        "note_zh": "原意是「超出規範的」"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "standard",
+        "zh": "標準",
+        "diff_zh": "比較具體、可衡量，如品質標準。"
+      },
+      {
+        "word": "convention",
+        "zh": "慣例",
+        "diff_zh": "約定俗成、大家都這樣做的做法，如寫作慣例。"
+      },
+      {
+        "word": "custom",
+        "zh": "習俗",
+        "diff_zh": "特定社群長久傳下來的做法，如節日習俗。"
+      },
+      {
+        "word": "rule",
+        "zh": "規則",
+        "diff_zh": "通常是明文規定；norm 多半是不成文的。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "exception",
+        "zh": "例外",
+        "diff_zh": "不符合一般情況的個案。"
+      },
+      {
+        "word": "anomaly",
+        "zh": "異常",
+        "diff_zh": "偏離預期的現象，常用在科學與數據。"
+      },
+      {
+        "word": "outlier",
+        "zh": "離群值",
+        "diff_zh": "遠離大多數資料的那一筆。"
+      },
+      {
+        "word": "deviation",
+        "zh": "偏離",
+        "diff_zh": "與標準有差距的程度。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2025-001-q02",
+        "speech_id": "SP-2025-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "Bloomberg Tech Summit",
+        "date": "2025-06-05",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://singjupost.com/transcript-of-sundar-pichai-on-future-of-ai-antitrust-and-privacy/",
+        "quote": "I do think we are going to evolve new norms around this.",
+        "quote_zh": "我確實認為我們會圍繞這件事演化出新常規。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In some offices, answering emails at midnight has become a norm.",
+        "zh": "在有些辦公室，半夜回信已變成一種慣例。",
+        "focus_zh": "義項 1｜搭配 become a norm｜口語"
+      },
+      {
+        "en": "Social norms tell us when to shake hands and when to bow.",
+        "zh": "社會規範告訴我們什麼時候握手、什麼時候鞠躬。",
+        "focus_zh": "義項 1｜搭配 social norms"
+      },
+      {
+        "en": "Remote work is now the norm for many software teams.",
+        "zh": "對許多軟體團隊來說，遠距工作已是常態。",
+        "focus_zh": "義項 2｜搭配 the norm"
+      },
+      {
+        "en": "Her results fell below the norm for her age group.",
+        "zh": "她的成績低於同年齡組的常模。",
+        "focus_zh": "義項 3｜搭配 below the norm｜教育與心理"
+      },
+      {
+        "en": "Test scores are compared against national norms.",
+        "zh": "測驗分數會拿去和全國常模比較。",
+        "focus_zh": "義項 3｜複數 norms｜正式"
+      },
+      {
+        "en": "Breaking the norm can be uncomfortable, but it sometimes starts change.",
+        "zh": "打破常規可能讓人不自在，但有時會帶來改變。",
+        "focus_zh": "義項 1｜搭配 break the norm"
+      },
+      {
+        "en": "Norms around data privacy are still evolving.",
+        "zh": "資料隱私相關的規範仍在演變。",
+        "focus_zh": "義項 1｜搭配 norms around｜新聞"
+      },
+      {
+        "en": "The company wants to set new norms for how people use artificial intelligence at work.",
+        "zh": "公司想為員工在工作上如何使用人工智慧，建立新的規範。",
+        "focus_zh": "義項 1｜搭配 set new norms｜商務"
+      },
+      {
+        "en": "Normative views describe how things should be, not how they are.",
+        "zh": "規範性的觀點說的是事情應該怎樣，而不是實際怎樣。",
+        "focus_zh": "詞形 normative｜學術"
+      },
+      {
+        "en": "It is normal to feel nervous before a big presentation.",
+        "zh": "在大型簡報前覺得緊張很正常。",
+        "focus_zh": "詞形 normal｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "norm 是可數名詞",
+        "text_zh": "可說 a norm、norms；表示「一般狀況」時多用 the norm。"
+      },
+      {
+        "title_zh": "norm 與 normal",
+        "text_zh": "norm 是名詞（常規、常態）；normal 是形容詞（正常的）。可以說 It is the norm，也可以說 It is normal，但不能說 It is norm。"
+      },
+      {
+        "title_zh": "norm 與 rule",
+        "text_zh": "rule 通常明文寫下並有人執行；norm 多半是大家默認的不成文期待。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：In many startups, working long hours has become the ______.",
+      "options": [
+        "norm",
+        "normal",
+        "normalize"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "the ___ 需要名詞，所以用 norm（常態）。normal 是形容詞，normalize 是動詞，都不能直接放在 the 後面。"
+    }
+  }
+]
