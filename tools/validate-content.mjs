@@ -521,6 +521,37 @@ const wotdPage = fs.readFileSync(path.join(root, wotdSchema.pageFile), "utf8");
 const speechesDb = JSON.parse(fs.readFileSync(path.join(root, "references/speeches_database.json"), "utf8"));
 const speechIds = new Set((speechesDb.speeches || []).map(speech => speech.id));
 const speechPoints = (schema.speechesDatabase && schema.speechesDatabase.optional && schema.speechesDatabase.optional.summary_points) || { minItems: 3, maxItems: 4 };
+// 講者圖像（選填）：有 portrait 就只檢查 file 是 repository 內存在的圖檔路徑。
+const portraitRule = (schema.speechesDatabase && schema.speechesDatabase.optionalSpeakerFields && schema.speechesDatabase.optionalSpeakerFields.portrait) || {};
+Object.keys(speechesDb.speakers || {}).forEach(key => {
+  const speaker = speechesDb.speakers[key];
+  if (!speaker || !Object.prototype.hasOwnProperty.call(speaker, "portrait")) return;
+  const label = `references/speeches_database.json: 講者 ${key} 的 portrait`;
+  const portrait = speaker.portrait;
+  if (!portrait || typeof portrait !== "object" || Array.isArray(portrait)) {
+    errors.push(`${label} 必須是物件，且有 file`);
+    return;
+  }
+  if (typeof portrait.file !== "string" || portrait.file.trim() === "") {
+    errors.push(`${label} 的 file 必須是非空字串`);
+    return;
+  }
+  const rel = path.posix.normalize(portrait.file.trim());
+  if (rel.startsWith("..") || path.posix.isAbsolute(rel)) {
+    errors.push(`${label} 的 file 必須是 repository 內的相對路徑：${portrait.file}`);
+    return;
+  }
+  const exts = portraitRule.fileExtensions || [".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif"];
+  if (!exts.includes(path.posix.extname(rel).toLowerCase())) {
+    errors.push(`${label} 的 file 副檔名必須是 ${exts.join("、")}：${portrait.file}`);
+  }
+  if (!fs.existsSync(path.join(root, rel)) || !fs.statSync(path.join(root, rel)).isFile()) {
+    errors.push(`${label} 的 file 找不到檔案：${portrait.file}`);
+  }
+  if (Object.prototype.hasOwnProperty.call(portrait, "credit") && typeof portrait.credit !== "string") {
+    errors.push(`${label} 的 credit 若有就必須是字串`);
+  }
+});
 (speechesDb.speeches || []).forEach(speech => {
   if (!Object.prototype.hasOwnProperty.call(speech, "summary_points")) return;
   const points = speech.summary_points;
