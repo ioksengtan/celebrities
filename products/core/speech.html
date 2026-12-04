@@ -8,8 +8,255 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="site.css">
+  <style>
+    /* 單場演講頁專用樣式：只作用在 body.page-speech，不改全站共用的 site.css */
+    body.page-speech {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #242824;
+      --muted: #5F675F;
+      --line: #E4E1D8;
+      --accent: #42634C;
+      --accent-ink: #FFFFFF;
+      --accent-soft: rgba(185, 139, 72, 0.16);
+      --learn: #B98B48;
+      --learn-ink: #7A5A26;
+      font-size: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body.page-speech {
+        --bg: #171A17;
+        --surface: #1F231F;
+        --ink: #ECEFEA;
+        --muted: #A3AAA1;
+        --line: #343A34;
+        --accent: #8DB596;
+        --accent-ink: #14201A;
+        --accent-soft: rgba(212, 174, 111, 0.2);
+        --learn: #D4AE6F;
+        --learn-ink: #D4AE6F;
+      }
+    }
+
+    /* 第一層：標題、講者、日期、場合 */
+    .page-speech .sp-crumbs { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 4px 0 6px; font-size: 13px; }
+    .page-speech .sp-crumbs a { color: var(--muted); text-decoration: none; min-height: 36px; display: inline-flex; align-items: center; }
+    .page-speech .sp-crumbs a:hover { color: var(--accent); }
+    .page-speech .speech-detail h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      font-weight: 600;
+      margin: 4px 0 12px;
+      overflow-wrap: anywhere;
+    }
+    @media (min-width: 720px) { .page-speech .speech-detail h1 { font-size: 32px; } }
+    .page-speech .sp-speaker { font-size: 17px; font-weight: 700; margin: 0; }
+    .page-speech .sp-when { font-size: 13px; color: var(--muted); margin: 2px 0 0; line-height: 1.6; overflow-wrap: anywhere; }
+    .page-speech .sp-note {
+      margin: 16px 0 0;
+      padding: 8px 12px;
+      border-left: 3px solid var(--learn);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* 區塊小標：第二層與第四層用小字，第三層的語錄用較大的標題 */
+    .page-speech .sp-label {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+    .page-speech .sp-tier { margin-top: 28px; }
+
+    /* 第二層：原始來源 */
+    .page-speech .sp-sources { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    .page-speech .sp-sources li { border-bottom: 1px solid var(--line); }
+    .page-speech .sp-sources a {
+      display: flex;
+      align-items: baseline;
+      gap: 4px 12px;
+      flex-wrap: wrap;
+      min-height: 44px;
+      padding: 10px 0;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .page-speech .sp-sources a:hover .sp-src-label { text-decoration: underline; }
+    .page-speech .sp-src-label { font-size: 14px; font-weight: 650; color: var(--accent); }
+    .page-speech .sp-src-host { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; min-width: 0; }
+
+    /* 第三層：摘要與語錄 */
+    .page-speech .speech-detail .summary-zh {
+      font-size: 16px;
+      line-height: 1.85;
+      max-width: 62ch;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+    .page-speech .sp-quotes-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin: 0 0 6px;
+    }
+    .page-speech .speech-detail .sp-quotes-head h2 { font-size: 22px; margin: 0; }
+    .page-speech .sp-lang {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      overflow: hidden;
+    }
+    .page-speech .sp-lang button {
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      min-height: 40px;
+      padding: 0 14px;
+      border: 0;
+      border-right: 1px solid var(--line);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .page-speech .sp-lang button:last-child { border-right: 0; }
+    .page-speech .sp-lang button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+    .page-speech .sp-lang button:focus-visible { outline: 2px solid var(--learn); outline-offset: -2px; }
+
+    .page-speech .sq-list { border-top: 1px solid var(--line); }
+    .page-speech .sq-list,
+    .page-speech .sp-quotes-head { max-width: 760px; }
+    .page-speech .sq-item { padding: 18px 0 8px; border-bottom: 1px solid var(--line); min-width: 0; }
+    .page-speech .sq-item.highlight {
+      background: var(--accent-soft);
+      box-shadow: 0 0 0 8px var(--accent-soft);
+      border-radius: 4px;
+    }
+    .page-speech .sq-en,
+    .page-speech .sq-zh,
+    .page-speech .sq-orig { margin: 0; overflow-wrap: anywhere; }
+    .page-speech .sq-en {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.7;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .page-speech .sq-zh { font-size: 15px; line-height: 1.8; color: var(--muted); margin-top: 6px; }
+    .page-speech .sq-orig { font-size: 14px; line-height: 1.7; color: var(--muted); margin-top: 6px; font-style: italic; }
+    .page-speech .sq-src { margin: 8px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+    .page-speech [data-lang-mode="en"] .sq-zh { display: none; }
+    .page-speech [data-lang-mode="zh"] .sq-en,
+    .page-speech [data-lang-mode="zh"] .sq-orig { display: none; }
+    .page-speech [data-lang-mode="zh"] .sq-zh { font-size: 17px; color: var(--ink); margin-top: 0; }
+    /* 沒有中文翻譯的語錄：中文模式退回顯示英文 */
+    .page-speech [data-lang-mode="zh"] .sq-item.no-zh .sq-en { display: block; }
+
+    .page-speech .sq-foot { display: flex; align-items: center; gap: 4px 16px; flex-wrap: wrap; margin-top: 4px; }
+    .page-speech .sq-origin {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .page-speech .sq-time { font-size: 12.5px; color: var(--muted); font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    .page-speech .sq-copy { position: relative; margin-left: auto; }
+    .page-speech .sq-copy summary {
+      list-style: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 0 8px;
+      font-size: 13px;
+      color: var(--muted);
+      border-radius: 6px;
+    }
+    .page-speech .sq-copy summary::-webkit-details-marker { display: none; }
+    .page-speech .sq-copy summary:hover,
+    .page-speech .sq-copy[open] summary { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
+    .page-speech .sq-copy summary:focus-visible { outline: 2px solid var(--learn); }
+    .page-speech .sq-copy svg { width: 16px; height: 16px; flex: none; }
+    .page-speech .sq-menu {
+      position: absolute;
+      right: 0;
+      top: 100%;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      min-width: 10.5rem;
+      max-width: calc(100vw - 32px);
+      padding: 4px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.25);
+    }
+    .page-speech .sq-menu button {
+      font: inherit;
+      font-size: 13.5px;
+      text-align: left;
+      min-height: 40px;
+      padding: 0 12px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .page-speech .sq-menu button:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+    .page-speech .sq-menu button.copied { color: var(--accent); font-weight: 650; }
+    .page-speech .sq-item details.why { margin: 0 0 8px; font-size: 13.5px; line-height: 1.75; }
+    .page-speech .sq-item details.why summary { color: var(--learn-ink); min-height: 32px; display: inline-flex; align-items: center; gap: 2px; }
+    .page-speech .sq-item details.why p { margin: 4px 0 0; color: var(--muted); }
+
+    /* 第四層：外界評論、延伸學習入口 */
+    .page-speech .sp-tier4 { margin-top: 40px; padding-top: 4px; border-top: 1px solid var(--line); }
+    .page-speech .sp-tier4 .section { margin-top: 24px; }
+    .page-speech .sp-tier4 .section h2 { font-size: 18px; margin: 0 0 8px; }
+    .page-speech .commentary-list { gap: 0; border-top: 1px solid var(--line); }
+    .page-speech .commentary-item { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; background: transparent; }
+    .page-speech .commentary-item h3 { font-size: 16px; }
+    .page-speech .commentary-note { font-size: 14px; line-height: 1.8; }
+    .page-speech .btn { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); border-radius: 8px; min-height: 40px; }
+    .page-speech .btn.secondary { background: transparent; color: var(--ink); border-color: var(--line); }
+    .page-speech .sp-learn { margin: 0 0 14px; }
+    .page-speech .sp-learn-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 0 0 6px; }
+    .page-speech .sp-learn-head a { font-size: 14.5px; font-weight: 650; color: var(--accent); }
+    .page-speech .sp-learn-head span { font-size: 12.5px; color: var(--muted); }
+    .page-speech .sp-chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+    .page-speech .sp-chips a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      max-width: 100%;
+      padding: 4px 12px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--learn);
+      border-radius: 6px;
+      background: var(--surface);
+      font-size: 13.5px;
+      color: var(--ink);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    .page-speech .sp-chips a:hover { border-color: var(--learn); }
+    .page-speech .sp-more { font-size: 12.5px; color: var(--muted); margin: 6px 0 0; }
+  </style>
 </head>
-<body>
+<body class="page-speech">
   <a class="skip" href="#main">跳到內容</a>
   <header class="site-header">
     <div class="site-header-inner">
@@ -63,11 +310,200 @@
       );
     }
 
-    function outbound(speech, quotes) {
-      const url = speech.transcript_url || speech.video_url || (quotes[0] && quotes[0].source_url);
-      if (!url) return "";
-      return '<a class="btn" href="' + CoreUI.escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">原文</a>';
+    const LANG_MODE_KEY = "celebrities.speechLangMode";
+    const LANG_MODES = [["en", "英文"], ["zh", "中文"], ["bi", "中英對照"]];
+    const TYPE_LABELS = { keynote: "主題演講", interview: "訪談", panel: "座談", town_hall: "市民大會" };
+    const SOURCE_FIELDS = [
+      ["transcript_url", "原文逐字稿"],
+      ["video_url", "影片"],
+      ["hearing_url", "聽證會頁"],
+      ["written_testimony_url", "書面證詞"],
+      ["official_blog_url", "官方部落格文章"],
+      ["episode_url", "節目頁"],
+      ["audio_url", "音訊"],
+      ["reference_transcript_url", "第三方整理逐字稿（只供對照）"]
+    ];
+    const COPY_ICON = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3v5.5A1.5 1.5 0 0 0 3.5 10H4"/></svg>';
+
+    function readLangMode() {
+      try {
+        const saved = localStorage.getItem(LANG_MODE_KEY);
+        if (saved === "en" || saved === "zh" || saved === "bi") return saved;
+      } catch (err) { /* 無法讀取就用預設 */ }
+      return "bi";
     }
+
+    function saveLangMode(mode) {
+      try { localStorage.setItem(LANG_MODE_KEY, mode); } catch (err) { /* 無法儲存就只在本次有效 */ }
+    }
+
+    function hostOf(url) {
+      try { return new URL(url).host; } catch (err) { return ""; }
+    }
+
+    function isYouTube(url) {
+      return /(^|\.)youtube\.com$|^youtu\.be$/.test(hostOf(url));
+    }
+
+    // 原始來源：列出現有欄位，同一個網址只列一次；都沒有時退回第一則語錄的出處。
+    function sourcesSection(speech, quotes) {
+      const seen = new Set();
+      const rows = [];
+      SOURCE_FIELDS.forEach((pair) => {
+        const url = speech[pair[0]];
+        if (!url || seen.has(url)) return;
+        seen.add(url);
+        rows.push([pair[1], url]);
+      });
+      if (!rows.length) {
+        const first = quotes.find((q) => q.source_url);
+        if (first) rows.push(["原文", first.source_url]);
+      }
+      if (!rows.length) return "";
+      return (
+        '<section class="sp-tier sp-sources-section" aria-label="原始來源">' +
+          '<h2 class="sp-label">原始來源</h2>' +
+          '<ul class="sp-sources">' +
+            rows.map((row) =>
+              '<li><a href="' + CoreUI.escapeHtml(row[1]) + '" target="_blank" rel="noopener noreferrer">' +
+                '<span class="sp-src-label">' + CoreUI.escapeHtml(row[0]) + " ↗</span>" +
+                '<span class="sp-src-host">' + CoreUI.escapeHtml(hostOf(row[1]) || row[1]) + "</span>" +
+              "</a></li>"
+            ).join("") +
+          "</ul>" +
+        "</section>"
+      );
+    }
+
+    function langToggleHtml(mode) {
+      return (
+        '<div class="sp-lang" role="group" aria-label="語言模式">' +
+          LANG_MODES.map((m) =>
+            '<button type="button" data-mode="' + m[0] + '" aria-pressed="' + (m[0] === mode ? "true" : "false") + '">' + m[1] + "</button>"
+          ).join("") +
+        "</div>"
+      );
+    }
+
+    // 精簡語錄條目：英文為主、中文較小較淡；原文連結帶時間點；複製收進小選單。
+    function quoteItemHtml(q) {
+      const lang = q.quote_lang || "en";
+      const nonEnglish = lang !== "en";
+      const english = nonEnglish ? (q.quote_en || q.quote) : q.quote;
+      const hasZh = Boolean(q.quote_zh);
+      const anchor = CoreUI.quoteAnchor(q);
+      const attr = CoreUI.attributionLine(q);
+      const copyOriginal = CoreUI.copyPayload(q.quote, q);
+      const menu = [];
+      if (nonEnglish) {
+        menu.push(["複製原文（" + (lang === "fr" ? "法文" : lang) + "）", copyOriginal]);
+        if (q.quote_en) menu.push(["複製英文譯文", CoreUI.copyPayload(q.quote_en, q)]);
+      } else {
+        menu.push(["複製英文", copyOriginal]);
+      }
+      if (hasZh) menu.push(["複製中文", CoreUI.copyPayload(q.quote_zh, q)]);
+
+      let origin = "";
+      if (q.source_url) {
+        const youtube = isYouTube(q.source_url);
+        const stamp = q.timestamp ? String(q.timestamp) : "";
+        origin =
+          '<a class="sq-origin" href="' + CoreUI.escapeHtml(q.source_url) + '" target="_blank" rel="noopener noreferrer">原文' +
+            (youtube && stamp ? " " + CoreUI.escapeHtml(stamp) : "") + " ↗</a>" +
+          (!youtube && stamp ? '<span class="sq-time">時間點 ' + CoreUI.escapeHtml(stamp) + "</span>" : "");
+      }
+
+      return (
+        '<article class="sq-item' + (hasZh ? "" : " no-zh") + '" id="' + CoreUI.escapeHtml(anchor) + '" data-quote-id="' + CoreUI.escapeHtml(q.quote_id || "") + '">' +
+          '<blockquote class="sq-en" lang="' + (nonEnglish && q.quote_en ? "en" : CoreUI.escapeHtml(lang)) + '">' + CoreUI.escapeHtml(english) + "</blockquote>" +
+          (nonEnglish && q.quote_en
+            ? '<p class="sq-orig" lang="' + CoreUI.escapeHtml(lang) + '">原文（' + (lang === "fr" ? "法文" : CoreUI.escapeHtml(lang)) + "）：" + CoreUI.escapeHtml(q.quote) + "</p>"
+            : "") +
+          (hasZh ? '<p class="sq-zh">' + CoreUI.escapeHtml(q.quote_zh) + "</p>" : "") +
+          (q.source_label_zh ? '<p class="sq-src">' + CoreUI.escapeHtml(q.source_label_zh) + "</p>" : "") +
+          '<div class="sq-foot">' +
+            origin +
+            '<details class="sq-copy"><summary aria-label="複製這則語錄">' + COPY_ICON + "複製</summary>" +
+              '<div class="sq-menu">' +
+                menu.map((m) => '<button type="button" data-copy="' + encodeURIComponent(m[1]) + '">' + CoreUI.escapeHtml(m[0]) + "</button>").join("") +
+              "</div>" +
+            "</details>" +
+          "</div>" +
+          (q.why_notable_zh
+            ? '<details class="why"><summary>備註</summary><p>' + CoreUI.escapeHtml(q.why_notable_zh) + "</p></details>"
+            : "") +
+          '<p class="sr-only">出處：' + CoreUI.escapeHtml(attr) + "</p>" +
+        "</article>"
+      );
+    }
+
+    // 第四層入口：用「同一位講者加同一個場合名稱」對應名人詞彙與金句；對應不到就不顯示。
+    function learnLinks(speech) {
+      const slot = document.getElementById("learn-links");
+      if (!slot) return;
+      const dataUrl = (pagePath) => pagePath.replace(/[^/]*$/, "cards_data.json");
+      Promise.all([
+        CoreUI.fetchJson(dataUrl(paths.ee)).catch(() => []),
+        CoreUI.fetchJson(dataUrl(paths.lexicon)).catch(() => [])
+      ]).then(([eeCards, klCards]) => {
+        const speaker = CoreUI.normalizeSpeaker(speech.speaker);
+        const mine = (c) => c && c.event === speech.event && CoreUI.normalizeSpeaker(c.speaker) === speaker;
+        const aboutThis = (c) => c && typeof c.event === "string" && c.event.indexOf("對 " + speech.id + " 的外界評論") !== -1;
+        const groups = [
+          { title: "金句", en: "Keynote Lexicon", page: paths.lexicon, label: "term", cards: (Array.isArray(klCards) ? klCards : []).filter(mine), unit: "則" },
+          { title: "名人詞彙", en: "Executive English", page: paths.ee, label: "word", cards: (Array.isArray(eeCards) ? eeCards : []).filter(mine), unit: "張" },
+          { title: "外界評論裡的名人詞彙", en: "", page: paths.ee, label: "word", cards: (Array.isArray(eeCards) ? eeCards : []).filter(aboutThis), unit: "張" }
+        ].filter((g) => g.cards.length);
+        if (!groups.length) return;
+        const LIMIT = 10;
+        slot.innerHTML =
+          "<h2>延伸學習</h2>" +
+          groups.map((g) => {
+            const shown = g.cards.slice(0, LIMIT);
+            const rest = g.cards.length - shown.length;
+            return (
+              '<div class="sp-learn">' +
+                '<div class="sp-learn-head"><a href="' + CoreUI.escapeHtml(g.page) + '">' + CoreUI.escapeHtml(g.title) + " →</a>" +
+                  "<span>" + (g.en ? CoreUI.escapeHtml(g.en) + " · " : "") + "本場 " + g.cards.length + " " + g.unit + "</span></div>" +
+                '<ul class="sp-chips">' +
+                  shown.map((c) => '<li><a href="' + CoreUI.escapeHtml(g.page + "#card-" + c.id) + '">' + CoreUI.escapeHtml(c[g.label] || ("#" + c.id)) + "</a></li>").join("") +
+                "</ul>" +
+                (rest > 0 ? '<p class="sp-more">另有 ' + rest + " " + g.unit + "，到頁面裡查看。</p>" : "") +
+              "</div>"
+            );
+          }).join("");
+        slot.hidden = false;
+        const tier = document.getElementById("tier4");
+        if (tier) tier.hidden = false;
+      });
+    }
+
+    // 語言模式切換與複製選單（事件掛在單場內容容器上）
+    detailView.addEventListener("click", (event) => {
+      const modeBtn = event.target.closest(".sp-lang button");
+      if (modeBtn) {
+        const mode = modeBtn.getAttribute("data-mode");
+        detailView.setAttribute("data-lang-mode", mode);
+        detailView.querySelectorAll(".sp-lang button").forEach((b) => {
+          b.setAttribute("aria-pressed", b === modeBtn ? "true" : "false");
+        });
+        saveLangMode(mode);
+        return;
+      }
+      if (event.target.closest(".sq-menu [data-copy]")) {
+        const menu = event.target.closest("details.sq-copy");
+        setTimeout(() => { if (menu) menu.open = false; }, 900);
+      }
+    });
+    document.addEventListener("click", (event) => {
+      document.querySelectorAll("details.sq-copy[open]").forEach((d) => {
+        if (!d.contains(event.target)) d.open = false;
+      });
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      document.querySelectorAll("details.sq-copy[open]").forEach((d) => { d.open = false; });
+    });
 
     function commentarySection(speech) {
       const items = Array.isArray(speech.related_commentary) ? speech.related_commentary : [];
@@ -130,11 +566,10 @@
 
     function renderDetail(speech, relatedQuotes, summaryZh, aliasNote, canonicalId, holdNote) {
       const speakerName = CoreUI.speakerLabel(speech.speaker);
-      const metaLine = [
-        speakerName,
+      const whenLine = [
         speech.date ? CoreUI.formatEntryDate(speech) : "",
         speech.date_note_zh || "",
-        speech.type || "",
+        speech.type ? (TYPE_LABELS[speech.type] || speech.type) : "",
         speech.location || "",
         speech.interlocutor ? "對談者：" + speech.interlocutor : ""
       ].filter(Boolean).join(" · ");
@@ -147,40 +582,57 @@
             CoreUI.escapeHtml(canonicalId) + "</a>"
         : "";
       const alias = aliasNote
-        ? "<p class=\"missing\">" + CoreUI.escapeHtml(aliasNote) + aliasLink + "</p>"
+        ? '<p class="sp-note">' + CoreUI.escapeHtml(aliasNote) + aliasLink + "</p>"
         : "";
       const hold = holdNote
-        ? "<p class=\"missing\">" + CoreUI.escapeHtml(holdNote) + "</p>"
+        ? '<p class="sp-note">' + CoreUI.escapeHtml(holdNote) + "</p>"
         : "";
+      const mode = readLangMode();
 
+      detailView.setAttribute("data-lang-mode", mode);
       detailView.innerHTML =
+        // 第一層：標題、講者、日期、場合
+        '<nav class="sp-crumbs" aria-label="返回">' +
+          '<a href="speech.html">← 全部場次</a>' +
+          '<a href="' + CoreUI.escapeHtml(paths.wall) + '">語錄牆</a>' +
+        "</nav>" +
         '<p class="kicker">' + CoreUI.escapeHtml(speech.id) + "</p>" +
         "<h1>" + CoreUI.escapeHtml(speech.event || speech.id) + "</h1>" +
-        '<div class="speech-meta"><span class="speaker-name">' + CoreUI.escapeHtml(metaLine) + "</span></div>" +
+        '<p class="sp-speaker">' + CoreUI.escapeHtml(speakerName) + "</p>" +
+        (whenLine ? '<p class="sp-when">' + CoreUI.escapeHtml(whenLine) + "</p>" : "") +
         alias +
         hold +
-        summary +
-        '<p class="btn-row">' +
-          outbound(speech, relatedQuotes) +
-          '<a class="btn secondary" href="speech.html">全部場次</a>' +
-          '<a class="btn secondary" href="' + CoreUI.escapeHtml(paths.wall) + '">語錄牆</a>' +
-        "</p>" +
-        "<section class=\"section\">" +
-          "<h2>語錄（" + relatedQuotes.length + "）</h2>" +
+        // 第二層：原始來源
+        sourcesSection(speech, relatedQuotes) +
+        // 第三層：摘要與語錄
+        '<section class="sp-tier" aria-label="摘要">' +
+          '<h2 class="sp-label">摘要</h2>' +
+          summary +
+        "</section>" +
+        '<section class="sp-tier" aria-label="語錄">' +
+          '<div class="sp-quotes-head">' +
+            "<h2>語錄（" + relatedQuotes.length + "）</h2>" +
+            (relatedQuotes.length ? langToggleHtml(mode) : "") +
+          "</div>" +
           (relatedQuotes.length
-            ? '<div class="quote-list">' + relatedQuotes.map((q) => CoreUI.quoteCardHtml(q, paths, { hideSpeech: true })).join("") + "</div>"
+            ? '<div class="sq-list">' + relatedQuotes.map(quoteItemHtml).join("") + "</div>"
             : '<p class="missing">此場尚無語錄。</p>') +
           (relatedQuotes.length && relatedQuotes.length < 3
             ? '<p class="missing">此場語錄少於 3 則，只顯示現有資料。</p>'
             : "") +
         "</section>" +
-        commentarySection(speech);
+        // 第四層：外界評論、延伸學習入口
+        '<div class="sp-tier4" id="tier4"' + (commentarySection(speech) ? "" : " hidden") + ">" +
+          commentarySection(speech) +
+          '<section class="section" id="learn-links" hidden></section>' +
+        "</div>";
 
       detailView.hidden = false;
       listView.hidden = true;
       statusEl.hidden = true;
       document.title = (speech.event || speech.id) + " · celebrities";
       CoreUI.scheduleHighlight();
+      learnLinks(speech);
     }
 
     Promise.all([
