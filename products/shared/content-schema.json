@@ -67,5 +67,26 @@
   "progressSync": {
     "fields": ["v", "d", "o"],
     "optionalFields": ["a"]
+  },
+  "speechesDatabase": {
+    "file": "references/speeches_database.json",
+    "optionalSpeakerFields": {
+      "portrait": {
+        "type": "object",
+        "required": ["file"],
+        "optional": ["credit"],
+        "fileDir": "assets/speakers/",
+        "fileExtensions": [".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif"],
+        "description": "選填。講者圖像（例如 Q 版圖）。file 是 repository 內的相對路徑且檔案必須存在；credit 是選填的圖像出處文字。沒有 portrait 時封面維持首字頭像。"
+      }
+    },
+    "optional": {
+      "summary_points": {
+        "type": "string[]",
+        "minItems": 3,
+        "maxItems": 4,
+        "description": "選填。中文重點短句，依該場既有摘要改寫，不新增事實。沒有此欄就顯示完整摘要段落。"
+      }
+    }
   }
 }
