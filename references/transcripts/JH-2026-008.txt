@@ -1,0 +1,25 @@
+# JH-2026-008 時間戳記索引（不含逐字稿文字）
+# 場次：Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）
+# 日期：2026-12-03（星期四）上午 10:00（美東時間）；地點：Washington D.C. 哈特參議院辦公大樓 216 室
+# 證人：黃仁勳（NVIDIA 總裁兼執行長）
+# 委員會聽證會頁：https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls
+# 官方書面證詞：https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf
+# 時間點來源（C-SPAN 全場節目頁）：https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593
+#
+# 本檔只存時間戳記索引；原話請到官方來源閱讀或收看。
+#
+# 時間點來源：C-SPAN 全場節目頁字幕面板（標示為未校正的隱藏式字幕），於 2026-12-04 07:37（台北時間）以字幕面板目視核對，
+# 未下載影片、音訊或字幕檔。時間碼為「含該句的字幕段落起點」，非逐詞對齊。
+# Q01–Q06 用字以官方書面證詞原文為準；Q07、Q08 不在書面證詞中，依字幕用字。語錄原文與來源註記見 quotes_index.json。
+#
+# 語錄編號            時間碼     說明
+JH-2026-008-Q01      16:50     開場陳述段落起點（書面證詞段落 5）
+JH-2026-008-Q02      16:50     開場陳述段落起點（書面證詞段落 7）
+JH-2026-008-Q03      16:50     開場陳述段落起點（書面證詞段落 10）
+JH-2026-008-Q04      16:50     開場陳述段落起點（書面證詞段落 14）
+JH-2026-008-Q05      16:50     開場陳述段落起點（書面證詞段落 15）
+JH-2026-008-Q06      22:43     開場近結尾（書面證詞段落 22）；1:50:54 另有相近說法，不採
+JH-2026-008-Q07      26:59     主席 Tim Scott 第一輪提問之回答
+JH-2026-008-Q08      1:51:47   參議員 Cynthia Lummis 首席安全官提問（自 1:51:26）之回答
+#
+# 說明：Q01–Q05 都落在同一個開場陳述段落內，時間碼只到段落起點，無法再細分。
