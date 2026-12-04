@@ -520,6 +520,24 @@ const wotdSchedule = JSON.parse(fs.readFileSync(path.join(root, wotdSchema.sched
 const wotdPage = fs.readFileSync(path.join(root, wotdSchema.pageFile), "utf8");
 const speechesDb = JSON.parse(fs.readFileSync(path.join(root, "references/speeches_database.json"), "utf8"));
 const speechIds = new Set((speechesDb.speeches || []).map(speech => speech.id));
+const speechPoints = (schema.speechesDatabase && schema.speechesDatabase.optional && schema.speechesDatabase.optional.summary_points) || { minItems: 3, maxItems: 4 };
+(speechesDb.speeches || []).forEach(speech => {
+  if (!Object.prototype.hasOwnProperty.call(speech, "summary_points")) return;
+  const points = speech.summary_points;
+  const label = `references/speeches_database.json: ${speech.id} 的 summary_points`;
+  if (!Array.isArray(points)) {
+    errors.push(`${label} 必須是陣列`);
+    return;
+  }
+  if (points.length < speechPoints.minItems || points.length > speechPoints.maxItems) {
+    errors.push(`${label} 必須有 ${speechPoints.minItems} 到 ${speechPoints.maxItems} 條，實際 ${points.length} 條`);
+  }
+  points.forEach((point, index) => {
+    if (typeof point !== "string" || point.trim() === "") {
+      errors.push(`${label} 第 ${index + 1} 條必須是非空字串`);
+    }
+  });
+});
 const quotesById = new Map((Array.isArray(quotesIndex) ? quotesIndex : []).map(quote => [quote.quote_id, quote]));
 const executiveById = new Map(executive.cards.map(card => [card.id, card]));
 const nonEmpty = value => typeof value === "string" && value.trim() !== "";

@@ -67,5 +67,16 @@
   "progressSync": {
     "fields": ["v", "d", "o"],
     "optionalFields": ["a"]
+  },
+  "speechesDatabase": {
+    "file": "references/speeches_database.json",
+    "optional": {
+      "summary_points": {
+        "type": "string[]",
+        "minItems": 3,
+        "maxItems": 4,
+        "description": "選填。中文重點短句，依該場既有摘要改寫，不新增事實。沒有此欄就顯示完整摘要段落。"
+      }
+    }
   }
 }
