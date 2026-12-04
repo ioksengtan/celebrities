@@ -33,6 +33,7 @@
     --sn: #1F7A6B;
     --rh: #1F5F7A;
     --ak: #7B3F96;
+    --bs: #2A3F7A;
     --good: #2E6B4F;
     --bad: #B5482F;
     --rare-a: #8FB3D6;
@@ -66,6 +67,7 @@
       --sn: #5FC2AE;
       --rh: #6FB7CC;
       --ak: #E0A6F0;
+      --bs: #8FA4E8;
       --good: #7FBF83;
       --bad: #E27A5F;
       --rare-a: #4A7396;
@@ -98,6 +100,7 @@
     --sn: #5FC2AE;
     --rh: #6FB7CC;
     --ak: #E0A6F0;
+    --bs: #8FA4E8;
     --good: #7FBF83;
     --bad: #E27A5F;
     --rare-a: #4A7396;
@@ -234,6 +237,8 @@
   /* ---- Extended (3rd) face: source & synonyms ---- */
   .ext-block{ display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
   .ext-row{ font-size: 12.5px; color: var(--ink); display: flex; gap: 8px; }
+  .ext-row > span:not(.ext-label),
+  .ext-row a{ min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
   .ext-label{
     font-size: 9.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
     width: 46px; flex: none; padding-top: 2px;
@@ -1123,6 +1128,7 @@ const SPEAKERS = {
   sn: { name: "Satya Nadella", short: "納德拉", color: "var(--sn)" },
   rh: { name: "Reid Hoffman", short: "霍夫曼", color: "var(--rh)" },
   ak: { name: "Alan Kay", short: "艾倫·凱", color: "var(--ak)" },
+  bs: { name: "Bernie Sanders", short: "桑德斯", color: "var(--bs)" },
 };
 
 const CEFR_INFO = {
@@ -1297,8 +1303,16 @@ function filteredCards(){
 }
 
 /* ---- Card faces: 1) word  2) definition + real quote  3) source & synonyms ---- */
+function escapeText(value){
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 function faceContentFor(c, which){
-  const s = SPEAKERS[c.speaker];
+  const s = SPEAKERS[c.speaker] || { name: c.speaker || "", short: "", color: "var(--muted)" };
   if (which === 0){
     return `
       <div class="face-top">
@@ -1324,14 +1338,21 @@ function faceContentFor(c, which){
       <span class="hint">2 / 3 · 點擊看出處</span>
     `;
   }
+  const sourceLink = c.source_url
+    ? `<div class="ext-row"><span class="ext-label mono">影片</span><span><a href="${escapeText(c.source_url)}" target="_blank" rel="noopener noreferrer">${c.source_timestamp ? "觀看影片（" + escapeText(c.source_timestamp) + "）" : "觀看影片"}</a></span></div>`
+    : (c.source_timestamp ? `<div class="ext-row"><span class="ext-label mono">時間點</span><span>${escapeText(c.source_timestamp)}</span></div>` : "");
+  const contextLine = c.source_kind === "commentary"
+    ? `CEFR ${escapeText(c.cefr)}（${escapeText(CEFR_INFO[c.cefr].zh)}）· 這個字出自上面這則外界評論的原話，不是教材例句，也不是該場演講者本人的發言。`
+    : `CEFR ${escapeText(c.cefr)}（${escapeText(CEFR_INFO[c.cefr].zh)}）· 這個字出自上面這場真實演講／訪談的原話，不是教材例句。`;
   return `
     <span class="pos-tag">出處與同義詞</span>
     <div class="ext-block">
-      <div class="ext-row"><span class="ext-label mono">講者</span><span>${s.name}（${s.short}）</span></div>
-      <div class="ext-row"><span class="ext-label mono">場合</span><span>${c.event}</span></div>
-      <div class="ext-row"><span class="ext-label mono">日期</span><span>${c.date}</span></div>
-      <div class="ext-row"><span class="ext-label mono">同義</span><span>${c.syn}</span></div>
-      <p class="ext-context">CEFR ${c.cefr}（${CEFR_INFO[c.cefr].zh}）· 這個字出自上面這場真實演講／訪談的原話，不是教材例句。</p>
+      <div class="ext-row"><span class="ext-label mono">講者</span><span>${escapeText(s.name)}（${escapeText(s.short)}）</span></div>
+      <div class="ext-row"><span class="ext-label mono">場合</span><span>${escapeText(c.event)}</span></div>
+      <div class="ext-row"><span class="ext-label mono">日期</span><span>${escapeText(c.date)}</span></div>
+      ${sourceLink}
+      <div class="ext-row"><span class="ext-label mono">同義</span><span>${escapeText(c.syn)}</span></div>
+      <p class="ext-context">${contextLine}</p>
     </div>
     <span class="hint">3 / 3 · 點擊回正面</span>
   `;
@@ -1362,6 +1383,7 @@ function buildFlashcardEl(c){
   initCardFaces(el, c);
   el.addEventListener("click", (e)=>{
     if (e.target.closest(".speak-btn")){ e.stopPropagation(); speakWord(c); return; }
+    if (e.target.closest("a")){ e.stopPropagation(); return; }
     advanceCard(el, c);
   });
   return el;

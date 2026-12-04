@@ -69,6 +69,38 @@
       return '<a class="btn" href="' + CoreUI.escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">原文</a>';
     }
 
+    function commentarySection(speech) {
+      const items = Array.isArray(speech.related_commentary) ? speech.related_commentary : [];
+      if (!items.length) return "";
+      const cards = items.map((item) => {
+        const title = CoreUI.escapeHtml(item.title || "外界評論");
+        const meta = [item.speaker, item.published ? "發布：" + CoreUI.formatDate(item.published) : ""]
+          .filter(Boolean)
+          .map((part) => "<span>" + CoreUI.escapeHtml(part) + "</span>")
+          .join("");
+        const metaLine = meta ? '<div class="speech-meta">' + meta + "</div>" : "";
+        const note = item.note_zh
+          ? '<p class="commentary-note">' + CoreUI.escapeHtml(item.note_zh) + "</p>"
+          : "";
+        const links = [];
+        if (item.url) {
+          links.push('<a class="btn" href="' + CoreUI.escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">觀看評論影片</a>');
+        }
+        if (item.channel_url) {
+          links.push('<a class="btn secondary" href="' + CoreUI.escapeHtml(item.channel_url) + '" target="_blank" rel="noopener noreferrer">官方頻道</a>');
+        }
+        const row = links.length ? '<p class="btn-row">' + links.join("") + "</p>" : "";
+        return '<div class="commentary-item"><h3>' + title + "</h3>" + metaLine + note + row + "</div>";
+      }).join("");
+      return (
+        "<section class=\"section commentary-section\">" +
+          "<h2>外界評論</h2>" +
+          '<p class="missing">以下是針對本場的外界評論，不是這位演講者本人的發言，也不列入本場語錄牆。</p>' +
+          '<div class="commentary-list">' + cards + "</div>" +
+        "</section>"
+      );
+    }
+
     function renderList(featured, others, quotesBySpeech) {
       listView.innerHTML =
         '<div class="page-head">' +
@@ -141,7 +173,8 @@
           (relatedQuotes.length && relatedQuotes.length < 3
             ? '<p class="missing">此場語錄少於 3 則，只顯示現有資料。</p>'
             : "") +
-        "</section>";
+        "</section>" +
+        commentarySection(speech);
 
       detailView.hidden = false;
       listView.hidden = true;
