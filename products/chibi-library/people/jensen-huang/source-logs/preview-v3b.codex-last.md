@@ -1,0 +1,1 @@
+Created [people/jensen-huang/preview-v3-review.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/preview-v3-review.png) at **5216 × 2628 pixels**, with 40 px gaps and outer margins.

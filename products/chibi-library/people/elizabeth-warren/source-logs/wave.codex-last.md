@@ -1,0 +1,1 @@
+Saved [wave.png](/workspace/celebrity-chibi-library-staging/people/elizabeth-warren/raw/wave.png) as a transparent, 1254 × 1254 PNG generated with the built-in `image_gen` tool.

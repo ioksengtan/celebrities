@@ -1,0 +1,1 @@
+Saved [presenting.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/presenting.png) at **1254 × 1254 pixels** with verified alpha transparency. Generated one image using the built-in `image_gen` tool. The tool did not report a model name.

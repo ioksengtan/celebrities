@@ -1,0 +1,1 @@
+Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png) as a **1254 × 1254 px** PNG with a transparent background. The built-in `image_gen` tool generated one image using the standing pose as the primary reference and a slightly wider, closed-mouth smile. The model name was unavailable.

@@ -1,0 +1,1 @@
+Generated one image with `image_gen` and saved it to [people/lisa-su/raw/base.png](/workspace/celebrity-chibi-library-staging/people/lisa-su/raw/base.png). The saved file is a **1254 × 1254 px** transparent PNG. No other workspace files were modified.

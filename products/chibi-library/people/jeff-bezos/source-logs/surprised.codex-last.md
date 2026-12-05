@@ -1,0 +1,1 @@
+Saved [surprised.png](/workspace/celebrity-chibi-library-staging/people/jeff-bezos/raw/surprised.png) as a **1254 × 1254** transparent PNG using the built-in `image_gen` tool. No other workspace files were modified.

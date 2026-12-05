@@ -1,0 +1,211 @@
+{
+  "updated": "2026-12-05",
+  "publisher": {
+    "name_zh": "名人塗鴉牆",
+    "name_en": "Class of Celebrities"
+  },
+  "label": "站方整理的公共新聞",
+  "comment_disclaimer": "依公開發言整理，非本人留言",
+  "news": [
+    {
+      "id": "news-2026-12-03-huang-senate-banking",
+      "datetime": "2026-12-03T10:00:00-05:00",
+      "date_precision": "event_start",
+      "title_zh": "黃仁勳出席參議院銀行委員會聽證會，說明晶片出口管制與 Megaspeed 疑慮",
+      "summary_zh": "2026 年 12 月 3 日，美國參議院銀行、住宅及都市事務委員會舉行聽證會「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」（保護美國的人工智慧優勢：美國出口管制監督），唯一證人是 NVIDIA 執行長黃仁勳。參議員追問 NVIDIA 的先進晶片是否經由新加坡公司 Megaspeed 被轉運到中國。黃仁勳在書面證詞中表示，他不認為 Megaspeed 在轉運晶片，NVIDIA 會繼續調查並配合政府調查。聽證會結束前，委員會通過動議：商務部長 Howard Lutnick 若未出席 12 月 17 日的聽證會，將以傳票要求他作證。",
+      "summary_checked": "每一項事實都對過下列來源：聽證會名稱、日期、時間、唯一證人 → 委員會聽證會頁（Wayback 20261204191642）；Megaspeed 為新加坡公司、參議員追問轉運、Lutnick 傳票動議 → CBS News 即時報導；黃仁勳書面證詞內容 → 官方書面證詞 PDF（Wayback 20261203010617）。",
+      "reports": [
+        {
+          "source_name": "CBS News",
+          "title": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators（即時報導）",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+          "date": "2026-12-03"
+        },
+        {
+          "source_name": "CNBC",
+          "title": "Nvidia CEO Jensen Huang Senate testimony recap",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+          "date": "2026-12-03"
+        },
+        {
+          "source_name": "Tech Policy Press",
+          "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee（逐字稿）",
+          "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+          "date": "2026-12-03"
+        }
+      ],
+      "comments": [
+        {
+          "person_id": "jensen-huang",
+          "datetime": "2026-12-03T10:00:00-05:00",
+          "date_precision": "event_start",
+          "occasion": "聽證會書面證詞",
+          "quote_original": "Let me be clear: It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China. Diversion is not acceptable and will not be tolerated.",
+          "quote_lang": "en",
+          "summary_zh": "黃仁勳在書面證詞中說，他相信 NVIDIA 沒有把受管制的晶片賣給任何它認為正在或將會把晶片轉運到中國的客戶，並說轉運不可接受、不會被容忍。",
+          "source_url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+          "source_title": "Testimony of Jensen Huang（參議院銀行委員會官方書面證詞 PDF，第 2 頁）",
+          "stance": null,
+          "verified": "2026-12-05 經 Wayback Machine 存檔（20261203010617）下載官方書面證詞 PDF，pdftotext 轉文字後逐字比對（兩句各找到 1 次）。"
+        },
+        {
+          "person_id": "elizabeth-warren",
+          "datetime": "2026-12-03T10:00:00-05:00",
+          "date_precision": "event_start",
+          "occasion": "聽證會質詢",
+          "quote_original": "I’m just going to close by saying your credibility is on the line here and the facts seem clear: … You seem to have lied about it to the public, to the federal government, and to your investors",
+          "quote_lang": "en",
+          "summary_zh": "Warren 在質詢收尾時說黃仁勳的可信度受到考驗，並指他似乎對大眾、聯邦政府與投資人說謊。",
+          "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+          "source_title": "Warren Questioning of NVIDIA CEO Jensen Huang（參議院銀行委員會少數黨新聞稿，附質詢逐字稿）",
+          "stance": "dislike",
+          "stance_target_zh": "黃仁勳在聽證會上的回答",
+          "reason_zh": "Warren 在黃仁勳回答「那不是謊言」之後直接說他似乎說謊，明確反對他的說法。此為 Warren 的指控，並非任何法院或機關的認定。",
+          "verified": "2026-12-05 經 Wayback Machine 存檔（20261204183612）打開委員會少數黨新聞稿，「…」前後兩段分別逐字比對找到。與 posts.json 中同一反應為同一句。"
+        },
+        {
+          "person_name": "Chris Van Hollen",
+          "person_name_zh": "克里斯·范霍倫",
+          "person_role": "美國參議員（馬里蘭州，民主黨）",
+          "datetime": "2026-12-03T10:00:00-05:00",
+          "date_precision": "event_start",
+          "occasion": "聽證會質詢",
+          "quote_original": "You said earlier, and I agreed with you, that America should be leading when it comes to AI.",
+          "quote_lang": "en",
+          "summary_zh": "范霍倫對黃仁勳說，你稍早說美國應在人工智慧領先，我同意。",
+          "source_url": "https://www.youtube.com/watch?v=_kusIr1ZsGg&t=79s",
+          "source_title": "PBS NewsHour：WATCH: Sen. Van Hollen questions Jensen Huang on ‘very cozy’ relationship between Nvidia, Megaspeed（YouTube）",
+          "stance": "like",
+          "stance_target_zh": "黃仁勳「美國應在人工智慧領先」的主張",
+          "reason_zh": "范霍倫明確說他同意黃仁勳這個主張；但他隨即質疑 NVIDIA 把晶片賣給 Megaspeed，支持只限於這句主張。",
+          "verified": "沿用 feed/VERIFY.md 既有核對：PBS NewsHour 與 CBS News 官方 YouTube 自動字幕、Tech Policy Press 逐字稿；2026-12-05 再與 Tech Policy Press 逐字稿比對一次，逐字找到。"
+        },
+        {
+          "person_name": "Pete Ricketts",
+          "person_name_zh": "皮特·里基茨",
+          "person_role": "美國參議員（內布拉斯加州，共和黨），銀行委員會成員",
+          "datetime": "2026-12-03T10:00:00-05:00",
+          "date_precision": "event_start",
+          "occasion": "聽證會質詢",
+          "quote_original": "you don’t have credibility here. I don’t believe a single word that you say.",
+          "quote_lang": "en",
+          "summary_zh": "里基茨在質詢中對黃仁勳說，你在這裡沒有可信度，我不相信你說的任何一個字，並表示需要進一步調查。",
+          "source_url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+          "source_title": "Tech Policy Press：Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee（逐字稿）",
+          "stance": "dislike",
+          "stance_target_zh": "黃仁勳在聽證會上的證詞",
+          "reason_zh": "里基茨當面說不相信黃仁勳說的任何一個字，明確表示不相信他的證詞。",
+          "verified": "2026-12-05 用 curl 打開 Tech Policy Press 逐字稿逐字比對找到；另與 TIME 報導引述（https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/）比對一致（只差直彎引號）。委員會官方逐字紀錄尚未公開，未能對官方紀錄。"
+        },
+        {
+          "person_name": "Donald Trump",
+          "person_name_zh": "唐納·川普",
+          "person_role": "美國總統",
+          "datetime": "2026-12-03T11:23:58-05:00",
+          "date_precision": "exact",
+          "occasion": "Truth Social 貼文",
+          "quote_original": "The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the “Babe Ruth” of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that’s not even close!",
+          "quote_lang": "en",
+          "summary_zh": "川普在聽證會進行中發文說，對 NVIDIA 及其領導層的調查應該嚴格、強硬、簡潔；但如果沒有發現重要問題，就應該讓黃仁勳繼續做他最擅長的事。",
+          "source_url": "https://truthsocial.com/@realDonaldTrump/posts/117723302346950955",
+          "source_title": "Donald J. Trump（Truth Social 貼文）",
+          "stance": null,
+          "reason_zh": "同一則貼文同時支持「嚴格調查」與「若無發現就讓黃仁勳繼續工作」，對聽證會或黃仁勳沒有單一明確的支持或反對，所以不附讚或倒讚標籤。",
+          "verified": "2026-12-05 用 curl 打開 Truth Social 公開介面 https://truthsocial.com/api/v1/statuses/117723302346950955 （回傳 JSON，created_at 2026-12-03T16:23:58Z，帳號 realDonaldTrump），逐字比對找到；另與 Yahoo News 即時報導引述一致。貼文其餘段落（含對參議員的人身攻擊）不引用。"
+        },
+        {
+          "person_name": "Chuck Schumer",
+          "person_name_zh": "查克·舒默",
+          "person_role": "美國參議員（紐約州，民主黨），參議院民主黨領袖",
+          "datetime": "2026-12-03T12:55:35-05:00",
+          "date_precision": "exact",
+          "occasion": "X 貼文",
+          "quote_original": "Jensen Huang’s appearance before the Senate Banking Committee today only further makes clear he cannot be trusted to tell the truth. … Today is just the start for Jensen Huang; Senate Democrats won’t rest until our national security is protected.",
+          "quote_lang": "en",
+          "summary_zh": "舒默發文說，黃仁勳今天出席銀行委員會，更清楚顯示他不能被信任會說實話；並說今天只是開始。",
+          "source_url": "https://x.com/SenSchumer/status/2128548716114038921",
+          "source_title": "@SenSchumer（X 貼文）",
+          "stance": "dislike",
+          "stance_target_zh": "黃仁勳在聽證會上的證詞",
+          "reason_zh": "舒默直接說這場聽證會顯示黃仁勳不能被信任會說實話，明確反對。",
+          "verified": "2026-12-05 用 curl 打開 api.fxtwitter.com/SenSchumer/status/2128548716114038921 （回傳貼文 JSON，created_at Thu Dec 03 17:55:35 +0000 2026，帳號 SenSchumer），「…」前後兩段分別逐字比對找到；另與 Yahoo News 即時報導引述一致。x.com 本身需要登入，未直接打開。"
+        },
+        {
+          "person_id": "elon-musk",
+          "datetime": "2026-12-03T22:54:51-05:00",
+          "date_precision": "exact",
+          "occasion": "X 貼文（回覆）",
+          "quote_original": "Yeah, they’re fake “hearings”. Just politicians looking for soundbites. When they do this to me, I will make it highly entertaining 😂",
+          "quote_lang": "en",
+          "summary_zh": "馬斯克回覆一則批評這場聽證會的貼文，說這些是假的「聽證會」，只是政治人物在找新聞片段；並說輪到他時，他會讓聽證會非常有娛樂性。",
+          "source_url": "https://x.com/elonmusk/status/2128699528920371393",
+          "source_title": "@elonmusk（X 貼文，回覆 @benjitaylor）",
+          "stance": "dislike",
+          "stance_target_zh": "這場聽證會的進行方式（不是針對黃仁勳）",
+          "reason_zh": "馬斯克回覆的原貼文批評參議員一直打斷證人；他直接稱這些聽證會是假的、只是在找新聞片段，明確反對聽證會的進行方式。他沒有對黃仁勳本人表態。",
+          "verified": "2026-12-05 用 curl 打開 api.fxtwitter.com/elonmusk/status/2128699528920371393 （回傳貼文 JSON，created_at Fri Dec 04 03:54:51 +0000 2026，回覆 benjitaylor 的 2128576264743387136），逐字比對找到；原文兩段之間的換行在卡片上以空格呈現，開頭的回覆對象「@benjitaylor」不列入引語。另與 Yahoo News 即時報導、Yahoo News Canada 報導引述一致。"
+        }
+      ]
+    },
+    {
+      "id": "news-2026-11-12-huang-resigns",
+      "datetime": "2026-11-12",
+      "date_precision": "day",
+      "title_zh": "NVIDIA 宣布黃仁勳辭去執行長，十一天後董事會恢復其職務",
+      "summary_zh": "2026 年 11 月 12 日，NVIDIA 董事會宣布黃仁勳辭去總裁、執行長與董事職務，即日生效；財務長 Colette Kress 擔任代理執行長，董事會開始尋找正式執行長，內部與外部人選都會考慮。11 月 23 日，NVIDIA 宣布董事會一致投票，即日起恢復黃仁勳的總裁、執行長與董事職務。",
+      "summary_checked": "每一項事實都對過 NVIDIA 新聞室兩份新聞稿（2026-11-12「NVIDIA Announces CEO Transition」、2026-11-23「NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director」），用 curl 打開。辭職原因新聞稿沒有寫，摘要也不寫。",
+      "reports": [
+        {
+          "source_name": "NVIDIA 新聞室",
+          "title": "NVIDIA Announces CEO Transition",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+          "date": "2026-11-12"
+        },
+        {
+          "source_name": "NVIDIA 新聞室",
+          "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "date": "2026-11-23"
+        },
+        {
+          "source_name": "美聯社（NBC Bay Area 轉載）",
+          "title": "What tech CEOs are saying about the saga around Jensen Huang’s exit from Nvidia",
+          "url": "https://www.nbcbayarea.com/news/local/tech-ceos-jensen-huang-exit-nvidia/4177655",
+          "date": "2026-11-18"
+        }
+      ],
+      "comments": [
+        {
+          "person_id": "sam-altman",
+          "datetime": "2026-11-16",
+          "date_precision": "day",
+          "occasion": "論壇對談",
+          "quote_original": "Heroes have flaws. I am grateful for the company he’s built … It’s hard to imagine the AI revolution without Jensen.",
+          "quote_lang": "en",
+          "summary_zh": "Altman 在 Semafor「Silicon Valley & The World」論壇被問到黃仁勳辭職時說，英雄也有缺點，他感謝黃仁勳打造的公司，很難想像沒有黃仁勳的人工智慧革命；他說自己知道的不夠多，無法回答黃仁勳是否該回任。",
+          "source_url": "https://www.nbcbayarea.com/news/local/tech-ceos-jensen-huang-exit-nvidia/4177655",
+          "source_title": "美聯社（Associated Press）報導，NBC Bay Area 轉載：What tech CEOs are saying about the saga around Jensen Huang’s exit from Nvidia",
+          "stance": "like",
+          "stance_target_zh": "黃仁勳本人（未表態他是否應回任）",
+          "reason_zh": "Altman 明確稱讚並感謝黃仁勳；但他也說不知道足夠細節，不回答黃仁勳是否應回到 NVIDIA，所以支持只限於對黃仁勳本人的肯定。",
+          "verified": "2026-12-05 用 curl 打開美聯社報導（NBC Bay Area 與 WSLS 兩個轉載頁，內容相同），「…」前後兩段分別逐字比對找到。Semafor 官方 YouTube 影片（Mvf6GuEUAJw）與美聯社影音（p5_bABWcI14）的字幕下載被 YouTube 以 HTTP 429 擋下，未能對影片逐字核對。"
+        },
+        {
+          "person_id": "jeff-bezos",
+          "datetime": "2026-11-17",
+          "date_precision": "day",
+          "occasion": "論壇對談",
+          "quote_original": "Jensen is a remarkable guy who founded and built a remarkable company with a lot of hard work and foresight, and he deserves admiration and respect no matter what and that will never go away",
+          "quote_lang": "en",
+          "summary_zh": "Bezos 在同一論壇說，他不知道足夠細節，無法判斷黃仁勳是否該回任；但黃仁勳是了不起的人，靠努力與遠見創立並打造了了不起的公司，無論如何都值得欽佩與尊重。",
+          "source_url": "https://www.nbcbayarea.com/news/local/tech-ceos-jensen-huang-exit-nvidia/4177655",
+          "source_title": "美聯社（Associated Press）報導，NBC Bay Area 轉載：What tech CEOs are saying about the saga around Jensen Huang’s exit from Nvidia",
+          "stance": "like",
+          "stance_target_zh": "黃仁勳本人（未表態他是否應回任）",
+          "reason_zh": "Bezos 明確說黃仁勳值得欽佩與尊重；他也說不知道足夠細節判斷黃仁勳是否應回任，所以支持只限於對黃仁勳本人的肯定。",
+          "verified": "2026-12-05 用 curl 打開美聯社報導（NBC Bay Area 與 WSLS 兩個轉載頁，內容相同），逐字比對找到（原句開頭為「But what I can tell you for sure is that」，卡片從 Jensen 開始引用）。美聯社影音（rZ3ut7Gcm4E、SOtg9cgB8mA）字幕下載被 YouTube 以 HTTP 429 擋下，未能對影片逐字核對。"
+        }
+      ]
+    }
+  ]
+}

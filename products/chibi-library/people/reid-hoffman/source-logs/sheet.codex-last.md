@@ -1,0 +1,1 @@
+Saved [sheet.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/sheet.png). The three-view turnaround is a **1254 × 1254 PNG** with verified alpha transparency. Generated with the built-in `image_gen` tool.

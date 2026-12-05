@@ -1,0 +1,29 @@
+{
+  "full_name": "Elizabeth Warren",
+  "full_name_zh": "伊莉莎白·華倫",
+  "role": "美國麻薩諸塞州聯邦參議員",
+  "role_sources": [
+    "https://www.senate.gov/senators/senators-contact.htm",
+    "https://www.banking.senate.gov/newsroom/minority/warren-delivers-remarks-ahead-of-committee-votes-on-re-authorizing-tria-nominees-for-cfpb-director-and-commerce-hud-roles"
+  ],
+  "role_verified_date": "2026-12-05",
+  "category": "政治",
+  "drawn_date": "2026-12-05",
+  "tool": "OpenAI Codex 命令列 codex-cli 0.166.0 內建 image_gen（底層圖像模型未回報）；後製 Claude Code",
+  "artist_agent": "OpenAI Codex 命令列",
+  "variants": [
+    "sheet.png",
+    "base.png",
+    "avatar.png",
+    "expressions/smile.png",
+    "expressions/thinking.png",
+    "expressions/surprised.png",
+    "expressions/serious.png",
+    "gestures/wave.png",
+    "gestures/presenting.png"
+  ],
+  "review_status": "owner_seen",
+  "usable_projects": [],
+  "usage_label": "插畫示意",
+  "notes": "ioksengtan 於 2026-12-05 看過預覽並表示可以（尚未經法律顧問審查，ioksengtan 已決定不送審）。政治人物：不畫美國國旗、星條圖案、徽章或政黨符號；使用時避免呈現為立場背書。sheet 與 serious 各重畫 1 次，見 source-logs/redraw-log.md。插畫示意，非照片或寫實肖像；圖上不放文字，台詞由各專案以原始出處逐字原話另外疊上；不得加上商標、標誌、旗幟或政黨符號。身分查證（2026-12-05）：參議院官網第 119 屆國會參議員名單列有 Warren (D-MA)。個人官網 warren.senate.gov 拒絕自動抓取（HTTP 403），未能直接讀取。台灣媒體多只寫姓「華倫」。"
+}

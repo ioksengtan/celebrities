@@ -1,0 +1,1 @@
+Saved [serious.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/serious.png) as a **1254 × 1254** transparent PNG. Generated with the built-in `image_gen` tool.

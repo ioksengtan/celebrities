@@ -1,0 +1,142 @@
+{
+  "updated": "2026-12-05",
+  "usage_label": "插畫示意",
+  "people": [
+    {
+      "id": "jensen-huang",
+      "full_name": "Jensen Huang",
+      "full_name_zh": "黃仁勳",
+      "status": "owner_seen",
+      "profile": "people/jensen-huang/profile.json"
+    },
+    {
+      "id": "elizabeth-warren",
+      "full_name": "Elizabeth Warren",
+      "full_name_zh": "伊莉莎白·華倫",
+      "status": "owner_seen",
+      "profile": "people/elizabeth-warren/profile.json"
+    },
+    {
+      "id": "satya-nadella",
+      "full_name": "Satya Nadella",
+      "full_name_zh": "薩蒂亞·納德拉",
+      "status": "owner_seen",
+      "profile": "people/satya-nadella/profile.json"
+    },
+    {
+      "id": "reid-hoffman",
+      "full_name": "Reid Hoffman",
+      "full_name_zh": "",
+      "status": "owner_seen",
+      "profile": "people/reid-hoffman/profile.json"
+    },
+    {
+      "id": "alan-kay",
+      "full_name": "Alan Kay",
+      "full_name_zh": "",
+      "status": "owner_seen",
+      "profile": "people/alan-kay/profile.json",
+      "role": "電腦科學家、圖靈獎得主",
+      "role_sources": [
+        "https://www.computerhistory.org/fellowawards/hall/alan-kay/"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：電腦歷史博物館 Fellow 頁寫他為 Viewpoints Research Institute 總裁、UCLA 電腦科學兼任教授，並列出圖靈獎；但該頁未標日期，Viewpoints Research Institute 官網目前無法連線（HTTP 500），ACM 圖靈獎頁拒絕自動抓取（HTTP 403），因此不寫現職機構，只寫電腦科學家與圖靈獎。中文名留空：台灣媒體沒有穩定通用譯名。"
+    },
+    {
+      "id": "lisa-su",
+      "full_name": "Lisa Su",
+      "full_name_zh": "蘇姿丰",
+      "status": "owner_seen",
+      "profile": "people/lisa-su/profile.json",
+      "role": "AMD 董事長暨執行長",
+      "role_sources": [
+        "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：AMD 官網領導團隊頁列為 Chair and Chief Executive Officer。"
+    },
+    {
+      "id": "sam-altman",
+      "full_name": "Sam Altman",
+      "full_name_zh": "",
+      "status": "owner_seen",
+      "profile": "people/sam-altman/profile.json",
+      "role": "OpenAI 執行長",
+      "role_sources": [
+        "https://openai.com/our-structure/"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：OpenAI 官網公司架構頁寫 OpenAI Group 董事會成員包含「CEO Sam Altman」。OpenAI 官網無個人領導團隊頁（openai.com/leadership 為 404）。中文名留空：中央社用「阿特曼」，其他台灣媒體多用「奧特曼」，譯名不一致。"
+    },
+    {
+      "id": "tim-cook",
+      "full_name": "Tim Cook",
+      "full_name_zh": "提姆·庫克",
+      "status": "owner_seen",
+      "profile": "people/tim-cook/profile.json",
+      "role": "Apple 執行董事長",
+      "role_sources": [
+        "https://www.apple.com/leadership/tim-cook/",
+        "https://www.apple.com/leadership/"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：Apple 官網領導團隊頁列為 Executive Chair，並寫明 2011 年至 2026 年擔任執行長；現任執行長為 John Ternus（新聞報導交接日為 2026-09-01）。原本若預期身分為「Apple 執行長」已不正確。"
+    },
+    {
+      "id": "elon-musk",
+      "full_name": "Elon Musk",
+      "full_name_zh": "伊隆·馬斯克",
+      "status": "owner_seen",
+      "profile": "people/elon-musk/profile.json",
+      "role": "Tesla 執行長、SpaceX 執行長",
+      "role_sources": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-2026x09x30xex311.htm",
+        "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/a311-section302certificati.htm"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：Tesla 與 SpaceX 官網拒絕自動抓取（HTTP 403／內容由 JavaScript 產生），改用美國證券交易委員會 2026 年第三季季報（10-Q，2026-10-21／2026-10-22）中兩家公司的 Section 302 認證，簽名職稱皆為 Chief Executive Officer。新聞報導另稱他兼任 SpaceX 董事長與技術長，且 xAI 已於 2026-02 併入 SpaceX，官方文件未逐項確認，未寫入 role。"
+    },
+    {
+      "id": "mark-zuckerberg",
+      "full_name": "Mark Zuckerberg",
+      "full_name_zh": "馬克·祖克柏",
+      "status": "owner_seen",
+      "profile": "people/mark-zuckerberg/profile.json",
+      "role": "Meta 創辦人、董事長暨執行長",
+      "role_sources": [
+        "https://investor.atmeta.com/leadership-and-governance/"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：Meta 投資人關係網站領導團隊頁列為 Founder, Chairman and Chief Executive Officer。"
+    },
+    {
+      "id": "jeff-bezos",
+      "full_name": "Jeff Bezos",
+      "full_name_zh": "傑夫·貝佐斯",
+      "status": "owner_seen",
+      "profile": "people/jeff-bezos/profile.json",
+      "role": "Amazon 創辦人暨執行董事長",
+      "role_sources": [
+        "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf",
+        "https://www.geekwire.com/2026/bezos-ai-startup-prometheus-raises-12b-at-41b-valuation-and-the-ceos-explain-what-theyre-doing/"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：Amazon 2026 年股東會委託書寫「Jeff Bezos, our founder and Executive Chair」；Amazon 投資人關係網站董事名單由 JavaScript 產生，無法直接讀取。另據 GeekWire 等新聞，他同時擔任人工智慧新創 Project Prometheus 共同執行長（非官方來源，未寫入 role）。"
+    },
+    {
+      "id": "lip-bu-tan",
+      "full_name": "Lip-Bu Tan",
+      "full_name_zh": "陳立武",
+      "status": "owner_seen",
+      "profile": "people/lip-bu-tan/profile.json",
+      "role": "Intel 執行長",
+      "role_sources": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ceo-letter-2025-26-intel-corporate-responsibility-report.html",
+        "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-board-chair-frank-d-yeary-to-retire-following-annual-meeting-dr-craig-h-barratt-elected-as-chair.html"
+      ],
+      "role_verified_date": "2026-12-05",
+      "notes": "身分查證（2026-12-05）：Intel 官網 2026-06-17 企業責任報告執行長信署名 Chief Executive Officer，2026-03-03 新聞稿稱「Lip-Bu Tan, CEO, Intel」。來源衝突：Intel 官網舊版個人簡介頁仍寫「Former Executive Chair and CEO, Cadence Design Systems Inc.」且只提到 2022 年加入董事會，屬未更新頁面，以較新的新聞稿為準。"
+    }
+  ]
+}

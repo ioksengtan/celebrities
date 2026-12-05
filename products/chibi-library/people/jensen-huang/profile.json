@@ -1,0 +1,30 @@
+{
+  "full_name": "Jensen Huang",
+  "full_name_zh": "黃仁勳",
+  "role": "輝達共同創辦人暨執行長",
+  "role_sources": [
+    "https://nvidianews.nvidia.com/bios/jensen-huang",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+  ],
+  "role_verified_date": "2026-12-05",
+  "category": "科技",
+  "drawn_date": "2026-12-05",
+  "tool": "OpenAI Codex 命令列 codex-cli 0.166.0 內建 image_gen（底層圖像模型未回報）；後製 Claude Code",
+  "artist_agent": "OpenAI Codex 命令列",
+  "variants": [
+    "sheet.png",
+    "base.png",
+    "avatar.png",
+    "expressions/smile.png",
+    "expressions/thinking.png",
+    "expressions/surprised.png",
+    "expressions/serious.png",
+    "gestures/wave.png",
+    "gestures/presenting.png"
+  ],
+  "review_status": "owner_seen",
+  "usable_projects": [],
+  "usage_label": "插畫示意",
+  "notes": "ioksengtan 已看過第 3 版（v3）樣張。服裝為素面黑色皮夾克，不得加上輝達商標。插畫示意，非照片或寫實肖像；圖上不放文字，台詞由各專案以原始出處逐字原話另外疊上；不得加上商標、標誌、旗幟或政黨符號。身分查證（2026-12-05）：輝達官網高階主管簡介列為 Founder, President and CEO。2026-11-12 輝達公告黃仁勳辭去總裁、執行長與董事職務（財務長 Colette Kress 代理執行長），2026-11-23 公告復任總裁暨執行長與董事；董事會獨立董事調查委員會的調查仍在進行，國會亦有要求辭職的聲音，身分可能再變動，使用前請再確認。"
+}
