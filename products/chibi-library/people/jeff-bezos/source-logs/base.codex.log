@@ -44,7 +44,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one neutral standing pose from the Bezos sheet, with the Jensen image as a style reference. I’ll check the destination before generating.
 exec
-/bin/bash -lc 'test ! -e people/jeff-bezos/raw/base.png && test ! -L people/jeff-bezos/raw/base.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/jeff-bezos/raw/base.png && test ! -L people/jeff-bezos/raw/base.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -363,7 +363,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a2434f-13b4-7903-9f42-64f678a8d9b5/exec-b168b70a-eebf-4e8e-9b3c-1318a09da2df.png' <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a2434f-13b4-7903-9f42-64f678a8d9b5/exec-b168b70a-eebf-4e8e-9b3c-1318a09da2df.png' <<'PY'
 from PIL import Image
 from pathlib import Path
 import shutil
@@ -390,12 +390,12 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2434f-13b4-7903-9f42-64f678a8d9b5/exec-b168b70a-eebf-4e8e-9b3c-1318a09da2df.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2434f-13b4-7903-9f42-64f678a8d9b5/exec-b168b70a-eebf-4e8e-9b3c-1318a09da2df.png'
 dst='people/jeff-bezos/raw/base.png'
 if [ -e \""'$dst" ] || [ -L "$dst" ]; then exit 2; fi
 file "$src" && cp --no-clobber "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2434f-13b4-7903-9f42-64f678a8d9b5/exec-b168b70a-eebf-4e8e-9b3c-1318a09da2df.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2434f-13b4-7903-9f42-64f678a8d9b5/exec-b168b70a-eebf-4e8e-9b3c-1318a09da2df.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/jeff-bezos/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one surprised pose from the approved references. I’ll check the destination before generating and verify the saved PNG’s dimensions and alpha channel.
 exec
-/bin/bash -lc 'ls -ld people/tim-cook/raw; if test -e people/tim-cook/raw/surprised.png || test -L people/tim-cook/raw/surprised.png; then echo DESTINATION_EXISTS; fi; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/tim-cook/raw; if test -e people/tim-cook/raw/surprised.png || test -L people/tim-cook/raw/surprised.png; then echo DESTINATION_EXISTS; fi; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 2 box box 4096 Dec  5 07:07 people/tim-cook/raw
 ---
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src=Path('/home/box/.codex/generated_images/01a24351-4b39-7a52-a5e5-3838a85b7128/exec-1ce4c566-3269-4d20-b164-df1439d0e26d.png')
+src=Path('~/.codex/generated_images/01a24351-4b39-7a52-a5e5-3838a85b7128/exec-1ce4c566-3269-4d20-b164-df1439d0e26d.png')
 dst=Path('people/tim-cook/raw/surprised.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -381,11 +381,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24351-4b39-7a52-a5e5-3838a85b7128/exec-1ce4c566-3269-4d20-b164-df1439d0e26d.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24351-4b39-7a52-a5e5-3838a85b7128/exec-1ce4c566-3269-4d20-b164-df1439d0e26d.png
 dst=people/tim-cook/raw/surprised.png
 file "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24351-4b39-7a52-a5e5-3838a85b7128/exec-1ce4c566-3269-4d20-b164-df1439d0e26d.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24351-4b39-7a52-a5e5-3838a85b7128/exec-1ce4c566-3269-4d20-b164-df1439d0e26d.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/tim-cook/raw/surprised.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

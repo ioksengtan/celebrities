@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one serious Tim Cook chibi and check the destination before saving the PNG.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md
 if test -e people/tim-cook/raw/serious.png || test -L people/tim-cook/raw/serious.png; then echo DEST_EXISTS; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 import struct
-src = Path('/home/box/.codex/generated_images/01a24351-5ae2-7ad3-88f0-6978c05e7f4b/exec-b466d107-4170-4cf2-be61-902b8262ed8d.png')
+src = Path('~/.codex/generated_images/01a24351-5ae2-7ad3-88f0-6978c05e7f4b/exec-b466d107-4170-4cf2-be61-902b8262ed8d.png')
 dest = Path('people/tim-cook/raw/serious.png')
 with src.open('rb') as source:
     header = source.read(26)
@@ -386,7 +386,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "asset='/home/box/.codex/generated_images/01a24351-5ae2-7ad3-88f0-6978c05e7f4b/exec-b466d107-4170-4cf2-be61-902b8262ed8d.png'
+/bin/bash -lc "asset='~/.codex/generated_images/01a24351-5ae2-7ad3-88f0-6978c05e7f4b/exec-b466d107-4170-4cf2-be61-902b8262ed8d.png'
 dest='people/tim-cook/raw/serious.png'
 if test -e \""'$dest" || test -L "$dest"; then echo '"'Destination already exists'; exit 1; fi
 test -s \""'$asset" && (set -C; cat "$asset" > "$dest") && cmp "$asset" "$dest" && file "$dest"' in /workspace/celebrity-chibi-library-staging

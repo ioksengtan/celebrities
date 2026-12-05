@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one waving pose from the approved references. I’ll check that `wave.png` is absent before generating.
 exec
-/bin/bash -lc 'ls -ld people/sam-altman/raw/wave.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/sam-altman/raw/wave.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/sam-altman/raw/wave.png': No such file or directory
 ---
@@ -365,7 +365,7 @@ exec
 from PIL import Image
 from pathlib import Path
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24351-3b3e-7533-a248-84611a46d1d9/exec-0eb2c284-fc56-4c0c-83d3-095defee13bd.png')
+src = Path('~/.codex/generated_images/01a24351-3b3e-7533-a248-84611a46d1d9/exec-0eb2c284-fc56-4c0c-83d3-095defee13bd.png')
 dst = Path('people/sam-altman/raw/wave.png')
 with Image.open(src) as img:
     assert img.format == 'PNG' and img.width == img.height
@@ -388,7 +388,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a24351-3b3e-7533-a248-84611a46d1d9/exec-0eb2c284-fc56-4c0c-83d3-095defee13bd.png')
+src = Path('~/.codex/generated_images/01a24351-3b3e-7533-a248-84611a46d1d9/exec-0eb2c284-fc56-4c0c-83d3-095defee13bd.png')
 dst = Path('people/sam-altman/raw/wave.png')
 def dimensions(file):
     header = file.read(26)

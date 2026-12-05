@@ -40,7 +40,7 @@ Rules:
 codex
 I’ll check the destination first, then use the imagegen skill to generate one transparent turnaround sheet and verify the saved PNG.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -369,7 +369,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24253-ebac-78a1-bd0c-2f0b9acb80cb/exec-5c688fd0-99d7-42d6-a605-fe4708f2dfa5.png')
+source = Path('~/.codex/generated_images/01a24253-ebac-78a1-bd0c-2f0b9acb80cb/exec-5c688fd0-99d7-42d6-a605-fe4708f2dfa5.png')
 destination = Path('people/satya-nadella/raw/sheet.png')
 with Image.open(source) as img:
     assert img.format == 'PNG' and img.width == img.height
@@ -390,7 +390,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 import struct
-source = Path('/home/box/.codex/generated_images/01a24253-ebac-78a1-bd0c-2f0b9acb80cb/exec-5c688fd0-99d7-42d6-a605-fe4708f2dfa5.png')
+source = Path('~/.codex/generated_images/01a24253-ebac-78a1-bd0c-2f0b9acb80cb/exec-5c688fd0-99d7-42d6-a605-fe4708f2dfa5.png')
 destination = Path('people/satya-nadella/raw/sheet.png')
 with source.open('rb') as src:
     header = src.read(26)

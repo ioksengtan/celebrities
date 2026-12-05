@@ -44,7 +44,7 @@ codex
 I’ll check that `serious.png` is available, then use the imagegen skill to generate one transparent PNG from the supplied references.
 exec
 /bin/bash -lc 'if [ -e people/elizabeth-warren/raw/serious.png ] || [ -L people/elizabeth-warren/raw/serious.png ]; then echo EXISTS; else echo AVAILABLE; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+cat ~/.codex/skills/.system/imagegen/SKILL.md
 ls -a' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 AVAILABLE
@@ -377,7 +377,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24252-47bb-7b01-81ad-7655fdc84b0e/exec-8cab42d1-a0f3-4585-bf64-1b4ff15b3687.png')
+src = Path('~/.codex/generated_images/01a24252-47bb-7b01-81ad-7655fdc84b0e/exec-8cab42d1-a0f3-4585-bf64-1b4ff15b3687.png')
 dst = Path('people/elizabeth-warren/raw/serious.png')
 if dst.exists() or dst.is_symlink():
     raise SystemExit('Destination exists')
@@ -397,7 +397,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a24252-47bb-7b01-81ad-7655fdc84b0e/exec-8cab42d1-a0f3-4585-bf64-1b4ff15b3687.png')
+src = Path('~/.codex/generated_images/01a24252-47bb-7b01-81ad-7655fdc84b0e/exec-8cab42d1-a0f3-4585-bf64-1b4ff15b3687.png')
 dst = Path('people/elizabeth-warren/raw/serious.png')
 if dst.exists() or dst.is_symlink():
     raise SystemExit('Destination exists')

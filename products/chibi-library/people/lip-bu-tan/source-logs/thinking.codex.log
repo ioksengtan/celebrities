@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll check whether `thinking.png` already exists, then use the imagegen skill to generate a single transparent image from your references.
 exec
-/bin/bash -lc 'ls -ld people/lip-bu-tan/raw; if test -e people/lip-bu-tan/raw/thinking.png || test -L people/lip-bu-tan/raw/thinking.png; then echo EXISTS; fi; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/lip-bu-tan/raw; if test -e people/lip-bu-tan/raw/thinking.png || test -L people/lip-bu-tan/raw/thinking.png; then echo EXISTS; fi; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 2 box box 4096 Dec  5 07:07 people/lip-bu-tan/raw
 ---
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24353-e9bc-7901-943e-ab58559e142e/exec-107ad3d0-b79a-4b47-bbf8-f0224a3225f6.png')
+src = Path('~/.codex/generated_images/01a24353-e9bc-7901-943e-ab58559e142e/exec-107ad3d0-b79a-4b47-bbf8-f0224a3225f6.png')
 dst = Path('people/lip-bu-tan/raw/thinking.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -382,7 +382,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-e9bc-7901-943e-ab58559e142e/exec-107ad3d0-b79a-4b47-bbf8-f0224a3225f6.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-e9bc-7901-943e-ab58559e142e/exec-107ad3d0-b79a-4b47-bbf8-f0224a3225f6.png
 dst=people/lip-bu-tan/raw/thinking.png
 test -r "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

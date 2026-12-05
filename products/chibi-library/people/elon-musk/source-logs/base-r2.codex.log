@@ -45,7 +45,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent PNG, and I’ll check that the destination is free before generating.
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2437e-19e4-73f3-a585-48d45ae9d978/exec-455ffb18-ccdd-479c-a29e-6c67bafda095.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2437e-19e4-73f3-a585-48d45ae9d978/exec-455ffb18-ccdd-479c-a29e-6c67bafda095.png'
 dest=people/elon-musk/raw/base.png
 if [[ -e \""'$dest" || -L "$dest" ]]; then exit 17; fi
 cp --no-clobber -- "$src" "$dest" && python - "$dest" <<'"'PY'
@@ -61,7 +61,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 
 exec
 /bin/bash -lc "file people/elon-musk/raw/base.png
-cmp people/elon-musk/raw/base.png /home/box/.codex/generated_images/01a2437e-19e4-73f3-a585-48d45ae9d978/exec-455ffb18-ccdd-479c-a29e-6c67bafda095.png
+cmp people/elon-musk/raw/base.png ~/.codex/generated_images/01a2437e-19e4-73f3-a585-48d45ae9d978/exec-455ffb18-ccdd-479c-a29e-6c67bafda095.png
 python3 -B -c 'from PIL import Image; a=Image.open(\"people/elon-musk/raw/base.png\").getchannel(\"A\"); print(a.getextrema(), a.point(lambda p: 255 if p>128 else 0).getbbox())'" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 people/elon-musk/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced

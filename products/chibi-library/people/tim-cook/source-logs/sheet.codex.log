@@ -44,7 +44,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434c-33e6-7f43-af02-dd0f0f1a6d8f/exec-419055a7-03e8-49a2-8795-9a0ef663bbf1.png')
+source = Path('~/.codex/generated_images/01a2434c-33e6-7f43-af02-dd0f0f1a6d8f/exec-419055a7-03e8-49a2-8795-9a0ef663bbf1.png')
 destination = Path('people/tim-cook/raw/sheet.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -66,14 +66,14 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
 /bin/bash -lc 'set -e
-src=/home/box/.codex/generated_images/01a2434c-33e6-7f43-af02-dd0f0f1a6d8f/exec-419055a7-03e8-49a2-8795-9a0ef663bbf1.png
+src=~/.codex/generated_images/01a2434c-33e6-7f43-af02-dd0f0f1a6d8f/exec-419055a7-03e8-49a2-8795-9a0ef663bbf1.png
 dst=people/tim-cook/raw/sheet.png
 file "$src"
 (set -C; cat "$src" > "$dst")
 cmp "$src" "$dst"
 file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2434c-33e6-7f43-af02-dd0f0f1a6d8f/exec-419055a7-03e8-49a2-8795-9a0ef663bbf1.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2434c-33e6-7f43-af02-dd0f0f1a6d8f/exec-419055a7-03e8-49a2-8795-9a0ef663bbf1.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/tim-cook/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

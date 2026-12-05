@@ -38,7 +38,7 @@ Subject: a single full-body standing figure of this SAME chibi man, facing forwa
 codex
 I’m using the imagegen skill to create one transparent thinking pose from the attached references.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -361,7 +361,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24225-7365-7381-b35c-119c82cc0aee/exec-df0a524c-7a7f-407e-b43a-5b093d8b95a9.png')
+src = Path('~/.codex/generated_images/01a24225-7365-7381-b35c-119c82cc0aee/exec-df0a524c-7a7f-407e-b43a-5b093d8b95a9.png')
 dst = Path('people/jensen-huang/raw/thinking.png')
 with src.open('rb') as source, dst.open('xb') as target:
     copyfileobj(source, target)
@@ -379,7 +379,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 import struct
-src = Path('/home/box/.codex/generated_images/01a24225-7365-7381-b35c-119c82cc0aee/exec-df0a524c-7a7f-407e-b43a-5b093d8b95a9.png')
+src = Path('~/.codex/generated_images/01a24225-7365-7381-b35c-119c82cc0aee/exec-df0a524c-7a7f-407e-b43a-5b093d8b95a9.png')
 dst = Path('people/jensen-huang/raw/thinking.png')
 with src.open('rb') as source, dst.open('xb') as target:
     copyfileobj(source, target)

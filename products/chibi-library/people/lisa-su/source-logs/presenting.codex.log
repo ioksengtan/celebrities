@@ -43,7 +43,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent presenting pose. I’ll check the destination before generating.
 exec
-/bin/bash -lc 'ls -ld people/lisa-su/raw; test ! -e people/lisa-su/raw/presenting.png && test ! -L people/lisa-su/raw/presenting.png && echo destination-absent; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/lisa-su/raw; test ! -e people/lisa-su/raw/presenting.png && test ! -L people/lisa-su/raw/presenting.png && echo destination-absent; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 2 box box 4096 Dec  5 07:07 people/lisa-su/raw
 destination-absent
@@ -364,10 +364,10 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "printf '%s\\n' \""'$CODEX_HOME"; ls -ld "${CODEX_HOME:-/home/box/.codex}/generated_images"; git status --short' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "printf '%s\\n' \""'$CODEX_HOME"; ls -ld "${CODEX_HOME:-~/.codex}/generated_images"; git status --short' in /workspace/celebrity-chibi-library-staging
  exited 128 in 0ms:
 
-drwxr-xr-x 188 box box 16384 Dec  5 07:07 /home/box/.codex/generated_images
+drwxr-xr-x 188 box box 16384 Dec  5 07:07 ~/.codex/generated_images
 fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
@@ -376,7 +376,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24350-43c8-7663-8b87-89c0fcd4d7ef/exec-8edf59c5-5dad-4650-9d13-b5b33cd96802.png')
+src = Path('~/.codex/generated_images/01a24350-43c8-7663-8b87-89c0fcd4d7ef/exec-8edf59c5-5dad-4650-9d13-b5b33cd96802.png')
 dst = Path('people/lisa-su/raw/presenting.png')
 try:
     with src.open('rb') as source, dst.open('xb') as target:
@@ -390,7 +390,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24350-43c8-7663-8b87-89c0fcd4d7ef/exec-8edf59c5-5dad-4650-9d13-b5b33cd96802.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24350-43c8-7663-8b87-89c0fcd4d7ef/exec-8edf59c5-5dad-4650-9d13-b5b33cd96802.png
 dst=people/lisa-su/raw/presenting.png
 if test -e "$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 test -f \""'$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging

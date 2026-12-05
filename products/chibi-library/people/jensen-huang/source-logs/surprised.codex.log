@@ -38,7 +38,7 @@ Subject: a single full-body standing figure of this SAME chibi man, facing forwa
 codex
 I’ll use the imagegen skill and the three supplied references to create one transparent PNG of the pleasantly surprised pose.
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24225-7a4c-7d52-8edd-3d3aded9d5c5/exec-550cf4f0-ba74-4f5f-bb5e-6a363f32ab65.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24225-7a4c-7d52-8edd-3d3aded9d5c5/exec-550cf4f0-ba74-4f5f-bb5e-6a363f32ab65.png
 dst=people/jensen-huang/raw/surprised.png
 cp --no-clobber "$src" "$dst" && cmp "$src" "$dst" && file "$dst" && git status --short -- people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  exited 128 in 0ms:

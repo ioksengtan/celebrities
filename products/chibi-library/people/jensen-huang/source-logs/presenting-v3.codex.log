@@ -42,7 +42,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent PNG, with the approved v3 artwork guiding the character’s appearance and the v2 image guiding the presenting gesture and smile.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -361,7 +361,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2423d-1c4e-7e31-b21e-095475bfd654/exec-76cf0339-191c-40d5-8134-1f918cdca45e.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2423d-1c4e-7e31-b21e-095475bfd654/exec-76cf0339-191c-40d5-8134-1f918cdca45e.png'
 dst='people/jensen-huang/raw/presenting.png'
 test "'! -e "$dst" && cp "$src" "$dst" && cmp "$src" "$dst" && file "$dst" && python -c '"'from PIL import Image; import sys; im=Image.open(sys.argv[1]); print(im.getchannel(\"A\").getextrema())' \""'$dst"
 git status --short' in /workspace/celebrity-chibi-library-staging

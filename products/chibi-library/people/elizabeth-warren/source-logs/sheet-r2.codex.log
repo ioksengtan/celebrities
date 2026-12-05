@@ -40,7 +40,7 @@ Rules:
 codex
 I’ll use image_gen and the imagegen skill to create one transparent turnaround sheet. I’ll check the destination before generating so I can preserve any existing file.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -371,7 +371,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
 
-source = Path('/home/box/.codex/generated_images/01a2424c-eccd-7432-91df-c5bd8648ef20/exec-30d5a930-9cb7-4189-a9f9-c3f667497797.png')
+source = Path('~/.codex/generated_images/01a2424c-eccd-7432-91df-c5bd8648ef20/exec-30d5a930-9cb7-4189-a9f9-c3f667497797.png')
 destination = Path('people/elizabeth-warren/raw/sheet.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -394,7 +394,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-source = Path('/home/box/.codex/generated_images/01a2424c-eccd-7432-91df-c5bd8648ef20/exec-30d5a930-9cb7-4189-a9f9-c3f667497797.png')
+source = Path('~/.codex/generated_images/01a2424c-eccd-7432-91df-c5bd8648ef20/exec-30d5a930-9cb7-4189-a9f9-c3f667497797.png')
 destination = Path('people/elizabeth-warren/raw/sheet.png')
 with source.open('rb') as original:
     header = original.read(29)

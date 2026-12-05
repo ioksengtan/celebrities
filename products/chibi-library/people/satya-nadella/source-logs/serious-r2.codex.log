@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24252-47c1-7081-bb7f-277248c30e86/exec-7421b89a-cc8f-4881-bc66-ff16672a7e52.png')
+source = Path('~/.codex/generated_images/01a24252-47c1-7081-bb7f-277248c30e86/exec-7421b89a-cc8f-4881-bc66-ff16672a7e52.png')
 destination = Path('people/satya-nadella/raw/serious.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -65,7 +65,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 import shutil, struct
-source = Path('/home/box/.codex/generated_images/01a24252-47c1-7081-bb7f-277248c30e86/exec-7421b89a-cc8f-4881-bc66-ff16672a7e52.png')
+source = Path('~/.codex/generated_images/01a24252-47c1-7081-bb7f-277248c30e86/exec-7421b89a-cc8f-4881-bc66-ff16672a7e52.png')
 destination = Path('people/satya-nadella/raw/serious.png')
 with source.open('rb') as original:
     header = original.read(26)

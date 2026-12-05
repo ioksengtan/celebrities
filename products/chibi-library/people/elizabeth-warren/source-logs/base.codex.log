@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check that the destination is clear before generating the single PNG.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/elizabeth-warren/raw/base.png; ls -l people/elizabeth-warren/raw/sheet.png people/jensen-huang/raw/base.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/elizabeth-warren/raw/base.png; ls -l people/elizabeth-warren/raw/sheet.png people/jensen-huang/raw/base.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -369,7 +369,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2424e-351c-7ae1-b366-7bdeb14fd9cf/exec-6a646249-0cc0-4502-8dce-fe9a993293f7.png')
+src = Path('~/.codex/generated_images/01a2424e-351c-7ae1-b366-7bdeb14fd9cf/exec-6a646249-0cc0-4502-8dce-fe9a993293f7.png')
 dst = Path('people/elizabeth-warren/raw/base.png')
 with Image.open(src) as im:
     print(im.format, im.size, im.mode, im.getchannel('A').getextrema())
@@ -387,12 +387,12 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2424e-351c-7ae1-b366-7bdeb14fd9cf/exec-6a646249-0cc0-4502-8dce-fe9a993293f7.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2424e-351c-7ae1-b366-7bdeb14fd9cf/exec-6a646249-0cc0-4502-8dce-fe9a993293f7.png
 dst=people/elizabeth-warren/raw/base.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then exit 17; fi
 file "$src" && cp -n "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2424e-351c-7ae1-b366-7bdeb14fd9cf/exec-6a646249-0cc0-4502-8dce-fe9a993293f7.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2424e-351c-7ae1-b366-7bdeb14fd9cf/exec-6a646249-0cc0-4502-8dce-fe9a993293f7.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elizabeth-warren/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

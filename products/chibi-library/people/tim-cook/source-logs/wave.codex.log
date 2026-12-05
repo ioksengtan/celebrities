@@ -46,7 +46,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
 
-source = Path('/home/box/.codex/generated_images/01a24351-6292-7813-a8af-0a80e3dcdcbe/exec-261bd40f-8f62-455d-ba7d-c25e35d9b69b.png')
+source = Path('~/.codex/generated_images/01a24351-6292-7813-a8af-0a80e3dcdcbe/exec-261bd40f-8f62-455d-ba7d-c25e35d9b69b.png')
 destination = Path('people/tim-cook/raw/wave.png')
 with source.open('rb') as original, destination.open('xb') as output:
     copyfileobj(original, output)
@@ -64,7 +64,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-source = Path('/home/box/.codex/generated_images/01a24351-6292-7813-a8af-0a80e3dcdcbe/exec-261bd40f-8f62-455d-ba7d-c25e35d9b69b.png')
+source = Path('~/.codex/generated_images/01a24351-6292-7813-a8af-0a80e3dcdcbe/exec-261bd40f-8f62-455d-ba7d-c25e35d9b69b.png')
 destination = Path('people/tim-cook/raw/wave.png')
 with source.open('rb') as original:
     header = original.read(26)

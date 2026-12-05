@@ -49,7 +49,7 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -368,10 +368,10 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2422e-6283-7110-94bf-edd7570b6301/exec-5e3c3fc1-94a1-41cf-8608-646a75550f0b.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2422e-6283-7110-94bf-edd7570b6301/exec-5e3c3fc1-94a1-41cf-8608-646a75550f0b.png
 file "$src" && cp "$src" people/jensen-huang/raw/base.png && cmp "$src" people/jensen-huang/raw/base.png && file people/jensen-huang/raw/base.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2422e-6283-7110-94bf-edd7570b6301/exec-5e3c3fc1-94a1-41cf-8608-646a75550f0b.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2422e-6283-7110-94bf-edd7570b6301/exec-5e3c3fc1-94a1-41cf-8608-646a75550f0b.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/jensen-huang/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

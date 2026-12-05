@@ -40,7 +40,7 @@ Rules:
 codex
 I’m using the imagegen skill to edit the approved thinking pose, with the changes limited to the facial expression.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; git status --short; file people/jensen-huang/raw/{sheet.png,v3-smiling/thinking.png,thinking.png}' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; git status --short; file people/jensen-huang/raw/{sheet.png,v3-smiling/thinking.png,thinking.png}' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -364,7 +364,7 @@ people/jensen-huang/raw/v3-smiling/thinking.png: PNG image data, 1254 x 1254, 8-
 people/jensen-huang/raw/thinking.png:            cannot open `people/jensen-huang/raw/thinking.png' (No such file or directory)
 
 exec
-/bin/bash -lc "cp -- '/home/box/.codex/generated_images/01a24243-1971-7022-b3f5-cbd71591d369/exec-1bb33f19-d10e-435d-83b5-8150c6e375ea.png' people/jensen-huang/raw/thinking.png && cmp -- '/home/box/.codex/generated_images/01a24243-1971-7022-b3f5-cbd71591d369/exec-1bb33f19-d10e-435d-83b5-8150c6e375ea.png' people/jensen-huang/raw/thinking.png && file people/jensen-huang/raw/thinking.png" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "cp -- '~/.codex/generated_images/01a24243-1971-7022-b3f5-cbd71591d369/exec-1bb33f19-d10e-435d-83b5-8150c6e375ea.png' people/jensen-huang/raw/thinking.png && cmp -- '~/.codex/generated_images/01a24243-1971-7022-b3f5-cbd71591d369/exec-1bb33f19-d10e-435d-83b5-8150c6e375ea.png' people/jensen-huang/raw/thinking.png && file people/jensen-huang/raw/thinking.png" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 people/jensen-huang/raw/thinking.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 

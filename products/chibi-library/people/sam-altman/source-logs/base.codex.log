@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check that `base.png` is absent before generating the image.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -374,7 +374,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2434f-1376-7592-a118-567746ad800e/exec-d220d58f-609d-42d1-a2c2-00921c113eb9.png')
+src = Path('~/.codex/generated_images/01a2434f-1376-7592-a118-567746ad800e/exec-d220d58f-609d-42d1-a2c2-00921c113eb9.png')
 dst = Path('people/sam-altman/raw/base.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -393,7 +393,7 @@ exec
 from pathlib import Path
 import shutil
 import struct
-src = Path('/home/box/.codex/generated_images/01a2434f-1376-7592-a118-567746ad800e/exec-d220d58f-609d-42d1-a2c2-00921c113eb9.png')
+src = Path('~/.codex/generated_images/01a2434f-1376-7592-a118-567746ad800e/exec-d220d58f-609d-42d1-a2c2-00921c113eb9.png')
 dst = Path('people/sam-altman/raw/base.png')
 with src.open('rb') as source:
     header = source.read(33)

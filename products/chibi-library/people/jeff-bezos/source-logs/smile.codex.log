@@ -42,7 +42,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent smile variant. I’ll check that `smile.png` is absent before generating.
 exec
-/bin/bash -lc 'if [ -e people/jeff-bezos/raw/smile.png ] || [ -L people/jeff-bezos/raw/smile.png ]; then echo DESTINATION_EXISTS; else cat /home/box/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'if [ -e people/jeff-bezos/raw/smile.png ] || [ -L people/jeff-bezos/raw/smile.png ]; then echo DESTINATION_EXISTS; else cat ~/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -365,7 +365,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a24353-1cfc-7bd3-a1e6-52b6ab998f0d/exec-12ab399d-7e77-4829-8984-9c7825c4de8b.png')
+source = Path('~/.codex/generated_images/01a24353-1cfc-7bd3-a1e6-52b6ab998f0d/exec-12ab399d-7e77-4829-8984-9c7825c4de8b.png')
 destination = Path('people/jeff-bezos/raw/smile.png')
 with Image.open(source) as png:
     assert png.format == 'PNG' and png.width == png.height
@@ -383,7 +383,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-1cfc-7bd3-a1e6-52b6ab998f0d/exec-12ab399d-7e77-4829-8984-9c7825c4de8b.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-1cfc-7bd3-a1e6-52b6ab998f0d/exec-12ab399d-7e77-4829-8984-9c7825c4de8b.png
 dst=people/jeff-bezos/raw/smile.png
 if [[ -e "$dst" || -L "$dst" ]]; then echo '"'Destination already exists'; exit 1; fi
 (set -o noclobber; cat \""'$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging

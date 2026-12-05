@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent turnaround sheet, then verify the saved PNG’s dimensions and alpha channel.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -372,7 +372,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434c-33e6-7393-adb3-cfee07bf3e19/exec-f12210fd-4fc1-4f80-b458-f9686168e7a1.png')
+source = Path('~/.codex/generated_images/01a2434c-33e6-7393-adb3-cfee07bf3e19/exec-f12210fd-4fc1-4f80-b458-f9686168e7a1.png')
 destination = Path('people/jeff-bezos/raw/sheet.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -387,7 +387,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'source_png=/home/box/.codex/generated_images/01a2434c-33e6-7393-adb3-cfee07bf3e19/exec-f12210fd-4fc1-4f80-b458-f9686168e7a1.png
+/bin/bash -lc 'source_png=~/.codex/generated_images/01a2434c-33e6-7393-adb3-cfee07bf3e19/exec-f12210fd-4fc1-4f80-b458-f9686168e7a1.png
 dest_png=people/jeff-bezos/raw/sheet.png
 set -e
 file "$source_png"
@@ -396,7 +396,7 @@ cmp "$source_png" "$dest_png"
 file "$dest_png"
 if command -v identify >/dev/null; then identify -format '"'%[channels] opaque=%[opaque]\\n' \""'$dest_png"; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2434c-33e6-7393-adb3-cfee07bf3e19/exec-f12210fd-4fc1-4f80-b458-f9686168e7a1.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2434c-33e6-7393-adb3-cfee07bf3e19/exec-f12210fd-4fc1-4f80-b458-f9686168e7a1.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/jeff-bezos/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

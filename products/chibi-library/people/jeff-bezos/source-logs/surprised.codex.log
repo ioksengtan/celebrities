@@ -45,7 +45,7 @@ codex
 I’ll use the imagegen skill to create one transparent PNG, after checking that the destination is clear.
 exec
 /bin/bash -lc 'if [ -e people/jeff-bezos/raw/surprised.png ] || [ -L people/jeff-bezos/raw/surprised.png ]; then echo EXISTS; else echo READY; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 READY
 ---
@@ -369,7 +369,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a24353-a00d-7e53-bd5b-3ced322e81b6/exec-671b86e9-3f31-4663-8d5f-cb1420ae9413.png')
+source = Path('~/.codex/generated_images/01a24353-a00d-7e53-bd5b-3ced322e81b6/exec-671b86e9-3f31-4663-8d5f-cb1420ae9413.png')
 destination = Path('people/jeff-bezos/raw/surprised.png')
 with Image.open(source) as img:
     assert img.format == 'PNG' and img.width == img.height and img.mode == 'RGBA'
@@ -387,7 +387,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-a00d-7e53-bd5b-3ced322e81b6/exec-671b86e9-3f31-4663-8d5f-cb1420ae9413.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-a00d-7e53-bd5b-3ced322e81b6/exec-671b86e9-3f31-4663-8d5f-cb1420ae9413.png
 dst=people/jeff-bezos/raw/surprised.png
 [[ ! -e "$dst" && ! -L "$dst" ]] || { echo '"'Destination already exists'; exit 1; }
 [[ -s \""'$src" ]] || exit 1

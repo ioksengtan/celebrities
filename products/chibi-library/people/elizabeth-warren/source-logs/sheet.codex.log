@@ -40,7 +40,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent turnaround sheet. I’ll check the destination before generating and verify the saved PNG’s dimensions.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -365,7 +365,7 @@ ls: cannot access 'people/elizabeth-warren/raw/sheet.png': No such file or direc
 drwxr-xr-x 2 box box 4096 Dec  5 02:22 people/elizabeth-warren/raw
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2424b-8256-7b61-9385-33ad70847707/exec-f4682e7d-3075-4ca4-b573-9b9a24447e03.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2424b-8256-7b61-9385-33ad70847707/exec-f4682e7d-3075-4ca4-b573-9b9a24447e03.png'
 dst='people/elizabeth-warren/raw/sheet.png'
 cp --no-clobber \""'$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

@@ -45,7 +45,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check that `presenting.png` is available before generating the single image.
 exec
-/bin/bash -lc 'test ! -e people/elon-musk/raw/presenting.png && test ! -L people/elon-musk/raw/presenting.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/elon-musk/raw/presenting.png && test ! -L people/elon-musk/raw/presenting.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -368,7 +368,7 @@ exec
 from PIL import Image
 from pathlib import Path
 import shutil
-source = Path('/home/box/.codex/generated_images/01a24380-c8cb-71d2-a240-df4b869241ea/exec-17a685c9-d82a-4747-8f96-a35800f4ed31.png')
+source = Path('~/.codex/generated_images/01a24380-c8cb-71d2-a240-df4b869241ea/exec-17a685c9-d82a-4747-8f96-a35800f4ed31.png')
 destination = Path('people/elon-musk/raw/presenting.png')
 with Image.open(source) as image:
     alpha = image.getchannel('A')
@@ -385,7 +385,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 import struct, shutil
-source = Path('/home/box/.codex/generated_images/01a24380-c8cb-71d2-a240-df4b869241ea/exec-17a685c9-d82a-4747-8f96-a35800f4ed31.png')
+source = Path('~/.codex/generated_images/01a24380-c8cb-71d2-a240-df4b869241ea/exec-17a685c9-d82a-4747-8f96-a35800f4ed31.png')
 destination = Path('people/elon-musk/raw/presenting.png')
 with source.open('rb') as original:
     header = original.read(26)

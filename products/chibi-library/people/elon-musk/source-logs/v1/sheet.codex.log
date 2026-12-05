@@ -42,7 +42,7 @@ I’m using the imagegen skill to create one transparent turnaround sheet. I’l
 exec
 /bin/bash -lc "ls -ld people/elon-musk/raw
 if [ -e people/elon-musk/raw/sheet.png ] || [ -L people/elon-musk/raw/sheet.png ]; then echo EXISTS; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+cat ~/.codex/skills/.system/imagegen/SKILL.md
 printf '%s\\n' \""'$CODEX_HOME"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 2 box box 4096 Dec  5 07:01 people/elon-musk/raw
@@ -368,7 +368,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-source = Path('/home/box/.codex/generated_images/01a2434c-33e6-7ef2-ac09-a7686be97aaf/exec-ecd44660-1bab-41f2-af6d-f7ab38b641f2.png')
+source = Path('~/.codex/generated_images/01a2434c-33e6-7ef2-ac09-a7686be97aaf/exec-ecd44660-1bab-41f2-af6d-f7ab38b641f2.png')
 destination = Path('people/elon-musk/raw/sheet.png')
 if destination.exists() or destination.is_symlink():
     raise SystemExit('Destination already exists')
@@ -384,13 +384,13 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2434c-33e6-7ef2-ac09-a7686be97aaf/exec-ecd44660-1bab-41f2-af6d-f7ab38b641f2.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2434c-33e6-7ef2-ac09-a7686be97aaf/exec-ecd44660-1bab-41f2-af6d-f7ab38b641f2.png
 dst=people/elon-musk/raw/sheet.png
 file "$src"
 if [ -e "$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
 cp -n -- \""'$src" "$dst" && cmp -- "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2434c-33e6-7ef2-ac09-a7686be97aaf/exec-ecd44660-1bab-41f2-af6d-f7ab38b641f2.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2434c-33e6-7ef2-ac09-a7686be97aaf/exec-ecd44660-1bab-41f2-af6d-f7ab38b641f2.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

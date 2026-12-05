@@ -44,7 +44,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-source = Path('/home/box/.codex/generated_images/01a2434d-d4b3-7a21-8525-460d2e364d41/exec-d45f97cd-7474-4a9b-ac8e-037a86b5b285.png')
+source = Path('~/.codex/generated_images/01a2434d-d4b3-7a21-8525-460d2e364d41/exec-d45f97cd-7474-4a9b-ac8e-037a86b5b285.png')
 target = Path('people/sam-altman/raw/sheet.png')
 if target.exists() or target.is_symlink():
     raise SystemExit('Destination already exists')
@@ -67,7 +67,7 @@ exec
 from pathlib import Path
 import struct
 import shutil
-source = Path('/home/box/.codex/generated_images/01a2434d-d4b3-7a21-8525-460d2e364d41/exec-d45f97cd-7474-4a9b-ac8e-037a86b5b285.png')
+source = Path('~/.codex/generated_images/01a2434d-d4b3-7a21-8525-460d2e364d41/exec-d45f97cd-7474-4a9b-ac8e-037a86b5b285.png')
 target = Path('people/sam-altman/raw/sheet.png')
 if target.exists() or target.is_symlink():
     raise SystemExit('Destination already exists')

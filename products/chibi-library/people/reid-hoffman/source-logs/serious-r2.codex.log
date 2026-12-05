@@ -43,18 +43,18 @@ Rules:
 codex
 I’m using the imagegen skill to create one serious-pose variant from the approved references. I’ll check that the destination is free before generating.
 exec
-/bin/bash -lc 'git status --short; ls -ld "${CODEX_HOME:-/home/box/.codex}/generated_images"; for f in /workspace/AGENTS.md AGENTS.md people/AGENTS.md people/reid-hoffman/AGENTS.md people/reid-hoffman/raw/AGENTS.md; do if test -f "$f"; then cat "$f"; fi; done' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'git status --short; ls -ld "${CODEX_HOME:-~/.codex}/generated_images"; for f in /workspace/AGENTS.md AGENTS.md people/AGENTS.md people/reid-hoffman/AGENTS.md people/reid-hoffman/raw/AGENTS.md; do if test -f "$f"; then cat "$f"; fi; done' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
-drwxr-xr-x 161 box box 12288 Dec  5 02:29 /home/box/.codex/generated_images
+drwxr-xr-x 161 box box 12288 Dec  5 02:29 ~/.codex/generated_images
 
 exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
 import shutil
-source = Path('/home/box/.codex/generated_images/01a24252-47bf-78a2-8120-2b1d80a04e63/exec-f1b41b0e-6dcc-4916-900d-d4e139a88bc2.png')
+source = Path('~/.codex/generated_images/01a24252-47bf-78a2-8120-2b1d80a04e63/exec-f1b41b0e-6dcc-4916-900d-d4e139a88bc2.png')
 destination = Path('people/reid-hoffman/raw/serious.png')
 if destination.exists() or destination.is_symlink():
     raise SystemExit('Destination already exists.')
@@ -71,7 +71,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24252-47bf-78a2-8120-2b1d80a04e63/exec-f1b41b0e-6dcc-4916-900d-d4e139a88bc2.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24252-47bf-78a2-8120-2b1d80a04e63/exec-f1b41b0e-6dcc-4916-900d-d4e139a88bc2.png
 dst=people/reid-hoffman/raw/serious.png
 if [[ -e "$dst" || -L "$dst" ]]; then
   echo '"'Destination already exists.'
@@ -80,7 +80,7 @@ fi
 file \""'$src"
 (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24252-47bf-78a2-8120-2b1d80a04e63/exec-f1b41b0e-6dcc-4916-900d-d4e139a88bc2.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24252-47bf-78a2-8120-2b1d80a04e63/exec-f1b41b0e-6dcc-4916-900d-d4e139a88bc2.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/reid-hoffman/raw/serious.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

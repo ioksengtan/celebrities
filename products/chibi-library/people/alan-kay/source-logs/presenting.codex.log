@@ -44,7 +44,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent presenting pose. I’ll check the destination first and verify the saved PNG’s dimensions.
 exec
-/bin/bash -lc 'ls -ld people/alan-kay/raw; if [ -e people/alan-kay/raw/presenting.png ] || [ -L people/alan-kay/raw/presenting.png ]; then ls -ld people/alan-kay/raw/presenting.png; fi; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/alan-kay/raw; if [ -e people/alan-kay/raw/presenting.png ] || [ -L people/alan-kay/raw/presenting.png ]; then ls -ld people/alan-kay/raw/presenting.png; fi; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 2 box box 4096 Dec  5 07:07 people/alan-kay/raw
 ---
@@ -368,7 +368,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src=Path('/home/box/.codex/generated_images/01a24350-4367-7623-a09e-8625a9d287d0/exec-a565308b-cab0-4b1c-af20-4f2de21058e1.png')
+src=Path('~/.codex/generated_images/01a24350-4367-7623-a09e-8625a9d287d0/exec-a565308b-cab0-4b1c-af20-4f2de21058e1.png')
 dst=Path('people/alan-kay/raw/presenting.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height and im.getchannel('A').getextrema() == (0,255)
@@ -385,12 +385,12 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24350-4367-7623-a09e-8625a9d287d0/exec-a565308b-cab0-4b1c-af20-4f2de21058e1.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24350-4367-7623-a09e-8625a9d287d0/exec-a565308b-cab0-4b1c-af20-4f2de21058e1.png'
 dst='people/alan-kay/raw/presenting.png'
 if [ -e \""'$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
 file \""'$src" && cp -n "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24350-4367-7623-a09e-8625a9d287d0/exec-a565308b-cab0-4b1c-af20-4f2de21058e1.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24350-4367-7623-a09e-8625a9d287d0/exec-a565308b-cab0-4b1c-af20-4f2de21058e1.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/alan-kay/raw/presenting.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

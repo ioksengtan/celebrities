@@ -44,7 +44,7 @@ codex
 I’ll use the imagegen skill to create one presenting pose from the approved references. I’ll check that the destination is free before generating.
 exec
 /bin/bash -lc 'if [ -e people/sam-altman/raw/presenting.png ] || [ -L people/sam-altman/raw/presenting.png ]; then echo EXISTS; else echo AVAILABLE; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 AVAILABLE
 ---
@@ -368,7 +368,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24351-3f69-7b12-a6ff-8492df910897/exec-cd69744e-132a-4bc8-a34c-463bcace1acb.png')
+source = Path('~/.codex/generated_images/01a24351-3f69-7b12-a6ff-8492df910897/exec-cd69744e-132a-4bc8-a34c-463bcace1acb.png')
 destination = Path('people/sam-altman/raw/presenting.png')
 try:
     with source.open('rb') as original, destination.open('xb') as saved:
@@ -386,7 +386,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-source = Path('/home/box/.codex/generated_images/01a24351-3f69-7b12-a6ff-8492df910897/exec-cd69744e-132a-4bc8-a34c-463bcace1acb.png')
+source = Path('~/.codex/generated_images/01a24351-3f69-7b12-a6ff-8492df910897/exec-cd69744e-132a-4bc8-a34c-463bcace1acb.png')
 destination = Path('people/sam-altman/raw/presenting.png')
 try:
     with source.open('rb') as original, destination.open('xb') as saved:

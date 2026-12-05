@@ -38,7 +38,7 @@ Rules:
 codex
 I’ll use the imagegen skill and the attached references to create one transparent front-view pose, then verify the saved PNG’s dimensions.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/jensen-huang/raw /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/jensen-huang/raw /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -359,7 +359,7 @@ drwxr-xr-x 2 box box 4096 Dec  5 01:21 /workspace/evidence/jensen-huang-hearing-
 drwxr-xr-x 2 box box 4096 Dec  5 01:38 people/jensen-huang/raw
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24224-0044-7e11-bd6d-0eadc7df5953/exec-eb87f942-bfc6-402d-a27d-bb7a818953b0.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24224-0044-7e11-bd6d-0eadc7df5953/exec-eb87f942-bfc6-402d-a27d-bb7a818953b0.png
 cp -- "$src" people/jensen-huang/raw/base.png &&
 file people/jensen-huang/raw/base.png &&
 git status --short -- people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging

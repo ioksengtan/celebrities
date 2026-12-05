@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent waving pose. I’ll check that `wave.png` doesn’t already exist before generating.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/lisa-su/raw; if [ -e people/lisa-su/raw/wave.png ] || [ -L people/lisa-su/raw/wave.png ]; then ls -ld people/lisa-su/raw/wave.png; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/lisa-su/raw; if [ -e people/lisa-su/raw/wave.png ] || [ -L people/lisa-su/raw/wave.png ]; then ls -ld people/lisa-su/raw/wave.png; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -365,7 +365,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png')
+src = Path('~/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png')
 dst = Path('people/lisa-su/raw/wave.png')
 with Image.open(src) as img:
     print(img.format, img.size, img.mode, img.getchannel('A').getextrema())
@@ -378,9 +378,9 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'file /home/box/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png && (set -C; cat /home/box/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png > people/lisa-su/raw/wave.png) && cmp /home/box/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png people/lisa-su/raw/wave.png && file people/lisa-su/raw/wave.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'file ~/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png && (set -C; cat ~/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png > people/lisa-su/raw/wave.png) && cmp ~/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png people/lisa-su/raw/wave.png && file people/lisa-su/raw/wave.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24350-4367-7090-8afe-ce328a126138/exec-ad1dace0-9e92-4f72-a96c-f04cde3f4e6b.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/lisa-su/raw/wave.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

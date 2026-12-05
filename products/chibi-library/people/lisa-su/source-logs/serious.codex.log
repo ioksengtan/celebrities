@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a24350-43ce-7af2-9ee5-1c2f4c4485db/exec-50b6ebb4-9808-400e-9735-a417b0bd427f.png')
+src = Path('~/.codex/generated_images/01a24350-43ce-7af2-9ee5-1c2f4c4485db/exec-50b6ebb4-9808-400e-9735-a417b0bd427f.png')
 dst = Path('people/lisa-su/raw/serious.png')
 with src.open('rb') as original:
     header = original.read(29)
@@ -72,7 +72,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a24350-43ce-7af2-9ee5-1c2f4c4485db/exec-50b6ebb4-9808-400e-9735-a417b0bd427f.png')
+src = Path('~/.codex/generated_images/01a24350-43ce-7af2-9ee5-1c2f4c4485db/exec-50b6ebb4-9808-400e-9735-a417b0bd427f.png')
 dst = Path('people/lisa-su/raw/serious.png')
 with src.open('rb') as original:
     header = original.read(29)

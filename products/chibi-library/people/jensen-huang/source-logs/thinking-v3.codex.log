@@ -42,7 +42,7 @@ Rules:
 codex
 I’ll use the imagegen skill and your approved v3 references for the character design, with the v2 image guiding the thinking pose.
 exec
-/bin/bash -lc 'cp -n -- /home/box/.codex/generated_images/01a2423b-efde-7ea2-98fc-9793fc3e1dfc/exec-bd9f59f5-736b-428e-a97f-00f60fe6273f.png people/jensen-huang/raw/thinking.png && cmp -- /home/box/.codex/generated_images/01a2423b-efde-7ea2-98fc-9793fc3e1dfc/exec-bd9f59f5-736b-428e-a97f-00f60fe6273f.png people/jensen-huang/raw/thinking.png && file people/jensen-huang/raw/thinking.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cp -n -- ~/.codex/generated_images/01a2423b-efde-7ea2-98fc-9793fc3e1dfc/exec-bd9f59f5-736b-428e-a97f-00f60fe6273f.png people/jensen-huang/raw/thinking.png && cmp -- ~/.codex/generated_images/01a2423b-efde-7ea2-98fc-9793fc3e1dfc/exec-bd9f59f5-736b-428e-a97f-00f60fe6273f.png people/jensen-huang/raw/thinking.png && file people/jensen-huang/raw/thinking.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 people/jensen-huang/raw/thinking.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 

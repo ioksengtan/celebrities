@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll check whether `thinking.png` already exists, then use the imagegen skill to generate one image from the supplied references.
 exec
-/bin/bash -lc 'if [ -e people/lisa-su/raw/thinking.png ] || [ -L people/lisa-su/raw/thinking.png ]; then echo EXISTS; else cat /home/box/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'if [ -e people/lisa-su/raw/thinking.png ] || [ -L people/lisa-su/raw/thinking.png ]; then echo EXISTS; else cat ~/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -366,7 +366,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24350-4372-76e2-b4ca-eff27cdfdf38/exec-30aa924d-4944-4b51-89f2-871cea566bbe.png')
+src = Path('~/.codex/generated_images/01a24350-4372-76e2-b4ca-eff27cdfdf38/exec-30aa924d-4944-4b51-89f2-871cea566bbe.png')
 dst = Path('people/lisa-su/raw/thinking.png')
 if dst.exists() or dst.is_symlink():
     raise SystemExit('Destination already exists')
@@ -382,12 +382,12 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24350-4372-76e2-b4ca-eff27cdfdf38/exec-30aa924d-4944-4b51-89f2-871cea566bbe.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24350-4372-76e2-b4ca-eff27cdfdf38/exec-30aa924d-4944-4b51-89f2-871cea566bbe.png'
 dst=people/lisa-su/raw/thinking.png
 if [ -e \""'$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
 file \""'$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24350-4372-76e2-b4ca-eff27cdfdf38/exec-30aa924d-4944-4b51-89f2-871cea566bbe.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24350-4372-76e2-b4ca-eff27cdfdf38/exec-30aa924d-4944-4b51-89f2-871cea566bbe.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/lisa-su/raw/thinking.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

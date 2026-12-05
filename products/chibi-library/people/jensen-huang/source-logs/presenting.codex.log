@@ -38,7 +38,7 @@ Subject: a single full-body standing figure of this SAME chibi man, facing sligh
 codex
 I’ll use the imagegen skill to create one presenting pose from the supplied references, then verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw; ls -l /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art/panel1.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw; ls -l /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art/panel1.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -364,7 +364,7 @@ total 3660
 -rw-r--r-- 1 box box 1286280 Dec  5 00:58 /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art/panel1.png
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24226-e1f8-76f3-8f37-c69dd0b0a3c5/exec-b374bc1f-63f6-4c85-a3a5-3e41403645bd.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24226-e1f8-76f3-8f37-c69dd0b0a3c5/exec-b374bc1f-63f6-4c85-a3a5-3e41403645bd.png'
 dest='people/jensen-huang/raw/presenting.png'
 test "'! -e "$dest" && cp -- "$src" "$dest" && cmp -- "$src" "$dest" && python -c '"'from PIL import Image; import sys; im=Image.open(sys.argv[1]); print(im.format, im.size, im.mode, im.getchannel(\"A\").getextrema())' \""'$dest"' in /workspace/celebrity-chibi-library-staging
  exited 127 in 0ms:

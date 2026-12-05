@@ -40,7 +40,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one square turnaround sheet. I’ll check that the destination is free before generating, then verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -369,7 +369,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434c-33e6-7b01-8630-6a458cc7c972/exec-d9c389cb-41df-41c2-9761-7587f5bb9f12.png')
+source = Path('~/.codex/generated_images/01a2434c-33e6-7b01-8630-6a458cc7c972/exec-d9c389cb-41df-41c2-9761-7587f5bb9f12.png')
 destination = Path('people/sam-altman/raw/sheet.png')
 with Image.open(source) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -390,7 +390,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 from struct import unpack
-source = Path('/home/box/.codex/generated_images/01a2434c-33e6-7b01-8630-6a458cc7c972/exec-d9c389cb-41df-41c2-9761-7587f5bb9f12.png')
+source = Path('~/.codex/generated_images/01a2434c-33e6-7b01-8630-6a458cc7c972/exec-d9c389cb-41df-41c2-9761-7587f5bb9f12.png')
 destination = Path('people/sam-altman/raw/sheet.png')
 data = source.read_bytes()
 width, height, depth, color = unpack('>IIBB', data[16:26])

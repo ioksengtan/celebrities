@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent pose variant. I’ll check the destination first and verify the saved PNG’s dimensions.
 exec
-/bin/bash -lc 'ls -ld people/sam-altman/raw/surprised.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/sam-altman/raw/surprised.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/sam-altman/raw/surprised.png': No such file or directory
 ---
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src=Path('/home/box/.codex/generated_images/01a24351-2f4f-7461-8242-c9d5bfd1291c/exec-3626594c-e396-47e3-a219-22ebcfcfebae.png')
+src=Path('~/.codex/generated_images/01a24351-2f4f-7461-8242-c9d5bfd1291c/exec-3626594c-e396-47e3-a219-22ebcfcfebae.png')
 dst=Path('people/sam-altman/raw/surprised.png')
 try:
     with src.open('rb') as source, dst.open('xb') as destination:
@@ -386,7 +386,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src=Path('/home/box/.codex/generated_images/01a24351-2f4f-7461-8242-c9d5bfd1291c/exec-3626594c-e396-47e3-a219-22ebcfcfebae.png')
+src=Path('~/.codex/generated_images/01a24351-2f4f-7461-8242-c9d5bfd1291c/exec-3626594c-e396-47e3-a219-22ebcfcfebae.png')
 dst=Path('people/sam-altman/raw/surprised.png')
 try:
     with src.open('rb') as source, dst.open('xb') as destination:

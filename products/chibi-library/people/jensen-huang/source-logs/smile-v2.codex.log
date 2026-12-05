@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to add the sheet’s silver frames to the original smile pose, then verify the saved PNG.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -367,13 +367,13 @@ drwxr-xr-x 2 box box    4096 Dec  5 01:48 v1-no-glasses
 exec
 /bin/bash -lc "printf \"%s\\n\" \""'${CODEX_HOME:-$HOME/.codex}"; ls -ld "${CODEX_HOME:-$HOME/.codex}/generated_images"; git status --short' in /workspace/celebrity-chibi-library-staging
  exited 128 in 0ms:
-/home/box/.codex
-drwxr-xr-x 119 box box 12288 Dec  5 01:50 /home/box/.codex/generated_images
+~/.codex
+drwxr-xr-x 119 box box 12288 Dec  5 01:50 ~/.codex/generated_images
 fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2422e-6a8e-7c13-8a29-8c667f0ae78b/exec-df6db803-5164-4548-bd78-e77c56e32bf3.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2422e-6a8e-7c13-8a29-8c667f0ae78b/exec-df6db803-5164-4548-bd78-e77c56e32bf3.png
 dst=people/jensen-huang/raw/smile.png
 test ! -e "$dst" && cp -- "$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one presenting pose. I’ll check the destination first and verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc "cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/tim-cook/raw/presenting.png; printf '%s\\n' \""'$CODEX_HOME"' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/tim-cook/raw/presenting.png; printf '%s\\n' \""'$CODEX_HOME"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -368,7 +368,7 @@ exec
 from PIL import Image
 from pathlib import Path
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24351-702a-74b2-87c8-3af99fefae2c/exec-18f37a34-c316-4ec9-a217-b1ba703fa056.png')
+src = Path('~/.codex/generated_images/01a24351-702a-74b2-87c8-3af99fefae2c/exec-18f37a34-c316-4ec9-a217-b1ba703fa056.png')
 dst = Path('people/tim-cook/raw/presenting.png')
 with Image.open(src) as img:
     assert img.format == 'PNG' and img.width == img.height
@@ -387,7 +387,7 @@ exec
 from PIL import Image
 from pathlib import Path
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24351-702a-74b2-87c8-3af99fefae2c/exec-18f37a34-c316-4ec9-a217-b1ba703fa056.png')
+src = Path('~/.codex/generated_images/01a24351-702a-74b2-87c8-3af99fefae2c/exec-18f37a34-c316-4ec9-a217-b1ba703fa056.png')
 dst = Path('people/tim-cook/raw/presenting.png')
 with Image.open(src) as img:
     assert img.format == 'PNG' and img.width == img.height

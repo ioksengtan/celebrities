@@ -44,7 +44,7 @@ codex
 I’m using the imagegen skill to create the thinking pose. I’ll check whether the destination already exists before generating.
 exec
 /bin/bash -lc 'if test -e people/tim-cook/raw/thinking.png || test -L people/tim-cook/raw/thinking.png; then echo EXISTS; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24351-4ad1-7f72-a72e-90f97a913276/exec-617492c7-661d-4f81-bd29-2c0a22047f16.png')
+src = Path('~/.codex/generated_images/01a24351-4ad1-7f72-a72e-90f97a913276/exec-617492c7-661d-4f81-bd29-2c0a22047f16.png')
 dst = Path('people/tim-cook/raw/thinking.png')
 try:
     with src.open('rb') as source, dst.open('xb') as target:
@@ -381,7 +381,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24351-4ad1-7f72-a72e-90f97a913276/exec-617492c7-661d-4f81-bd29-2c0a22047f16.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24351-4ad1-7f72-a72e-90f97a913276/exec-617492c7-661d-4f81-bd29-2c0a22047f16.png
 dst=people/tim-cook/raw/thinking.png
 if test -e "$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 test -r \""'$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging

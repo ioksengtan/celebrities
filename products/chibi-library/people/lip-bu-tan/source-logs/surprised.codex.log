@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24353-ecc5-7f93-ad57-e9e918ce78c5/exec-ccbd3cdb-2874-4fbf-b81a-172f426e9e09.png')
+src = Path('~/.codex/generated_images/01a24353-ecc5-7f93-ad57-e9e918ce78c5/exec-ccbd3cdb-2874-4fbf-b81a-172f426e9e09.png')
 dst = Path('people/lip-bu-tan/raw/surprised.png')
 if dst.exists() or dst.is_symlink():
     raise SystemExit('Destination already exists')
@@ -63,7 +63,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-ecc5-7f93-ad57-e9e918ce78c5/exec-ccbd3cdb-2874-4fbf-b81a-172f426e9e09.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-ecc5-7f93-ad57-e9e918ce78c5/exec-ccbd3cdb-2874-4fbf-b81a-172f426e9e09.png
 dst=people/lip-bu-tan/raw/surprised.png
 if test -e "$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 test -s \""'$src" && (set -C; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"

@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill. I’ll check whether `smile.png` already exists before generating the single edit.
 exec
-/bin/bash -lc 'test ! -e people/sam-altman/raw/smile.png && test ! -L people/sam-altman/raw/smile.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/sam-altman/raw/smile.png && test ! -L people/sam-altman/raw/smile.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -360,7 +360,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24351-1a27-7801-8362-805efed72e7b/exec-b03e9d07-54d5-4b1e-80f5-c0a71713a4b1.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24351-1a27-7801-8362-805efed72e7b/exec-b03e9d07-54d5-4b1e-80f5-c0a71713a4b1.png'
 dst='people/sam-altman/raw/smile.png'
 if [[ -e \""'$dst" || -L "$dst" ]]; then
   printf '"'%s\\n' 'Destination already exists.'

@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to add the v2 glasses to the v1 waving pose, then verify the PNG at the requested path.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -368,7 +368,7 @@ total 3044
 drwxr-xr-x 2 box box    4096 Dec  5 01:48 v1-no-glasses
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2422f-91d3-73b1-bbe6-c838c6346b15/exec-b330546d-a462-430a-a638-b80243f50a56.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2422f-91d3-73b1-bbe6-c838c6346b15/exec-b330546d-a462-430a-a638-b80243f50a56.png
 dst=people/jensen-huang/raw/wave.png
 cp --no-clobber -- "$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst" && git status --short' in /workspace/celebrity-chibi-library-staging
  exited 128 in 0ms:

@@ -46,7 +46,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434c-33e8-74b3-8eee-767146a01157/exec-3e5b2040-30b7-454d-a367-1ecbadaad866.png')
+source = Path('~/.codex/generated_images/01a2434c-33e8-74b3-8eee-767146a01157/exec-3e5b2040-30b7-454d-a367-1ecbadaad866.png')
 destination = Path('people/alan-kay/raw/sheet.png')
 with Image.open(source) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -64,12 +64,12 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2434c-33e8-74b3-8eee-767146a01157/exec-3e5b2040-30b7-454d-a367-1ecbadaad866.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2434c-33e8-74b3-8eee-767146a01157/exec-3e5b2040-30b7-454d-a367-1ecbadaad866.png
 dst=people/alan-kay/raw/sheet.png
 file "$src" && cp --no-clobber "$src" "$dst" && cmp "$src" "$dst" && file "$dst"
 command -v identify && identify -format '"'%wx%h %[channels] opaque=%[opaque]\\n' \""'$dst"' in /workspace/celebrity-chibi-library-staging
  exited 1 in 0ms:
-/home/box/.codex/generated_images/01a2434c-33e8-74b3-8eee-767146a01157/exec-3e5b2040-30b7-454d-a367-1ecbadaad866.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2434c-33e8-74b3-8eee-767146a01157/exec-3e5b2040-30b7-454d-a367-1ecbadaad866.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/alan-kay/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

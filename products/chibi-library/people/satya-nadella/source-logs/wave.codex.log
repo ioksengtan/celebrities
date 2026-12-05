@@ -41,7 +41,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent waving pose from the approved references. I’ll check that the destination is clear before generating.
 exec
-/bin/bash -lc 'test ! -e people/satya-nadella/raw/wave.png && test ! -L people/satya-nadella/raw/wave.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/satya-nadella/raw/wave.png && test ! -L people/satya-nadella/raw/wave.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -364,7 +364,7 @@ exec
 from PIL import Image
 from pathlib import Path
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24250-8ade-7273-81d2-2e4d5f60d05c/exec-9cdb1a20-ca18-4342-8a34-3a52a35a66f8.png')
+src = Path('~/.codex/generated_images/01a24250-8ade-7273-81d2-2e4d5f60d05c/exec-9cdb1a20-ca18-4342-8a34-3a52a35a66f8.png')
 dst = Path('people/satya-nadella/raw/wave.png')
 if dst.exists() or dst.is_symlink():
     raise SystemExit('Destination already exists')
@@ -380,7 +380,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24250-8ade-7273-81d2-2e4d5f60d05c/exec-9cdb1a20-ca18-4342-8a34-3a52a35a66f8.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24250-8ade-7273-81d2-2e4d5f60d05c/exec-9cdb1a20-ca18-4342-8a34-3a52a35a66f8.png'
 dst=people/satya-nadella/raw/wave.png
 if test -e \""'$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 test -s \""'$src" && cp --no-clobber -- "$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"' in /workspace/celebrity-chibi-library-staging

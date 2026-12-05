@@ -44,7 +44,7 @@ codex
 I’ll use the imagegen skill to create one transparent PNG. I’ll check whether the destination exists before generating.
 exec
 /bin/bash -lc 'if [ -e people/satya-nadella/raw/surprised.png ] || [ -L people/satya-nadella/raw/surprised.png ]; then echo EXISTS; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2424f-9c8c-7511-a7a2-952f1eb83884/exec-d865f8f7-b689-47b0-82df-7026506ce56a.png')
+src = Path('~/.codex/generated_images/01a2424f-9c8c-7511-a7a2-952f1eb83884/exec-d865f8f7-b689-47b0-82df-7026506ce56a.png')
 dst = Path('people/satya-nadella/raw/surprised.png')
 with Image.open(src) as img:
     assert img.format == 'PNG' and img.width == img.height
@@ -388,7 +388,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 
 exec
 /bin/bash -lc 'set -e
-src=/home/box/.codex/generated_images/01a2424f-9c8c-7511-a7a2-952f1eb83884/exec-d865f8f7-b689-47b0-82df-7026506ce56a.png
+src=~/.codex/generated_images/01a2424f-9c8c-7511-a7a2-952f1eb83884/exec-d865f8f7-b689-47b0-82df-7026506ce56a.png
 dst=people/satya-nadella/raw/surprised.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
 file \""'$src"
@@ -397,7 +397,7 @@ cat "$src" > "$dst"
 cmp "$src" "$dst"
 file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2424f-9c8c-7511-a7a2-952f1eb83884/exec-d865f8f7-b689-47b0-82df-7026506ce56a.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2424f-9c8c-7511-a7a2-952f1eb83884/exec-d865f8f7-b689-47b0-82df-7026506ce56a.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/satya-nadella/raw/surprised.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

@@ -42,7 +42,7 @@ Rules:
 codex
 I’m using the imagegen skill to generate one smile variant from the approved v3 references and save it at the requested path.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; git status --short; ls people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; git status --short; ls people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -367,7 +367,7 @@ v1-no-glasses
 v2-glasses
 
 exec
-/bin/bash -lc "cp '/home/box/.codex/generated_images/01a2423b-e9ca-7b30-9225-922915b58ebb/exec-f3601b80-8993-44f7-a407-dda5c5531b34.png' '/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png' && cmp '/home/box/.codex/generated_images/01a2423b-e9ca-7b30-9225-922915b58ebb/exec-f3601b80-8993-44f7-a407-dda5c5531b34.png' '/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png' && python -c 'from PIL import Image; import sys; im=Image.open(sys.argv[1]); print(im.format, im.size, im.mode, im.getchannel(\"A\").getextrema(), im.getchannel(\"A\").getbbox())' '/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png'" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "cp '~/.codex/generated_images/01a2423b-e9ca-7b30-9225-922915b58ebb/exec-f3601b80-8993-44f7-a407-dda5c5531b34.png' '/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png' && cmp '~/.codex/generated_images/01a2423b-e9ca-7b30-9225-922915b58ebb/exec-f3601b80-8993-44f7-a407-dda5c5531b34.png' '/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png' && python -c 'from PIL import Image; import sys; im=Image.open(sys.argv[1]); print(im.format, im.size, im.mode, im.getchannel(\"A\").getextrema(), im.getchannel(\"A\").getbbox())' '/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png'" in /workspace/celebrity-chibi-library-staging
  exited 127 in 0ms:
 /bin/bash: line 1: python: command not found
 

@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll check that `wave.png` is available, then use the imagegen skill to generate one transparent image from your references.
 exec
-/bin/bash -lc 'test ! -e people/elizabeth-warren/raw/wave.png && test ! -L people/elizabeth-warren/raw/wave.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/elizabeth-warren/raw/wave.png && test ! -L people/elizabeth-warren/raw/wave.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -365,7 +365,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
 
-source = Path('/home/box/.codex/generated_images/01a2424f-9be4-76b2-8ffe-82ddd3ae749b/exec-e33f8021-3a13-4fdb-a9fe-eb3575a972cf.png')
+source = Path('~/.codex/generated_images/01a2424f-9be4-76b2-8ffe-82ddd3ae749b/exec-e33f8021-3a13-4fdb-a9fe-eb3575a972cf.png')
 destination = Path('people/elizabeth-warren/raw/wave.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -380,7 +380,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2424f-9be4-76b2-8ffe-82ddd3ae749b/exec-e33f8021-3a13-4fdb-a9fe-eb3575a972cf.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2424f-9be4-76b2-8ffe-82ddd3ae749b/exec-e33f8021-3a13-4fdb-a9fe-eb3575a972cf.png
 dst=people/elizabeth-warren/raw/wave.png
 test -r "$src" && test ! -e "$dst" && test ! -L "$dst" && cp --no-clobber "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

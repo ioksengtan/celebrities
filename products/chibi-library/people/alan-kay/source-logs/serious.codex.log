@@ -45,7 +45,7 @@ codex
 I’ll use the imagegen skill to create one serious Alan Kay variant. I’ll check the destination first and verify the saved PNG’s dimensions and transparency.
 exec
 /bin/bash -lc 'if test -e people/alan-kay/raw/serious.png || test -L people/alan-kay/raw/serious.png; then echo EXISTS; else echo AVAILABLE; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 AVAILABLE
 ---
@@ -365,7 +365,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24350-439c-7851-97b9-25760e326448/exec-1e650615-59ac-400e-ba34-d69f3d8fbac3.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24350-439c-7851-97b9-25760e326448/exec-1e650615-59ac-400e-ba34-d69f3d8fbac3.png'
 dst='people/alan-kay/raw/serious.png'
 if test -e \""'$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 cp --no-clobber -- \""'$src" "$dst" && cmp -- "$src" "$dst" && python -c '"'from PIL import Image; import sys; im=Image.open(sys.argv[1]); print(im.format, im.size, im.mode, im.getchannel(\"A\").getextrema())' \""'$dst"' in /workspace/celebrity-chibi-library-staging

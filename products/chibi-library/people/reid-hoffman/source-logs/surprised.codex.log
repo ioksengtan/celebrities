@@ -43,7 +43,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent surprised pose. I’ll check that the destination is free before generating it.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -369,16 +369,16 @@ AVAILABLE
 CODEX_HOME=
 
 exec
-/bin/bash -lc "file '/home/box/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png'" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "file '~/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png'" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png')
+src = Path('~/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png')
 dst = Path('people/reid-hoffman/raw/surprised.png')
 try:
     with src.open('rb') as original, dst.open('xb') as output:
@@ -392,7 +392,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24250-adba-7a33-982d-c445b596869b/exec-bb2b408b-c9f9-4cc5-a1d3-c5619c20f55f.png'
 dst='people/reid-hoffman/raw/surprised.png'
 if [ -e \""'$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
 (set -o noclobber; cat \""'$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging

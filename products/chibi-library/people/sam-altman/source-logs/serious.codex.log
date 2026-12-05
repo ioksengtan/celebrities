@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll check whether `serious.png` already exists, then use the imagegen skill to generate one transparent PNG from the approved references.
 exec
-/bin/bash -lc 'ls -ld people/sam-altman/raw/serious.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/sam-altman/raw/serious.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/sam-altman/raw/serious.png': No such file or directory
 ---
@@ -363,7 +363,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24351-2f76-7953-a2b9-f9b6470ed04e/exec-c95ff640-edcc-4175-8df0-af759f9b5ed9.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24351-2f76-7953-a2b9-f9b6470ed04e/exec-c95ff640-edcc-4175-8df0-af759f9b5ed9.png
 dest=people/sam-altman/raw/serious.png
 if [ -e "$dest" ] || [ -L "$dest" ]; then
   printf '"'%s\\n' 'Destination already exists'

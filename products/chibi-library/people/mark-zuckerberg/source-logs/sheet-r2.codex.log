@@ -41,7 +41,7 @@ codex
 I’ll check whether the destination exists, then use the imagegen skill to generate one transparent turnaround sheet.
 exec
 /bin/bash -lc 'ls -ld people/mark-zuckerberg/raw; if [ -e people/mark-zuckerberg/raw/sheet.png ] || [ -L people/mark-zuckerberg/raw/sheet.png ]; then echo EXISTS; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 3 box box 4096 Dec  5 07:05 people/mark-zuckerberg/raw
 ---
@@ -365,7 +365,7 @@ exec
 import shutil
 from pathlib import Path
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434d-d4c0-77b3-b49a-8b1d3b1310c3/exec-3f0454de-31f7-4924-bcc6-e9280a194d2c.png')
+source = Path('~/.codex/generated_images/01a2434d-d4c0-77b3-b49a-8b1d3b1310c3/exec-3f0454de-31f7-4924-bcc6-e9280a194d2c.png')
 target = Path('people/mark-zuckerberg/raw/sheet.png')
 with Image.open(source) as image:
     image.load()
@@ -385,7 +385,7 @@ exec
 import shutil
 import struct
 from pathlib import Path
-source = Path('/home/box/.codex/generated_images/01a2434d-d4c0-77b3-b49a-8b1d3b1310c3/exec-3f0454de-31f7-4924-bcc6-e9280a194d2c.png')
+source = Path('~/.codex/generated_images/01a2434d-d4c0-77b3-b49a-8b1d3b1310c3/exec-3f0454de-31f7-4924-bcc6-e9280a194d2c.png')
 target = Path('people/mark-zuckerberg/raw/sheet.png')
 with source.open('rb') as original:
     header = original.read(26)

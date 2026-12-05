@@ -44,7 +44,7 @@ codex
 I’m using the imagegen skill to create one transparent, full-body variant with a serious expression. I’ll check that the destination is free before generating.
 exec
 /bin/bash -lc "if [ -e people/elon-musk/raw/serious.png ] || [ -L people/elon-musk/raw/serious.png ]; then echo EXISTS; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+cat ~/.codex/skills/.system/imagegen/SKILL.md
 rg --files -g AGENTS.md -g '"'!node_modules'"' -g '"'!'"\\.git'" in /workspace/celebrity-chibi-library-staging
  exited 1 in 66ms:
 ---
@@ -364,7 +364,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "python - /home/box/.codex/generated_images/01a24352-3731-79a3-8fc6-6231474f6db1/exec-b66cc1d1-925c-49fc-95b2-9bcbe0afe5d0.png people/elon-musk/raw/serious.png <<'PY'
+/bin/bash -lc "python - ~/.codex/generated_images/01a24352-3731-79a3-8fc6-6231474f6db1/exec-b66cc1d1-925c-49fc-95b2-9bcbe0afe5d0.png people/elon-musk/raw/serious.png <<'PY'
 from pathlib import Path
 import struct
 import sys
@@ -383,7 +383,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24352-3731-79a3-8fc6-6231474f6db1/exec-b66cc1d1-925c-49fc-95b2-9bcbe0afe5d0.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24352-3731-79a3-8fc6-6231474f6db1/exec-b66cc1d1-925c-49fc-95b2-9bcbe0afe5d0.png
 dst=people/elon-musk/raw/serious.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then echo '"'Destination exists. Stopped.'; exit 1; fi
 cp -nT \""'$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging

@@ -40,7 +40,7 @@ Rules:
 codex
 I’ll use the imagegen skill to edit the approved front-facing base, then verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; git status --short; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; git status --short; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -369,7 +369,7 @@ drwxr-xr-x 2 box box    4096 Dec  5 02:13 v3-smiling
 -rw-r--r-- 1 box box  711009 Dec  5 02:08 wave.png
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24243-1346-7b82-8ef1-1a3c3dcf047e/exec-d6be9a0c-e901-477c-a842-f945b40b5b21.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24243-1346-7b82-8ef1-1a3c3dcf047e/exec-d6be9a0c-e901-477c-a842-f945b40b5b21.png
 dst=people/jensen-huang/raw/base.png
 cp "$src" "$dst" && cmp "$src" "$dst" && file "$dst" && python -c '"'from PIL import Image; im=Image.open(\"people/jensen-huang/raw/base.png\"); print(im.size, im.mode, im.getchannel(\"A\").getextrema())'" in /workspace/celebrity-chibi-library-staging
  exited 127 in 0ms:

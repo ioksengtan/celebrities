@@ -47,7 +47,7 @@ exec
 from PIL import Image
 from pathlib import Path
 import shutil
-src = Path('/home/box/.codex/generated_images/01a2424f-9c01-7bd2-9c4c-664b60deaa45/exec-f51ac13c-c2f1-404c-aadc-d0a8ea084df4.png')
+src = Path('~/.codex/generated_images/01a2424f-9c01-7bd2-9c4c-664b60deaa45/exec-f51ac13c-c2f1-404c-aadc-d0a8ea084df4.png')
 dst = Path('people/satya-nadella/raw/thinking.png')
 with Image.open(src) as im:
     assert im.format == 'PNG'
@@ -69,7 +69,7 @@ exec
 from PIL import Image
 from pathlib import Path
 import shutil
-src = Path('/home/box/.codex/generated_images/01a2424f-9c01-7bd2-9c4c-664b60deaa45/exec-f51ac13c-c2f1-404c-aadc-d0a8ea084df4.png')
+src = Path('~/.codex/generated_images/01a2424f-9c01-7bd2-9c4c-664b60deaa45/exec-f51ac13c-c2f1-404c-aadc-d0a8ea084df4.png')
 dst = Path('people/satya-nadella/raw/thinking.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height

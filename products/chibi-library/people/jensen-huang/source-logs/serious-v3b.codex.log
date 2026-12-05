@@ -40,7 +40,7 @@ Rules:
 codex
 I’ll use the imagegen skill and both references to create one transparent PNG, then verify the saved file’s dimensions.
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24243-2a78-7ca3-972f-cef685227535/exec-3a512fae-e224-4748-9d43-03c2d0240434.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24243-2a78-7ca3-972f-cef685227535/exec-3a512fae-e224-4748-9d43-03c2d0240434.png
 dst=people/jensen-huang/raw/serious.png
 test ! -e "$dst" && cp -- "$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

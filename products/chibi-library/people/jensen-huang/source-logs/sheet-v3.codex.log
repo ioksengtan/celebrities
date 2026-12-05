@@ -42,7 +42,7 @@ Subject: the same three-view standing character sheet as the attached v2 image �
 codex
 I’m using the imagegen skill to create one v3 sheet from your reference, then I’ll copy the PNG to the requested path and verify its dimensions.
 exec
-/bin/bash -lc "cp -- /home/box/.codex/generated_images/01a24237-9fe0-71e3-8eec-9ac138d910f2/exec-a72e53fb-3eb6-40e9-ad0a-febd345a9a18.png people/jensen-huang/raw/sheet.png && file people/jensen-huang/raw/sheet.png && python -c 'from PIL import Image; im=Image.open(\"people/jensen-huang/raw/sheet.png\"); print(im.getchannel(\"A\").getextrema())'" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "cp -- ~/.codex/generated_images/01a24237-9fe0-71e3-8eec-9ac138d910f2/exec-a72e53fb-3eb6-40e9-ad0a-febd345a9a18.png people/jensen-huang/raw/sheet.png && file people/jensen-huang/raw/sheet.png && python -c 'from PIL import Image; im=Image.open(\"people/jensen-huang/raw/sheet.png\"); print(im.getchannel(\"A\").getextrema())'" in /workspace/celebrity-chibi-library-staging
  exited 127 in 0ms:
 people/jensen-huang/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 /bin/bash: line 1: python: command not found

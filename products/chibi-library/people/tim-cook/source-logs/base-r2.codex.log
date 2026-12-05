@@ -44,7 +44,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check that `base.png` is absent before generating the single image.
 exec
-/bin/bash -lc 'if test -e people/tim-cook/raw/base.png || test -L people/tim-cook/raw/base.png; then ls -ld people/tim-cook/raw/base.png; else cat /home/box/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'if test -e people/tim-cook/raw/base.png || test -L people/tim-cook/raw/base.png; then ls -ld people/tim-cook/raw/base.png; else cat ~/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a2435d-cc2a-7bc1-ab5e-760c1d051efb/exec-2f069f6d-3bd0-42a0-aa91-b630baff0720.png')
+src = Path('~/.codex/generated_images/01a2435d-cc2a-7bc1-ab5e-760c1d051efb/exec-2f069f6d-3bd0-42a0-aa91-b630baff0720.png')
 dst = Path('people/tim-cook/raw/base.png')
 try:
     with src.open('rb') as source, dst.open('xb') as destination:
@@ -382,7 +382,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2435d-cc2a-7bc1-ab5e-760c1d051efb/exec-2f069f6d-3bd0-42a0-aa91-b630baff0720.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2435d-cc2a-7bc1-ab5e-760c1d051efb/exec-2f069f6d-3bd0-42a0-aa91-b630baff0720.png
 dst=people/tim-cook/raw/base.png
 test -f "$src" && (set -o noclobber; cat < "$src" > "$dst") && file "$dst" && cmp "$src" "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

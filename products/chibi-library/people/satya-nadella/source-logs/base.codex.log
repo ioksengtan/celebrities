@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent PNG, then verify its dimensions and save it if the destination is still vacant.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md
 ls -ld people/satya-nadella/raw/base.png people/satya-nadella/raw/sheet.png people/jensen-huang/raw/base.png
 ls -a' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
@@ -379,7 +379,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a2424e-3520-7320-bc34-b4d10a30a661/exec-307a486a-d30a-4a6d-a118-29a906ccc56e.png')
+source = Path('~/.codex/generated_images/01a2424e-3520-7320-bc34-b4d10a30a661/exec-307a486a-d30a-4a6d-a118-29a906ccc56e.png')
 destination = Path('people/satya-nadella/raw/base.png')
 if destination.exists() or destination.is_symlink():
     raise SystemExit('Destination already exists')
@@ -396,11 +396,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2424e-3520-7320-bc34-b4d10a30a661/exec-307a486a-d30a-4a6d-a118-29a906ccc56e.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2424e-3520-7320-bc34-b4d10a30a661/exec-307a486a-d30a-4a6d-a118-29a906ccc56e.png
 dst=people/satya-nadella/raw/base.png
 test ! -e "$dst" && test ! -L "$dst" && file "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2424e-3520-7320-bc34-b4d10a30a661/exec-307a486a-d30a-4a6d-a118-29a906ccc56e.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2424e-3520-7320-bc34-b4d10a30a661/exec-307a486a-d30a-4a6d-a118-29a906ccc56e.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/satya-nadella/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

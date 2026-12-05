@@ -45,7 +45,7 @@ I’ll use the imagegen skill to create one transparent waving pose, then check 
 exec
 /bin/bash -lc 'ls -ld people/elon-musk/raw/wave.png; printenv CODEX_HOME' in /workspace/celebrity-chibi-library-staging
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  exited 1 in 0ms:
 ls: cannot access 'people/elon-musk/raw/wave.png': No such file or directory
 
@@ -367,7 +367,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a24382-0fd9-71d3-bd81-3e3040756ab9/exec-38a8c30e-73bf-46a5-989e-e3aa9dbc73cb.png' <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a24382-0fd9-71d3-bd81-3e3040756ab9/exec-38a8c30e-73bf-46a5-989e-e3aa9dbc73cb.png' <<'PY'
 import sys, shutil, os
 from PIL import Image
 src = sys.argv[1]
@@ -391,7 +391,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 
 exec
 /bin/bash -lc "set -e
-src='/home/box/.codex/generated_images/01a24382-0fd9-71d3-bd81-3e3040756ab9/exec-38a8c30e-73bf-46a5-989e-e3aa9dbc73cb.png'
+src='~/.codex/generated_images/01a24382-0fd9-71d3-bd81-3e3040756ab9/exec-38a8c30e-73bf-46a5-989e-e3aa9dbc73cb.png'
 dst=people/elon-musk/raw/wave.png
 file \""'$src"
 if [ -e "$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
@@ -400,7 +400,7 @@ cat \""'$src" > "$dst"
 cmp "$src" "$dst"
 file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24382-0fd9-71d3-bd81-3e3040756ab9/exec-38a8c30e-73bf-46a5-989e-e3aa9dbc73cb.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24382-0fd9-71d3-bd81-3e3040756ab9/exec-38a8c30e-73bf-46a5-989e-e3aa9dbc73cb.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/wave.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check whether `thinking.png` already exists before generating the pose.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -373,7 +373,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png')
+source = Path('~/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png')
 destination = Path('people/sam-altman/raw/thinking.png')
 with Image.open(source) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -387,17 +387,17 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'file /home/box/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png
+/bin/bash -lc 'file ~/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png
 command -v python3
 command -v identify' in /workspace/celebrity-chibi-library-staging
  exited 1 in 0ms:
-/home/box/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 /usr/bin/python3
 
 exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
-source = Path('/home/box/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png')
+source = Path('~/.codex/generated_images/01a24351-2115-7540-a8cb-afdaedef57c3/exec-1b019069-8885-4a73-893c-0a875ba45698.png')
 destination = Path('people/sam-altman/raw/thinking.png')
 data = source.read_bytes()
 try:

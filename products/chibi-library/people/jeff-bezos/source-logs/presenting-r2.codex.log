@@ -49,7 +49,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a2435d-cc22-76a1-825c-b6d0d78bfc9a/exec-a7882f22-5a14-44de-b593-ecc0e33478fb.png')
+source = Path('~/.codex/generated_images/01a2435d-cc22-76a1-825c-b6d0d78bfc9a/exec-a7882f22-5a14-44de-b593-ecc0e33478fb.png')
 destination = Path('people/jeff-bezos/raw/presenting.png')
 with Image.open(source) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -61,11 +61,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2435d-cc22-76a1-825c-b6d0d78bfc9a/exec-a7882f22-5a14-44de-b593-ecc0e33478fb.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2435d-cc22-76a1-825c-b6d0d78bfc9a/exec-a7882f22-5a14-44de-b593-ecc0e33478fb.png
 dst=people/jeff-bezos/raw/presenting.png
 file "$src" && cp --no-clobber -- "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2435d-cc22-76a1-825c-b6d0d78bfc9a/exec-a7882f22-5a14-44de-b593-ecc0e33478fb.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2435d-cc22-76a1-825c-b6d0d78bfc9a/exec-a7882f22-5a14-44de-b593-ecc0e33478fb.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/jeff-bezos/raw/presenting.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

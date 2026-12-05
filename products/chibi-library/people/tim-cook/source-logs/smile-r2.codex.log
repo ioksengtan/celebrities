@@ -42,7 +42,7 @@ Rules:
 codex
 I’m using the imagegen skill to create the smiling variant from the approved base. I’ll check the destination before generating.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/tim-cook/raw/smile.png; printenv CODEX_HOME; ls -a' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/tim-cook/raw/smile.png; printenv CODEX_HOME; ls -a' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -379,7 +379,7 @@ exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2435e-b7b0-7492-9000-e15584e5c08a/exec-20891321-ba35-44b0-8f0b-a848c3b37820.png')
+src = Path('~/.codex/generated_images/01a2435e-b7b0-7492-9000-e15584e5c08a/exec-20891321-ba35-44b0-8f0b-a848c3b37820.png')
 dst = Path('people/tim-cook/raw/smile.png')
 data = src.read_bytes()
 with Image.open(src) as im:
@@ -396,7 +396,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 
 exec
 /bin/bash -lc 'set -e
-src=/home/box/.codex/generated_images/01a2435e-b7b0-7492-9000-e15584e5c08a/exec-20891321-ba35-44b0-8f0b-a848c3b37820.png
+src=~/.codex/generated_images/01a2435e-b7b0-7492-9000-e15584e5c08a/exec-20891321-ba35-44b0-8f0b-a848c3b37820.png
 dst=people/tim-cook/raw/smile.png
 file "$src"
 set -o noclobber
@@ -404,7 +404,7 @@ cat "$src" > "$dst"
 cmp "$src" "$dst"
 file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2435e-b7b0-7492-9000-e15584e5c08a/exec-20891321-ba35-44b0-8f0b-a848c3b37820.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2435e-b7b0-7492-9000-e15584e5c08a/exec-20891321-ba35-44b0-8f0b-a848c3b37820.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/tim-cook/raw/smile.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

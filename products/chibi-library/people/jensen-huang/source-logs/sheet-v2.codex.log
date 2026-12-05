@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to edit the reference sheet, then check the PNG’s dimensions and save it to the requested path.
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2422d-161a-76f1-9f16-bfea11aff588/exec-b8149ded-37d2-4655-a5f9-988d2bb9a645.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2422d-161a-76f1-9f16-bfea11aff588/exec-b8149ded-37d2-4655-a5f9-988d2bb9a645.png'
 dest='people/jensen-huang/raw/sheet.png'
 cp -- \""'$src" "$dest" && cmp -- "$src" "$dest" && file -- "$dest"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

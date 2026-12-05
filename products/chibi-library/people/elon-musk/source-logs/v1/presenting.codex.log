@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24352-42e5-76f1-8942-bc425fe883bd/exec-f54e6d5a-d163-4c20-9ad7-bb1586294763.png')
+src = Path('~/.codex/generated_images/01a24352-42e5-76f1-8942-bc425fe883bd/exec-f54e6d5a-d163-4c20-9ad7-bb1586294763.png')
 dst = Path('people/elon-musk/raw/presenting.png')
 try:
     with src.open('rb') as source, dst.open('xb') as destination:
@@ -65,7 +65,7 @@ exec
 from pathlib import Path
 import shutil
 import struct
-src = Path('/home/box/.codex/generated_images/01a24352-42e5-76f1-8942-bc425fe883bd/exec-f54e6d5a-d163-4c20-9ad7-bb1586294763.png')
+src = Path('~/.codex/generated_images/01a24352-42e5-76f1-8942-bc425fe883bd/exec-f54e6d5a-d163-4c20-9ad7-bb1586294763.png')
 dst = Path('people/elon-musk/raw/presenting.png')
 try:
     with src.open('rb') as source, dst.open('xb') as destination:

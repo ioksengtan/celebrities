@@ -44,7 +44,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent surprise pose. I’ll check that the destination is free before generating, then verify the saved PNG’s dimensions.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; if test -e people/alan-kay/raw/surprised.png || test -L people/alan-kay/raw/surprised.png; then echo DESTINATION_EXISTS; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; if test -e people/alan-kay/raw/surprised.png || test -L people/alan-kay/raw/surprised.png; then echo DESTINATION_EXISTS; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24350-43f3-72e3-a072-29c7741c889e/exec-6c7242ad-08db-4ef9-a5f9-9633b9e9e62c.png')
+src = Path('~/.codex/generated_images/01a24350-43f3-72e3-a072-29c7741c889e/exec-6c7242ad-08db-4ef9-a5f9-9633b9e9e62c.png')
 dst = Path('people/alan-kay/raw/surprised.png')
 try:
     with src.open('rb') as source, dst.open('xb') as target:
@@ -385,7 +385,7 @@ exec
 from pathlib import Path
 import shutil
 import struct
-src = Path('/home/box/.codex/generated_images/01a24350-43f3-72e3-a072-29c7741c889e/exec-6c7242ad-08db-4ef9-a5f9-9633b9e9e62c.png')
+src = Path('~/.codex/generated_images/01a24350-43f3-72e3-a072-29c7741c889e/exec-6c7242ad-08db-4ef9-a5f9-9633b9e9e62c.png')
 dst = Path('people/alan-kay/raw/surprised.png')
 try:
     with src.open('rb') as source, dst.open('xb') as target:

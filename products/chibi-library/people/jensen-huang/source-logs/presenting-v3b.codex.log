@@ -40,7 +40,7 @@ Rules:
 codex
 I’m using the imagegen skill to edit the approved presenting pose, with the change focused on a calm, serious speaking expression.
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24243-20bf-7802-a411-78f6e32f2c58/exec-2c6c1981-92d8-4db6-8ca8-d42411f3d003.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24243-20bf-7802-a411-78f6e32f2c58/exec-2c6c1981-92d8-4db6-8ca8-d42411f3d003.png'
 dst='people/jensen-huang/raw/presenting.png'
 cp -n -- \""'$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

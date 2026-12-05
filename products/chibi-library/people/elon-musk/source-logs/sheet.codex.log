@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll check whether the destination exists, then use the imagegen skill to generate one turnaround and verify the saved PNG.
 exec
-/bin/bash -lc 'ls -ld people/elon-musk/raw; ls -l people/elon-musk/raw/sheet.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/elon-musk/raw; ls -l people/elon-musk/raw/sheet.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 3 box box 4096 Dec  5 07:51 people/elon-musk/raw
 ls: cannot access 'people/elon-musk/raw/sheet.png': No such file or directory
@@ -362,9 +362,9 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "sed -n '63,122p' /home/box/.codex/skills/.system/imagegen/SKILL.md
-printf '%s\\n' \""'${CODEX_HOME:-/home/box/.codex}"
-ls -ld "${CODEX_HOME:-/home/box/.codex}/generated_images"
+/bin/bash -lc "sed -n '63,122p' ~/.codex/skills/.system/imagegen/SKILL.md
+printf '%s\\n' \""'${CODEX_HOME:-~/.codex}"
+ls -ld "${CODEX_HOME:-~/.codex}/generated_images"
 for f in AGENTS.md people/AGENTS.md people/elon-musk/AGENTS.md people/elon-musk/raw/AGENTS.md; do if test -f "$f"; then cat "$f"; fi; done' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 
@@ -427,12 +427,12 @@ Ask built-in `image_gen` for a genuinely transparent background and preserve its
 
 Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
 
-/home/box/.codex
-drwxr-xr-x 239 box box 20480 Dec  5 07:24 /home/box/.codex/generated_images
+~/.codex
+drwxr-xr-x 239 box box 20480 Dec  5 07:24 ~/.codex/generated_images
 
 exec
 /bin/bash -lc 'set -eu
-src=/home/box/.codex/generated_images/01a24378-9275-7432-96df-f04debbfddc1/exec-96345729-0aaf-47e5-aa91-cd8aed56d603.png
+src=~/.codex/generated_images/01a24378-9275-7432-96df-f04debbfddc1/exec-96345729-0aaf-47e5-aa91-cd8aed56d603.png
 dst=people/elon-musk/raw/sheet.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then printf '"'Destination already exists\\n'; exit 1; fi
 file \""'$src"
@@ -440,7 +440,7 @@ cp --no-clobber "$src" "$dst"
 cmp "$src" "$dst"
 file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24378-9275-7432-96df-f04debbfddc1/exec-96345729-0aaf-47e5-aa91-cd8aed56d603.png: PNG image data, 1263 x 1245, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24378-9275-7432-96df-f04debbfddc1/exec-96345729-0aaf-47e5-aa91-cd8aed56d603.png: PNG image data, 1263 x 1245, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/sheet.png: PNG image data, 1263 x 1245, 8-bit/color RGBA, non-interlaced
 
 codex

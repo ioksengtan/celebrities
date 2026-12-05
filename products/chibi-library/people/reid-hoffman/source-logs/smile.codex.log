@@ -46,7 +46,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24250-a505-7ac3-841f-613415b25e83/exec-e18e6345-46fa-4cf5-be95-aab4c8b46d65.png')
+src = Path('~/.codex/generated_images/01a24250-a505-7ac3-841f-613415b25e83/exec-e18e6345-46fa-4cf5-be95-aab4c8b46d65.png')
 dst = Path('people/reid-hoffman/raw/smile.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height and im.getchannel('A').getextrema() == (0, 255)
@@ -61,11 +61,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24250-a505-7ac3-841f-613415b25e83/exec-e18e6345-46fa-4cf5-be95-aab4c8b46d65.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24250-a505-7ac3-841f-613415b25e83/exec-e18e6345-46fa-4cf5-be95-aab4c8b46d65.png'
 dst=people/reid-hoffman/raw/smile.png
 file \""'$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24250-a505-7ac3-841f-613415b25e83/exec-e18e6345-46fa-4cf5-be95-aab4c8b46d65.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24250-a505-7ac3-841f-613415b25e83/exec-e18e6345-46fa-4cf5-be95-aab4c8b46d65.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/reid-hoffman/raw/smile.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

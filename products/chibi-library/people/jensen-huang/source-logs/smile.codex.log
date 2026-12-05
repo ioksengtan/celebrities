@@ -38,7 +38,7 @@ Subject: a single full-body standing figure of this SAME chibi man, facing forwa
 codex
 I’m using the imagegen skill to create one full-body smiling pose, using the standing references for the outfit and pose and the seated reference for facial consistency.
 exec
-/bin/bash -lc 'pwd; ls -la people/jensen-huang/raw; ls -l /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art/panel1.png; ls -d "${CODEX_HOME:-/home/box/.codex}/generated_images"' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'pwd; ls -la people/jensen-huang/raw; ls -l /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art/panel1.png; ls -d "${CODEX_HOME:-~/.codex}/generated_images"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 /workspace/celebrity-chibi-library-staging
 total 1768
@@ -47,10 +47,10 @@ drwxr-xr-x 4 box box    4096 Dec  5 01:35 ..
 -rw-r--r-- 1 box box  670015 Dec  5 01:40 base.png
 -rw-r--r-- 1 box box 1129677 Dec  5 01:38 sheet.png
 -rw-r--r-- 1 box box 1286280 Dec  5 00:58 /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art/panel1.png
-/home/box/.codex/generated_images
+~/.codex/generated_images
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24225-6c40-7920-8432-f634a1d7ae37/exec-ba4e46d8-ed52-4c1d-b21d-d0e20de9ddec.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24225-6c40-7920-8432-f634a1d7ae37/exec-ba4e46d8-ed52-4c1d-b21d-d0e20de9ddec.png
 dst=people/jensen-huang/raw/smile.png
 test ! -e "$dst" && cp -- "$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

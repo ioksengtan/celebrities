@@ -46,7 +46,7 @@ exec
 from pathlib import Path
 from shutil import copyfile
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2423d-147d-76b2-a9c5-03bdf8fd5e1f/exec-b0d85b40-3656-425c-a73d-6f601a5facb2.png')
+source = Path('~/.codex/generated_images/01a2423d-147d-76b2-a9c5-03bdf8fd5e1f/exec-b0d85b40-3656-425c-a73d-6f601a5facb2.png')
 target = Path('people/jensen-huang/raw/wave.png')
 assert not target.exists(), target
 copyfile(source, target)
@@ -58,7 +58,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2423d-147d-76b2-a9c5-03bdf8fd5e1f/exec-b0d85b40-3656-425c-a73d-6f601a5facb2.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2423d-147d-76b2-a9c5-03bdf8fd5e1f/exec-b0d85b40-3656-425c-a73d-6f601a5facb2.png
 dest=people/jensen-huang/raw/wave.png
 test ! -e "$dest" && cp -- "$src" "$dest" && cmp -- "$src" "$dest" && file -- "$dest"
 identify -format '"'%[opaque]\\n' \""'$dest"' in /workspace/celebrity-chibi-library-staging

@@ -43,8 +43,8 @@ Rules:
 codex
 I’m using the imagegen skill to add the sheet’s silver frames to the surprised pose, then I’ll verify the saved PNG.
 exec
-/bin/bash -lc 'cp -n /home/box/.codex/generated_images/01a2422f-89b0-7343-86d4-f5047262d0c6/exec-65f4b652-9bba-4e47-8839-73389ea8607f.png people/jensen-huang/raw/surprised.png &&
-cmp /home/box/.codex/generated_images/01a2422f-89b0-7343-86d4-f5047262d0c6/exec-65f4b652-9bba-4e47-8839-73389ea8607f.png people/jensen-huang/raw/surprised.png &&
+/bin/bash -lc 'cp -n ~/.codex/generated_images/01a2422f-89b0-7343-86d4-f5047262d0c6/exec-65f4b652-9bba-4e47-8839-73389ea8607f.png people/jensen-huang/raw/surprised.png &&
+cmp ~/.codex/generated_images/01a2422f-89b0-7343-86d4-f5047262d0c6/exec-65f4b652-9bba-4e47-8839-73389ea8607f.png people/jensen-huang/raw/surprised.png &&
 file people/jensen-huang/raw/surprised.png &&
 git status --short -- people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  exited 128 in 0ms:

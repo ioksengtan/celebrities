@@ -45,7 +45,7 @@ from pathlib import Path
 from PIL import Image
 import shutil
 import os
-source = Path(os.environ.get('CODEX_HOME', '/home/box/.codex')) / 'generated_images/01a2424b-8257-7ed1-8a5c-ed23873272a4/exec-0714a162-947a-469a-bb96-d28822799eba.png'
+source = Path(os.environ.get('CODEX_HOME', '~/.codex')) / 'generated_images/01a2424b-8257-7ed1-8a5c-ed23873272a4/exec-0714a162-947a-469a-bb96-d28822799eba.png'
 destination = Path('people/reid-hoffman/raw/sheet.png')
 if os.path.lexists(destination):
     raise SystemExit(f'Destination exists: {destination}')
@@ -66,7 +66,7 @@ from pathlib import Path
 from PIL import Image
 import shutil
 import os
-source = Path(os.environ.get('CODEX_HOME') or '/home/box/.codex') / 'generated_images/01a2424b-8257-7ed1-8a5c-ed23873272a4/exec-0714a162-947a-469a-bb96-d28822799eba.png'
+source = Path(os.environ.get('CODEX_HOME') or '~/.codex') / 'generated_images/01a2424b-8257-7ed1-8a5c-ed23873272a4/exec-0714a162-947a-469a-bb96-d28822799eba.png'
 destination = Path('people/reid-hoffman/raw/sheet.png')
 if os.path.lexists(destination):
     raise SystemExit(f'Destination exists: {destination}')

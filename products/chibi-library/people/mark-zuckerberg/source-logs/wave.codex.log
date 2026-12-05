@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to make one waving pose from the approved references. I’ll check the destination before generating and verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'test ! -e people/mark-zuckerberg/raw/wave.png && test ! -L people/mark-zuckerberg/raw/wave.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/mark-zuckerberg/raw/wave.png && test ! -L people/mark-zuckerberg/raw/wave.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -360,7 +360,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' <<'PY'
 from PIL import Image
 import shutil
 import sys
@@ -380,10 +380,10 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "file '/home/box/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' && cp --no-clobber --debug -- '/home/box/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' people/mark-zuckerberg/raw/wave.png && file people/mark-zuckerberg/raw/wave.png" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "file '~/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' && cp --no-clobber --debug -- '~/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' people/mark-zuckerberg/raw/wave.png && file people/mark-zuckerberg/raw/wave.png" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
-'/home/box/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' -> 'people/mark-zuckerberg/raw/wave.png'
+~/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+'~/.codex/generated_images/01a24352-f985-71d1-baa6-7f365afc0e0b/exec-2ac49311-7e15-41a3-bd6c-aeada344756b.png' -> 'people/mark-zuckerberg/raw/wave.png'
 copy offload: yes, reflink: unsupported, sparse detection: no
 people/mark-zuckerberg/raw/wave.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 

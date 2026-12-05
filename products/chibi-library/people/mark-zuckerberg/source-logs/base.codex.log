@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434f-1373-7bf1-9d6e-b204a2687cbe/exec-2bde2b10-dbe5-4ca0-8310-f91efd9500c1.png')
+source = Path('~/.codex/generated_images/01a2434f-1373-7bf1-9d6e-b204a2687cbe/exec-2bde2b10-dbe5-4ca0-8310-f91efd9500c1.png')
 destination = Path('people/mark-zuckerberg/raw/base.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -66,7 +66,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434f-1373-7bf1-9d6e-b204a2687cbe/exec-2bde2b10-dbe5-4ca0-8310-f91efd9500c1.png')
+source = Path('~/.codex/generated_images/01a2434f-1373-7bf1-9d6e-b204a2687cbe/exec-2bde2b10-dbe5-4ca0-8310-f91efd9500c1.png')
 destination = Path('people/mark-zuckerberg/raw/base.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height

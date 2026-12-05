@@ -43,14 +43,14 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent waving pose, and I’ll check that the destination is free before saving it.
 exec
-/bin/bash -lc 'file /home/box/.codex/generated_images/01a24380-c8dd-7962-bc87-41917e7627f2/*.png
+/bin/bash -lc 'file ~/.codex/generated_images/01a24380-c8dd-7962-bc87-41917e7627f2/*.png
 ls -ld people/elon-musk/raw/wave.png' in /workspace/celebrity-chibi-library-staging
  exited 2 in 0ms:
-/home/box/.codex/generated_images/01a24380-c8dd-7962-bc87-41917e7627f2/exec-f0517444-5dc6-4c13-a782-4c82814f2d50.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24380-c8dd-7962-bc87-41917e7627f2/exec-f0517444-5dc6-4c13-a782-4c82814f2d50.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
 ls: cannot access 'people/elon-musk/raw/wave.png': No such file or directory
 
 exec
-/bin/bash -lc 'cp --update=none-fail /home/box/.codex/generated_images/01a24380-c8dd-7962-bc87-41917e7627f2/exec-f0517444-5dc6-4c13-a782-4c82814f2d50.png people/elon-musk/raw/wave.png && file people/elon-musk/raw/wave.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cp --update=none-fail ~/.codex/generated_images/01a24380-c8dd-7962-bc87-41917e7627f2/exec-f0517444-5dc6-4c13-a782-4c82814f2d50.png people/elon-musk/raw/wave.png && file people/elon-musk/raw/wave.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 people/elon-musk/raw/wave.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
 

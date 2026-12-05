@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24352-21f4-7510-b300-fd85ac10e626/exec-64152a46-b987-455c-8b9f-76130f6132c0.png')
+source = Path('~/.codex/generated_images/01a24352-21f4-7510-b300-fd85ac10e626/exec-64152a46-b987-455c-8b9f-76130f6132c0.png')
 target = Path('people/elon-musk/raw/surprised.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -64,7 +64,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24352-21f4-7510-b300-fd85ac10e626/exec-64152a46-b987-455c-8b9f-76130f6132c0.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24352-21f4-7510-b300-fd85ac10e626/exec-64152a46-b987-455c-8b9f-76130f6132c0.png
 dst=people/elon-musk/raw/surprised.png
 cp --no-clobber --update=none-fail -- "$src" "$dst" && file "$dst" && cmp "$src" "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

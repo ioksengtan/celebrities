@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll check that `thinking.png` is available, then use the imagegen skill to generate one transparent PNG from the attached references.
 exec
-/bin/bash -lc 'test ! -e people/reid-hoffman/raw/thinking.png && test ! -L people/reid-hoffman/raw/thinking.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/reid-hoffman/raw/thinking.png && test ! -L people/reid-hoffman/raw/thinking.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -366,7 +366,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-source = Path('/home/box/.codex/generated_images/01a24250-a9e0-79d0-9692-fd7208802919/exec-9ef81e71-2280-47ec-ab24-c68b09bde320.png')
+source = Path('~/.codex/generated_images/01a24250-a9e0-79d0-9692-fd7208802919/exec-9ef81e71-2280-47ec-ab24-c68b09bde320.png')
 destination = Path('people/reid-hoffman/raw/thinking.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -381,7 +381,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 
 exec
 /bin/bash -lc "set -e -C
-reid_generated='/home/box/.codex/generated_images/01a24250-a9e0-79d0-9692-fd7208802919/exec-9ef81e71-2280-47ec-ab24-c68b09bde320.png'
+reid_generated='~/.codex/generated_images/01a24250-a9e0-79d0-9692-fd7208802919/exec-9ef81e71-2280-47ec-ab24-c68b09bde320.png'
 reid_destination='people/reid-hoffman/raw/thinking.png'
 file \""'$reid_generated"
 test -s "$reid_generated"
@@ -391,7 +391,7 @@ cmp "$reid_generated" "$reid_destination"
 file "$reid_destination"
 git status --short' in /workspace/celebrity-chibi-library-staging
  exited 128 in 0ms:
-/home/box/.codex/generated_images/01a24250-a9e0-79d0-9692-fd7208802919/exec-9ef81e71-2280-47ec-ab24-c68b09bde320.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24250-a9e0-79d0-9692-fd7208802919/exec-9ef81e71-2280-47ec-ab24-c68b09bde320.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/reid-hoffman/raw/thinking.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

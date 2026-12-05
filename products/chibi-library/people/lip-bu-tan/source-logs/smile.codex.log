@@ -41,7 +41,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one smile variant from the approved references. I’ll check the destination first so the existing file is preserved if it’s already there.
 exec
-/bin/bash -lc 'ls -ld people/lip-bu-tan/raw/smile.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/lip-bu-tan/raw/smile.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/lip-bu-tan/raw/smile.png': No such file or directory
 ---
@@ -365,7 +365,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24353-d08d-7922-8b3c-6acd9d4b29e8/exec-35021d86-251a-445c-9d62-199f59a6c2d4.png')
+src = Path('~/.codex/generated_images/01a24353-d08d-7922-8b3c-6acd9d4b29e8/exec-35021d86-251a-445c-9d62-199f59a6c2d4.png')
 dst = Path('people/lip-bu-tan/raw/smile.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.getchannel('A').getextrema() == (0,255)
@@ -382,7 +382,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-d08d-7922-8b3c-6acd9d4b29e8/exec-35021d86-251a-445c-9d62-199f59a6c2d4.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-d08d-7922-8b3c-6acd9d4b29e8/exec-35021d86-251a-445c-9d62-199f59a6c2d4.png
 dst=people/lip-bu-tan/raw/smile.png
 test -f "$src" && (set -C; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

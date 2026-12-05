@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent waving pose. I’ll check that `wave.png` is absent before generating and verify the saved PNG’s dimensions.
 exec
-/bin/bash -lc "cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+/bin/bash -lc "cat ~/.codex/skills/.system/imagegen/SKILL.md
 if [ -e people/lip-bu-tan/raw/wave.png ] || [ -L people/lip-bu-tan/raw/wave.png ]; then ls -ld people/lip-bu-tan/raw/wave.png; else echo 'Destination absent'; fi" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
@@ -366,7 +366,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24353-f56f-7682-860d-fef072e98e95/exec-2bb19c2b-2689-4b12-b787-25622466ce8e.png')
+source = Path('~/.codex/generated_images/01a24353-f56f-7682-860d-fef072e98e95/exec-2bb19c2b-2689-4b12-b787-25622466ce8e.png')
 target = Path('people/lip-bu-tan/raw/wave.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -384,11 +384,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-f56f-7682-860d-fef072e98e95/exec-2bb19c2b-2689-4b12-b787-25622466ce8e.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-f56f-7682-860d-fef072e98e95/exec-2bb19c2b-2689-4b12-b787-25622466ce8e.png
 dst=people/lip-bu-tan/raw/wave.png
 file "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24353-f56f-7682-860d-fef072e98e95/exec-2bb19c2b-2689-4b12-b787-25622466ce8e.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24353-f56f-7682-860d-fef072e98e95/exec-2bb19c2b-2689-4b12-b787-25622466ce8e.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/lip-bu-tan/raw/wave.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

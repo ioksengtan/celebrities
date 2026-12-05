@@ -41,7 +41,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one smile variant from the approved base. I’ll check the destination before generating.
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24351-4511-72c1-bc02-8926b5599447/exec-13eb66fc-8017-4a83-967f-6bdd90101e4f.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24351-4511-72c1-bc02-8926b5599447/exec-13eb66fc-8017-4a83-967f-6bdd90101e4f.png
 dest=people/tim-cook/raw/smile.png
 if [[ -e "$dest" || -L "$dest" ]]; then
   printf '"'%s\\n' 'Destination already exists'
@@ -49,7 +49,7 @@ if [[ -e "$dest" || -L "$dest" ]]; then
 fi
 file \""'$src" && (set -o noclobber; cat "$src" > "$dest") && cmp "$src" "$dest" && file "$dest"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24351-4511-72c1-bc02-8926b5599447/exec-13eb66fc-8017-4a83-967f-6bdd90101e4f.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24351-4511-72c1-bc02-8926b5599447/exec-13eb66fc-8017-4a83-967f-6bdd90101e4f.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/tim-cook/raw/smile.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

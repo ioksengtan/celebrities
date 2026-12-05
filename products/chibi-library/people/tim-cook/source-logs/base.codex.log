@@ -43,7 +43,7 @@ Rules:
 codex
 I’m using the imagegen skill. I’ll check that the destination is free, then use Tim Cook’s sheet for the character and Jensen Huang’s image for style only.
 exec
-/bin/bash -lc 'ls -ld people/tim-cook/raw/base.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/tim-cook/raw/base.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/tim-cook/raw/base.png': No such file or directory
 ---
@@ -363,12 +363,12 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "file '/home/box/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png'" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "file '~/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png'" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
 
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png' <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png' <<'PY'
 from pathlib import Path
 from PIL import Image
 import sys
@@ -391,7 +391,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "python3 - '/home/box/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png' <<'PY'
+/bin/bash -lc "python3 - '~/.codex/generated_images/01a2434f-135a-7ae1-9d62-f7b2d4e480ad/exec-e9b67a77-b843-4dd7-b640-dc9497cfe060.png' <<'PY'
 from pathlib import Path
 from PIL import Image
 import sys

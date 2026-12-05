@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to make the smiling pose from the approved references. I’ll check that the destination is free before generating.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/mark-zuckerberg/raw; test ! -e people/mark-zuckerberg/raw/smile.png && test ! -L people/mark-zuckerberg/raw/smile.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -ld people/mark-zuckerberg/raw; test ! -e people/mark-zuckerberg/raw/smile.png && test ! -L people/mark-zuckerberg/raw/smile.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -365,7 +365,7 @@ exec
 from PIL import Image
 from pathlib import Path
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24352-4e71-7720-a61f-421ba24edb15/exec-e8e618bd-5600-4365-a044-c407ef01310f.png')
+src = Path('~/.codex/generated_images/01a24352-4e71-7720-a61f-421ba24edb15/exec-e8e618bd-5600-4365-a044-c407ef01310f.png')
 dst = Path('people/mark-zuckerberg/raw/smile.png')
 with src.open('rb') as original, dst.open('xb') as saved:
     copyfileobj(original, saved)
@@ -376,7 +376,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24352-4e71-7720-a61f-421ba24edb15/exec-e8e618bd-5600-4365-a044-c407ef01310f.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24352-4e71-7720-a61f-421ba24edb15/exec-e8e618bd-5600-4365-a044-c407ef01310f.png
 dst=people/mark-zuckerberg/raw/smile.png
 test -r "$src" && (set -C; cat "$src" > "$dst") && file "$dst" && cmp "$src" "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

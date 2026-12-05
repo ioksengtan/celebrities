@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to edit the presenting pose, with the character sheet as the glasses reference.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -362,7 +362,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2422f-9738-7ae0-a4ad-7d7ebc078e82/exec-ee6f720e-14f4-4f91-8f32-2b5b99ab2e28.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2422f-9738-7ae0-a4ad-7d7ebc078e82/exec-ee6f720e-14f4-4f91-8f32-2b5b99ab2e28.png'
 dst='people/jensen-huang/raw/presenting.png'
 cp -- \""'$src" "$dst" && cmp -- "$src" "$dst" && file "$dst" && git status --short
 python -c '"'from PIL import Image; import sys; im=Image.open(sys.argv[1]); print(im.getchannel(\"A\").getextrema())' \""'$dst"' in /workspace/celebrity-chibi-library-staging

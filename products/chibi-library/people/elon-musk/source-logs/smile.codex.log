@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a2437c-e350-78d2-b012-86a1f7e23b40/exec-dddcc109-9c35-47f0-83a8-f736f6e9d818.png')
+src = Path('~/.codex/generated_images/01a2437c-e350-78d2-b012-86a1f7e23b40/exec-dddcc109-9c35-47f0-83a8-f736f6e9d818.png')
 dest = Path('people/elon-musk/raw/smile.png')
 if dest.exists() or dest.is_symlink():
     raise SystemExit('Destination already exists')
@@ -64,12 +64,12 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2437c-e350-78d2-b012-86a1f7e23b40/exec-dddcc109-9c35-47f0-83a8-f736f6e9d818.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2437c-e350-78d2-b012-86a1f7e23b40/exec-dddcc109-9c35-47f0-83a8-f736f6e9d818.png
 dest=people/elon-musk/raw/smile.png
 if [[ -e "$dest" || -L "$dest" ]]; then exit 1; fi
 file "$src" && cp --no-clobber "$src" "$dest" && cmp "$src" "$dest" && file "$dest"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2437c-e350-78d2-b012-86a1f7e23b40/exec-dddcc109-9c35-47f0-83a8-f736f6e9d818.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2437c-e350-78d2-b012-86a1f7e23b40/exec-dddcc109-9c35-47f0-83a8-f736f6e9d818.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/smile.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

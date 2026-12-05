@@ -44,7 +44,7 @@ Rules:
 codex
 I’ll use the imagegen skill. I’ll check that the destination is clear before generating one PNG.
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' <<'PY'
 from pathlib import Path
 from PIL import Image
 import shutil
@@ -72,10 +72,10 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc "file '/home/box/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' && cp --no-clobber --debug '/home/box/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' people/alan-kay/raw/base.png && cmp '/home/box/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' people/alan-kay/raw/base.png && file people/alan-kay/raw/base.png" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "file '~/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' && cp --no-clobber --debug '~/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' people/alan-kay/raw/base.png && cmp '~/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' people/alan-kay/raw/base.png && file people/alan-kay/raw/base.png" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
-'/home/box/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' -> 'people/alan-kay/raw/base.png'
+~/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+'~/.codex/generated_images/01a2434f-135a-7c31-bae5-9c22b05e1a85/exec-45a5b786-c914-41ec-81de-ed3ede9c1e5c.png' -> 'people/alan-kay/raw/base.png'
 copy offload: yes, reflink: unsupported, sparse detection: no
 people/alan-kay/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 

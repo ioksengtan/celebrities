@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll check that the destination is clear, then use the imagegen skill to create one transparent PNG from the approved references.
 exec
-/bin/bash -lc 'ls -ld people/elon-musk/raw/thinking.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/elon-musk/raw/thinking.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/elon-musk/raw/thinking.png': No such file or directory
 ---
@@ -367,7 +367,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a24352-1480-70c1-8cbc-9d82f2f3d6fc/exec-ded4cf70-fc84-4c32-bf00-e7d4d484bac4.png')
+source = Path('~/.codex/generated_images/01a24352-1480-70c1-8cbc-9d82f2f3d6fc/exec-ded4cf70-fc84-4c32-bf00-e7d4d484bac4.png')
 destination = Path('people/elon-musk/raw/thinking.png')
 with Image.open(source) as img:
     print(img.format, img.size, img.mode, img.getchannel('A').getextrema())
@@ -383,7 +383,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 import struct
 from pathlib import Path
-source = Path('/home/box/.codex/generated_images/01a24352-1480-70c1-8cbc-9d82f2f3d6fc/exec-ded4cf70-fc84-4c32-bf00-e7d4d484bac4.png')
+source = Path('~/.codex/generated_images/01a24352-1480-70c1-8cbc-9d82f2f3d6fc/exec-ded4cf70-fc84-4c32-bf00-e7d4d484bac4.png')
 destination = Path('people/elon-musk/raw/thinking.png')
 data = source.read_bytes()
 assert data.startswith(b'\\x89PNG\\r\\n\\x1a\\n')

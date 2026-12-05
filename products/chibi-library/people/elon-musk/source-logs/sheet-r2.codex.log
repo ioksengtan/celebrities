@@ -43,7 +43,7 @@ I’ll check whether the destination exists, then use the imagegen skill to gene
 exec
 /bin/bash -lc 'ls -ld people/elon-musk/raw
 if [ -e people/elon-musk/raw/sheet.png ] || [ -L people/elon-musk/raw/sheet.png ]; then echo DESTINATION_EXISTS; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 drwxr-xr-x 3 box box 4096 Dec  5 07:53 people/elon-musk/raw
 ---
@@ -363,9 +363,9 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/bash -lc "file '/home/box/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png'" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "file '~/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png'" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 exec
 /bin/bash -lc 'dest=people/elon-musk/raw/sheet.png
@@ -373,7 +373,7 @@ if [ -e "$dest" ] || [ -L "$dest" ]; then
   echo DESTINATION_EXISTS
   exit 1
 fi
-cp --no-clobber -- '"'/home/box/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png' \""'$dest" && cmp -- '"'/home/box/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png' \""'$dest" && file -- "$dest"' in /workspace/celebrity-chibi-library-staging
+cp --no-clobber -- '"'~/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png' \""'$dest" && cmp -- '"'~/.codex/generated_images/01a2437a-077e-75f1-a4bf-f04e3d19e4f1/exec-214ebc06-3cb0-4fd5-8817-6fde77a486eb.png' \""'$dest" && file -- "$dest"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 people/elon-musk/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 

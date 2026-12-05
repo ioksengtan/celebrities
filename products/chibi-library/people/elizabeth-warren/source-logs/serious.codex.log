@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2424f-9c30-73d1-bdf1-fc68fe949898/exec-264763b5-1d7e-4b84-a967-15d24e0b685d.png')
+source = Path('~/.codex/generated_images/01a2424f-9c30-73d1-bdf1-fc68fe949898/exec-264763b5-1d7e-4b84-a967-15d24e0b685d.png')
 target = Path('people/elizabeth-warren/raw/serious.png')
 try:
     with source.open('rb') as original, target.open('xb') as output:
@@ -65,7 +65,7 @@ exec
 from pathlib import Path
 import shutil
 import struct
-source = Path('/home/box/.codex/generated_images/01a2424f-9c30-73d1-bdf1-fc68fe949898/exec-264763b5-1d7e-4b84-a967-15d24e0b685d.png')
+source = Path('~/.codex/generated_images/01a2424f-9c30-73d1-bdf1-fc68fe949898/exec-264763b5-1d7e-4b84-a967-15d24e0b685d.png')
 target = Path('people/elizabeth-warren/raw/serious.png')
 try:
     with source.open('rb') as original, target.open('xb') as output:

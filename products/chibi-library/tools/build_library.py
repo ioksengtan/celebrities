@@ -19,8 +19,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 PEOPLE = ["jensen-huang", "elizabeth-warren", "satya-nadella", "reid-hoffman",
           "alan-kay", "lisa-su", "sam-altman", "tim-cook",
-          "elon-musk", "mark-zuckerberg", "jeff-bezos", "lip-bu-tan",
-          "sundar-pichai"]
+          "elon-musk", "mark-zuckerberg", "jeff-bezos", "lip-bu-tan"]
 
 MAIN_SIZE = 2048
 THUMB_SIZE = 512

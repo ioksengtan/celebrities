@@ -45,7 +45,7 @@ exec
 from PIL import Image
 from pathlib import Path
 import shutil
-src = Path('/home/box/.codex/generated_images/01a2424f-9c65-7d82-915c-8906cf883466/exec-da3ab132-c340-4288-893c-f6f2bbc856d8.png')
+src = Path('~/.codex/generated_images/01a2424f-9c65-7d82-915c-8906cf883466/exec-da3ab132-c340-4288-893c-f6f2bbc856d8.png')
 dst = Path('people/satya-nadella/raw/smile.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -63,7 +63,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 import struct
-src = Path('/home/box/.codex/generated_images/01a2424f-9c65-7d82-915c-8906cf883466/exec-da3ab132-c340-4288-893c-f6f2bbc856d8.png')
+src = Path('~/.codex/generated_images/01a2424f-9c65-7d82-915c-8906cf883466/exec-da3ab132-c340-4288-893c-f6f2bbc856d8.png')
 dst = Path('people/satya-nadella/raw/smile.png')
 data = src.read_bytes()
 w,h,depth,color = struct.unpack('>IIBB', data[16:26])

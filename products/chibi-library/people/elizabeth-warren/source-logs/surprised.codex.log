@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent image. I’ll check that the destination is free before generating it.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; if test -e people/elizabeth-warren/raw/surprised.png || test -L people/elizabeth-warren/raw/surprised.png; then echo EXISTS; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; if test -e people/elizabeth-warren/raw/surprised.png || test -L people/elizabeth-warren/raw/surprised.png; then echo EXISTS; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -365,7 +365,7 @@ exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2424f-9be7-7b23-abf4-54044f7f1598/exec-c68783ed-b30a-4c45-9c7b-60f7d7400feb.png')
+source = Path('~/.codex/generated_images/01a2424f-9be7-7b23-abf4-54044f7f1598/exec-c68783ed-b30a-4c45-9c7b-60f7d7400feb.png')
 destination = Path('people/elizabeth-warren/raw/surprised.png')
 data = source.read_bytes()
 try:
@@ -385,7 +385,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 import struct
-src = Path('/home/box/.codex/generated_images/01a2424f-9be7-7b23-abf4-54044f7f1598/exec-c68783ed-b30a-4c45-9c7b-60f7d7400feb.png')
+src = Path('~/.codex/generated_images/01a2424f-9be7-7b23-abf4-54044f7f1598/exec-c68783ed-b30a-4c45-9c7b-60f7d7400feb.png')
 dst = Path('people/elizabeth-warren/raw/surprised.png')
 data = src.read_bytes()
 assert data[:8] == b'\\x89PNG\\r\\n\\x1a\\n'

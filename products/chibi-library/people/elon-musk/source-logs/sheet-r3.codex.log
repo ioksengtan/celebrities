@@ -44,7 +44,7 @@ exec
 /bin/bash -lc "python -B - <<'PY'
 from pathlib import Path
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2437b-3b85-7693-8b78-56a56caefd66/exec-37d7577e-aa52-4398-83b2-64ded6f62bbf.png')
+source = Path('~/.codex/generated_images/01a2437b-3b85-7693-8b78-56a56caefd66/exec-37d7577e-aa52-4398-83b2-64ded6f62bbf.png')
 target = Path('people/elon-musk/raw/sheet.png')
 if target.exists() or target.is_symlink():
     raise SystemExit('Destination already exists')
@@ -68,7 +68,7 @@ exec
 /bin/bash -lc "python3 -B - <<'PY'
 from pathlib import Path
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2437b-3b85-7693-8b78-56a56caefd66/exec-37d7577e-aa52-4398-83b2-64ded6f62bbf.png')
+source = Path('~/.codex/generated_images/01a2437b-3b85-7693-8b78-56a56caefd66/exec-37d7577e-aa52-4398-83b2-64ded6f62bbf.png')
 target = Path('people/elon-musk/raw/sheet.png')
 if target.exists() or target.is_symlink():
     raise SystemExit('Destination already exists')

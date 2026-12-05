@@ -45,7 +45,7 @@ Subject: the same single full-body standard standing pose as the attached v2 bas
 codex
 I’ll use the imagegen skill to create one v3 base from the two references, then verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; git status --short; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; git status --short; ls -l people/jensen-huang/raw' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -370,7 +370,7 @@ drwxr-xr-x 2 box box    4096 Dec  5 01:48 v1-no-glasses
 drwxr-xr-x 2 box box    4096 Dec  5 01:59 v2-glasses
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24239-008e-7b72-a74d-004b301584db/exec-12ff5693-86ad-4b31-b844-66123a986368.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24239-008e-7b72-a74d-004b301584db/exec-12ff5693-86ad-4b31-b844-66123a986368.png'
 dst='people/jensen-huang/raw/base.png'
 cp -- \""'$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

@@ -42,7 +42,7 @@ codex
 I’ll use the imagegen skill to create one waving pose from the approved references. I’ll check that `wave.png` is absent before generating.
 exec
 /bin/bash -lc 'if [ -e people/elon-musk/raw/wave.png ] || [ -L people/elon-musk/raw/wave.png ]; then echo EXISTS; else echo ABSENT; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ABSENT
 ---
@@ -366,7 +366,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png')
+source = Path('~/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png')
 target = Path('people/elon-musk/raw/wave.png')
 with Image.open(source) as im:
     assert im.format == 'PNG' and im.width == im.height and im.getchannel('A').getextrema() == (0, 255)
@@ -380,12 +380,12 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png
 dst=people/elon-musk/raw/wave.png
 file "$src" && cp --no-clobber --verbose -- "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
-'/home/box/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png' -> 'people/elon-musk/raw/wave.png'
+~/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+'~/.codex/generated_images/01a24352-400b-7b92-82db-924e341f9895/exec-b2d7710f-fb2f-454d-befa-7c08db7c9bbf.png' -> 'people/elon-musk/raw/wave.png'
 people/elon-musk/raw/wave.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

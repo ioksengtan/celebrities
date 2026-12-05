@@ -45,7 +45,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one transparent PNG. I’ll check the destination before generating and verify the saved dimensions.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -376,7 +376,7 @@ exec
 from pathlib import Path
 import shutil
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2437f-115f-71f3-9c1d-22cb474c5246/exec-936c949b-3288-4555-8190-7e1958c44e4c.png')
+src = Path('~/.codex/generated_images/01a2437f-115f-71f3-9c1d-22cb474c5246/exec-936c949b-3288-4555-8190-7e1958c44e4c.png')
 dst = Path('people/elon-musk/raw/surprised.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -395,7 +395,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2437f-115f-71f3-9c1d-22cb474c5246/exec-936c949b-3288-4555-8190-7e1958c44e4c.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2437f-115f-71f3-9c1d-22cb474c5246/exec-936c949b-3288-4555-8190-7e1958c44e4c.png
 dst=people/elon-musk/raw/surprised.png
 if [[ -e "$dst" || -L "$dst" ]]; then
   echo '"'Destination already exists'

@@ -42,7 +42,7 @@ Rules:
 codex
 I’ll check whether `smile.png` already exists, then use the imagegen skill to create one transparent PNG from the approved references.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -382,7 +382,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24350-4363-7e52-8b50-fdb8f33a0f0f/exec-925f0fc7-1607-4a2c-8171-334c0fbe8316.png')
+src = Path('~/.codex/generated_images/01a24350-4363-7e52-8b50-fdb8f33a0f0f/exec-925f0fc7-1607-4a2c-8171-334c0fbe8316.png')
 dst = Path('people/alan-kay/raw/smile.png')
 with src.open('rb') as source:
     with dst.open('xb') as target:
@@ -394,7 +394,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24350-4363-7e52-8b50-fdb8f33a0f0f/exec-925f0fc7-1607-4a2c-8171-334c0fbe8316.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24350-4363-7e52-8b50-fdb8f33a0f0f/exec-925f0fc7-1607-4a2c-8171-334c0fbe8316.png
 dst=people/alan-kay/raw/smile.png
 if test -e "$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 (set -o noclobber; cat \""'$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging

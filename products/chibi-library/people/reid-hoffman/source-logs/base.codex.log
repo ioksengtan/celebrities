@@ -49,7 +49,7 @@ total 1528
 drwxr-xr-x 2 box box    4096 Dec  5 02:24 .
 drwxr-xr-x 4 box box    4096 Dec  5 02:22 ..
 -rw-r--r-- 1 box box 1552785 Dec  5 02:24 sheet.png
-drwxr-xr-x 140 box box 12288 Dec  5 02:25 /home/box/.codex/generated_images
+drwxr-xr-x 140 box box 12288 Dec  5 02:25 ~/.codex/generated_images
 
 exec
 /bin/bash -lc "python - <<'PY'

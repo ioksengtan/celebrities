@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one serious pose from the approved references. I’ll check the destination before generating and verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'if test -e people/mark-zuckerberg/raw/serious.png || test -L people/mark-zuckerberg/raw/serious.png; then echo EXISTS; else cat /home/box/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'if test -e people/mark-zuckerberg/raw/serious.png || test -L people/mark-zuckerberg/raw/serious.png; then echo EXISTS; else cat ~/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -366,7 +366,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24352-f971-75b3-a3ac-f3421d2090c0/exec-0381d2f7-e4a6-42f5-907e-4baad48b7368.png')
+source = Path('~/.codex/generated_images/01a24352-f971-75b3-a3ac-f3421d2090c0/exec-0381d2f7-e4a6-42f5-907e-4baad48b7368.png')
 destination = Path('people/mark-zuckerberg/raw/serious.png')
 with Image.open(source) as png:
     assert png.format == 'PNG' and png.width == png.height
@@ -384,7 +384,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'source=/home/box/.codex/generated_images/01a24352-f971-75b3-a3ac-f3421d2090c0/exec-0381d2f7-e4a6-42f5-907e-4baad48b7368.png
+/bin/bash -lc 'source=~/.codex/generated_images/01a24352-f971-75b3-a3ac-f3421d2090c0/exec-0381d2f7-e4a6-42f5-907e-4baad48b7368.png
 destination=people/mark-zuckerberg/raw/serious.png
 cp --update=none-fail -- "$source" "$destination" && cmp -- "$source" "$destination" && file -- "$destination"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:

@@ -48,7 +48,7 @@ from pathlib import Path
 from PIL import Image
 import shutil
 
-src = Path('/home/box/.codex/generated_images/01a24353-f3ce-7843-a101-0bf39f729aa4/exec-9c1a53da-dbab-4414-88bc-958312a00f6c.png')
+src = Path('~/.codex/generated_images/01a24353-f3ce-7843-a101-0bf39f729aa4/exec-9c1a53da-dbab-4414-88bc-958312a00f6c.png')
 dst = Path('people/lip-bu-tan/raw/serious.png')
 with Image.open(src) as img:
     assert img.format == 'PNG' and img.width == img.height
@@ -66,11 +66,11 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-f3ce-7843-a101-0bf39f729aa4/exec-9c1a53da-dbab-4414-88bc-958312a00f6c.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-f3ce-7843-a101-0bf39f729aa4/exec-9c1a53da-dbab-4414-88bc-958312a00f6c.png
 dst=people/lip-bu-tan/raw/serious.png
 file "$src" && test -f "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24353-f3ce-7843-a101-0bf39f729aa4/exec-9c1a53da-dbab-4414-88bc-958312a00f6c.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24353-f3ce-7843-a101-0bf39f729aa4/exec-9c1a53da-dbab-4414-88bc-958312a00f6c.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/lip-bu-tan/raw/serious.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

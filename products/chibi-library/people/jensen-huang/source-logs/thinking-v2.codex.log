@@ -51,7 +51,7 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 d274e349eba403c89e284414c61c72239b4165760df446780c475f727be5415e  people/jensen-huang/raw/v1-no-glasses/thinking.png
 
 exec
-/bin/bash -lc "cp -- \"/home/box/.codex/generated_images/01a2422e-7405-78d3-850f-c53871dce1b3/exec-93816e5a-e959-4a7c-9448-373b341429fe.png\" people/jensen-huang/raw/thinking.png && cmp \"/home/box/.codex/generated_images/01a2422e-7405-78d3-850f-c53871dce1b3/exec-93816e5a-e959-4a7c-9448-373b341429fe.png\" people/jensen-huang/raw/thinking.png && file people/jensen-huang/raw/thinking.png && python - <<'PY'
+/bin/bash -lc "cp -- \"~/.codex/generated_images/01a2422e-7405-78d3-850f-c53871dce1b3/exec-93816e5a-e959-4a7c-9448-373b341429fe.png\" people/jensen-huang/raw/thinking.png && cmp \"~/.codex/generated_images/01a2422e-7405-78d3-850f-c53871dce1b3/exec-93816e5a-e959-4a7c-9448-373b341429fe.png\" people/jensen-huang/raw/thinking.png && file people/jensen-huang/raw/thinking.png && python - <<'PY'
 from PIL import Image
 with Image.open('people/jensen-huang/raw/thinking.png') as im:
  print(im.size, im.mode, im.getchannel('A').getextrema(), im.getbbox())

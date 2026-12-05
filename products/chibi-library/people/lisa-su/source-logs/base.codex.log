@@ -47,7 +47,7 @@ exec
 import shutil
 from pathlib import Path
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2434f-1371-7ba0-a4d8-9d915dd39496/exec-c78789bd-96e5-4a01-8f32-bfc75b993441.png')
+src = Path('~/.codex/generated_images/01a2434f-1371-7ba0-a4d8-9d915dd39496/exec-c78789bd-96e5-4a01-8f32-bfc75b993441.png')
 dst = Path('people/lisa-su/raw/base.png')
 with src.open('rb') as source, dst.open('xb') as dest:
     shutil.copyfileobj(source, dest)
@@ -61,7 +61,7 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'cp --no-clobber /home/box/.codex/generated_images/01a2434f-1371-7ba0-a4d8-9d915dd39496/exec-c78789bd-96e5-4a01-8f32-bfc75b993441.png people/lisa-su/raw/base.png && file people/lisa-su/raw/base.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cp --no-clobber ~/.codex/generated_images/01a2434f-1371-7ba0-a4d8-9d915dd39496/exec-c78789bd-96e5-4a01-8f32-bfc75b993441.png people/lisa-su/raw/base.png && file people/lisa-su/raw/base.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 people/lisa-su/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 

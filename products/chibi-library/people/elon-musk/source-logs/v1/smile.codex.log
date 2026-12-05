@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill to edit the approved standing image. I’ll check that `smile.png` is absent before generating.
 exec
-/bin/bash -lc 'test ! -e people/elon-musk/raw/smile.png && test ! -L people/elon-musk/raw/smile.png && cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'test ! -e people/elon-musk/raw/smile.png && test ! -L people/elon-musk/raw/smile.png && cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -363,7 +363,7 @@ exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24351-eef6-7d82-803b-9224283938b9/exec-b7c8761e-4f21-4fd3-9c9b-b7334cd401e6.png')
+source = Path('~/.codex/generated_images/01a24351-eef6-7d82-803b-9224283938b9/exec-b7c8761e-4f21-4fd3-9c9b-b7334cd401e6.png')
 destination = Path('people/elon-musk/raw/smile.png')
 data = source.read_bytes()
 with Image.open(source) as im:
@@ -380,11 +380,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24351-eef6-7d82-803b-9224283938b9/exec-b7c8761e-4f21-4fd3-9c9b-b7334cd401e6.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24351-eef6-7d82-803b-9224283938b9/exec-b7c8761e-4f21-4fd3-9c9b-b7334cd401e6.png
 dst=people/elon-musk/raw/smile.png
 file "$src" && cp --update=none-fail -- "$src" "$dst" && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24351-eef6-7d82-803b-9224283938b9/exec-b7c8761e-4f21-4fd3-9c9b-b7334cd401e6.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24351-eef6-7d82-803b-9224283938b9/exec-b7c8761e-4f21-4fd3-9c9b-b7334cd401e6.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/smile.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

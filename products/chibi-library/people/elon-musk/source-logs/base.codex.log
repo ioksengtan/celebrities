@@ -44,7 +44,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check whether the destination exists before generating the PNG.
 exec
-/bin/bash -lc 'ls -ld people/elon-musk/raw/base.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/elon-musk/raw/base.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/elon-musk/raw/base.png': No such file or directory
 ---
@@ -368,7 +368,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a2437c-e34c-7aa0-aa70-726a7b04fad1/exec-d9342b02-b480-46dc-8164-1829e76e5b44.png')
+src = Path('~/.codex/generated_images/01a2437c-e34c-7aa0-aa70-726a7b04fad1/exec-d9342b02-b480-46dc-8164-1829e76e5b44.png')
 dst = Path('people/elon-musk/raw/base.png')
 with Image.open(src) as im:
     assert im.format == 'PNG'
@@ -384,7 +384,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a2437c-e34c-7aa0-aa70-726a7b04fad1/exec-d9342b02-b480-46dc-8164-1829e76e5b44.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a2437c-e34c-7aa0-aa70-726a7b04fad1/exec-d9342b02-b480-46dc-8164-1829e76e5b44.png'
 dst='people/elon-musk/raw/base.png'
 if [[ -e \""'$dst" || -L "$dst" ]]; then
   printf '"'Destination already exists\\n'
@@ -392,7 +392,7 @@ if [[ -e \""'$dst" || -L "$dst" ]]; then
 fi
 file \""'$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2437c-e34c-7aa0-aa70-726a7b04fad1/exec-d9342b02-b480-46dc-8164-1829e76e5b44.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2437c-e34c-7aa0-aa70-726a7b04fad1/exec-d9342b02-b480-46dc-8164-1829e76e5b44.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/base.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

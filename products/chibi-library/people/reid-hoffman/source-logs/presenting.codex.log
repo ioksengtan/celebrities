@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24250-c05e-7870-9467-43e27accd779/exec-07b6b6b9-6059-48f1-b393-73c892c15941.png')
+src = Path('~/.codex/generated_images/01a24250-c05e-7870-9467-43e27accd779/exec-07b6b6b9-6059-48f1-b393-73c892c15941.png')
 dst = Path('people/reid-hoffman/raw/presenting.png')
 with Image.open(src) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -70,7 +70,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 import struct
-src = Path('/home/box/.codex/generated_images/01a24250-c05e-7870-9467-43e27accd779/exec-07b6b6b9-6059-48f1-b393-73c892c15941.png')
+src = Path('~/.codex/generated_images/01a24250-c05e-7870-9467-43e27accd779/exec-07b6b6b9-6059-48f1-b393-73c892c15941.png')
 dst = Path('people/reid-hoffman/raw/presenting.png')
 data = src.read_bytes()
 assert data[:8] == b'\\x89PNG\\r\\n\\x1a\\n'

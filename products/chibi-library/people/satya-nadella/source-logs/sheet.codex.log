@@ -40,7 +40,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one transparent turnaround sheet. I’ll check whether the destination exists before generating.
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png' <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png' <<'PY'
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
@@ -59,7 +59,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc "file '/home/box/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png' && python3 - '/home/box/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png' <<'PY'
+/bin/bash -lc "file '~/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png' && python3 - '~/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png' <<'PY'
 from pathlib import Path
 from shutil import copyfileobj
 import sys
@@ -72,7 +72,7 @@ with source.open(\"rb\") as src, dest.open(\"xb\") as dst:
 assert source.read_bytes() == dest.read_bytes()
 PY" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png: PNG image data, 2172 x 724, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2424b-8255-7573-94fc-f8d5f9518468/exec-49e428da-0d6d-469d-be76-0decf6e6a19a.png: PNG image data, 2172 x 724, 8-bit/color RGBA, non-interlaced
 
 codex
 Saved one transparent turnaround sheet to [sheet.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/sheet.png) using the built-in `image_gen` tool.

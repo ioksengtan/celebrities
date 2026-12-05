@@ -46,7 +46,7 @@ exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2424f-9bf7-7420-b19c-3e6784f9a1ee/exec-9cfd5112-5a01-468d-bfd4-a485d378d5f1.png')
+src = Path('~/.codex/generated_images/01a2424f-9bf7-7420-b19c-3e6784f9a1ee/exec-9cfd5112-5a01-468d-bfd4-a485d378d5f1.png')
 dst = Path('people/elizabeth-warren/raw/thinking.png')
 data = src.read_bytes()
 with dst.open('xb') as output:
@@ -64,7 +64,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a2424f-9bf7-7420-b19c-3e6784f9a1ee/exec-9cfd5112-5a01-468d-bfd4-a485d378d5f1.png')
+src = Path('~/.codex/generated_images/01a2424f-9bf7-7420-b19c-3e6784f9a1ee/exec-9cfd5112-5a01-468d-bfd4-a485d378d5f1.png')
 dst = Path('people/elizabeth-warren/raw/thinking.png')
 data = src.read_bytes()
 assert data[:8] == b'\\x89PNG\\r\\n\\x1a\\n' and data[12:16] == b'IHDR'

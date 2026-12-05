@@ -41,7 +41,7 @@ Rules:
 codex
 I’ll use the imagegen skill and check whether `smile.png` already exists before generating.
 exec
-/bin/bash -lc 'ls -ld people/lisa-su/raw/smile.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/lisa-su/raw/smile.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/lisa-su/raw/smile.png': No such file or directory
 ---
@@ -365,7 +365,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-src = Path('/home/box/.codex/generated_images/01a24350-4383-7c41-b220-b080e849127f/exec-fa92c16f-3e0d-4472-8d28-5e241dd6d94e.png')
+src = Path('~/.codex/generated_images/01a24350-4383-7c41-b220-b080e849127f/exec-fa92c16f-3e0d-4472-8d28-5e241dd6d94e.png')
 dst = Path('people/lisa-su/raw/smile.png')
 with Image.open(src) as im:
     print(im.format, im.size, im.mode, im.getchannel('A').getextrema())
@@ -377,7 +377,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 
 exec
 /bin/bash -lc 'set -e
-src=/home/box/.codex/generated_images/01a24350-4383-7c41-b220-b080e849127f/exec-fa92c16f-3e0d-4472-8d28-5e241dd6d94e.png
+src=~/.codex/generated_images/01a24350-4383-7c41-b220-b080e849127f/exec-fa92c16f-3e0d-4472-8d28-5e241dd6d94e.png
 dst=people/lisa-su/raw/smile.png
 file "$src"
 test -r "$src"
@@ -386,7 +386,7 @@ cat "$src" > "$dst"
 cmp "$src" "$dst"
 file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24350-4383-7c41-b220-b080e849127f/exec-fa92c16f-3e0d-4472-8d28-5e241dd6d94e.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24350-4383-7c41-b220-b080e849127f/exec-fa92c16f-3e0d-4472-8d28-5e241dd6d94e.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/lisa-su/raw/smile.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

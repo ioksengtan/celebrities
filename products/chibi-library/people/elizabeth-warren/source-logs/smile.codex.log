@@ -41,7 +41,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one smile variant. I’ll check the destination first so an existing file stays intact.
 exec
-/bin/bash -lc 'ls -ld people/elizabeth-warren/raw/smile.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/elizabeth-warren/raw/smile.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/elizabeth-warren/raw/smile.png': No such file or directory
 ---
@@ -365,7 +365,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a2424f-9bdb-7eb0-a887-8f5ecfbdd47e/exec-e607c673-1932-4d54-a1b7-2d7ac8e82ca6.png')
+src = Path('~/.codex/generated_images/01a2424f-9bdb-7eb0-a887-8f5ecfbdd47e/exec-e607c673-1932-4d54-a1b7-2d7ac8e82ca6.png')
 dst = Path('people/elizabeth-warren/raw/smile.png')
 with Image.open(src) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -384,7 +384,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a2424f-9bdb-7eb0-a887-8f5ecfbdd47e/exec-e607c673-1932-4d54-a1b7-2d7ac8e82ca6.png')
+src = Path('~/.codex/generated_images/01a2424f-9bdb-7eb0-a887-8f5ecfbdd47e/exec-e607c673-1932-4d54-a1b7-2d7ac8e82ca6.png')
 dst = Path('people/elizabeth-warren/raw/smile.png')
 with src.open('rb') as original:
     header = original.read(29)

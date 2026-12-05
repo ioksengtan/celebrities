@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-source = Path('/home/box/.codex/generated_images/01a24352-f8d7-72d1-b5f8-8c0845178b98/exec-c9dccee3-fa53-4f22-b896-84650e827061.png')
+source = Path('~/.codex/generated_images/01a24352-f8d7-72d1-b5f8-8c0845178b98/exec-c9dccee3-fa53-4f22-b896-84650e827061.png')
 destination = Path('people/mark-zuckerberg/raw/surprised.png')
 with Image.open(source) as image:
     assert image.format == 'PNG' and image.width == image.height
@@ -65,7 +65,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 import struct
-source = Path('/home/box/.codex/generated_images/01a24352-f8d7-72d1-b5f8-8c0845178b98/exec-c9dccee3-fa53-4f22-b896-84650e827061.png')
+source = Path('~/.codex/generated_images/01a24352-f8d7-72d1-b5f8-8c0845178b98/exec-c9dccee3-fa53-4f22-b896-84650e827061.png')
 destination = Path('people/mark-zuckerberg/raw/surprised.png')
 data = source.read_bytes()
 assert data[:8] == b'\\x89PNG\\r\\n\\x1a\\n' and data[12:16] == b'IHDR'

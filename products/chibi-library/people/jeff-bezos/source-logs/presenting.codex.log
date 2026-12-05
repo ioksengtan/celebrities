@@ -44,15 +44,15 @@ Rules:
 codex
 I’ll use the imagegen skill to create one presenting pose. I’ll check the destination before generating and verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'file /home/box/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5/*.png' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'file ~/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5/*.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5/exec-7473d7bc-d80f-4baa-a1b3-2dbbc3e32e0d.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5/exec-7473d7bc-d80f-4baa-a1b3-2dbbc3e32e0d.png: PNG image data, 887 x 1774, 8-bit/color RGBA, non-interlaced
 
 exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
-source, = Path('/home/box/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5').glob('*.png')
+source, = Path('~/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5').glob('*.png')
 destination = Path('people/jeff-bezos/raw/presenting.png')
 with Image.open(source) as image:
     left, top, right, bottom = image.getchannel('A').getbbox()
@@ -74,7 +74,7 @@ exec
 /bin/bash -lc "python3 - <<'PY'
 from pathlib import Path
 from PIL import Image
-source, = Path('/home/box/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5').glob('*.png')
+source, = Path('~/.codex/generated_images/01a24353-c335-7ab2-b460-0bdf98b92fc5').glob('*.png')
 destination = Path('people/jeff-bezos/raw/presenting.png')
 with Image.open(source) as image:
     left, top, right, bottom = image.getchannel('A').getbbox()

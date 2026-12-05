@@ -45,7 +45,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
 
-source = Path('/home/box/.codex/generated_images/01a2434c-33e6-7560-9476-145e72d34731/exec-9ebdcba4-be67-4326-b133-50debbc83e94.png')
+source = Path('~/.codex/generated_images/01a2434c-33e6-7560-9476-145e72d34731/exec-9ebdcba4-be67-4326-b133-50debbc83e94.png')
 destination = Path('people/lisa-su/raw/sheet.png')
 try:
     with source.open('rb') as original, destination.open('xb') as saved:
@@ -62,9 +62,9 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'if cp --no-clobber --verbose /home/box/.codex/generated_images/01a2434c-33e6-7560-9476-145e72d34731/exec-9ebdcba4-be67-4326-b133-50debbc83e94.png people/lisa-su/raw/sheet.png; then file people/lisa-su/raw/sheet.png; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'if cp --no-clobber --verbose ~/.codex/generated_images/01a2434c-33e6-7560-9476-145e72d34731/exec-9ebdcba4-be67-4326-b133-50debbc83e94.png people/lisa-su/raw/sheet.png; then file people/lisa-su/raw/sheet.png; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-'/home/box/.codex/generated_images/01a2434c-33e6-7560-9476-145e72d34731/exec-9ebdcba4-be67-4326-b133-50debbc83e94.png' -> 'people/lisa-su/raw/sheet.png'
+'~/.codex/generated_images/01a2434c-33e6-7560-9476-145e72d34731/exec-9ebdcba4-be67-4326-b133-50debbc83e94.png' -> 'people/lisa-su/raw/sheet.png'
 people/lisa-su/raw/sheet.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

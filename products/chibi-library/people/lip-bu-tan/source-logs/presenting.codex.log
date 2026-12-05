@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one presenting pose from the supplied references. I’ll check that the destination is clear before generating.
 exec
-/bin/bash -lc "cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+/bin/bash -lc "cat ~/.codex/skills/.system/imagegen/SKILL.md
 ls -ld people/lip-bu-tan/raw/presenting.png
 printf '%s\\n' \""'$CODEX_HOME"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
@@ -366,7 +366,7 @@ ls: cannot access 'people/lip-bu-tan/raw/presenting.png': No such file or direct
 
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24353-f717-7232-b5d6-a660a677aab0/exec-0bf68f22-0c7e-4074-abde-d7d238f36bd0.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24353-f717-7232-b5d6-a660a677aab0/exec-0bf68f22-0c7e-4074-abde-d7d238f36bd0.png'
 dst='people/lip-bu-tan/raw/presenting.png'
 if [ -e \""'$dst" ] || [ -L "$dst" ]; then
   printf '"'Destination already exists\\n'

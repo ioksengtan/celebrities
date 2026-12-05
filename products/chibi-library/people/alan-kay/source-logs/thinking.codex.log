@@ -44,11 +44,11 @@ Rules:
 codex
 I’ll use the imagegen skill to create one thinking pose from the approved references. I’ll check the destination first and verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc "pwd; ls -ld people/alan-kay/raw /home/box/.codex /mnt/data; ls -l people/alan-kay/raw; sed -n '108,128p' /home/box/.codex/skills/.system/imagegen/SKILL.md" in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc "pwd; ls -ld people/alan-kay/raw ~/.codex /mnt/data; ls -l people/alan-kay/raw; sed -n '108,128p' ~/.codex/skills/.system/imagegen/SKILL.md" in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 /workspace/celebrity-chibi-library-staging
 ls: cannot access '/mnt/data': No such file or directory
-drwxr-xr-x 11 box box 4096 Dec  5 07:07 /home/box/.codex
+drwxr-xr-x 11 box box 4096 Dec  5 07:07 ~/.codex
 drwxr-xr-x  2 box box 4096 Dec  5 07:07 people/alan-kay/raw
 total 2064
 -rw-r--r-- 1 box box  629814 Dec  5 07:07 base.png
@@ -81,7 +81,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
 
-source = Path(\"/home/box/.codex/generated_images/01a24350-43a0-75e0-b1c3-0141cace53f9/exec-264bbd06-9269-4efa-8743-e7c71d122b19.png\")
+source = Path(\"~/.codex/generated_images/01a24350-43a0-75e0-b1c3-0141cace53f9/exec-264bbd06-9269-4efa-8743-e7c71d122b19.png\")
 destination = Path(\"people/alan-kay/raw/thinking.png\")
 try:
     with source.open(\"rb\") as incoming, destination.open(\"xb\") as outgoing:
@@ -101,7 +101,7 @@ from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
 
-source = Path(\"/home/box/.codex/generated_images/01a24350-43a0-75e0-b1c3-0141cace53f9/exec-264bbd06-9269-4efa-8743-e7c71d122b19.png\")
+source = Path(\"~/.codex/generated_images/01a24350-43a0-75e0-b1c3-0141cace53f9/exec-264bbd06-9269-4efa-8743-e7c71d122b19.png\")
 destination = Path(\"people/alan-kay/raw/thinking.png\")
 try:
     with source.open(\"rb\") as incoming, destination.open(\"xb\") as outgoing:

@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll check that `serious.png` is available, then use the imagegen skill to create one transparent image from the supplied references.
 exec
-/bin/bash -lc 'ls -ld people/reid-hoffman/raw/serious.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/reid-hoffman/raw/serious.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/reid-hoffman/raw/serious.png': No such file or directory
 ---
@@ -367,7 +367,7 @@ exec
 from PIL import Image
 from pathlib import Path
 from shutil import copyfileobj
-src = Path('/home/box/.codex/generated_images/01a24250-b00d-7d23-94f5-cc9c72538510/exec-c31275a7-d0aa-4918-9053-c1b562cb2a0b.png')
+src = Path('~/.codex/generated_images/01a24250-b00d-7d23-94f5-cc9c72538510/exec-c31275a7-d0aa-4918-9053-c1b562cb2a0b.png')
 dst = Path('people/reid-hoffman/raw/serious.png')
 with Image.open(src) as im:
     assert im.format == 'PNG' and im.width == im.height
@@ -386,7 +386,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-src = Path('/home/box/.codex/generated_images/01a24250-b00d-7d23-94f5-cc9c72538510/exec-c31275a7-d0aa-4918-9053-c1b562cb2a0b.png')
+src = Path('~/.codex/generated_images/01a24250-b00d-7d23-94f5-cc9c72538510/exec-c31275a7-d0aa-4918-9053-c1b562cb2a0b.png')
 dst = Path('people/reid-hoffman/raw/serious.png')
 with src.open('rb') as original:
     header = original.read(26)

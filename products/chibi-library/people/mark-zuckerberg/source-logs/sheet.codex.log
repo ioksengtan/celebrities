@@ -40,7 +40,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one turnaround sheet. I’ll check the destination before generating and verify the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -378,7 +378,7 @@ exec
 /bin/bash -lc "python -B - <<'PY'
 from pathlib import Path
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a2434c-33e8-7682-afa9-6c18420be312/exec-fecbbef2-85ad-4b75-b12f-71b2275bd906.png')
+source = Path('~/.codex/generated_images/01a2434c-33e8-7682-afa9-6c18420be312/exec-fecbbef2-85ad-4b75-b12f-71b2275bd906.png')
 dest = Path('people/mark-zuckerberg/raw/sheet.png')
 if dest.exists() or dest.is_symlink():
     raise SystemExit('Destination already exists. Stopped.')
@@ -400,7 +400,7 @@ exec
 /bin/bash -lc "python3 -B - <<'PY'
 from pathlib import Path
 from struct import unpack
-source = Path('/home/box/.codex/generated_images/01a2434c-33e8-7682-afa9-6c18420be312/exec-fecbbef2-85ad-4b75-b12f-71b2275bd906.png')
+source = Path('~/.codex/generated_images/01a2434c-33e8-7682-afa9-6c18420be312/exec-fecbbef2-85ad-4b75-b12f-71b2275bd906.png')
 dest = Path('people/mark-zuckerberg/raw/sheet.png')
 if dest.exists() or dest.is_symlink():
     raise SystemExit('Destination already exists. Stopped.')

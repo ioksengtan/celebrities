@@ -75,7 +75,7 @@ drwxr-xr-x 3 box box    4096 Dec  5 07:58 rejected
 -rw-r--r-- 1 box box  615103 Dec  5 07:59 thinking.png
 
 exec
-/bin/bash -c "python - '/home/box/.codex/generated_images/01a24380-c8c7-76e2-8f26-fc0c1e5825ad/exec-6cc49759-a85c-414c-a714-6b92a4da8011.png' <<'PY'
+/bin/bash -c "python - '~/.codex/generated_images/01a24380-c8c7-76e2-8f26-fc0c1e5825ad/exec-6cc49759-a85c-414c-a714-6b92a4da8011.png' <<'PY'
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
@@ -101,7 +101,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -c "src='/home/box/.codex/generated_images/01a24380-c8c7-76e2-8f26-fc0c1e5825ad/exec-6cc49759-a85c-414c-a714-6b92a4da8011.png'
+/bin/bash -c "src='~/.codex/generated_images/01a24380-c8c7-76e2-8f26-fc0c1e5825ad/exec-6cc49759-a85c-414c-a714-6b92a4da8011.png'
 dst=people/elon-musk/raw/serious.png
 if test -e \""'$dst" || test -L "$dst"; then
   printf '"'Destination already exists: %s\\n' \""'$dst"
@@ -109,7 +109,7 @@ if test -e \""'$dst" || test -L "$dst"; then
 fi
 file "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24380-c8c7-76e2-8f26-fc0c1e5825ad/exec-6cc49759-a85c-414c-a714-6b92a4da8011.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24380-c8c7-76e2-8f26-fc0c1e5825ad/exec-6cc49759-a85c-414c-a714-6b92a4da8011.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/serious.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24352-fa07-78f0-931f-5a4ead9093f6/exec-ff9041b8-c5e5-419a-9b27-6846f151286f.png')
+source = Path('~/.codex/generated_images/01a24352-fa07-78f0-931f-5a4ead9093f6/exec-ff9041b8-c5e5-419a-9b27-6846f151286f.png')
 destination = Path('people/mark-zuckerberg/raw/presenting.png')
 if destination.exists() or destination.is_symlink():
     raise SystemExit(f'Destination already exists: {destination}')
@@ -66,7 +66,7 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24352-fa07-78f0-931f-5a4ead9093f6/exec-ff9041b8-c5e5-419a-9b27-6846f151286f.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24352-fa07-78f0-931f-5a4ead9093f6/exec-ff9041b8-c5e5-419a-9b27-6846f151286f.png
 dst=people/mark-zuckerberg/raw/presenting.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then echo '"'Destination already exists'; exit 1; fi
 cp -n -- \""'$src" "$dst" && cmp -- "$src" "$dst" && file -- "$dst"

@@ -38,7 +38,7 @@ Subject: a single full-body standing figure of this SAME chibi man, facing forwa
 codex
 I’ll use the imagegen skill to create one full-body waving pose, then verify the PNG saved to the library.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw; ls -l /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md; ls -l people/jensen-huang/raw; ls -l /workspace/evidence/jensen-huang-hearing-chibi-sample-20261205/art' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -378,7 +378,7 @@ total 10800
 -rw-r--r-- 1 box box 1400823 Dec  5 00:54 sheet.png
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24226-d911-7252-9628-498e26cbc135/exec-2d9e1f9c-a235-4b1e-b672-2ef7e593ac0a.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24226-d911-7252-9628-498e26cbc135/exec-2d9e1f9c-a235-4b1e-b672-2ef7e593ac0a.png
 dst=people/jensen-huang/raw/wave.png
 test ! -e "$dst" && cp -- "$src" "$dst" && cmp -- "$src" "$dst" && python -c '"'from PIL import Image; import sys; i=Image.open(sys.argv[1]); i.load(); print(i.format, i.size, i.mode, i.getchannel(\"A\").getextrema())' \""'$dst"' in /workspace/celebrity-chibi-library-staging
  exited 127 in 0ms:

@@ -43,7 +43,7 @@ Rules:
 codex
 I’ll use the imagegen skill to create one serious-expression variant, then check the saved PNG’s dimensions and transparency.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md && ls -ld people/satya-nadella/raw && if test -e people/satya-nadella/raw/serious.png || test -L people/satya-nadella/raw/serious.png; then ls -ld people/satya-nadella/raw/serious.png; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md && ls -ld people/satya-nadella/raw && if test -e people/satya-nadella/raw/serious.png || test -L people/satya-nadella/raw/serious.png; then ls -ld people/satya-nadella/raw/serious.png; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -363,7 +363,7 @@ If installation is not possible in this environment, tell the user which depende
 drwxr-xr-x 2 box box 4096 Dec  5 02:28 people/satya-nadella/raw
 
 exec
-/bin/bash -lc "src='/home/box/.codex/generated_images/01a24250-8606-7792-bdd2-31259c0d7f55/exec-e3bc1e6e-e2b3-4025-b7a7-e019610b1748.png'
+/bin/bash -lc "src='~/.codex/generated_images/01a24250-8606-7792-bdd2-31259c0d7f55/exec-e3bc1e6e-e2b3-4025-b7a7-e019610b1748.png'
 dst='people/satya-nadella/raw/serious.png'
 if test -e \""'$dst" || test -L "$dst"; then echo '"'Destination already exists'; exit 1; fi
 cp -n -- \""'$src" "$dst" && cmp -- "$src" "$dst" && python -c '"'from PIL import Image; import sys; im=Image.open(sys.argv[1]); im.load(); print(im.format, im.size, im.mode, im.getchannel(\"A\").getextrema(), im.getchannel(\"A\").getbbox())' \""'$dst"' in /workspace/celebrity-chibi-library-staging

@@ -42,7 +42,7 @@ Rules:
 codex
 I’ll check whether `wave.png` already exists, then use the imagegen skill to generate one transparent PNG from the approved references.
 exec
-/bin/bash -lc 'ls -ld people/alan-kay/raw/wave.png; cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'ls -ld people/alan-kay/raw/wave.png; cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ls: cannot access 'people/alan-kay/raw/wave.png': No such file or directory
 ---
@@ -366,7 +366,7 @@ exec
 from pathlib import Path
 from PIL import Image
 from shutil import copyfileobj
-source = Path('/home/box/.codex/generated_images/01a24350-436c-7253-a071-d16b0d5bb66a/exec-1080ba73-5a60-4f9d-8b63-95d597affbae.png')
+source = Path('~/.codex/generated_images/01a24350-436c-7253-a071-d16b0d5bb66a/exec-1080ba73-5a60-4f9d-8b63-95d597affbae.png')
 dest = Path('people/alan-kay/raw/wave.png')
 with source.open('rb') as src, dest.open('xb') as out:
     copyfileobj(src, out)
@@ -381,7 +381,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from struct import unpack
-source = Path('/home/box/.codex/generated_images/01a24350-436c-7253-a071-d16b0d5bb66a/exec-1080ba73-5a60-4f9d-8b63-95d597affbae.png')
+source = Path('~/.codex/generated_images/01a24350-436c-7253-a071-d16b0d5bb66a/exec-1080ba73-5a60-4f9d-8b63-95d597affbae.png')
 dest = Path('people/alan-kay/raw/wave.png')
 with source.open('rb') as src, dest.open('xb') as out:
     copyfileobj(src, out)

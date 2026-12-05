@@ -41,7 +41,7 @@ Rules:
 codex
 I’m using the imagegen skill to create one waving pose from the approved Reid Hoffman references. I’ll check the destination before generating.
 exec
-/bin/bash -lc 'cat /home/box/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -368,7 +368,7 @@ exec
 /bin/bash -lc "python - <<'PY'
 from pathlib import Path
 from PIL import Image
-src = Path('/home/box/.codex/generated_images/01a24250-b93e-7bf3-a5f8-2a789e6e4d42/exec-58dace44-2dee-438e-8020-741d10eb9175.png')
+src = Path('~/.codex/generated_images/01a24250-b93e-7bf3-a5f8-2a789e6e4d42/exec-58dace44-2dee-438e-8020-741d10eb9175.png')
 dst = Path('people/reid-hoffman/raw/wave.png')
 if dst.exists() or dst.is_symlink():
     raise SystemExit(f'Destination already exists: {dst}')
@@ -391,7 +391,7 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24250-b93e-7bf3-a5f8-2a789e6e4d42/exec-58dace44-2dee-438e-8020-741d10eb9175.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24250-b93e-7bf3-a5f8-2a789e6e4d42/exec-58dace44-2dee-438e-8020-741d10eb9175.png
 dst=people/reid-hoffman/raw/wave.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then
   printf '"'Destination already exists: %s\\n' \""'$dst"
@@ -399,7 +399,7 @@ if [ -e "$dst" ] || [ -L "$dst" ]; then
 fi
 file "$src" && cp --no-clobber -- "$src" "$dst" && cmp -- "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24250-b93e-7bf3-a5f8-2a789e6e4d42/exec-58dace44-2dee-438e-8020-741d10eb9175.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24250-b93e-7bf3-a5f8-2a789e6e4d42/exec-58dace44-2dee-438e-8020-741d10eb9175.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/reid-hoffman/raw/wave.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

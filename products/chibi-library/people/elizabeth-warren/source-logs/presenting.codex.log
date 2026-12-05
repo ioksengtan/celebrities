@@ -44,7 +44,7 @@ codex
 I’ll use the imagegen skill to create one transparent presenting pose. I’ll check the destination before generating and verify the saved PNG’s dimensions.
 exec
 /bin/bash -lc 'if test -e people/elizabeth-warren/raw/presenting.png || test -L people/elizabeth-warren/raw/presenting.png; then echo EXISTS; else echo ABSENT; fi
-cat /home/box/.codex/skills/.system/imagegen/SKILL.md
+cat ~/.codex/skills/.system/imagegen/SKILL.md
 ls -l people/elizabeth-warren/raw/{sheet,base}.png people/jensen-huang/raw/base.png' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ABSENT
@@ -368,7 +368,7 @@ If installation is not possible in this environment, tell the user which depende
 -rw-r--r-- 1 box box  669176 Dec  5 02:14 people/jensen-huang/raw/base.png
 
 exec
-/bin/bash -lc "python - '/home/box/.codex/generated_images/01a2424f-9c49-7ab0-b1c0-ce4530b3b94e/exec-dcbc718f-12ec-4316-8533-c459aa6e7603.png' people/elizabeth-warren/raw/presenting.png <<'PY'
+/bin/bash -lc "python - '~/.codex/generated_images/01a2424f-9c49-7ab0-b1c0-ce4530b3b94e/exec-dcbc718f-12ec-4316-8533-c459aa6e7603.png' people/elizabeth-warren/raw/presenting.png <<'PY'
 import os
 import shutil
 import struct
@@ -394,7 +394,7 @@ fatal: not a git repository (or any parent up to mount point /)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 
 exec
-/bin/bash -lc "python3 - '/home/box/.codex/generated_images/01a2424f-9c49-7ab0-b1c0-ce4530b3b94e/exec-dcbc718f-12ec-4316-8533-c459aa6e7603.png' people/elizabeth-warren/raw/presenting.png <<'PY'
+/bin/bash -lc "python3 - '~/.codex/generated_images/01a2424f-9c49-7ab0-b1c0-ce4530b3b94e/exec-dcbc718f-12ec-4316-8533-c459aa6e7603.png' people/elizabeth-warren/raw/presenting.png <<'PY'
 import os
 import shutil
 import struct

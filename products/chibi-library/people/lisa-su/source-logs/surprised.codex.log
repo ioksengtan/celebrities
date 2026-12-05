@@ -47,7 +47,7 @@ exec
 from pathlib import Path
 from shutil import copyfileobj
 from PIL import Image
-source = Path('/home/box/.codex/generated_images/01a24350-43ca-7ab3-9c2e-d0e02d9d9dd5/exec-3660d348-21f5-4906-9123-6bbea617b9d6.png')
+source = Path('~/.codex/generated_images/01a24350-43ca-7ab3-9c2e-d0e02d9d9dd5/exec-3660d348-21f5-4906-9123-6bbea617b9d6.png')
 destination = Path('people/lisa-su/raw/surprised.png')
 try:
     with source.open('rb') as reader, destination.open('xb') as writer:
@@ -62,7 +62,7 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24350-43ca-7ab3-9c2e-d0e02d9d9dd5/exec-3660d348-21f5-4906-9123-6bbea617b9d6.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24350-43ca-7ab3-9c2e-d0e02d9d9dd5/exec-3660d348-21f5-4906-9123-6bbea617b9d6.png
 dst=people/lisa-su/raw/surprised.png
 if [ -e "$dst" ] || [ -L "$dst" ]; then echo "Destination already exists"; exit 1; fi
 test -r "$src" && (set -o noclobber; cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"

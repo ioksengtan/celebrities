@@ -44,7 +44,7 @@ Rules:
 codex
 I’ll check whether `serious.png` already exists, then use the imagegen skill to create one PNG from the approved references.
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a24353-a0bc-77d2-9dd1-1f6cc06f53b1/exec-e6366132-6aba-4672-ab56-717fd2e30750.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a24353-a0bc-77d2-9dd1-1f6cc06f53b1/exec-e6366132-6aba-4672-ab56-717fd2e30750.png
 dest=people/jeff-bezos/raw/serious.png
 if [[ -e "$dest" || -L "$dest" ]]; then
   echo '"'Destination already exists'
@@ -52,7 +52,7 @@ if [[ -e "$dest" || -L "$dest" ]]; then
 fi
 file \""'$src" && cp --no-clobber -- "$src" "$dest" && cmp -- "$src" "$dest" && file "$dest"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a24353-a0bc-77d2-9dd1-1f6cc06f53b1/exec-e6366132-6aba-4672-ab56-717fd2e30750.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a24353-a0bc-77d2-9dd1-1f6cc06f53b1/exec-e6366132-6aba-4672-ab56-717fd2e30750.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/jeff-bezos/raw/serious.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex

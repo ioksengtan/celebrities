@@ -45,7 +45,7 @@ Rules:
 codex
 I’ll check whether `thinking.png` already exists, then use the imagegen skill to generate one image from the supplied references.
 exec
-/bin/bash -lc 'if test -e people/elon-musk/raw/thinking.png || test -L people/elon-musk/raw/thinking.png; then echo EXISTS; else cat /home/box/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
+/bin/bash -lc 'if test -e people/elon-musk/raw/thinking.png || test -L people/elon-musk/raw/thinking.png; then echo EXISTS; else cat ~/.codex/skills/.system/imagegen/SKILL.md; fi' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -368,7 +368,7 @@ exec
 from pathlib import Path
 from PIL import Image
 import shutil
-source = Path('/home/box/.codex/generated_images/01a2437f-115c-77b0-9a85-ee1848071d92/exec-213187a6-03dc-4e85-8129-885674b40333.png')
+source = Path('~/.codex/generated_images/01a2437f-115c-77b0-9a85-ee1848071d92/exec-213187a6-03dc-4e85-8129-885674b40333.png')
 destination = Path('people/elon-musk/raw/thinking.png')
 with Image.open(source) as im:
     im.load()
@@ -385,11 +385,11 @@ PY" in /workspace/celebrity-chibi-library-staging
 /bin/bash: line 1: python: command not found
 
 exec
-/bin/bash -lc 'src=/home/box/.codex/generated_images/01a2437f-115c-77b0-9a85-ee1848071d92/exec-213187a6-03dc-4e85-8129-885674b40333.png
+/bin/bash -lc 'src=~/.codex/generated_images/01a2437f-115c-77b0-9a85-ee1848071d92/exec-213187a6-03dc-4e85-8129-885674b40333.png
 dst=people/elon-musk/raw/thinking.png
 file "$src" && test -f "$src" && (set -o noclobber && cat "$src" > "$dst") && cmp "$src" "$dst" && file "$dst"' in /workspace/celebrity-chibi-library-staging
  succeeded in 0ms:
-/home/box/.codex/generated_images/01a2437f-115c-77b0-9a85-ee1848071d92/exec-213187a6-03dc-4e85-8129-885674b40333.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
+~/.codex/generated_images/01a2437f-115c-77b0-9a85-ee1848071d92/exec-213187a6-03dc-4e85-8129-885674b40333.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 people/elon-musk/raw/thinking.png: PNG image data, 1254 x 1254, 8-bit/color RGBA, non-interlaced
 
 codex
