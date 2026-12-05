@@ -1,0 +1,1 @@
+Saved [surprised.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/surprised.png) with thin silver rounded-square glasses and a transparent background. The built-in `image_gen` tool produced one **1254 × 1254** PNG. The underlying model name wasn’t reported.

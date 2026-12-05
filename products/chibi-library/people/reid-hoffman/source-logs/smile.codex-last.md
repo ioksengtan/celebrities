@@ -1,0 +1,1 @@
+Created one transparent smile variant with the built-in `image_gen` tool and saved it to [people/reid-hoffman/raw/smile.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/smile.png). The saved PNG is **1254 × 1254 pixels**.

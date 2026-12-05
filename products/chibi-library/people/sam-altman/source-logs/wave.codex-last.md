@@ -1,0 +1,1 @@
+Saved [wave.png](/workspace/celebrity-chibi-library-staging/people/sam-altman/raw/wave.png) as a transparent **1254 × 1254 px** PNG. I used the built-in `image_gen` tool, which did not show a model name. No other workspace files were modified.

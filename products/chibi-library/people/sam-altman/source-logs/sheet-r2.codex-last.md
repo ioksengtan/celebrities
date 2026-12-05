@@ -1,0 +1,1 @@
+Saved one transparent PNG at [people/sam-altman/raw/sheet.png](/workspace/celebrity-chibi-library-staging/people/sam-altman/raw/sheet.png). The built-in `image_gen` tool returned a **1254 × 1254** image. The underlying model name was unavailable.

@@ -1,0 +1,1 @@
+Created one transparent **1254 × 1254 px** PNG with the built-in `image_gen` tool and saved it to [people/tim-cook/raw/wave.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/wave.png). No other workspace files were changed.

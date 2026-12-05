@@ -1,0 +1,1 @@
+Generated one image with the built-in `image_gen` tool and saved it as [surprised.png](/workspace/celebrity-chibi-library-staging/people/lisa-su/raw/surprised.png). The saved PNG is **1254 × 1254 pixels** with a verified transparent background.

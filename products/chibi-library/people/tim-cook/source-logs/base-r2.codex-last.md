@@ -1,0 +1,1 @@
+Generated one **1254 × 1254** transparent PNG with the built-in `image_gen` tool and saved it to [people/tim-cook/raw/base.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/base.png). The front-facing figure has a straight, closed mouth and relaxed arms. No other workspace files were modified.

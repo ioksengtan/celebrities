@@ -1,0 +1,1 @@
+已更新 [character-brief.md](/workspace/celebrity-chibi-library-staging/people/jensen-huang/source-logs/character-brief.md:5)，將「臉上沒有眼鏡」替換為指定的眼鏡描述，並補充鏡片後仍可清楚看見眼睛，以及從側面和背面看到鏡腳的細節。耳朵與頸部未見首飾的敘述及其餘原文均已保留。

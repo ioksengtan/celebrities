@@ -1,0 +1,1 @@
+Generated one three-view character sheet with the built-in `image_gen` tool and saved it as [sheet.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/sheet.png). The saved file is a **1254 × 1254 px transparent PNG**. No other workspace files were modified.

@@ -1,0 +1,1 @@
+Created one transparent PNG with the built-in `image_gen` tool and saved it as [presenting.png](/workspace/celebrity-chibi-library-staging/people/sam-altman/raw/presenting.png) at the tool’s output size of **1254 × 1254 pixels**.

@@ -1,0 +1,28 @@
+{
+  "full_name": "Alan Kay",
+  "full_name_zh": "",
+  "role": "電腦科學家、圖靈獎得主",
+  "role_sources": [
+    "https://www.computerhistory.org/fellowawards/hall/alan-kay/"
+  ],
+  "role_verified_date": "2026-12-05",
+  "category": "科技",
+  "drawn_date": "2026-12-05",
+  "tool": "OpenAI Codex 命令列 codex-cli 0.166.0 內建 image_gen（底層圖像模型未回報）；後製 Claude Code",
+  "artist_agent": "OpenAI Codex 命令列",
+  "variants": [
+    "sheet.png",
+    "base.png",
+    "avatar.png",
+    "expressions/smile.png",
+    "expressions/thinking.png",
+    "expressions/surprised.png",
+    "expressions/serious.png",
+    "gestures/wave.png",
+    "gestures/presenting.png"
+  ],
+  "review_status": "owner_seen",
+  "usable_projects": [],
+  "usage_label": "插畫示意",
+  "notes": "身分查證（2026-12-05）：電腦歷史博物館 Fellow 頁寫他為 Viewpoints Research Institute 總裁、UCLA 電腦科學兼任教授，並列出圖靈獎；但該頁未標日期，Viewpoints Research Institute 官網目前無法連線（HTTP 500），ACM 圖靈獎頁拒絕自動抓取（HTTP 403），因此不寫現職機構，只寫電腦科學家與圖靈獎。中文名留空：台灣媒體沒有穩定通用譯名。不得加上 Apple、Xerox 或任何公司標誌。8 張皆 1 次通過，沒有重畫，見 source-logs/redraw-log.md。外型依據請見 source-logs/character-brief.md。插畫示意，非照片或寫實肖像；圖上不放文字，台詞由各專案以原始出處逐字原話另外疊上；不得加上商標、標誌、旗幟或政黨符號。"
+}

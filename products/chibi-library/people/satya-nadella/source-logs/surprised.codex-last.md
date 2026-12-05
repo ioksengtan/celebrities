@@ -1,0 +1,1 @@
+Saved one transparent **1254 × 1254 px** PNG to [surprised.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/surprised.png) using the built-in `image_gen` tool. The tool did not expose a model name.

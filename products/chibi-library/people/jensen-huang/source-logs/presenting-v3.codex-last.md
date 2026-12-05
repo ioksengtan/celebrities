@@ -1,0 +1,3 @@
+Saved one transparent PNG at [people/jensen-huang/raw/presenting.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/presenting.png). The saved image is **1254 × 1254 pixels**, the native size returned by the built-in `image_gen` tool. The underlying model name was not shown.
+
+The prompt used the approved v3 sheet and standing pose for the character’s appearance and the v2 presenting image for the open-hand gesture and closed-mouth smile.

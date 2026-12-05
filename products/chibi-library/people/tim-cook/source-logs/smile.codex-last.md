@@ -1,0 +1,1 @@
+Created one smile variant with the built-in `image_gen` tool and saved it as [smile.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/smile.png). The saved file is a **1254 × 1254** transparent PNG. No other workspace files were modified.

@@ -1,0 +1,1 @@
+Saved [presenting.png](/workspace/celebrity-chibi-library-staging/people/lip-bu-tan/raw/presenting.png) as a **1254 × 1254 px** transparent PNG. Generated one image with the built-in `image_gen` tool.

@@ -1,0 +1,1 @@
+Saved [serious.png](/workspace/celebrity-chibi-library-staging/people/elizabeth-warren/raw/serious.png), a 1254 × 1254 PNG with transparency. Generated one image using the built-in `image_gen` tool.

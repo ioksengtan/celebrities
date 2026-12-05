@@ -1,0 +1,1 @@
+Generated one transparent front, profile, and back character sheet with the built-in `image_gen` tool. Saved it at [people/elizabeth-warren/raw/sheet.png](/workspace/celebrity-chibi-library-staging/people/elizabeth-warren/raw/sheet.png). The PNG is **1254 × 1254 px**.
