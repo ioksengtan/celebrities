@@ -1,0 +1,1 @@
+Saved [wave.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/wave.png) as a **1254 × 1254** transparent PNG. Generated one image with the built-in `image_gen` tool.

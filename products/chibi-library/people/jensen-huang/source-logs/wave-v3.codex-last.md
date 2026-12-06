@@ -1,0 +1,1 @@
+Saved one transparent **1254 × 1254 PNG** at [people/jensen-huang/raw/wave.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/wave.png). I used the built-in `image_gen` tool with the approved v3 appearance and the v2 waving pose and smile. The tool did not expose a model name.

@@ -1,0 +1,1 @@
+Saved [serious.png](/workspace/celebrity-chibi-library-staging/people/mark-zuckerberg/raw/serious.png) using the built-in `image_gen` tool. The transparent PNG is **1254 × 1254 pixels**. This was the only workspace file created or modified.

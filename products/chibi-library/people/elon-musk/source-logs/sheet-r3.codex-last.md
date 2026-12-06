@@ -1,0 +1,3 @@
+Generated one three-view chibi turnaround with the built-in `image_gen` tool and saved it to [people/elon-musk/raw/sheet.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/sheet.png). The saved PNG is **1254 × 1254 pixels** with verified transparency. The tool did not report a model name.
+
+The front fringe partly covers one temple, making the requested M-shaped hairline less distinct.

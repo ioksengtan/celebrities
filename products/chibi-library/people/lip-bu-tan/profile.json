@@ -1,0 +1,29 @@
+{
+  "full_name": "Lip-Bu Tan",
+  "full_name_zh": "陳立武",
+  "role": "Intel 執行長",
+  "role_sources": [
+    "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ceo-letter-2025-26-intel-corporate-responsibility-report.html",
+    "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-board-chair-frank-d-yeary-to-retire-following-annual-meeting-dr-craig-h-barratt-elected-as-chair.html"
+  ],
+  "role_verified_date": "2026-12-05",
+  "category": "科技",
+  "drawn_date": "2026-12-05",
+  "tool": "OpenAI Codex 命令列 codex-cli 0.166.0 內建 image_gen（底層圖像模型未回報）；後製 Claude Code",
+  "artist_agent": "OpenAI Codex 命令列",
+  "variants": [
+    "sheet.png",
+    "base.png",
+    "avatar.png",
+    "expressions/smile.png",
+    "expressions/thinking.png",
+    "expressions/surprised.png",
+    "expressions/serious.png",
+    "gestures/wave.png",
+    "gestures/presenting.png"
+  ],
+  "review_status": "owner_seen",
+  "usable_projects": [],
+  "usage_label": "插畫示意",
+  "notes": "身分查證（2026-12-05）：Intel 官網 2026-06-17 企業責任報告執行長信署名 Chief Executive Officer，2026-03-03 新聞稿稱「Lip-Bu Tan, CEO, Intel」。來源衝突：Intel 官網舊版個人簡介頁仍寫「Former Executive Chair and CEO, Cadence Design Systems Inc.」且只提到 2022 年加入董事會，屬未更新頁面，以較新的新聞稿為準。不得加上 Intel 標誌或任何公司標誌。8 張皆 1 次通過，沒有重畫，見 source-logs/redraw-log.md。外型依據請見 source-logs/character-brief.md。插畫示意，非照片或寫實肖像；圖上不放文字，台詞由各專案以原始出處逐字原話另外疊上；不得加上商標、標誌、旗幟或政黨符號。"
+}

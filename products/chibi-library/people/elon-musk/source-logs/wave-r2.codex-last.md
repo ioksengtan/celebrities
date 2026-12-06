@@ -1,0 +1,1 @@
+Generated one waving pose with the built-in `image_gen` tool and saved it to [wave.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/wave.png). The transparent PNG is **1254 × 1254 pixels**.

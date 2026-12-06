@@ -21,6 +21,7 @@ products/
   screen-english/                 追劇英語（Screen English）美劇／休閒影片口語詞彙卡（週邊，種子階段）
   word-of-the-day/                每日一字（Word of the Day）每天一個詞的完整詞條（週邊）
   quiz-blocks/                    答題方塊（Quiz Blocks）題庫無關主題的落下方塊問答小遊戲
+  chibi-library/                  名人 Q 版圖資庫（12 位插畫示意）＋名人塗鴉牆（Class of Celebrities）發言動態
 
 docs/
   PROGRESS.md        團隊討論與進度紀錄
@@ -43,6 +44,7 @@ docs/
 - ✅ 每日一字（Word of the Day）第一波 14 個字（2026-12-07 至 2026-12-20），見 [`products/word-of-the-day`](products/word-of-the-day)
 - 🧪 追劇英語（Screen English，美劇／休閒影片口語詞彙卡）種子階段（6 張卡，2 個來源），未連首頁，見 [`products/screen-english`](products/screen-english)
 - 🧪 答題方塊（Quiz Blocks，落下方塊問答小遊戲）第一刀完成、題庫無關主題，未連首頁，見 [`products/quiz-blocks`](products/quiz-blocks)
+- 🧪 名人塗鴉牆（Class of Celebrities）：名人 Q 版圖資庫 12 位插畫示意（每位 8 張加頭像）＋ 10 則個人發言、2 則公共新聞，未連首頁，見 [`products/chibi-library`](products/chibi-library)（網站：https://ioksengtan.github.io/celebrities/products/chibi-library/site/）
 - ⬜ 其他候選產品（長導讀、時間軸可視化、每日一句、主題深度分析、演講比較）尚未開始
 
 ## 協作方式

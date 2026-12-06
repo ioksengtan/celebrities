@@ -1,0 +1,1 @@
+Created one transparent **1254 × 1254 px** PNG with the built-in `image_gen` tool and saved it to [people/lisa-su/raw/sheet.png](/workspace/celebrity-chibi-library-staging/people/lisa-su/raw/sheet.png).

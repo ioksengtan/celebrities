@@ -1,0 +1,1 @@
+Saved [base.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/base.png) as a **1254 × 1254** PNG with a transparent background. The built-in `image_gen` tool produced one full-body, front-facing figure with relaxed arms and a straight, closed mouth. The tool did not expose a model name. No other workspace files were changed.

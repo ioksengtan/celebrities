@@ -1,0 +1,1 @@
+Saved [presenting.png](/workspace/celebrity-chibi-library-staging/people/mark-zuckerberg/raw/presenting.png) as a **1254 × 1254** transparent PNG. I generated one image with the built-in `image_gen` tool and copied it at its native size.

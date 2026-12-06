@@ -1,0 +1,1 @@
+Generated one image with the built-in `image_gen` tool and saved it as [base.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/base.png). The PNG is **1254 × 1254 pixels** with a transparent background. The tool did not report a model name.

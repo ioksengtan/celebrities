@@ -1,0 +1,1 @@
+Generated one image with the built-in `image_gen` tool and saved it as [surprised.png](/workspace/celebrity-chibi-library-staging/people/sam-altman/raw/surprised.png). The PNG is **1254 × 1254 pixels** with an alpha channel. The tool did not expose the model name.

@@ -1,0 +1,1 @@
+Saved one transparent **1254 × 1254 px** PNG to [people/elon-musk/raw/smile.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/smile.png). The built-in `image_gen` tool produced the closed-mouth, lopsided smile. The model name wasn’t exposed.
