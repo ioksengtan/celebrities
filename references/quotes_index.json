@@ -2943,5 +2943,131 @@
     "source_label_zh": "據 C-SPAN 未校正字幕",
     "status": "verified",
     "verification_note": "本句不在書面證詞中，文字依 C-SPAN 全場節目頁（https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593 ）字幕面板用字，於 2026-12-04 07:37（台北時間）以字幕面板目視核對；字幕面板標示為未校正的隱藏式字幕，因此 source_type 標 platform_auto_captions。時間碼 1:51:47 為含該句的字幕段落起點，非逐詞對齊（timestamp_precision=caption_segment_start）。脈絡：參議員 Cynthia Lummis 關於首席安全官的提問自 01:51:26 開始；本句之後接「and I now realize…」，引文不含後句。Tech Policy Press 媒體整理逐字稿（https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/ ）用字與字幕相符，只作參考。平台自動字幕可標 verified 的依據：本檔既有 JB-2015-001-Q01、AK-2026-001-Q01（source_type 同為 platform_auto_captions 且 status 為 verified）為同類先例。未下載影片、音訊或字幕檔，未請求字幕檔。"
+  },
+  {
+    "quote_id": "JH-2024-001-Q01",
+    "speech_id": "JH-2024-001",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18",
+    "quote": "Accelerated computing has reached the tipping point — general purpose computing has run out of steam.",
+    "quote_lang": "en",
+    "quote_zh": "加速運算已經到了引爆點——通用運算已經後繼無力。",
+    "why_notable_zh": "開場就下的結論，也是整場的論證起點：CPU 為主的通用運算再也無法靠自身進步滿足 AI 的需求，必須改走 GPU 加速運算。這句話後來成為 NVIDIA 描述產業轉折時最常被引用的說法之一。",
+    "tags": [
+      "加速運算",
+      "引爆點",
+      "通用運算"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁本句以逗號收尾、後接「Huang told more than 12,000 GTC attendees…」；本庫把句末逗號改為句號，未改其他字。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2024-001-Q02",
+    "speech_id": "JH-2024-001",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18",
+    "quote": "The future is generative … which is why this is a brand new industry. The way we compute is fundamentally different. We created a processor for the generative AI era.",
+    "quote_lang": "en",
+    "quote_zh": "未來是生成式的……所以這是一個全新的產業。我們運算的方式從根本上不同了。我們為生成式 AI 時代打造了一款處理器。",
+    "why_notable_zh": "發表 Blackwell 平台時的定位句，NVIDIA 官方部落格也用最後一句當標題。重點在「生成」：過去電腦主要是檢索資料，未來的電腦要即時生成內容，所以需要全新的處理器。",
+    "tags": [
+      "Blackwell",
+      "生成式 AI",
+      "處理器"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁本段前半「The amount of energy we save…will be tremendous,” Huang said.」不收；省略號「…」為官方頁原有，表示官方已刪節。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2024-001-Q03",
+    "speech_id": "JH-2024-001",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18",
+    "quote": "In the future, data centers are going to be thought of … as AI factories. Their goal in life is to generate revenues, in this case, intelligence.",
+    "quote_lang": "en",
+    "quote_zh": "未來，資料中心會被視為 AI 工廠。它們存在的目的就是創造營收——在這裡，產出的是智慧。",
+    "why_notable_zh": "「AI 工廠」概念的早期關鍵說法。資料中心不再只是存放與處理資料的成本中心，而是像工廠一樣「生產」智慧（token）並帶來營收；之後幾年的 GTC 都沿用這個框架。",
+    "tags": [
+      "AI 工廠",
+      "資料中心",
+      "商業模式"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「Huang said.」；本庫依原順序相連，第一段句末逗號改為句號；省略號「…」為官方頁原有。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2024-001-Q04",
+    "speech_id": "JH-2024-001",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18",
+    "quote": "How do we build software in the future? It is unlikely that you’ll write it from scratch or write a whole bunch of Python code or anything like that. It is very likely that you assemble a team of AIs.",
+    "quote_lang": "en",
+    "quote_zh": "未來我們要怎麼開發軟體？你不太可能從零開始寫，也不會去寫一大堆 Python 程式碼之類的東西。你很可能是組一支 AI 團隊。",
+    "why_notable_zh": "介紹 NVIDIA NIM 推論微服務時的說法：未來的軟體開發是挑選、組合現成的 AI 模型，給它們任務與範例，再審核成果，而不是一行一行寫程式。這比後來流行的「AI 代理團隊」說法早了一步。",
+    "tags": [
+      "NIM",
+      "軟體開發",
+      "AI 團隊"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「Huang said.」；本庫依原順序相連，第一段句末逗號改為句號。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2024-001-Q05",
+    "speech_id": "JH-2024-001",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18",
+    "quote": "The enterprise IT industry is sitting on a goldmine. They have all these amazing tools (and data) that have been created over the years. If they could take that goldmine and turn it into copilots, these copilots can help us do things.",
+    "quote_lang": "en",
+    "quote_zh": "企業 IT 產業正坐擁一座金礦。他們有多年累積下來的各種好工具（和資料）。如果能把這座金礦變成 AI 副駕駛，這些副駕駛就能幫我們做事。",
+    "why_notable_zh": "說明 NVIDIA 怎麼看企業 AI 市場：SAP、ServiceNow、Snowflake 等公司手上累積多年的工具與資料，就是打造 AI 副駕駛（copilot）的原料。「sitting on a goldmine」是常見英文片語，意思是手上有寶卻還沒開採。",
+    "tags": [
+      "企業 AI",
+      "copilot",
+      "資料"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「Huang said.」；本庫依原順序相連，第一段句末逗號改為句號。括號內「(and data)」為官方頁原有，應是撰稿者補充。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2024-001-Q06",
+    "speech_id": "JH-2024-001",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18",
+    "quote": "We need a simulation engine that represents the world digitally for the robot so that the robot has a gym to go learn how to be a robot. We call that virtual world Omniverse.",
+    "quote_lang": "en",
+    "quote_zh": "我們需要一個模擬引擎，用數位方式為機器人重現這個世界，讓機器人有一座健身房，去學習怎麼當一個機器人。我們把那個虛擬世界叫做 Omniverse。",
+    "why_notable_zh": "談「下一波 AI 是學習實體世界的 AI」時的比喻：機器人要先在虛擬世界（數位孿生）裡反覆練習，才能安全地進到真實世界。用 gym（健身房）比喻訓練場，好懂也好記。",
+    "tags": [
+      "實體 AI",
+      "Omniverse",
+      "機器人"
+    ],
+    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+    "source_type": "host_page_note",
+    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「he said.」；本庫依原順序相連，第一段句末逗號改為句號。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
   }
 ]

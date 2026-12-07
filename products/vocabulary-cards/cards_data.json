@@ -1248,5 +1248,47 @@
     "speaker": "jh",
     "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
     "date": "2026-12-03"
+  },
+  {
+    "id": 90,
+    "cat": "ai",
+    "rarity": "legendary",
+    "term": "A Processor for the Generative AI Era",
+    "zh": "為生成式 AI 時代打造的處理器",
+    "def_en": "How Jensen Huang introduced Blackwell at GTC 2024: computing is shifting from retrieving stored data to generating content on the fly, so the era needs a new kind of processor.",
+    "def_zh": "黃仁勳在 GTC 2024 介紹 Blackwell 的說法：運算正從「檢索既有資料」轉向「即時生成內容」，這個時代需要全新的處理器。",
+    "quote": "We created a processor for the generative AI era.",
+    "context": "語錄 JH-2024-001-Q02。文字據 NVIDIA 官方部落格 GTC 2024 現場報導（host_page_note），未對影片校聽、無時間碼。",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18"
+  },
+  {
+    "id": 91,
+    "cat": "ai",
+    "rarity": "rare",
+    "term": "Assemble a Team of AIs",
+    "zh": "組一支 AI 團隊",
+    "def_en": "Huang’s picture of future software development: rather than writing code line by line, developers pick ready-made AI models (packaged as NVIDIA NIM microservices), give them missions and examples, and review their work.",
+    "def_zh": "黃仁勳描述的未來軟體開發：不再一行行寫程式，而是挑選包裝成 NIM 微服務的現成 AI 模型，交代任務、給範例，再審核成果。",
+    "quote": "It is very likely that you assemble a team of AIs.",
+    "context": "語錄 JH-2024-001-Q04。文字據 NVIDIA 官方部落格 GTC 2024 現場報導（host_page_note），未對影片校聽、無時間碼。",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18"
+  },
+  {
+    "id": 92,
+    "cat": "ai",
+    "rarity": "rare",
+    "term": "A Gym for Robots",
+    "zh": "機器人的健身房",
+    "def_en": "Huang’s metaphor for simulation: a digital twin of the world (NVIDIA Omniverse) where robots can practice safely before they work in the real world.",
+    "def_zh": "黃仁勳對模擬的比喻：用 Omniverse 打造世界的數位孿生，讓機器人先在虛擬世界裡安全地反覆練習，再進到真實世界。",
+    "quote": "We need a simulation engine that represents the world digitally for the robot so that the robot has a gym to go learn how to be a robot.",
+    "context": "語錄 JH-2024-001-Q06。文字據 NVIDIA 官方部落格 GTC 2024 現場報導（host_page_note），未對影片校聽、無時間碼。",
+    "speaker": "jh",
+    "event": "GTC 2024 Keynote",
+    "date": "2024-03-18"
   }
 ]

@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-07（黃仁勳 GTC 2024 主題演講 JH-2024-001 導讀與語錄）
+
+- 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出 `JH-2024-001`：NVIDIA GTC 2024 主題演講，2024-03-18（星期一）太平洋時間下午 1 點，San Jose SAP Center。發表 Blackwell 的那一場。
+- **出處追查**：原始出處是主辦方 NVIDIA 官方部落格 https://blogs.nvidia.com/blog/2024-gtc-keynote/ （2024-03-18 刊出）與 NVIDIA 官方 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E （oEmbed 確認頻道 NVIDIA）。原 `transcript_url` 與 `video_url` 都指向 NVIDIA On-Demand 場次頁（只有影片、沒有逐字稿），`transcript_url` 改設 `null`，On-Demand 頁移到新欄位 `official_session_url`；本場未找到官方逐字稿。
+- **收 6 則語錄**（`JH-2024-001-Q01`…`Q06`），英文取自官方部落格以引號呈現的原話，已用程式比對逐字一致（拆段引號依序相連、段尾逗號改句號）。`source_type: host_page_note`，標示「據 NVIDIA 官方部落格現場報導」，`status: pending_human_check`。新聞稿中的書面聲明不收。
+- **待人工處理**：YouTube 本輪擋下自動化存取，沒有對影片校聽、沒有時間碼，片長 90 分鐘也沒有核對。建議對影片校聽後補時間碼，再決定是否升級為 verified。
+- 導讀 `references/editorials/JH-2024-001.md`（含英文學習小筆記與中文短摘要），短摘要列入 `prod001_summary_zh_draft.json`；`topics` 新增 ai factories、humanoid robots 並同步主題與語錄索引，總場次不變（52）。
+- 詞彙卡：金句 id 90–92（A Processor for the Generative AI Era／Assemble a Team of AIs／A Gym for Robots）排 2026-12-07；名人詞彙 id 227–231（run out of steam、from scratch、assemble、goldmine、sustainable）排 2026-12-07。`AI Factories` 已有金句卡 14、`tipping point` 已有名人詞彙卡，未重複新增。內容驗證通過（Executive English 231 張、Keynote Lexicon 92 張）。
+
+---
+
 ## 2026-12-04（黃仁勳美國參議院聽證會證詞 JH-2026-008 入庫）
 
 - 新增場次 `JH-2026-008`：美國參議院銀行、住宅及都市事務委員會聽證會「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」，2026-12-03 上午 10:00（美東時間），Washington D.C. 哈特參議院辦公大樓 216 室，證人僅黃仁勳一人。總場次 51 → 52。
