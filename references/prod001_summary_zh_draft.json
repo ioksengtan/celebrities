@@ -276,5 +276,19 @@
     ],
     "draft_note": "繁體中文導讀；聽證會名稱、日期、地點與證人依委員會聽證會頁，開場內容與 Q01–Q06 用字依官方書面證詞。Q07、Q08 依 C-SPAN 全場字幕面板（未校正的隱藏式字幕）用字，時間碼為字幕段落起點，未對影片全片校聽。Tech Policy Press 媒體整理逐字稿只作參考。書面證詞中關於私生活的段落不收、不展開。",
     "char_count": 382
+  },
+  {
+    "speech_id": "JH-2024-001",
+    "summary_zh": "2024 年 3 月 18 日，NVIDIA 執行長黃仁勳在聖荷西 SAP Center 對 1 萬 2 千多名現場觀眾發表 GTC 2024 主題演講，這是 GTC 五年來第一次回到實體舉辦。他開場就說加速運算已到引爆點、通用運算後繼無力；AI 模型越來越大、要用影片等多模態資料訓練，所以「我們需要更大的 GPU」。主角是 Blackwell 平台與 GB200 NVL72——一整個機櫃就有 exaflop 等級的 AI 運算力，他稱之為「為生成式 AI 時代打造的處理器」，並預言資料中心將成為生產智慧的「AI 工廠」。軟體方面推出 NIM 推論微服務，說未來寫軟體是「組一支 AI 團隊」；企業 IT 則坐擁可變成 copilot 的金礦。最後談 Omniverse 雲端 API、機器人與人形機器人基礎模型 Project GR00T。本場收 6 則據 NVIDIA 官方部落格現場報導的語錄（JH-2024-001-Q01…Q06），尚待對影片校聽。",
+    "based_on": [
+      "host_page_note",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+      "https://www.youtube.com/watch?v=Y2F8yisiS6E"
+    ],
+    "draft_note": "繁體中文導讀；活動日期、地點與發表內容依主辦方 NVIDIA 官方部落格現場報導頁，開講時間依 NVIDIA 新聞室預告稿。語錄文字取自該頁以引號呈現的黃仁勳原話（host_page_note），可能經輕度編輯；本場未找到官方逐字稿，官方影片本輪無法自動開啟，未校聽、無時間碼，非 verified。",
+    "char_count": 432
   }
 ]

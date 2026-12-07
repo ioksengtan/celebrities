@@ -138,3 +138,11 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - 時間戳記索引（只存語錄編號、時間碼與說明，無逐字稿文字）：`transcripts/JH-2026-008.txt`；繁體中文導讀：`editorials/JH-2026-008.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2026-008`。`topics` 新增 export controls、national security、chip smuggling、geopolitics，並同步主題、時間軸（新增 2026-12）、類型、產品標籤、語錄、長度與講者索引。
 - 詞彙卡排程：金句 id 87–89 排 2026-12-04，名人詞彙 id 217–221（diversion、comply、smuggling、due diligence、imperative）排 2026-12-04，接續既有排程、不改動已排日期。
 - 單場頁：`products/core/speech.html?id=JH-2026-008`（顯示 8 則語錄）。
+
+## 黃仁勳 GTC 2024 主題演講導讀與語錄（2026-12-07）
+
+- `JH-2024-001`（既有場次，先前沒有語錄與導讀）：NVIDIA GTC 2024 主題演講，2024-03-18（星期一）太平洋時間下午 1 點，San Jose SAP Center。原始出處為主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉 https://blogs.nvidia.com/blog/2024-gtc-keynote/ （存於 `official_blog_url`）與 NVIDIA 官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E （oEmbed 確認頻道 NVIDIA）。
+- **出處更正**：原 `transcript_url`、`video_url` 都指向 NVIDIA On-Demand 場次頁，該頁沒有逐字稿，因此 `transcript_url` 改設 `null`，`video_url` 改為官方 YouTube，On-Demand 頁存於新欄位 `official_session_url`。
+- **收 6 則語錄**（`JH-2024-001-Q01`…`Q06`）：英文取自官方部落格以引號呈現的黃仁勳原話，已用程式比對逐字一致。`source_type` 為 `host_page_note`，`status` 為 `pending_human_check`。YouTube 本輪擋下自動化存取，未對影片校聽、無時間碼，因此沒有建立時間戳記索引檔；片長沿用既有估計 90 分鐘、未核對。
+- 導讀：`editorials/JH-2024-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2024-001`。
+- 詞彙卡排程：金句 id 90–92 排 2026-12-07，名人詞彙 id 227–231（run out of steam、from scratch、assemble、goldmine、sustainable）排 2026-12-07。

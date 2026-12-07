@@ -9,7 +9,7 @@
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-12-04"
+    "updated_date": "2026-12-07"
   },
   "speakers": {
     "jensen_huang": {
@@ -240,7 +240,7 @@
       "speaker": "jensen_huang",
       "date": "2024-03-18",
       "event": "GTC 2024 Keynote",
-      "location": "San Jose",
+      "location": "San Jose（SAP Center）",
       "type": "keynote",
       "duration_minutes": 90,
       "topics": [
@@ -248,18 +248,34 @@
         "AI",
         "digital twins",
         "cloud",
-        "sustainability"
+        "sustainability",
+        "ai factories",
+        "humanoid robots"
       ],
-      "key_quotes": [],
-      "transcript_url": "https://www.nvidia.com/en-us/on-demand/session/gtc24-s62542/",
-      "video_url": "https://www.nvidia.com/en-us/on-demand/session/gtc24-s62542/",
+      "key_quotes": [
+        "JH-2024-001-Q01",
+        "JH-2024-001-Q02",
+        "JH-2024-001-Q03",
+        "JH-2024-001-Q04",
+        "JH-2024-001-Q05",
+        "JH-2024-001-Q06"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E",
       "language": "en",
       "word_count_estimate": 12000,
       "product_tags": [
         "keynote",
         "technical",
         "AI infrastructure"
-      ]
+      ],
+      "official_blog_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
+      "official_session_url": "https://www.nvidia.com/en-us/on-demand/session/gtc24-s62542/",
+      "editorial_path": "references/editorials/JH-2024-001.md",
+      "source_type": "host_page_note",
+      "verification_status": "pending_human_check",
+      "notes_zh": "原始出處（2026-12-07 追查）：主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉https://blogs.nvidia.com/blog/2024-gtc-keynote/（2024-03-18 刊出，作者 Brian Caulfield）記載黃仁勳於 2024-03-18（星期一）在 San Jose SAP Center 對 1 萬 2 千多名現場觀眾發表 GTC 主題演講；NVIDIA 新聞室預告稿〈See the Future at GTC 2024〉載明開講時間為太平洋時間下午 1 點。官方影片為 NVIDIA YouTube 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉https://www.youtube.com/watch?v=Y2F8yisiS6E（oEmbed 確認頻道 NVIDIA）；NVIDIA On-Demand 場次頁 https://www.nvidia.com/en-us/on-demand/session/gtc24-s62542/（GTC 2024 Keynote S62542）保留為 official_session_url。原 transcript_url 與 video_url 都指向 On-Demand 場次頁，該頁只有影片、沒有逐字稿，因此 transcript_url 改設 null；本場未找到官方逐字稿。語錄 6 則取自官方部落格以引號呈現的黃仁勳原話（host_page_note，pending_human_check），未對影片校聽、無時間碼。duration_minutes 90 為既有估計，本輪因 YouTube 擋自動化存取、On-Demand 頁未列片長，未能核對。新聞稿中的黃仁勳書面聲明（如「Generative AI is the defining technology of our time.」）屬書面稿，不當作演講語錄。",
+      "processed_date": "2026-12-07"
     },
     {
       "id": "JH-2025-001",

@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-12-04"
+    "updated_date": "2026-12-07"
   },
   "topic_index": [
     {
@@ -97,7 +97,7 @@
     },
     {
       "topic": "ai factories",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "JH-2026-002",
@@ -112,12 +112,19 @@
           "event": "GTC 2026 Keynote",
           "date": "2026-03-16",
           "type": "keynote"
+        },
+        {
+          "id": "JH-2024-001",
+          "speaker": "jensen_huang",
+          "event": "GTC 2024 Keynote",
+          "date": "2024-03-18",
+          "type": "keynote"
         }
       ]
     },
     {
       "topic": "humanoid robots",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "EM-2026-001",
@@ -132,6 +139,13 @@
           "event": "The Transcript Desk - Edited",
           "date": "2026-08-10",
           "type": "interview"
+        },
+        {
+          "id": "JH-2024-001",
+          "speaker": "jensen_huang",
+          "event": "GTC 2024 Keynote",
+          "date": "2024-03-18",
+          "type": "keynote"
         }
       ]
     },
@@ -3466,6 +3480,13 @@
       "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
       "date": "2026-12-03",
       "quote": "But I have come to recognize that no company alone can stop smuggling. It is too complex."
+    },
+    {
+      "id": "JH-2024-001",
+      "speaker": "jensen_huang",
+      "event": "GTC 2024 Keynote",
+      "date": "2024-03-18",
+      "quote": "We created a processor for the generative AI era."
     }
   ],
   "length_index": {
