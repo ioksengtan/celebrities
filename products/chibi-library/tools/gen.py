@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Run one Codex image_gen step for a person. Usage: gen.py <slug> <step> [attempt]"""
 import sys, os, subprocess, textwrap, shutil
-ROOT = "/workspace/celebrity-chibi-library-staging"
+# 圖資庫根目錄（本機暫存區）：由腳本位置推算，與 build_library.py 相同（tools/ 的上一層）
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JENSEN = f"{ROOT}/people/jensen-huang/raw"
 
 P = {

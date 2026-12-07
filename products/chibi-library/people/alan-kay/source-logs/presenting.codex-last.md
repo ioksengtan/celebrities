@@ -1,1 +1,0 @@
-Created one transparent **1254 × 1254** PNG with the built-in `image_gen` tool and saved it to [people/alan-kay/raw/presenting.png](/workspace/celebrity-chibi-library-staging/people/alan-kay/raw/presenting.png). This was the only workspace file added.

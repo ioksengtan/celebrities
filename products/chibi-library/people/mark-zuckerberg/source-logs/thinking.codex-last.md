@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254** PNG to [thinking.png](/workspace/celebrity-chibi-library-staging/people/mark-zuckerberg/raw/thinking.png). The built-in `image_gen` tool did not expose a model name.

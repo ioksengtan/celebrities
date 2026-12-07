@@ -1,1 +1,0 @@
-Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/smile.png) as a **1254 × 1254** transparent PNG. I used the built-in `image_gen` tool to give the approved standing character a warm, closed-mouth smile.

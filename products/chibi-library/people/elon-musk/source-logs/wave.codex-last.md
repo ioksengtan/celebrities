@@ -1,1 +1,0 @@
-Saved [wave.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/wave.png) using the built-in `image_gen` tool. The tool returned a transparent **887 × 1774 px** PNG in portrait format. I copied it as generated.

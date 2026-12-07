@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254 PNG** to [people/lip-bu-tan/raw/surprised.png](/workspace/celebrity-chibi-library-staging/people/lip-bu-tan/raw/surprised.png). The built-in `image_gen` tool generated it at its native square size. The underlying model name wasn’t exposed.

@@ -1,1 +1,0 @@
-Generated one transparent PNG with the built-in `image_gen` tool and saved it as [serious.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/serious.png). The saved image is **1254 × 1254 pixels**. The tool didn’t report a model name.
