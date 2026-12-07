@@ -1,1 +1,0 @@
-Saved [presenting.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/presenting.png) as a **1254 × 1254 PNG with transparency**. Generated one image with the built-in `image_gen` tool. No model name was shown, and no other workspace files were modified.

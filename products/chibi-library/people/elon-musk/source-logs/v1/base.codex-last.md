@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254** PNG to [people/elon-musk/raw/base.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/base.png) using the built-in `image_gen` tool. The tool did not report a model name.

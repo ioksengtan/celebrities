@@ -1,1 +1,0 @@
-Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/smile.png), a **1254 × 1254 px** transparent PNG generated with the built-in `image_gen` tool. No other workspace files were modified.

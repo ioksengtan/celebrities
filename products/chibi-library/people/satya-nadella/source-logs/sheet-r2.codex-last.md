@@ -1,3 +1,0 @@
-Saved the **1254 × 1254 px** transparent PNG to [people/satya-nadella/raw/sheet.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/sheet.png). It was generated with the built-in `image_gen` tool and copied byte-for-byte. The tool did not expose a model name.
-
-The sheet shows front, profile, and back views. The glasses’ temple arms are visible in profile but aren’t clearly visible from behind.

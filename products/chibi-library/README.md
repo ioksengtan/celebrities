@@ -46,7 +46,6 @@ people/<id>/
   expressions/            smile、thinking、surprised、serious
   gestures/               wave、presenting
   thumb/                  512×512 縮圖
-  source-logs/            繪製提示詞與工具紀錄（只有文字檔）
 feed/
   posts.json              個人發言（10 則）
   news.json               公共新聞（2 則）
@@ -68,5 +67,5 @@ docs/screenshots/         網站截圖
 
 ## 不收錄的內容
 
-- 原圖（`raw/`）、退件稿、預覽圖、查證用參考照片（`source-logs/refs/`）都不放在公開倉庫。
+- 原圖（`raw/`）、退件稿、預覽圖，以及繪製紀錄 `source-logs/` 整夾（提示詞、工具執行紀錄、查證用參考照片）都不放在公開倉庫，只留在本機暫存區。
 - 尚未看過的草稿人物不列入 `index.json`。

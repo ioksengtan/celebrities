@@ -1,1 +1,0 @@
-Saved one 1254 × 1254 PNG with an alpha channel to [presenting.png](/workspace/celebrity-chibi-library-staging/people/elon-musk/raw/presenting.png). I used the built-in `image_gen` tool. The model name wasn’t exposed.

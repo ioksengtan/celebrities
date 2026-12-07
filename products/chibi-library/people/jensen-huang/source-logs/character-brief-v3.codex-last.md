@@ -1,1 +1,0 @@
-已更新 [character-brief.md](/workspace/celebrity-chibi-library-staging/people/jensen-huang/source-logs/character-brief.md)。固定角色描述採六到七成銀灰的後梳短髮、淡淡的笑紋與法令紋、略寬的下巴和稍小的眼睛，並保留自然微笑、銀色細框眼鏡、服裝、約兩個頭身的Ｑ版畫風及原有禁用元素。

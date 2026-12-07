@@ -1,3 +1,0 @@
-Generated one **1254 × 1254 PNG with a transparent background** using the built-in `image_gen` tool and saved it as [people/jensen-huang/raw/smile.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/smile.png). The tool did not report a model name.
-
-The prompt used the approved v3 sheet and standing pose for the character design and the v2 smile as the reference for the relaxed stance and slightly wider expression.

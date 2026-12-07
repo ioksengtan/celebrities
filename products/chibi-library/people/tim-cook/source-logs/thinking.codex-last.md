@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254 px** PNG to [people/tim-cook/raw/thinking.png](/workspace/celebrity-chibi-library-staging/people/tim-cook/raw/thinking.png). The built-in `image_gen` tool produced the image at that size, and I copied it byte for byte. No other workspace files were changed.

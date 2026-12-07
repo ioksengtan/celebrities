@@ -1,3 +1,0 @@
-Created one transparent PNG with the built-in `image_gen` tool and saved it to [serious.png](/workspace/celebrity-chibi-library-staging/people/lip-bu-tan/raw/serious.png). The saved image is **1254 × 1254 pixels**. No other workspace files were modified.
-
-The prompt used the approved base for the character and framing, the turnaround for appearance, and the third image for style. It called for a squared stance, alert eyes, slightly lowered brows, and a firm, straight mouth.

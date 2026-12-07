@@ -1,1 +1,0 @@
-Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/sam-altman/raw/smile.png), a **1254 × 1254 px** transparent PNG generated with the built-in `image_gen` tool. The edit used the approved standing pose and requested a warm, closed-mouth smile.

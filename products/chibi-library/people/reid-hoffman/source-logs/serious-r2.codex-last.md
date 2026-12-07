@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254 px** PNG to [serious.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/serious.png). The built-in `image_gen` tool generated it at that size. No other workspace files were changed.
