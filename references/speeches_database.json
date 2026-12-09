@@ -1765,6 +1765,12 @@
       "source_type": "official_transcript",
       "verification_status": "transcript_text_verified",
       "imported_date": "2026-12-04",
+      "summary_points": [
+        "2026 年 12 月 3 日，黃仁勳以唯一證人身分，出席美國參議院銀行、住宅及都市事務委員會監督出口管制的公開聽證會。",
+        "他在宣誓後的開場說，美國必須贏得全球人工智慧競賽，並提出三條原則：全世界的人工智慧基礎建設應建立在美國技術上、美國應最先取得最先進的晶片、開放模型對創新很重要。",
+        "他說無論政策結果如何，政策由政府決定，NVIDIA 的責任是完全遵守。",
+        "他說沒有任何一家公司能獨自阻止走私，轉運不可接受；在主席提問時也坦言，他相信裝有 NVIDIA 晶片的電腦正在被走私。他也自省，直到最近才看清公司在地緣政治中的位置。"
+      ],
       "notes_zh": "美國參議院銀行、住宅及都市事務委員會聽證會，2026-12-03（星期四）上午 10:00（美東時間），Washington D.C. 哈特參議院辦公大樓 216 室，公開會議、混合形式。證人僅黃仁勳一人（NVIDIA 總裁兼執行長）；主席 Tim Scott，首席少數黨成員 Elizabeth Warren。type：本場是國會聽證會證詞，理想上應標 testimony，但現有演講庫類別（metadata.categories）只有 keynote、interview、panel、town_hall，內容驗證工具也沒有 testimony，因此依既有類別標 interview（宣誓證詞加委員問答），未新增類別。主要出處：委員會聽證會頁 https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls （正式名稱、時間、地點、證人、委員名單）與官方書面證詞 PDF https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf （列入紀錄的開場全文）。影片時間點來源：C-SPAN 全場節目頁 https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593 的字幕面板（未校正的隱藏式字幕），於 2026-12-04 07:37（台北時間）以字幕面板目視核對；委員會官方 Webcast 頁為舊版 Flash 播放器，無法用來對時間點。參考：Tech Policy Press 媒體整理逐字稿 https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/ （作者 Justin Hendrix，2026-12-03 發布，自述為自動產生、可能有錯），只作定位參考，不是正式出處，本庫不轉貼其內容。正式印刷紀錄尚未公布，transcript_url 設 null。收 8 則語錄 JH-2026-008-Q01…Q08：Q01–Q06 取自口頭開場，用字以官方書面證詞原文為準（source_type official_transcript），時間點為 C-SPAN 字幕段落起點（Q01–Q05 皆為 16:50 開場陳述段落、Q06 為 22:43）；Q07（26:59，主席 Tim Scott 第一輪提問）與 Q08（1:51:47，參議員 Cynthia Lummis 提問）不在書面證詞中，依 C-SPAN 字幕用字（source_type platform_auto_captions）。verification_status 為 transcript_text_verified：時間碼僅到字幕段落起點、未對影片全片校聽，非 fully verified。書面證詞中關於私生活的段落不收。duration_minutes 設 null：全場長度尚未核對（C-SPAN 時間軸至少到 1:51:47）；word_count_estimate 9000 為依問答時間的概估，非逐字計數。本庫只存時間戳記索引，不存逐字稿文字。入庫 2026-12-04（台北時間）。2026-12-05 增補 related_commentary：Senator Bernie Sanders 官方頻道影片 The Truth About Jensen Huang（https://www.youtube.com/watch?v=pGAd4EZQEZI），發布於 2026-12-04T04:08:30-08:00（台北時間 2026-12-04 20:08:30），作為本場外界評論連結，不列入語錄牆。"
     }
   ]
