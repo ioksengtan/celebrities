@@ -146,3 +146,12 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - **收 6 則語錄**（`JH-2024-001-Q01`…`Q06`）：英文取自官方部落格以引號呈現的黃仁勳原話，已用程式比對逐字一致。`source_type` 為 `host_page_note`，`status` 為 `pending_human_check`。YouTube 本輪擋下自動化存取，未對影片校聽、無時間碼，因此沒有建立時間戳記索引檔；片長沿用既有估計 90 分鐘、未核對。
 - 導讀：`editorials/JH-2024-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2024-001`。
 - 詞彙卡排程：金句 id 90–92 排 2026-12-07，名人詞彙 id 227–231（run out of steam、from scratch、assemble、goldmine、sustainable）排 2026-12-07。
+
+## Sam Altman G20 創新部長會議爐邊對談導讀與語錄（2026-12-14）
+
+- `SA-2026-005`（既有場次，先前沒有語錄與導讀）：G20 創新部長會議（G20 Innovation Ministerial）第二天，2026-09-02，Chapel Hill The Carolina Inn，美國商務部長 Howard Lutnick 主持的一對一爐邊對談（`interlocutor`）。會議與對談安排依白宮官方新聞稿（存於新欄位 `official_release_url`）。
+- **出處更正**：原 `video_url` 是 DRM News 頻道的轉播上傳，移到新欄位 `alternate_video_url`；`video_url` 改為 CNBC Television 直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q 。主辦方沒有逐字稿，`transcript_url` 為 `null`；The Singju Post 第三方逐字稿存於新欄位 `third_party_transcript_url`，只作參考。`event` 改為正式會議名稱，`type` 由 `panel` 改為 `interview`。
+- 新增值 `source_type`：`third_party_transcript_news_checked`。意思是語錄英文取自第三方轉寫站逐字稿，並逐則對照獨立媒體報導的引文或轉述（quote text taken from a third-party transcript and cross-checked against independent news reports; not checked against the video）。已加入 `products/shared/content-schema.json` 的 `quotesIndex.sourceTypes`。
+- **收 6 則語錄**（`SA-2026-005-Q01`…`Q06`），`status` 為 `pending_human_check`，未校聽、無時間碼，因此沒有建立時間戳記索引檔。依 `core.js` 現行規則暫不上語錄牆、也不顯示在單場頁語錄區。
+- 導讀：`editorials/SA-2026-005.md`；短摘要：`prod001_summary_zh_draft.json` 的 `SA-2026-005`。
+- 詞彙卡排程：金句 id 93–95 排 2026-12-14，名人詞彙 id 232–236（non-negotiable、warranted、anticipate、ingenuity、flourish）排 2026-12-14。

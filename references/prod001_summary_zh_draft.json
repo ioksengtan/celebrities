@@ -290,5 +290,21 @@
     ],
     "draft_note": "繁體中文導讀；活動日期、地點與發表內容依主辦方 NVIDIA 官方部落格現場報導頁，開講時間依 NVIDIA 新聞室預告稿。語錄文字取自該頁以引號呈現的黃仁勳原話（host_page_note），可能經輕度編輯；本場未找到官方逐字稿，官方影片本輪無法自動開啟，未校聽、無時間碼，非 verified。",
     "char_count": 432
+  },
+  {
+    "speech_id": "SA-2026-005",
+    "summary_zh": "2026 年 9 月 2 日，OpenAI 執行長 Sam Altman 在北卡羅來納州 Chapel Hill 舉行的 G20 創新部長會議上，與美國商務部長 Howard Lutnick 進行約半小時的爐邊對談，台下是 G20 各國部長。他從自己的「AI 宅」經歷與 GPT-4 的轉折談起，預言人工智慧會帶來史上最大的創業潮，想把「裝在瓶子裡的智慧、裝在瓶子裡的教育」帶給每個國家。他說各國可以用不同方式監管、引進人工智慧，也可以自建或租用資料中心，但「使用它是沒得商量的」，並把拒絕人工智慧比作一百多年前拒絕用電。談到風險，他點名資安、生物安全與權力集中，主張讓人工智慧充裕又便宜；最後以火的歷史說明「擔心是有道理的」，因為擔心讓人預見問題、找出解法。本場收 6 則據第三方逐字稿、經媒體交叉比對的語錄（SA-2026-005-Q01…Q06），尚待對影片校聽。",
+    "based_on": [
+      "official_release",
+      "broadcaster_video",
+      "third_party_transcript_news_checked"
+    ],
+    "source_urls": [
+      "https://www.whitehouse.gov/releases/2026/09/g20-innovation-ministerial-concludes-with-consensus-statement/",
+      "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+      "https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/"
+    ],
+    "draft_note": "繁體中文導讀；會議名稱、日期、地點、主辦單位與對談安排依白宮官方新聞稿。對談內容與語錄用字依 The Singju Post 第三方逐字稿，並逐則對照 ABC11、Fortune、法新社、The News 報導；CNBC Television 直播錄影本輪無法自動開啟，未校聽、無時間碼，非 verified。政策性內容不收。",
+    "char_count": 385
   }
 ]

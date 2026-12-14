@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-14（Sam Altman G20 創新部長會議爐邊對談 SA-2026-005 導讀與語錄）
+
+- 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出 `SA-2026-005`：G20 創新部長會議（2026-09-01 至 09-02，Chapel Hill The Carolina Inn，美國商務部與白宮 OSTP 主辦）第二天午餐時段，商務部長 Howard Lutnick 與 Sam Altman 的一對一爐邊對談。剩下的另一場 `SA-2026-004`（Dealroom）原 `transcript_url` 被擋（403），留待下次。
+- **出處追查**：白宮官方新聞稿 https://www.whitehouse.gov/releases/2026/09/g20-innovation-ministerial-concludes-with-consensus-statement/ 確認日期、地點、主辦與對談安排（商務部同名新聞稿被 Cloudflare 擋下）。原 `video_url` 是 DRM News 頻道的轉播上傳，移到新欄位 `alternate_video_url`；`video_url` 改為 CNBC Television 當天直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q （oEmbed 確認頻道）。主辦方沒有逐字稿，`transcript_url` 設 `null`；The Singju Post 第三方逐字稿列為 `third_party_transcript_url`，只作參考。
+- **場次欄位更正**：`event` 由「G20 Innovation Summit」改為「G20 Innovation Ministerial — Fireside Chat with Howard Lutnick」；`type` 由 `panel` 改為 `interview`（一對一爐邊對談，本庫無 fireside 類別），Lutnick 記在 `interlocutor`；`duration_minutes` 45→32、`word_count_estimate` 7000→5000（依第三方逐字稿，未對影片核對）。索引同步：類型（panel 3→2、interview 37→38）、主題新增 entrepreneurship／ai risks／compute、語錄索引、長度（仍為 medium）。總場次不變（52）。
+- **收 6 則語錄**（`SA-2026-005-Q01`…`Q06`）：英文為第三方逐字稿的逐字子字串（程式比對各出現 1 次），並逐則對照 ABC11、Fortune、法新社（Hürriyet Daily News 轉載）、The News；有出入處寫在 `verification_note`。新增 `source_type` 值 `third_party_transcript_news_checked`（已加入 `products/shared/content-schema.json`），`status: pending_human_check`。依 `core.js` 現行規則，這 6 則**暫不上語錄牆、也不顯示在單場頁語錄區**。
+- **待人工處理**：YouTube 本輪擋下自動化存取，沒有對 CNBC 影片校聽、沒有時間碼、片長未核對。建議校聽後補時間碼、修正與 ABC11 版本不一致的 Q02 用字，再決定是否升級為 verified。政策性內容（美方推動的政策框架等）不收。
+- 導讀 `references/editorials/SA-2026-005.md`（含英文學習小筆記與中文短摘要），短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 93–95（It Is Non-Negotiable／Intelligence in a Bottle／Worry Is Warranted）排 2026-12-14；名人詞彙 id 232–236（non-negotiable、warranted、anticipate、ingenuity、flourish）排 2026-12-14，例句皆為第三方逐字稿逐字子字串。`mitigate`、`abundant`、`commodity`、`sovereignty` 已有卡，未重複新增。內容驗證通過（Executive English 236 張、Keynote Lexicon 95 張）。
+
+---
+
 ## 2026-12-07（黃仁勳 GTC 2024 主題演講 JH-2024-001 導讀與語錄）
 
 - 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出 `JH-2024-001`：NVIDIA GTC 2024 主題演講，2024-03-18（星期一）太平洋時間下午 1 點，San Jose SAP Center。發表 Blackwell 的那一場。

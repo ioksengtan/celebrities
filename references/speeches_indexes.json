@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-12-07"
+    "updated_date": "2026-12-14"
   },
   "topic_index": [
     {
@@ -620,7 +620,7 @@
     },
     {
       "topic": "compute",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "EM-2026-001",
@@ -634,6 +634,13 @@
           "speaker": "sam_altman",
           "event": "Cheeky Pint: Why Sam Altman is against a single superintelligence",
           "date": "2026-10-29",
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-005",
+          "speaker": "sam_altman",
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+          "date": "2026-09-02",
           "type": "interview"
         }
       ]
@@ -783,13 +790,20 @@
     },
     {
       "topic": "ai risks",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "EM-2026-006",
           "speaker": "elon_musk",
           "event": "The Economist Interview",
           "date": "2026-07-23",
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-005",
+          "speaker": "sam_altman",
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+          "date": "2026-09-02",
           "type": "interview"
         }
       ]
@@ -1061,9 +1075,9 @@
         {
           "id": "SA-2026-005",
           "speaker": "sam_altman",
-          "event": "G20 Innovation Summit",
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
           "date": "2026-09-02",
-          "type": "panel"
+          "type": "interview"
         }
       ]
     },
@@ -1074,9 +1088,9 @@
         {
           "id": "SA-2026-005",
           "speaker": "sam_altman",
-          "event": "G20 Innovation Summit",
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
           "date": "2026-09-02",
-          "type": "panel"
+          "type": "interview"
         }
       ]
     },
@@ -1422,13 +1436,20 @@
     },
     {
       "topic": "entrepreneurship",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JB-2001-001",
           "speaker": "jeff_bezos",
           "event": "Academy of Achievement Interview (2001 Achievement Summit)",
           "date": "2001-05-04",
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-005",
+          "speaker": "sam_altman",
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+          "date": "2026-09-02",
           "type": "interview"
         }
       ]
@@ -2801,8 +2822,8 @@
         {
           "id": "SA-2026-005",
           "speaker": "sam_altman",
-          "event": "G20 Innovation Summit",
-          "type": "panel"
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+          "type": "interview"
         },
         {
           "id": "SA-2026-006",
@@ -2966,12 +2987,12 @@
         "SN-2026-002",
         "RH-2026-001",
         "AK-2026-001",
-        "JH-2026-008"
+        "JH-2026-008",
+        "SA-2026-005"
       ],
       "panel": [
         "EM-2026-002",
-        "EM-2026-003",
-        "SA-2026-005"
+        "EM-2026-003"
       ],
       "town_hall": [
         "SA-2026-001",
@@ -2980,8 +3001,8 @@
     },
     "counts": {
       "keynote": 10,
-      "interview": 37,
-      "panel": 3,
+      "interview": 38,
+      "panel": 2,
       "town_hall": 2
     }
   },
@@ -3487,6 +3508,13 @@
       "event": "GTC 2024 Keynote",
       "date": "2024-03-18",
       "quote": "We created a processor for the generative AI era."
+    },
+    {
+      "id": "SA-2026-005",
+      "speaker": "sam_altman",
+      "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+      "date": "2026-09-02",
+      "quote": "I think it is non-negotiable that you have to use it. The economic growth and benefit to people that can come from this, the value to a country is too high to ignore."
     }
   ],
   "length_index": {
@@ -3645,8 +3673,8 @@
         {
           "id": "SA-2026-005",
           "speaker": "sam_altman",
-          "event": "G20 Innovation Summit",
-          "word_count": 7000
+          "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+          "word_count": 5000
         },
         {
           "id": "SP-2025-001",

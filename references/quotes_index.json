@@ -3069,5 +3069,131 @@
     "source_label_zh": "據 NVIDIA 官方部落格現場報導",
     "status": "pending_human_check",
     "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「he said.」；本庫依原順序相連，第一段句末逗號改為句號。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-005-Q01",
+    "speech_id": "SA-2026-005",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02",
+    "quote": "I think it is non-negotiable that you have to use it. The economic growth and benefit to people that can come from this, the value to a country is too high to ignore.",
+    "quote_lang": "en",
+    "quote_zh": "我認為，使用它是沒得商量的。它能帶來的經濟成長與對人們的好處——對一個國家的價值——高到無法忽視。",
+    "why_notable_zh": "整場最常被媒體引用的一句。他先承認各國會用很不一樣的方式監管、引進人工智慧，再把底線說死：怎麼用可以各自決定，但不用不行。後來主持人 Lutnick 也特別請他解釋「non-negotiable」。",
+    "tags": [
+      "人工智慧普及",
+      "經濟成長",
+      "各國政策"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:05:50–00:09:26（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：ABC11（WTVD） https://abc11.com/post/policymakers-tech-leaders-discuss-ai-growth-workforce-needs-g20-event-chapel-hill/19781476/。ABC11 引文前半為「Many of you are going to take many different approaches of how you regulate AI…」，與第三方逐字稿「very different approaches to how you regulate AI」有出入，因此本則只收兩邊一字不差的部分。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-005-Q02",
+    "speech_id": "SA-2026-005",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02",
+    "quote": "I think this, for example, will be the greatest boom in entrepreneurship and the creation and development of small businesses the world has ever seen.",
+    "quote_lang": "en",
+    "quote_zh": "舉例來說，我認為這會是全世界有史以來最大的一波創業潮，也是小型企業創立與發展最蓬勃的時期。",
+    "why_notable_zh": "他對 G20 各國部長講人工智慧的經濟意義，第一個例子不是大企業，而是創業與小生意：以前缺資金、缺專家做不成的點子，現在可以靠人工智慧做出來。",
+    "tags": [
+      "創業",
+      "小型企業",
+      "經濟成長"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:05:50–00:09:26（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：ABC11（WTVD） https://abc11.com/post/policymakers-tech-leaders-discuss-ai-growth-workforce-needs-g20-event-chapel-hill/19781476/。ABC11 版本為「I think this will be the greatest boom in entrepreneurship, and the creation of small businesses the world has ever seen」，沒有「for example」與「and development」；兩版用字不一，需對影片校聽定稿。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-005-Q03",
+    "speech_id": "SA-2026-005",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02",
+    "quote": "we want to bring this incredible magic of, you know, intelligence in a bottle, education in a bottle to all of you.",
+    "quote_lang": "en",
+    "quote_zh": "我們想把這種不可思議的魔法——裝在瓶子裡的智慧、裝在瓶子裡的教育——帶給在座每一位。",
+    "why_notable_zh": "「裝在瓶子裡的智慧」是他整場的核心比喻：把頂尖人才的知識與能力封裝起來，任何國家、任何人都能取用。前一句他也說，各國可以自建資料中心，也可以向別人租用。",
+    "tags": [
+      "比喻",
+      "智慧",
+      "教育"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:05:50–00:09:26（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：Fortune https://fortune.com/2026/09/05/tech-ceos-ai-data-centers-g20-protests-sam-altman-nvidia-jensen-huang-palantir-alex-karp-chapel-hill-north-carolina-ai-backlash/。Fortune 引為「incredible magic of intelligence in a bottle」，省略了口語「you know」；本庫依第三方逐字稿保留。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-005-Q04",
+    "speech_id": "SA-2026-005",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02",
+    "quote": "I think it would be approximately as bad of an idea to say we’re not going to have AI in our country as it was to say we’re not going to have electricity in our country, back 100+ years ago.",
+    "quote_lang": "en",
+    "quote_zh": "我認為，現在說「我們國家不要人工智慧」，差不多就跟一百多年前說「我們國家不要電」一樣糟糕。",
+    "why_notable_zh": "Lutnick 請他解釋「沒得商量」是什麼意思，他用電力來比喻，並先自嘲「我有立場，我在替自己的生意說話」。電力的比喻貫穿後半場：電也有危險，但社會很快學會讓它安全，最後大家幾乎不再想到它。",
+    "tags": [
+      "電力比喻",
+      "人工智慧普及",
+      "類比"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:19:11–00:20:08（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：The News（巴基斯坦） https://www.thenews.com.pk/latest/1414757-sam-altman-says-ai-adoption-is-non-negotiable-for-global-economies。媒體僅以轉述呈現（The News：comparing rejecting the technology to refusing electricity a century ago），沒有逐字引用本句；本句用字只見於第三方逐字稿。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-005-Q05",
+    "speech_id": "SA-2026-005",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02",
+    "quote": "A kid growing up today will never be smarter than AI, but he or she will also never have understood a world where every product and service that they interact with is not really smart and really capable and really helpful.",
+    "quote_lang": "en",
+    "quote_zh": "今天長大的孩子永遠不會比人工智慧聰明，但他們也永遠不會知道，一個身邊每樣產品和服務都不夠聰明、不夠能幹、不夠好用的世界是什麼樣子。",
+    "why_notable_zh": "延續電力比喻：十年後大家不會再常把「人工智慧」掛在嘴上，因為它會像電一樣無所不在。前半句「永遠不會比人工智慧聰明」說得很直白，後半句才是重點：下一代會把聰明的產品視為理所當然。",
+    "tags": [
+      "下一代",
+      "日常化",
+      "預測"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:20:10–00:21:29（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：The News（巴基斯坦） https://www.thenews.com.pk/latest/1414757-sam-altman-says-ai-adoption-is-non-negotiable-for-global-economies。The News 以轉述呈現（children growing up today will inhabit a world where every service and product they interact with is natively intelligent and capable），沒有逐字引用；本句用字只見於第三方逐字稿。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-005-Q06",
+    "speech_id": "SA-2026-005",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02",
+    "quote": "I think worry is warranted. Worry is how we anticipate problems and how we, from a matter of policy and a matter of technology, figure out how to address them.",
+    "quote_lang": "en",
+    "quote_zh": "我認為擔心是有道理的。擔心讓我們預見問題，也讓我們從政策面與技術面想出解決的辦法。",
+    "why_notable_zh": "Lutnick 問他是不是根本上很樂觀，他沒有順著說「不用擔心」，而是用火的歷史回答：火曾燒掉整座城市，人們因為擔心才發展出防火安全。他把擔心當作讓科技變安全的動力，同時說自己對降低風險是樂觀的。",
+    "tags": [
+      "風險",
+      "樂觀",
+      "安全"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:28:57–00:31:06（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：Hürriyet Daily News 轉載法新社（AFP） https://www.hurriyetdailynews.com/tech-leaders-urge-g20-to-embrace-ai-despite-risks-226398。第三方逐字稿本句前有「So」，本庫去掉這個句首連接詞，其餘未改。法新社只引到「Worry is how we anticipate problems.」為止。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
   }
 ]
