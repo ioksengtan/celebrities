@@ -1290,5 +1290,47 @@
     "speaker": "jh",
     "event": "GTC 2024 Keynote",
     "date": "2024-03-18"
+  },
+  {
+    "id": 93,
+    "cat": "biz",
+    "rarity": "legendary",
+    "term": "It Is Non-Negotiable",
+    "zh": "沒得商量",
+    "def_en": "Altman’s message to G20 ministers: countries can choose very different ways to regulate and welcome AI, but choosing not to use it at all is not a real option, because the economic value is too high to ignore.",
+    "def_zh": "奧特曼對 G20 各國部長說：各國怎麼監管、怎麼引進人工智慧可以各自決定，但完全不用不是選項，因為經濟價值高到無法忽視。",
+    "quote": "I think it is non-negotiable that you have to use it.",
+    "context": "語錄 SA-2026-005-Q01。ABC11 報導有同樣用字。文字據第三方逐字稿（The Singju Post），經媒體報導交叉比對（third_party_transcript_news_checked），未對影片校聽、無時間碼。",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02"
+  },
+  {
+    "id": 94,
+    "cat": "ai",
+    "rarity": "rare",
+    "term": "Intelligence in a Bottle",
+    "zh": "裝在瓶子裡的智慧",
+    "def_en": "Altman’s image for what AI offers a country: the knowledge and skill of the smartest people, packaged so that anyone can use as much of it as they want.",
+    "def_zh": "奧特曼對人工智慧的比喻：把最聰明的人的知識與能力封裝起來，誰都能依需要取用。他也說「裝在瓶子裡的教育」。",
+    "quote": "we want to bring this incredible magic of, you know, intelligence in a bottle, education in a bottle to all of you.",
+    "context": "語錄 SA-2026-005-Q03。Fortune 報導引為「incredible magic of intelligence in a bottle」。文字據第三方逐字稿（The Singju Post），經媒體報導交叉比對（third_party_transcript_news_checked），未對影片校聽、無時間碼。",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02"
+  },
+  {
+    "id": 95,
+    "cat": "quote",
+    "rarity": "rare",
+    "term": "Worry Is Warranted",
+    "zh": "擔心是有道理的",
+    "def_en": "Altman’s answer to “are you an optimist?”: worrying about a new technology is useful, because worry is how people spot problems early and fix them with policy and engineering, as society once did with fire.",
+    "def_zh": "被問到是否樂觀時，奧特曼說擔心是有用的：人們因為擔心才會提早發現問題，再用政策與技術解決，就像當年面對火災一樣。",
+    "quote": "I think worry is warranted. Worry is how we anticipate problems",
+    "context": "語錄 SA-2026-005-Q06。法新社報導有同樣用字。文字據第三方逐字稿（The Singju Post），經媒體報導交叉比對（third_party_transcript_news_checked），未對影片校聽、無時間碼。",
+    "speaker": "sa",
+    "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+    "date": "2026-09-02"
   }
 ]

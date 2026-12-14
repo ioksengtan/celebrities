@@ -9,7 +9,7 @@
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-12-07"
+    "updated_date": "2026-12-14"
   },
   "speakers": {
     "jensen_huang": {
@@ -860,25 +860,45 @@
       "id": "SA-2026-005",
       "speaker": "sam_altman",
       "date": "2026-09-02",
-      "event": "G20 Innovation Summit",
-      "location": "Chapel Hill, NC",
-      "type": "panel",
-      "duration_minutes": 45,
+      "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+      "location": "Chapel Hill, NC（The Carolina Inn）",
+      "type": "interview",
+      "duration_minutes": 32,
       "topics": [
         "AI adoption for economic growth",
-        "global innovation"
+        "global innovation",
+        "entrepreneurship",
+        "ai risks",
+        "compute"
       ],
-      "key_quotes": [],
-      "transcript_url": "",
-      "video_url": "https://www.youtube.com/watch?v=cRX84IvyVNU",
+      "key_quotes": [
+        "SA-2026-005-Q01",
+        "SA-2026-005-Q02",
+        "SA-2026-005-Q03",
+        "SA-2026-005-Q04",
+        "SA-2026-005-Q05",
+        "SA-2026-005-Q06"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
       "language": "en",
-      "word_count_estimate": 7000,
+      "word_count_estimate": 5000,
       "product_tags": [
         "G20",
         "economy",
         "innovation",
         "policy"
-      ]
+      ],
+      "interlocutor": "Howard Lutnick",
+      "interlocutor_title": "美國商務部長（U.S. Secretary of Commerce）",
+      "official_release_url": "https://www.whitehouse.gov/releases/2026/09/g20-innovation-ministerial-concludes-with-consensus-statement/",
+      "alternate_video_url": "https://www.youtube.com/watch?v=cRX84IvyVNU",
+      "third_party_transcript_url": "https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/",
+      "editorial_path": "references/editorials/SA-2026-005.md",
+      "source_type": "third_party_transcript_news_checked",
+      "verification_status": "pending_human_check",
+      "notes_zh": "原始出處（2026-12-14 追查）：本場是 G20 創新部長會議（G20 Innovation Ministerial，2026-09-01 至 09-02，北卡羅來納州 Chapel Hill 的 The Carolina Inn，由美國商務部與白宮科技政策辦公室 OSTP 主辦）第二天午餐時段，美國商務部長 Howard Lutnick 主持、與 Sam Altman 一對一的爐邊對談（fireside chat），不是多人座談，因此 type 由 panel 改為 interview（本庫沒有 fireside 類別），event 由「G20 Innovation Summit」改為正式會議名稱。白宮官方新聞稿〈G20 Innovation Ministerial Concludes with Consensus Statement〉（2026-09-02）https://www.whitehouse.gov/releases/2026/09/g20-innovation-ministerial-concludes-with-consensus-statement/ 載明「Secretary Lutnick hosted fireside chats with Jensen Huang…; Sam Altman, CEO of OpenAI; and Alex Karp」；商務部同名新聞稿本輪被 Cloudflare 擋下未能開啟。影片：原 video_url（https://www.youtube.com/watch?v=cRX84IvyVNU）是 DRM News 頻道的轉播上傳（oEmbed 標題〈FULL INTERVIEW: Sam Altman on OpenAI, New AI Model, Governments and Global Growth at G20 | AI1G〉），不是原始出處，移到 alternate_video_url；video_url 改為 CNBC Television 頻道當天直播錄影〈Commerce Sec. Lutnick and OpenAI CEO Sam Altman participate in a fireside chat — 9/2/2026〉https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）。主辦方未見自有影片上傳。逐字稿：主辦方沒有公布逐字稿，transcript_url 設 null。The Singju Post 第三方逐字稿（2026-09-04 刊出）列為 third_party_transcript_url，只作參考；6 則語錄英文為其逐字子字串，並逐則對照 ABC11、Fortune、法新社（Hürriyet Daily News 轉載）、The News 的報導引文或轉述，用字有出入處寫在各則 verification_note。source_type 新增值 third_party_transcript_news_checked，status 為 pending_human_check。duration_minutes 32 依第三方逐字稿時間標示（00:00:02–00:31:31），word_count_estimate 5000 依該逐字稿約略字數（含 Lutnick 發言），均未對影片核對；本輪 YouTube 擋自動化存取，未校聽、無時間碼。對談中 Altman 提到即將推出的新模型與「Codex」，政策性內容（如美方推動的 Carolina Principles）不收為語錄。",
+      "processed_date": "2026-12-14"
     },
     {
       "id": "SA-2026-006",

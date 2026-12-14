@@ -42,7 +42,8 @@
       "platform_auto_captions",
       "broadcaster_unofficial_transcript",
       "user_provided_transcript",
-      "host_page_note"
+      "host_page_note",
+      "third_party_transcript_news_checked"
     ]
   },
   "dailySchedule": {
