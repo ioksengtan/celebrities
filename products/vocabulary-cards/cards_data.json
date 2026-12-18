@@ -1332,5 +1332,47 @@
     "speaker": "sa",
     "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
     "date": "2026-09-02"
+  },
+  {
+    "id": 96,
+    "cat": "quote",
+    "rarity": "rare",
+    "term": "National Security Is Personal",
+    "zh": "國家安全是切身的事",
+    "def_en": "Lutnick opens his written testimony by tying national security to his own life, before describing the losses of September 11, 2001. Saying something is \"personal to me\" means it matters to you directly, not just as a policy.",
+    "def_zh": "Lutnick 在書面證詞開頭把國家安全連到自身經歷，接著描述 2001 年 9 月 11 日的損失。說某件事 personal to me，表示它與你本人直接相關，而不只是一項政策。",
+    "quote": "National security is personal to me.",
+    "context": "語錄 HL-2026-001-Q01。文字以委員會官方書面證詞原文為準（official_transcript）；口頭開場也以同一句開始。",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 97,
+    "cat": "biz",
+    "rarity": "legendary",
+    "term": "Do Not Wait for the Attack",
+    "zh": "不要等攻擊來了才反應",
+    "def_en": "A lesson Lutnick says he learned from September 11: instead of reacting after something goes wrong, look for your own weak spots before others find them, and fix them early.",
+    "def_zh": "Lutnick 說他從 9 月 11 日學到的教訓：不要等出事才反應，而是在別人發現之前先找出自己的弱點，及早修正。可用於談風險管理與事前準備。",
+    "quote": "you do not wait for the attack. You find your own weakness before the enemy does, and you fix it.",
+    "context": "語錄 HL-2026-001-Q02。只出現在委員會官方書面證詞（official_transcript），口頭開場沒有這段。",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": 98,
+    "cat": "biz",
+    "rarity": "rare",
+    "term": "Competition Must Not Turn into Conflict",
+    "zh": "不能讓競爭變成衝突",
+    "def_en": "Lutnick's line on China: the United States should negotiate hard and compete to lead in advanced technology, while making sure that rivalry does not escalate into open conflict.",
+    "def_zh": "Lutnick 談中國時的一句話：美國要努力談判、競逐先進技術的領先地位，同時確保對立不會升高成公開衝突。turn into 表示「變成」。",
+    "quote": "We must negotiate hard, we must win the global race for advanced technology; but we also must not allow competition to turn into conflict.",
+    "context": "語錄 HL-2026-001-Q03。文字以委員會官方書面證詞原文為準（official_transcript）；口頭開場作「We must negotiate hard. We must win the global race for advanced technology, but we must also not allow competition to turn into conflict.」，意思相同、標點不同。",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17"
   }
 ]

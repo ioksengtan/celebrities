@@ -21,6 +21,7 @@
   --yl: #5A5F66;
   --rh: #1F5F7A;
   --ak: #7B3F96;
+  --hl: #0F6E6E;
   color-scheme: light dark;
 }
 
@@ -48,6 +49,7 @@
     --yl: #B4BAC2;
     --rh: #6FB7CC;
     --ak: #E0A6F0;
+    --hl: #6FD3D3;
   }
 }
 
@@ -491,6 +493,7 @@ details.why p { margin: 8px 0 0; }
 .quote-card[data-speaker="yl"] { border-left-color: var(--yl); }
 .quote-card[data-speaker="rh"] { border-left-color: var(--rh); }
 .quote-card[data-speaker="ak"] { border-left-color: var(--ak); }
+.quote-card[data-speaker="hl"] { border-left-color: var(--hl); }
 
 .quote-en,
 .quote-original {

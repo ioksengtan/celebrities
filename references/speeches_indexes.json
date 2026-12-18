@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created_date": "2026-09-06",
-    "total_speeches": 52,
+    "total_speeches": 53,
     "index_types": [
       "topic_index",
       "timeline_index",
@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-12-14"
+    "updated_date": "2026-12-18"
   },
   "topic_index": [
     {
@@ -1357,13 +1357,20 @@
     },
     {
       "topic": "semiconductors",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "LBT-2026-001",
           "speaker": "lip_bu_tan",
           "event": "Lip-Bu Tan: From Nuclear Engineer to Intel’s CEO（A Bit Personal with Jodi Shelton）",
           "date": "2026-09-24",
+          "type": "interview"
+        },
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-17",
           "type": "interview"
         }
       ]
@@ -2397,20 +2404,27 @@
     },
     {
       "topic": "export controls",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2026-008",
           "speaker": "jensen_huang",
           "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-03",
+          "type": "interview"
+        },
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-17",
           "type": "interview"
         }
       ]
     },
     {
       "topic": "national security",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2026-008",
@@ -2418,18 +2432,32 @@
           "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-03",
           "type": "interview"
+        },
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-17",
+          "type": "interview"
         }
       ]
     },
     {
       "topic": "chip smuggling",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2026-008",
           "speaker": "jensen_huang",
           "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-03",
+          "type": "interview"
+        },
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-17",
           "type": "interview"
         }
       ]
@@ -2443,6 +2471,19 @@
           "speaker": "jensen_huang",
           "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-03",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "supply chains",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "date": "2026-12-17",
           "type": "interview"
         }
       ]
@@ -2913,12 +2954,18 @@
     },
     {
       "month": "2026-12",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2026-008",
           "speaker": "jensen_huang",
           "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "type": "interview"
+        },
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "type": "interview"
         }
       ]
@@ -2988,7 +3035,13 @@
         "RH-2026-001",
         "AK-2026-001",
         "JH-2026-008",
-        "SA-2026-005"
+        "SA-2026-005",
+        {
+          "id": "HL-2026-001",
+          "speaker": "howard_lutnick",
+          "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+          "type": "interview"
+        }
       ],
       "panel": [
         "EM-2026-002",
@@ -3001,7 +3054,7 @@
     },
     "counts": {
       "keynote": 10,
-      "interview": 38,
+      "interview": 39,
       "panel": 2,
       "town_hall": 2
     }
@@ -3037,7 +3090,8 @@
         "SA-2026-005",
         "SP-2025-001",
         "SP-2026-001",
-        "JH-2026-008"
+        "JH-2026-008",
+        "HL-2026-001"
       ],
       "ecosystem": [
         "JH-2025-002"
@@ -3136,7 +3190,8 @@
       "geopolitics": [
         "JH-2026-007",
         "EM-2026-007",
-        "JH-2026-008"
+        "JH-2026-008",
+        "HL-2026-001"
       ],
       "podcast": [
         "EM-2025-001",
@@ -3331,7 +3386,8 @@
         "SN-2026-002"
       ],
       "senate hearing": [
-        "JH-2026-008"
+        "JH-2026-008",
+        "HL-2026-001"
       ]
     },
     "counts": {
@@ -3340,7 +3396,7 @@
       "AI infrastructure": 1,
       "agentic AI": 2,
       "token economics": 1,
-      "policy": 5,
+      "policy": 6,
       "ecosystem": 1,
       "consumer": 1,
       "CES": 1,
@@ -3358,7 +3414,7 @@
       "market": 1,
       "demand": 1,
       "strategy": 3,
-      "geopolitics": 3,
+      "geopolitics": 4,
       "podcast": 2,
       "politics": 1,
       "robots": 2,
@@ -3410,7 +3466,7 @@
       "AI": 8,
       "research": 1,
       "applied intelligence": 1,
-      "senate hearing": 1
+      "senate hearing": 2
     }
   },
   "special_speeches": [
@@ -4083,6 +4139,21 @@
       "total_speeches": 1,
       "entries": [
         "AK-2026-001"
+      ]
+    },
+    "howard_lutnick": {
+      "name": "Howard Lutnick",
+      "title": "U.S. Secretary of Commerce",
+      "company": "U.S. Department of Commerce",
+      "topics": [
+        "export controls",
+        "national security",
+        "supply chains",
+        "semiconductors"
+      ],
+      "total_speeches": 1,
+      "entries": [
+        "HL-2026-001"
       ]
     }
   }

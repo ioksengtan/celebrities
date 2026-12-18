@@ -155,3 +155,12 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - **收 6 則語錄**（`SA-2026-005-Q01`…`Q06`），`status` 為 `pending_human_check`，未校聽、無時間碼，因此沒有建立時間戳記索引檔。依 `core.js` 現行規則暫不上語錄牆、也不顯示在單場頁語錄區。
 - 導讀：`editorials/SA-2026-005.md`；短摘要：`prod001_summary_zh_draft.json` 的 `SA-2026-005`。
 - 詞彙卡排程：金句 id 93–95 排 2026-12-14，名人詞彙 id 232–236（non-negotiable、warranted、anticipate、ingenuity、flourish）排 2026-12-14。
+
+## Howard Lutnick 參議院銀行委員會聽證會導讀與語錄（2026-12-18）
+
+- 新增場次 `HL-2026-001`，新講者 `howard_lutnick`（美國商務部長 Howard Lutnick）：美國參議院銀行、住宅及都市事務委員會聽證會「Oversight of U.S. Export Controls」，2026-12-17，哈特參議院辦公大樓 216 室。聽證會名稱、日期、時間、地點與證人依委員會官方聽證會頁（`hearing_url`）；官方書面證詞存於 `written_testimony_url`；委員會官方錄影存於 `official_webcast_url`。`type` 依 JH-2026-008 先例標 interview。
+- `video_url` 為 CNBC Television 頻道影片 https://www.youtube.com/watch?v=8rfPOTqJ6A4 （oEmbed 確認頻道）。正式印刷紀錄尚未公布，`transcript_url` 為 `null`；Tech Policy Press 媒體整理逐字稿存於 `reference_transcript_url`，只作參考。
+- **收 6 則語錄**（`HL-2026-001-Q01`…`Q06`）：Q01–Q04 取自官方書面證詞原文（`official_transcript`，`verified`）；Q05–Q06 為問答口頭回答，依第三方逐字稿（`third_party_transcript_news_checked`，`pending_human_check`），Q05 並對照洛杉磯時報。未校聽、無時間碼。
+- 講者對照：`products/core/core.js`、金句與名人詞彙頁的 `SPEAKERS` 新增 `hl`，並補講者顏色。
+- 導讀：`editorials/HL-2026-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `HL-2026-001`。
+- 詞彙卡排程：金句 id 96–98 排 2026-12-21，名人詞彙 id 237–241（reshore、reliant、consequential、slogan、vet）排 2026-12-21。

@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-18（Howard Lutnick 參議院銀行委員會聽證會 HL-2026-001 導讀與語錄）
+
+- 新增場次 `HL-2026-001` 與新講者 `howard_lutnick`：美國商務部長 Howard Lutnick 於 2026-12-17 出席美國參議院銀行、住宅及都市事務委員會聽證會「Oversight of U.S. Export Controls」，就人工智慧晶片出口管制接受質詢。總場次 52→53。
+- **出處追查**：委員會官方聽證會頁確認名稱、日期、時間、地點與證人；官方書面證詞由聽證會頁「Download Testimony」連結取得。影片用 CNBC Television 頻道影片（oEmbed 確認頻道）。正式印刷紀錄尚未公布。
+- **收 6 則語錄**：Q01–Q04 取自官方書面證詞原文（verified）；Q05–Q06 為問答口頭回答，依 Tech Policy Press 第三方逐字稿，Q05 並對照洛杉磯時報（pending_human_check，暫不上語錄牆）。書面證詞與口頭開場用字不同，書面語錄不當作口頭原話。
+- 導讀 `references/editorials/HL-2026-001.md`，短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 96–98（National Security Is Personal／Do Not Wait for the Attack／Competition Must Not Turn into Conflict）、名人詞彙 id 237–241（reshore、reliant、consequential、slogan、vet），排 2026-12-21。講者對照新增 `hl`。
+
+---
+
 ## 2026-12-14（Sam Altman G20 創新部長會議爐邊對談 SA-2026-005 導讀與語錄）
 
 - 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出 `SA-2026-005`：G20 創新部長會議（2026-09-01 至 09-02，Chapel Hill The Carolina Inn，美國商務部與白宮 OSTP 主辦）第二天午餐時段，商務部長 Howard Lutnick 與 Sam Altman 的一對一爐邊對談。剩下的另一場 `SA-2026-004`（Dealroom）原 `transcript_url` 被擋（403），留待下次。

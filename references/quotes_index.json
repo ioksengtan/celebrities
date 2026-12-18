@@ -3195,5 +3195,131 @@
     "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
     "status": "pending_human_check",
     "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:28:57–00:31:06（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：Hürriyet Daily News 轉載法新社（AFP） https://www.hurriyetdailynews.com/tech-leaders-urge-g20-to-embrace-ai-despite-risks-226398。第三方逐字稿本句前有「So」，本庫去掉這個句首連接詞，其餘未改。法新社只引到「Worry is how we anticipate problems.」為止。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "HL-2026-001-Q01",
+    "speech_id": "HL-2026-001",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17",
+    "quote": "National security is personal to me.",
+    "quote_lang": "en",
+    "quote_zh": "國家安全對我來說是切身的事。",
+    "why_notable_zh": "書面證詞開場第一句，也是口頭開場的第一句。他接著談 2001 年 9 月 11 日的經歷，把出口管制議題拉回個人經驗。personal to me 是表達「這件事對我有切身關係」的常用說法。",
+    "tags": [
+      "國家安全",
+      "開場",
+      "書面證詞"
+    ],
+    "source_url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+    "source_type": "official_transcript",
+    "source_label_zh": "據委員會官方書面證詞",
+    "status": "verified",
+    "verification_note": "文字以委員會官方書面證詞（https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf，聽證會頁「Download Testimony」連結，主席宣布列入聽證會紀錄全文）原文為準，2026-12-18（台北時間）以程式比對為書面證詞原文的逐字子字串且只出現 1 次。source_type 標 official_transcript，指委員會公布的官方書面證詞文字，不是逐字速記紀錄；正式印刷紀錄尚未公布。書面證詞與口頭開場用字不完全相同（本句兩邊相同），本則採書面原文。口頭部分未對影片校聽、無時間碼。未下載影片、音訊或字幕檔。"
+  },
+  {
+    "quote_id": "HL-2026-001-Q02",
+    "speech_id": "HL-2026-001",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17",
+    "quote": "That day taught me something that has never left me: you do not wait for the attack. You find your own weakness before the enemy does, and you fix it.",
+    "quote_lang": "en",
+    "quote_zh": "那一天教會我一件至今難忘的事：不要等攻擊來了才反應。要在敵人發現之前，先找出自己的弱點，然後把它修好。",
+    "why_notable_zh": "只出現在書面證詞，口頭開場沒有這段。用三個短句講風險管理：不等問題發生、先找弱點、立刻修正。",
+    "tags": [
+      "風險管理",
+      "事前準備",
+      "書面證詞"
+    ],
+    "source_url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+    "source_type": "official_transcript",
+    "source_label_zh": "據委員會官方書面證詞",
+    "status": "verified",
+    "verification_note": "文字以委員會官方書面證詞（https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf，聽證會頁「Download Testimony」連結，主席宣布列入聽證會紀錄全文）原文為準，2026-12-18（台北時間）以程式比對為書面證詞原文的逐字子字串且只出現 1 次。source_type 標 official_transcript，指委員會公布的官方書面證詞文字，不是逐字速記紀錄；正式印刷紀錄尚未公布。書面證詞與口頭開場用字不完全相同（本段只在書面證詞中），本則採書面原文。口頭部分未對影片校聽、無時間碼。未下載影片、音訊或字幕檔。"
+  },
+  {
+    "quote_id": "HL-2026-001-Q03",
+    "speech_id": "HL-2026-001",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17",
+    "quote": "We must negotiate hard, we must win the global race for advanced technology; but we also must not allow competition to turn into conflict.",
+    "quote_lang": "en",
+    "quote_zh": "我們必須努力談判，必須贏得先進技術的全球競賽；但我們也不能讓競爭變成衝突。",
+    "why_notable_zh": "書面證詞談中美經貿關係的一段，口頭開場也說了意思相同的話。三個 must 開頭的短句先強硬、再收斂；turn into 表示「變成」。",
+    "tags": [
+      "競爭與衝突",
+      "中美關係",
+      "書面證詞"
+    ],
+    "source_url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+    "source_type": "official_transcript",
+    "source_label_zh": "據委員會官方書面證詞",
+    "status": "verified",
+    "verification_note": "文字以委員會官方書面證詞（https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf，聽證會頁「Download Testimony」連結，主席宣布列入聽證會紀錄全文）原文為準，2026-12-18（台北時間）以程式比對為書面證詞原文的逐字子字串且只出現 1 次。source_type 標 official_transcript，指委員會公布的官方書面證詞文字，不是逐字速記紀錄；正式印刷紀錄尚未公布。書面證詞與口頭開場用字不完全相同（口頭開場作「We must negotiate hard. We must win the global race for advanced technology, but we must also not allow competition to turn into conflict.」，意思相同、標點不同），本則採書面原文。口頭部分未對影片校聽、無時間碼。未下載影片、音訊或字幕檔。"
+  },
+  {
+    "quote_id": "HL-2026-001-Q04",
+    "speech_id": "HL-2026-001",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17",
+    "quote": "Let me be clear - there is no such thing as chip security without advanced chip production in America. It is one of the most important national security issues facing our country.",
+    "quote_lang": "en",
+    "quote_zh": "讓我說清楚：如果先進晶片不在美國生產，就談不上晶片安全。這是我們國家面臨最重要的國家安全議題之一。",
+    "why_notable_zh": "只出現在書面證詞。Let me be clear 是聽證會與記者會上常見的強調開場；there is no such thing as A without B 表示「沒有 B 就沒有 A」。",
+    "tags": [
+      "晶片安全",
+      "國內生產",
+      "書面證詞"
+    ],
+    "source_url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+    "source_type": "official_transcript",
+    "source_label_zh": "據委員會官方書面證詞",
+    "status": "verified",
+    "verification_note": "文字以委員會官方書面證詞（https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf，聽證會頁「Download Testimony」連結，主席宣布列入聽證會紀錄全文）原文為準，2026-12-18（台北時間）以程式比對為書面證詞原文的逐字子字串且只出現 1 次。source_type 標 official_transcript，指委員會公布的官方書面證詞文字，不是逐字速記紀錄；正式印刷紀錄尚未公布。書面證詞與口頭開場用字不完全相同（本句只在書面證詞中），本則採書面原文。口頭部分未對影片校聽、無時間碼。未下載影片、音訊或字幕檔。"
+  },
+  {
+    "quote_id": "HL-2026-001-Q05",
+    "speech_id": "HL-2026-001",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17",
+    "quote": "Look, smuggling happens. That's why I have BIS enforcement. This is the FBI. It's like saying drugs don't come into America. Smuggling happens. Okay?",
+    "quote_lang": "en",
+    "quote_zh": "你看，走私就是會發生。這就是為什麼我有工業安全局的執法部門，這就像出口管制界的聯邦調查局。這就像說毒品不會流入美國一樣。走私就是會發生，好嗎？",
+    "why_notable_zh": "參議員 Mike Crapo（共和黨，愛達荷州）追問受限的 NVIDIA 先進晶片如何流入中國時的回答，也是洛杉磯時報用作標題的一句。語氣直接，適合作為口語表達的例子；注意這是他為執法成效辯護的說法。",
+    "tags": [
+      "走私",
+      "執法",
+      "問答"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=8rfPOTqJ6A4",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿（問答口頭回答），經媒體報導交叉比對",
+    "status": "pending_human_check",
+    "verification_note": "本句不在書面證詞中，是聽證會問答時的口頭回答。英文依 Tech Policy Press 媒體整理逐字稿（https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/，作者 Justin Hendrix，2026-12-17 發布，頁面自述以自動工具產生並經編輯審閱、仍可能有錯）中 Howard Lutnick 的發言段落，2026-12-18（台北時間）以程式比對為其逐字子字串且只出現 1 次。獨立媒體交叉比對：洛杉磯時報（Associated Press 照片）https://www.latimes.com/politics/story/2026-12-17/lutnick-faces-intense-grilling-over-nvidia-scandal 標題引為「Smuggling happens, OK?」，內文引「It's like saying drugs don't come into America」。委員會官方錄影（Senate ISVP）與 CNBC Television 影片本輪未校聽，無時間碼。status 為 pending_human_check；依 core.js 現行規則，這則暫不上語錄牆、也不顯示在單場頁語錄區。未下載影片、音訊或字幕檔。"
+  },
+  {
+    "quote_id": "HL-2026-001-Q06",
+    "speech_id": "HL-2026-001",
+    "speaker": "hl",
+    "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+    "date": "2026-12-17",
+    "quote": "exporters must vet their customers and cannot proceed with an export if a red flag exists.",
+    "quote_lang": "en",
+    "quote_zh": "出口商必須審查他們的客戶，只要出現警示訊號，就不能繼續出口。",
+    "why_notable_zh": "主席 Tim Scott 請他說明工業安全局（BIS）的角色時，他介紹的第二項工具「認識你的客戶」（Know Your Customer）規則。vet、red flag 都是商務與法遵常見用語。",
+    "tags": [
+      "認識你的客戶",
+      "法遵",
+      "出口管制"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=8rfPOTqJ6A4",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據第三方逐字稿（問答口頭回答）",
+    "status": "pending_human_check",
+    "verification_note": "本句不在書面證詞中，是聽證會問答時的口頭回答。英文依 Tech Policy Press 媒體整理逐字稿（https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/，作者 Justin Hendrix，2026-12-17 發布，頁面自述以自動工具產生並經編輯審閱、仍可能有錯）中 Howard Lutnick 的發言段落，2026-12-18（台北時間）以程式比對為其逐字子字串且只出現 1 次。未找到主流媒體逐字引用本句，只有第三方逐字稿可比對。委員會官方錄影（Senate ISVP）與 CNBC Television 影片本輪未校聽，無時間碼。status 為 pending_human_check；依 core.js 現行規則，這則暫不上語錄牆、也不顯示在單場頁語錄區。未下載影片、音訊或字幕檔。"
   }
 ]
