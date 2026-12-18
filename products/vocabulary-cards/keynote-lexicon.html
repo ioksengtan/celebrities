@@ -175,12 +175,16 @@
     font-family: "IBM Plex Mono", monospace; font-size: 10.5px; text-transform: uppercase;
     letter-spacing: 0.08em; color: var(--muted); width: 64px; flex: none;
   }
+  /* 類別按鈕容器改成可換行的 flex 並給列距；原本是一般區塊，內部行內按鈕換行時上下兩列會重疊 */
+  #cat-chips, #speaker-chips, #archive-chips{
+    display: flex; flex-wrap: wrap; gap: 8px; flex: 1 1 0; min-width: 0;
+  }
   .chip{
     font-family: "IBM Plex Mono", monospace;
     font-size: 12.5px; padding: 6px 12px; border-radius: 999px;
     border: 1px solid var(--line); background: var(--surface); color: var(--muted);
     cursor: pointer; user-select: none; transition: border-color .15s, color .15s, background .15s;
-    line-height: 1.2;
+    line-height: 1.2; display: inline-flex; align-items: center; white-space: nowrap;
   }
   .chip:hover{ border-color: var(--accent); color: var(--ink); }
   .chip.active{
