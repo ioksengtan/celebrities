@@ -306,5 +306,22 @@
     ],
     "draft_note": "繁體中文導讀；會議名稱、日期、地點、主辦單位與對談安排依白宮官方新聞稿。對談內容與語錄用字依 The Singju Post 第三方逐字稿，並逐則對照 ABC11、Fortune、法新社、The News 報導；CNBC Television 直播錄影本輪無法自動開啟，未校聽、無時間碼，非 verified。政策性內容不收。",
     "char_count": 385
+  },
+  {
+    "speech_id": "HL-2026-001",
+    "summary_zh": "2026 年 12 月 17 日，美國商務部長 Howard Lutnick 出席參議院銀行、住宅及都市事務委員會聽證會「Oversight of U.S. Export Controls」，就人工智慧晶片出口管制接受兩黨參議員質詢。書面證詞以「國家安全對我來說是切身的事」開頭，回顧 2001 年 9 月 11 日的經歷，主張「不要等攻擊來了才反應」，並把供應鏈回流與在美國生產先進晶片定位為國家安全策略：「如果先進晶片不在美國生產，就談不上晶片安全」。談到中國，他說要努力談判、贏得先進技術的全球競賽，但「不能讓競爭變成衝突」。問答階段，參議員追問受限晶片如何經東南亞等地流入中國、Mega Speed 何時列入實體清單、工業安全局的執法，以及他個人與家族企業 Cantor Fitzgerald 是否有利益衝突；他多次把延遲歸因於政府的貿易團隊，並以「走私就是會發生」回應執法成效的質疑。本場收 6 則語錄：4 則取自官方書面證詞，2 則為問答口頭回答，尚待對影片校聽。",
+    "based_on": [
+      "official_hearing_page",
+      "official_written_testimony",
+      "third_party_transcript_news_checked"
+    ],
+    "source_urls": [
+      "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+      "https://www.youtube.com/watch?v=8rfPOTqJ6A4",
+      "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/"
+    ],
+    "draft_note": "繁體中文導讀；聽證會名稱、日期、時間、地點與證人依委員會官方聽證會頁。書面證詞內容依委員會官方書面證詞原文；問答內容依 Tech Policy Press 第三方逐字稿與 CNBC、洛杉磯時報、PBS 報導。未對影片校聽、無時間碼。",
+    "char_count": 438
   }
 ]
