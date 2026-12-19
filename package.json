@@ -2,6 +2,9 @@
   "name": "celebrities-learning-products",
   "private": true,
   "scripts": {
-    "validate": "node tools/validate-content.mjs"
+    "validate": "node tools/validate-content.mjs",
+    "check:schedule": "python3 tools/check_site.py --schedule",
+    "check:mobile": "python3 tools/check_site.py --mobile",
+    "check:site": "python3 tools/check_site.py --schedule --mobile"
   }
 }
