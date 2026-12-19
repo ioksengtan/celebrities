@@ -1,1 +1,0 @@
-Saved [serious.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/serious.png) as a **1254 × 1254** transparent PNG. I generated one image with the built-in `image_gen` tool. The model name wasn’t exposed.

@@ -1,1 +1,0 @@
-Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/elizabeth-warren/raw/smile.png), a **1254 × 1254** transparent PNG. The built-in `image_gen` tool generated one image with a warm, closed-mouth smile.

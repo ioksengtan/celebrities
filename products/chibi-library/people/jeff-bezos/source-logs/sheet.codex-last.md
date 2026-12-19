@@ -1,1 +1,0 @@
-Saved [sheet.png](/workspace/celebrity-chibi-library-staging/people/jeff-bezos/raw/sheet.png), a **1254 × 1254** transparent PNG with front, profile, and back views. Generated with the built-in `image_gen` tool. No other workspace files were modified.

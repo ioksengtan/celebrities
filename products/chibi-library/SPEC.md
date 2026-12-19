@@ -3,8 +3,9 @@
 ## 1. 儲存位置
 - 最終位置：公開倉庫 ioksengtan/celebrities 的 `products/chibi-library/`。
 - 只推送 ioksengtan 看過的圖（review_status 為 owner_seen 或 approved）。
-- 草稿、原圖與繪製紀錄放本暫存區 `/workspace/celebrity-chibi-library-staging/`，不推送。
-- 因為最終倉庫是公開倉庫，`raw/`、暫存區的預覽圖與 `source-logs/` 內的照片（例如查證用參考照片 `source-logs/refs/`）一律不推送；`source-logs/` 的文字紀錄（.md、.log、.txt）可以推送。
+- 草稿、原圖與繪製紀錄只放在本機暫存區，不推送。
+- 因為最終倉庫是公開倉庫，`raw/`、暫存區的預覽圖與 `source-logs/` 一律不推送。`source-logs/` 整夾（提示詞、工具執行紀錄、繪製過程紀錄等文字檔，以及查證用參考照片 `source-logs/refs/`）都只留在本機暫存區。
+- 從暫存區打包、複製到公開倉庫準備拉取請求時，必須排除每位人物的 `raw/` 與 `source-logs/` 整夾；推送前在倉庫內確認 `products/chibi-library/` 沒有 `source-logs/`，且文字檔不含共用電腦的內部絕對路徑。
 
 ## 2. 目錄結構
 ```
@@ -21,7 +22,7 @@ people/<英文全名-kebab>/          例：people/jensen-huang/
   gestures/<手勢>.png            wave、presenting
   thumb/<同主圖檔名>.png          512×512 縮圖，例：thumb/smile.png、thumb/avatar.png
   raw/                          Codex 原圖 1254×1254（僅暫存區，不推送；子資料夾為舊版或退件）
-  source-logs/                  繪製提示詞與工具紀錄（只推送文字檔；參考照片 refs/ 不推送）
+  source-logs/                  繪製提示詞、工具紀錄與參考照片（僅暫存區，整夾不推送）
 ```
 
 ## 3. 每人變體（共 8 張＋頭像）

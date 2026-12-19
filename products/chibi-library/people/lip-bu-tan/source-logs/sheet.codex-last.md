@@ -1,1 +1,0 @@
-Saved the three-view character sheet to [people/lip-bu-tan/raw/sheet.png](/workspace/celebrity-chibi-library-staging/people/lip-bu-tan/raw/sheet.png). The built-in `image_gen` tool produced a **1254 × 1254** PNG with transparency.

@@ -1,1 +1,0 @@
-Generated one image with the built-in `image_gen` tool and saved it as [wave.png](/workspace/celebrity-chibi-library-staging/people/alan-kay/raw/wave.png). The saved PNG is **1254 × 1254 pixels** with transparency.

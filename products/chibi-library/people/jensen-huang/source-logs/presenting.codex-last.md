@@ -1,1 +1,0 @@
-Created one full-body presenting pose with the built-in `image_gen` tool and saved it as [presenting.png](/workspace/celebrity-chibi-library-staging/people/jensen-huang/raw/presenting.png). The PNG is **1254 × 1254 pixels** with a verified transparent background.

@@ -1,1 +1,0 @@
-Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/jeff-bezos/raw/smile.png) as a **1254 × 1254** transparent PNG. The built-in `image_gen` tool used the approved standing pose as the base and the character sheet as the guide for the closed-mouth smile.

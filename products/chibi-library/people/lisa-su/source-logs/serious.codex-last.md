@@ -1,1 +1,0 @@
-Saved [serious.png](/workspace/celebrity-chibi-library-staging/people/lisa-su/raw/serious.png) as a 1254 × 1254 PNG with alpha transparency. I generated one image with the built-in `image_gen` tool. No other workspace files were modified.

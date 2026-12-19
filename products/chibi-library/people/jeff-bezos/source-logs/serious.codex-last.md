@@ -1,1 +1,0 @@
-Saved [serious.png](/workspace/celebrity-chibi-library-staging/people/jeff-bezos/raw/serious.png) as a **1254 × 1254** transparent PNG using the built-in `image_gen` tool. The tool did not expose a model name.
