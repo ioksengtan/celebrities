@@ -3321,5 +3321,131 @@
     "source_label_zh": "據第三方逐字稿（問答口頭回答）",
     "status": "pending_human_check",
     "verification_note": "本句不在書面證詞中，是聽證會問答時的口頭回答。英文依 Tech Policy Press 媒體整理逐字稿（https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/，作者 Justin Hendrix，2026-12-17 發布，頁面自述以自動工具產生並經編輯審閱、仍可能有錯）中 Howard Lutnick 的發言段落，2026-12-18（台北時間）以程式比對為其逐字子字串且只出現 1 次。未找到主流媒體逐字引用本句，只有第三方逐字稿可比對。委員會官方錄影（Senate ISVP）與 CNBC Television 影片本輪未校聽，無時間碼。status 為 pending_human_check；依 core.js 現行規則，這則暫不上語錄牆、也不顯示在單場頁語錄區。未下載影片、音訊或字幕檔。"
+  },
+  {
+    "quote_id": "SA-2026-004-Q01",
+    "speech_id": "SA-2026-004",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23",
+    "quote": "And that is an example that has stuck in my head of force of habit and the way people do things and changing behavior. It's just much harder than the tech nerds realize.",
+    "quote_lang": "en",
+    "quote_zh": "這件事一直留在我腦海裡，提醒我習慣的力量、人們做事的方式，以及改變行為有多難。這比科技宅想像的難多了。",
+    "why_notable_zh": "他回憶 Netflix 開始寄 DVD 之後，上學路上的 Blockbuster 還是有人去。用這個例子說明，為什麼他認為人工智慧普及得比科技圈預期慢。force of habit（習慣的力量）是常用片語。",
+    "tags": [
+      "習慣",
+      "科技普及",
+      "行為改變"
+    ],
+    "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "source_type": "official_transcript",
+    "source_label_zh": "據主持方官方節目頁逐字稿",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：00:00 Tobi Lütke, AI-Native Companies & Why Adoption Moves Slowly（官方章節表）。原文本句前有「And that is」，本庫自句中截取，未改字。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-004-Q02",
+    "speech_id": "SA-2026-004",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23",
+    "quote": "your best investment will outperform all of your other investments put together.",
+    "quote_lang": "en",
+    "quote_zh": "你最好的一筆投資，表現會超過其他所有投資加起來。",
+    "why_notable_zh": "他說管理研究計畫最像創投，第一條共通點就是「冪次法則」（power law）：少數成功的押注決定全局。put together 在這裡是「加總起來」。",
+    "tags": [
+      "冪次法則",
+      "投資",
+      "研究管理"
+    ],
+    "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "source_type": "official_transcript",
+    "source_label_zh": "據主持方官方節目頁逐字稿",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：10:00 Models, Compute, Power Laws & Non-Consensus Talent（官方章節表）。原文本句前有「where your best」，本庫自句中截取，未改字。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-004-Q03",
+    "speech_id": "SA-2026-004",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23",
+    "quote": "stuff that's about people, stuff that's about people's connection to people, and people liking other people, that stuff feels like it gets more valuable in the post-AI world, not less.",
+    "quote_lang": "en",
+    "quote_zh": "跟人有關的事、人與人之間的連結、人們喜歡其他人，這些在人工智慧之後的世界會變得更有價值，而不是更沒價值。",
+    "why_notable_zh": "被問到兩個人工智慧做出的 podcast 會不會比真人好聽時，他認為人們終究在乎的是真人。more valuable, not less 是強調對比的句型。",
+    "tags": [
+      "人際連結",
+      "未來工作",
+      "人工智慧"
+    ],
+    "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "source_type": "official_transcript",
+    "source_label_zh": "據主持方官方節目頁逐字稿",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：23:19 Impossible Problems, Scientific Discovery & Human Connection（官方章節表）。原文本句前有「I think there are a lot of other jobs that could face significant transition, but」，本庫自句中截取，未改字。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-004-Q04",
+    "speech_id": "SA-2026-004",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23",
+    "quote": "That is the way you make a good product. That is also the way you make a safe product.",
+    "quote_lang": "en",
+    "quote_zh": "這是做出好產品的方法，也是做出安全產品的方法。",
+    "why_notable_zh": "他說這是從創業學來的：把東西放到世界上、收集使用者回饋、看哪裡會壞。他用同一套方法說明 OpenAI 的「逐步部署」安全策略。兩句平行句很好記。",
+    "tags": [
+      "產品",
+      "安全",
+      "迭代"
+    ],
+    "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "source_type": "official_transcript",
+    "source_label_zh": "據主持方官方節目頁逐字稿",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：33:09 Iterative Deployment, AI Safety & Learning From Reality（官方章節表）。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-004-Q05",
+    "speech_id": "SA-2026-004",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23",
+    "quote": "sacrificing the good ideas to go after the great ideas is kind of the hardest lesson for any entrepreneur or business to learn. It sucks to kill good ideas.",
+    "quote_lang": "en",
+    "quote_zh": "為了追求偉大的點子而犧牲好點子，大概是任何創業者或企業最難學會的一課。砍掉好點子真的很痛苦。",
+    "why_notable_zh": "接著他舉例：OpenAI 收掉了 Sora 與瀏覽器 Atlas，把算力與人力留給更重要的方向。It sucks to... 是口語「……很糟、很痛苦」。",
+    "tags": [
+      "取捨",
+      "專注",
+      "創業"
+    ],
+    "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "source_type": "official_transcript",
+    "source_label_zh": "據主持方官方節目頁逐字稿",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：49:17 OpenAI’s Platform Strategy & Killing Good Ideas（官方章節表）。原文本句前有「Like,」，本庫自句中截取，未改字。原文下一段接著說「last year, for example, we killed Sora」，Sora 實際於 2026-03 停止服務，「last year」待校聽確認。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "SA-2026-004-Q06",
+    "speech_id": "SA-2026-004",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23",
+    "quote": "Actually, I think we should be more of a platform company than a product company.",
+    "quote_lang": "en",
+    "quote_zh": "其實我認為我們應該更像一家平台公司，而不是產品公司。",
+    "why_notable_zh": "這是本場的核心策略：一個直接使用人工智慧的介面，加上一個讓人在上面打造任何東西的 API，而不是每個產品類別都自己做。",
+    "tags": [
+      "平台",
+      "策略",
+      "OpenAI"
+    ],
+    "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "source_type": "official_transcript",
+    "source_label_zh": "據主持方官方節目頁逐字稿",
+    "status": "pending_human_check",
+    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：49:17 OpenAI’s Platform Strategy & Killing Good Ideas（官方章節表）。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
   }
 ]

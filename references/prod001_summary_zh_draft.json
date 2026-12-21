@@ -323,5 +323,19 @@
     ],
     "draft_note": "繁體中文導讀；聽證會名稱、日期、時間、地點與證人依委員會官方聽證會頁。書面證詞內容依委員會官方書面證詞原文；問答內容依 Tech Policy Press 第三方逐字稿與 CNBC、洛杉磯時報、PBS 報導。未對影片校聽、無時間碼。",
     "char_count": 438
+  },
+  {
+    "speech_id": "SA-2026-004",
+    "summary_zh": "2026 年 8 月 23 日，David Senra 的訪談節目播出他在 OpenAI 研究大樓與執行長 Sam Altman 約 76 分鐘的對談。Altman 說自己現在大部分心力放在研究與算力，因為「做出聰明的模型、讓很多人用得起」是最重要的事；他把管理研究比作創投，強調冪次法則與押注「非共識」的人才。他坦言人工智慧普及得比他預期慢，習慣的力量「比科技宅想像的難多了」，但這反而讓轉型更平順。他認為真人之間的連結在人工智慧時代會更有價值，並以「把東西放到世界上、從現實學習」說明 OpenAI 的安全做法。談到策略，他說 OpenAI 應該「更像平台公司，而不是產品公司」，也承認「砍掉好點子很痛苦」，舉收掉 Sora 與瀏覽器 Atlas 為例。最後他回憶 2016 年第一天十幾個人擠在 Greg Brockman 公寓、不知道該做什麼的情景。本場收 6 則取自官方逐字稿的語錄（SA-2026-004-Q01…Q06），尚待對影片校聽。",
+    "based_on": [
+      "official_transcript",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://www.davidsenra.com/episode/sam-altman",
+      "https://www.youtube.com/watch?v=kG8AoExkX40"
+    ],
+    "draft_note": "繁體中文導讀；節目名稱、發布日、章節與內容依主持方 David Senra 官方節目頁與其完整逐字稿，語錄文字為該逐字稿 Sam Altman 段落的逐字子字串。官方 YouTube 影片本輪無法自動開啟，未校聽、無時間碼，非 verified。談權力集中風險時對同業的批評不收。",
+    "char_count": 426
   }
 ]

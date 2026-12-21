@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-21（Sam Altman × David Senra 訪談 SA-2026-004 導讀與語錄）
+
+- 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出上次留下的 `SA-2026-004`。總場次不變（53）。
+- **出處追查**：本庫原記為「Dealroom.co Interview」、2026-08-24，連結是 Dealroom 需登入的新聞摘要頁（403），不是訪談本身。循 Zeniteq 報導（引用 David Senra 在 X 分享的片段）追到原始出處：David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉，官方節目頁 https://www.davidsenra.com/episode/sam-altman （2026-08-23，附章節與標示說話人的完整逐字稿），官方 YouTube https://www.youtube.com/watch?v=kG8AoExkX40 （oEmbed 確認頻道 David Senra）。
+- **場次欄位更正**：`date` 2026-08-24→2026-08-23（節目發布日）、`event` 改為節目名稱、`transcript_url` 改為官方節目頁、`video_url` 補上官方影片，Dealroom 頁移到 `secondary_coverage_url`；新增 `interlocutor`（David Senra）。`duration_minutes` 45→76（依官方章節表）、`word_count_estimate` 7000→16600（依官方逐字稿），長度分類 medium→very_long。主題新增 compute、research management、non-consensus bets、ai risks、entrepreneurship、ai adoption，索引同步。
+- **收 6 則語錄**（`SA-2026-004-Q01`…`Q06`）：英文為官方逐字稿 Sam Altman 段落的逐字子字串（程式比對各出現 1 次），`source_type: official_transcript`。YouTube 本輪擋自動化存取，未對影片／字幕校聽、無時間碼，`status: pending_human_check`，暫不上語錄牆。
+- **待人工處理**：對影片校聽補時間碼後可升級為 verified；另請確認 Altman 說「last year, for example, we killed Sora」的「last year」（Sora 於 2026-03 停止服務，與節目同年）。談權力集中風險時批評同業的段落不收。
+- **修正舊卡**：金句卡 9（Platform, Not a Product）原本的 quote 是 Dealroom 標題式轉述、不是原話，改為官方逐字稿原句（Q06），event／date 同步更新。
+- 導讀 `references/editorials/SA-2026-004.md`，短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 99–101（Harder Than the Tech Nerds Realize／Kill Good Ideas／The Power Law）、名人詞彙 id 242–246（conviction、emulate、veneer、subsume、precipice），排 2026-12-21，例句皆為官方逐字稿逐字子字串。`inertia`、`outperform` 已有卡，未重複新增。內容驗證通過（Executive English 246 張、Keynote Lexicon 101 張）。
+
+---
+
 ## 2026-12-18（Howard Lutnick 參議院銀行委員會聽證會 HL-2026-001 導讀與語錄）
 
 - 新增場次 `HL-2026-001` 與新講者 `howard_lutnick`：美國商務部長 Howard Lutnick 於 2026-12-17 出席美國參議院銀行、住宅及都市事務委員會聽證會「Oversight of U.S. Export Controls」，就人工智慧晶片出口管制接受質詢。總場次 52→53。
