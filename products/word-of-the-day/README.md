@@ -4,7 +4,7 @@
 
 - 頁面：[`word-of-the-day.html`](word-of-the-day.html)（單頁直向捲動，手機約 390 像素寬可讀）
 - 資料：[`entries.json`](entries.json)（唯一內容來源；每個字一筆，不要複製進名人詞彙的 `cards_data.json`）
-- 每日行程：[`daily_schedule.json`](daily_schedule.json)（日期 → 恰好 1 個條目 id，天天都要有；第一波 2026-12-07 至 2026-12-20 共 14 天）
+- 每日行程：[`daily_schedule.json`](daily_schedule.json)（日期 → 恰好 1 個條目 id，天天都要有；第一波 2026-12-07 至 2026-12-20 共 14 天，第二波 2026-12-21 至 2027-01-03 共 14 天）
 
 ## 每個字的欄位
 

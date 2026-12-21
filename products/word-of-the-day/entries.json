@@ -3677,5 +3677,3274 @@
       "answer_index": 0,
       "explanation_zh": "the ___ 需要名詞，所以用 norm（常態）。normal 是形容詞，normalize 是動詞，都不能直接放在 the 後面。"
     }
+  },
+  {
+    "id": 15,
+    "executive_english_id": 247,
+    "card_word": "scrutiny",
+    "word": "scrutiny",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "仔細審視；嚴格檢視",
+    "pronunciation": {
+      "ipa_uk": "/ˈskruː.tɪ.ni/",
+      "ipa_us": "/ˈskruː.t̬ən.i/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 scru-，母音是長音 /uː/。英式第二音節是 /tɪ/；美式常弱化成 /t̬ən/，t 讀成輕快的閃音，聽起來像「斯庫ㄉㄣˋ尼」。不要把 u 讀成短音 /ʌ/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：scrutiny（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/scrutiny"
+        },
+        {
+          "label": "Wiktionary：scrutiny（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/scrutiny"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "仔細、嚴格的審視：從細節去檢查，常帶有「挑毛病」的意味",
+        "en": "careful and detailed examination of something in order to get information about it or to find problems"
+      },
+      {
+        "pos": "noun",
+        "zh": "（公眾、媒體、主管機關的）監督與檢視",
+        "en": "close attention from the public, the media or officials, especially to check that someone is behaving properly"
+      }
+    ],
+    "etymology": {
+      "text_zh": "scrutiny 在 15 世紀初進入英語，最早其實是選舉用語，指正式清點、審查選票。它來自晚期拉丁文 scrutinium「搜尋、查問」，再往上是動詞 scrutari「仔細翻找、檢查」。常見的說法是 scrutari 和 scruta「破爛、垃圾」有關，好像在垃圾堆裡一件件翻看；不過這個連結只是推測。「仔細審視」這個一般意思大約在 1600 年前後才普遍，動詞 scrutinize 則是 17 世紀後期在 scrutiny 後面加上 -ize 造出來的。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：scrutiny（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/scrutiny"
+        },
+        {
+          "label": "Online Etymology Dictionary：scrutinize（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/scrutinize"
+        },
+        {
+          "label": "Wiktionary：scrutiny（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/scrutiny"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。scrutari 與 scruta「垃圾」的關係在詞源資料中屬推測，這裡只當一種說法。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "under scrutiny",
+        "zh": "受到檢視中（固定說法）"
+      },
+      {
+        "phrase": "come under scrutiny",
+        "zh": "開始受到檢視"
+      },
+      {
+        "phrase": "close / careful scrutiny",
+        "zh": "仔細的審視"
+      },
+      {
+        "phrase": "public / media scrutiny",
+        "zh": "大眾、媒體的監督"
+      },
+      {
+        "phrase": "withstand / stand up to scrutiny",
+        "zh": "經得起檢驗"
+      },
+      {
+        "phrase": "deserve scrutiny",
+        "zh": "應該受到檢視（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "scrutiny",
+        "pos": "noun",
+        "zh": "審視；檢查",
+        "ipa_uk": "/ˈskruː.tɪ.ni/",
+        "ipa_us": "/ˈskruː.t̬ən.i/",
+        "note_zh": ""
+      },
+      {
+        "form": "scrutinize",
+        "pos": "verb",
+        "zh": "仔細檢查；細看",
+        "ipa_uk": "/ˈskruː.tɪ.naɪz/",
+        "ipa_us": "/ˈskruː.t̬ən.aɪz/",
+        "note_zh": "英式也拼 scrutinise"
+      },
+      {
+        "form": "inscrutable",
+        "pos": "adjective",
+        "zh": "難以捉摸的、看不透的",
+        "ipa_uk": "/ɪnˈskruː.tə.bəl/",
+        "ipa_us": "/ɪnˈskruː.t̬ə.bəl/",
+        "note_zh": "an inscrutable smile"
+      },
+      {
+        "form": "scrutineer",
+        "pos": "noun",
+        "zh": "（選舉的）監票員",
+        "ipa_uk": "/ˌskruː.tɪˈnɪər/",
+        "ipa_us": "/ˌskruː.t̬ənˈɪr/",
+        "note_zh": "英式用語，保留字的最早意思"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "examination",
+        "zh": "檢查",
+        "diff_zh": "中性的一般用字；scrutiny 更強調「嚴格、逐項」，也常帶批判眼光。"
+      },
+      {
+        "word": "inspection",
+        "zh": "檢查、視察",
+        "diff_zh": "多指實地、按程序的檢查（工廠、房屋），較具體。"
+      },
+      {
+        "word": "review",
+        "zh": "審查、檢討",
+        "diff_zh": "偏正式流程，例如年度審查；不一定很嚴。"
+      },
+      {
+        "word": "surveillance",
+        "zh": "監視",
+        "diff_zh": "長時間持續盯著，常指安全或警察用途，語氣比 scrutiny 更強也更負面。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "neglect",
+        "zh": "忽視",
+        "diff_zh": "完全不去注意或照顧。"
+      },
+      {
+        "word": "a cursory glance",
+        "zh": "草草一瞥",
+        "diff_zh": "只看一眼、沒細看，正好和 scrutiny 的「細看」相反。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-008-Q05",
+        "speech_id": "SA-2026-008",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Halftime Report: Sam Altman at OpenAI DevDay 2026",
+        "date": "2026-09-29",
+        "timestamp": "04:34",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "broadcaster_unofficial_transcript",
+        "source_url": "https://www.cnbc.com/video/2026/09/29/sam-altman-on-nvidias-new-ai-guardrails-i-dont-think-its-a-full-solution.html",
+        "quote": "I think everyone doing something this important to society deserves great scrutiny.",
+        "quote_zh": "我認為每個在做對社會如此重要之事的人，都應該受到嚴格檢視。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The new budget will face close scrutiny from the city council next week.",
+        "zh": "新預算下週會受到市議會嚴格審視。",
+        "focus_zh": "義項 1｜搭配 close scrutiny｜正式"
+      },
+      {
+        "en": "Once you become famous, your private life comes under scrutiny.",
+        "zh": "一旦出名，你的私生活就會開始被放大檢視。",
+        "focus_zh": "義項 2｜搭配 come under scrutiny｜中性"
+      },
+      {
+        "en": "Their claims did not stand up to scrutiny when reporters checked the numbers.",
+        "zh": "記者核對數字之後，他們的說法經不起檢驗。",
+        "focus_zh": "義項 1｜搭配 stand up to scrutiny｜新聞語境"
+      },
+      {
+        "en": "The company has been under scrutiny since the data leak last spring.",
+        "zh": "自從去年春天資料外洩後，這家公司就一直被盯著看。",
+        "focus_zh": "義項 2｜搭配 under scrutiny｜商務"
+      },
+      {
+        "en": "I scrutinized the contract line by line before I signed it.",
+        "zh": "簽約前，我逐行仔細看過合約。",
+        "focus_zh": "詞形 scrutinize｜口語"
+      },
+      {
+        "en": "Big tech firms are used to intense public scrutiny.",
+        "zh": "大型科技公司早已習慣大眾的嚴密監督。",
+        "focus_zh": "義項 2｜搭配 public scrutiny｜中性"
+      },
+      {
+        "en": "Every expense report gets careful scrutiny from the finance team.",
+        "zh": "每一份報帳單都會被財務部門仔細檢查。",
+        "focus_zh": "義項 1｜搭配 careful scrutiny｜職場"
+      },
+      {
+        "en": "Honestly, my essay wouldn't survive your teacher's scrutiny.",
+        "zh": "說真的，我的作文過不了你們老師那關。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Her expression was inscrutable, so nobody knew what she really thought.",
+        "zh": "她的表情讓人捉摸不透，沒人知道她真正的想法。",
+        "focus_zh": "詞形 inscrutable｜書面"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "scrutiny 是不可數名詞",
+        "text_zh": "一般說 close scrutiny、under scrutiny，不說 a scrutiny 或 scrutinies。"
+      },
+      {
+        "title_zh": "under scrutiny 不是 in scrutiny",
+        "text_zh": "表示「正在受檢視」的固定介系詞是 under。"
+      },
+      {
+        "title_zh": "scrutinize 不等於 criticize",
+        "text_zh": "scrutinize 是「仔細檢查」，結果可能是好也可能是壞；criticize 才是「批評」。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：After the accident, the airline's safety record came under ______.",
+      "options": [
+        "scrutiny",
+        "scrutinize",
+        "inscrutable"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "come under 後面要接名詞，表示「開始受到檢視」，所以用 scrutiny。scrutinize 是動詞；inscrutable 是形容詞「看不透的」，文法和意思都不對。"
+    }
+  },
+  {
+    "id": 16,
+    "executive_english_id": 248,
+    "card_word": "glimpse",
+    "word": "glimpse",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "一瞥；初步的跡象",
+    "pronunciation": {
+      "ipa_uk": "/ɡlɪmps/",
+      "ipa_us": "/ɡlɪmps/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "單一音節，英美讀法相同。i 是短音 /ɪ/；m 和 s 之間的 p 很輕，口語中有時幾乎聽不到，但拼字一定要有 p。複數 glimpses 讀 /ˈɡlɪmp.sɪz/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：glimpse（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/glimpse"
+        },
+        {
+          "label": "Wiktionary：glimpse（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/glimpse"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "匆匆一瞥：只看到一下子或只看到一部分",
+        "en": "a quick look at someone or something that does not allow you to see them clearly or completely"
+      },
+      {
+        "pos": "noun",
+        "zh": "初步的跡象、短暫的體會：讓人大概知道某件事是什麼樣子",
+        "en": "a brief experience or sign that shows you what something is like"
+      },
+      {
+        "pos": "verb",
+        "zh": "瞥見",
+        "en": "to see someone or something for a very short time or only partly"
+      }
+    ],
+    "etymology": {
+      "text_zh": "glimpse 的動詞形式較早，可以追到中古英語 glimsen，意思是「閃爍、微微發光、瞄一眼」，大約在 14 至 15 世紀出現；更早可能有一個沒有留下文獻的古英語形式。它和 glimmer（微光）是親戚，都和日耳曼語中「發光」的字根有關。名詞「一瞥」是從動詞來的，意思從「一閃而過的光」轉成「一閃而過的看見」。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：glimpse（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/glimpse"
+        },
+        {
+          "label": "Online Etymology Dictionary：glimmer（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/glimmer"
+        },
+        {
+          "label": "Wiktionary：glimpse（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/glimpse"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。古英語是否真有 *glimsian 只是重建推測；動詞與名詞各自最早出現的年代，這次沒有查到可靠數字，所以不寫確切年分。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "catch / get a glimpse of",
+        "zh": "瞥見、看到一眼"
+      },
+      {
+        "phrase": "a brief / fleeting glimpse",
+        "zh": "短暫的一瞥"
+      },
+      {
+        "phrase": "a glimpse into",
+        "zh": "一窺……（某個世界、生活）"
+      },
+      {
+        "phrase": "offer / give a glimpse of",
+        "zh": "讓人一窺"
+      },
+      {
+        "phrase": "see glimpses of",
+        "zh": "看到……的跡象（祖克柏原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "glimpse",
+        "pos": "noun",
+        "zh": "一瞥；跡象",
+        "ipa_uk": "/ɡlɪmps/",
+        "ipa_us": "/ɡlɪmps/",
+        "note_zh": ""
+      },
+      {
+        "form": "glimpse",
+        "pos": "verb",
+        "zh": "瞥見",
+        "ipa_uk": "/ɡlɪmps/",
+        "ipa_us": "/ɡlɪmps/",
+        "note_zh": "常用被動或 glimpse sb/sth"
+      },
+      {
+        "form": "glimpsed",
+        "pos": "verb (past)",
+        "zh": "瞥見了",
+        "ipa_uk": "/ɡlɪmpst/",
+        "ipa_us": "/ɡlɪmpst/",
+        "note_zh": ""
+      },
+      {
+        "form": "glimmer",
+        "pos": "noun / verb",
+        "zh": "微光；閃爍",
+        "ipa_uk": "/ˈɡlɪm.ər/",
+        "ipa_us": "/ˈɡlɪm.ɚ/",
+        "note_zh": "a glimmer of hope 一線希望"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "glance",
+        "zh": "一瞥",
+        "diff_zh": "glance 是「主動看一眼」，重點在看的人；glimpse 是「只看到一下」，重點在看到的東西不完整。"
+      },
+      {
+        "word": "peek",
+        "zh": "偷看",
+        "diff_zh": "偷偷地、快速地看，常帶點俏皮。"
+      },
+      {
+        "word": "sign",
+        "zh": "跡象",
+        "diff_zh": "較中性；glimpse 有「先看到一小部分未來」的畫面感。"
+      },
+      {
+        "word": "insight",
+        "zh": "洞見",
+        "diff_zh": "強調理解得深；a glimpse 只是初步、片段的了解。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "a long look",
+        "zh": "仔細地看",
+        "diff_zh": "看了很久、看得很清楚。"
+      },
+      {
+        "word": "scrutiny",
+        "zh": "仔細審視",
+        "diff_zh": "從細節逐一檢查，和匆匆一瞥正好相反。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "MZ-2025-001-Q07",
+        "speech_id": "MZ-2025-001",
+        "speaker": "mz",
+        "speaker_name": "Mark Zuckerberg",
+        "speaker_zh": "祖克柏",
+        "event": "CNBC Report",
+        "date": "2025-07-30",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q2/META-Q2-2025-Earnings-Call-Transcript.pdf",
+        "quote": "Over the last few months we have begun to see glimpses of our AI systems improving themselves. The improvement is slow for now, but undeniable. Developing superintelligence -- which we define as AI that surpasses human intelligence in every way -- we think is now in sight.",
+        "quote_zh": "過去幾個月我們開始看到人工智慧系統自我改進的端倪；進展目前緩慢，但無可否認。開發超智慧——我們定義為在各方面超越人類智能的人工智慧——我們認為已在可見範圍內。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "We caught a glimpse of the mountain before the clouds rolled in.",
+        "zh": "雲飄過來之前，我們瞥見了那座山。",
+        "focus_zh": "義項 1｜搭配 catch a glimpse of｜口語"
+      },
+      {
+        "en": "The museum offers a glimpse into daily life a hundred years ago.",
+        "zh": "這間博物館讓人一窺一百年前的日常生活。",
+        "focus_zh": "義項 2｜搭配 a glimpse into｜中性"
+      },
+      {
+        "en": "Fans waited for hours just to get a glimpse of the singer.",
+        "zh": "歌迷等了好幾個小時，只為了看歌手一眼。",
+        "focus_zh": "義項 1｜搭配 get a glimpse of｜口語"
+      },
+      {
+        "en": "The demo gave investors a glimpse of what the product could become.",
+        "zh": "這場展示讓投資人先看到產品未來可能的樣子。",
+        "focus_zh": "義項 2｜搭配 give a glimpse of｜商務"
+      },
+      {
+        "en": "I only had a fleeting glimpse of his face, so I can't describe him well.",
+        "zh": "我只瞄到他的臉一下，所以沒辦法描述得很清楚。",
+        "focus_zh": "義項 1｜搭配 fleeting glimpse｜中性"
+      },
+      {
+        "en": "We're starting to see glimpses of recovery in the travel industry.",
+        "zh": "旅遊業開始出現復甦的跡象。",
+        "focus_zh": "義項 2｜複數 glimpses｜新聞語境"
+      },
+      {
+        "en": "She glimpsed a fox running across the road.",
+        "zh": "她瞥見一隻狐狸跑過馬路。",
+        "focus_zh": "動詞用法｜中性"
+      },
+      {
+        "en": "Through the window, I glimpsed my old school as the train passed.",
+        "zh": "火車經過時，我從窗外瞥見了以前的學校。",
+        "focus_zh": "動詞用法｜敘事"
+      },
+      {
+        "en": "There's still a glimmer of hope that the meeting can be saved.",
+        "zh": "這場會議還有一線挽回的希望。",
+        "focus_zh": "相關字 glimmer｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "glimpse 與 glance",
+        "text_zh": "I glanced at my phone（我主動瞄手機）；I caught a glimpse of a fox（我剛好瞥見狐狸）。看的動作用 glance，看到的結果用 glimpse。"
+      },
+      {
+        "title_zh": "拼字別漏掉 p",
+        "text_zh": "glimpse 常被寫成 glimse，這是很舊的拼法，現在算拼錯。"
+      },
+      {
+        "title_zh": "名詞前常要搭 catch / get",
+        "text_zh": "說「看到一眼」是 catch a glimpse of，不說 see a glimpse of 某人（see glimpses of 指「看見跡象」時才自然）。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：I only ______ at the email, so I missed the important part.",
+      "options": [
+        "glimpsed",
+        "glanced",
+        "glimmered"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "主動「瞄一眼」某樣東西要用 glance at；glimpse 後面直接接看到的東西（glimpse a fox），不接 at；glimmer 是「閃爍」。"
+    }
+  },
+  {
+    "id": 17,
+    "executive_english_id": 249,
+    "card_word": "prone",
+    "word": "prone",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "容易……的；有……傾向的",
+    "pronunciation": {
+      "ipa_uk": "/prəʊn/",
+      "ipa_us": "/proʊn/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "單一音節。英式母音是 /əʊ/，美式是 /oʊ/，聽起來像中文的「普翁」快讀。r 前面的 p 不要另外加母音，不要讀成「普ㄌㄛˊ恩」。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：prone（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/prone"
+        },
+        {
+          "label": "Wiktionary：prone（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/prone"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "容易出現（某種不好的情況）；有……傾向",
+        "en": "likely to suffer from something, or to do something bad"
+      },
+      {
+        "pos": "adjective",
+        "zh": "臉朝下趴著的（正式或醫療用語）",
+        "en": "lying flat on your front, with your face down"
+      }
+    ],
+    "etymology": {
+      "text_zh": "prone 大約在 14 世紀後期進入英語，來自拉丁文 pronus，意思是「向前傾、彎下去的」，和表示「向前」的 pro 有關。「身體往前倒」和「心裡傾向某事」都是同一個畫面：往某個方向傾。所以英語一開始就兼有「趴著」和「傾向於」兩種意思。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：prone（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/prone"
+        },
+        {
+          "label": "Wiktionary：prone（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/prone"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "be prone to + 名詞",
+        "zh": "容易出現……（prone to errors）"
+      },
+      {
+        "phrase": "be prone to + 動詞原形",
+        "zh": "容易做……（prone to overreact）"
+      },
+      {
+        "phrase": "accident-prone / error-prone",
+        "zh": "常出意外的／容易出錯的（複合形容詞）"
+      },
+      {
+        "phrase": "injury-prone / flood-prone",
+        "zh": "容易受傷的／容易淹水的"
+      },
+      {
+        "phrase": "in the prone position",
+        "zh": "俯臥姿勢（醫療、射擊用語）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "prone",
+        "pos": "adjective",
+        "zh": "容易……的；俯臥的",
+        "ipa_uk": "/prəʊn/",
+        "ipa_us": "/proʊn/",
+        "note_zh": ""
+      },
+      {
+        "form": "proneness",
+        "pos": "noun",
+        "zh": "傾向、易發性",
+        "ipa_uk": "/ˈprəʊn.nəs/",
+        "ipa_us": "/ˈproʊn.nəs/",
+        "note_zh": "較少用，多見於學術文章"
+      },
+      {
+        "form": "accident-prone",
+        "pos": "adjective",
+        "zh": "常出意外的",
+        "ipa_uk": "/ˈæk.sɪ.dənt.prəʊn/",
+        "ipa_us": "/ˈæk.sə.dənt.proʊn/",
+        "note_zh": ""
+      },
+      {
+        "form": "error-prone",
+        "pos": "adjective",
+        "zh": "容易出錯的",
+        "ipa_uk": "/ˈer.ə.prəʊn/",
+        "ipa_us": "/ˈer.ɚ.proʊn/",
+        "note_zh": "常用於軟體與流程"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "likely",
+        "zh": "可能的",
+        "diff_zh": "最一般的說法，好壞皆可；prone 多半指不好的傾向。"
+      },
+      {
+        "word": "liable",
+        "zh": "易於……的",
+        "diff_zh": "也常接不好的結果（liable to break），語氣較正式。"
+      },
+      {
+        "word": "susceptible",
+        "zh": "易受影響的",
+        "diff_zh": "強調容易受外力影響（susceptible to infection），常見於醫療。"
+      },
+      {
+        "word": "inclined",
+        "zh": "傾向於",
+        "diff_zh": "多指人的意願或習慣（inclined to agree），不一定是壞事。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "resistant",
+        "zh": "有抵抗力的",
+        "diff_zh": "不容易受影響，例如 resistant to change。"
+      },
+      {
+        "word": "immune",
+        "zh": "不受影響的",
+        "diff_zh": "完全不會受影響，語氣比 resistant 更強。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2025-002-q01",
+        "speech_id": "SP-2025-002",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "BBC The Interview",
+        "date": "2025-11-23",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.bbc.co.uk/news/articles/c8drzv37z4jo",
+        "quote": "We take pride in the amount of work we put in to give us as accurate information as possible, but the current state-of-the-art AI technology is prone to some errors.",
+        "quote_zh": "我們為盡可能提供準確資訊所投入的努力感到自豪，但當前最先進的人工智慧技術仍容易出錯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "This old printer is prone to jamming, so print the slides early.",
+        "zh": "這台舊印表機很容易卡紙，所以投影片早點印。",
+        "focus_zh": "義項 1｜prone to + 動名詞｜口語"
+      },
+      {
+        "en": "Areas near the river are prone to flooding in summer.",
+        "zh": "河邊的地區夏天容易淹水。",
+        "focus_zh": "義項 1｜prone to + 名詞｜中性"
+      },
+      {
+        "en": "When I'm tired, I'm prone to making careless mistakes.",
+        "zh": "我累的時候，容易犯粗心的錯。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Manual data entry is slow and error-prone.",
+        "zh": "人工輸入資料又慢又容易出錯。",
+        "focus_zh": "複合字 error-prone｜職場"
+      },
+      {
+        "en": "My little brother is so accident-prone that we keep bandages in every room.",
+        "zh": "我弟弟超容易受傷，所以每個房間都放了 OK 繃。",
+        "focus_zh": "複合字 accident-prone｜口語"
+      },
+      {
+        "en": "Teenagers are often prone to taking risks without thinking twice.",
+        "zh": "青少年常常容易不假思索就冒險。",
+        "focus_zh": "義項 1｜prone to + 動名詞｜中性"
+      },
+      {
+        "en": "The patient was placed in the prone position to help her breathe.",
+        "zh": "醫護人員讓病人採俯臥姿勢，幫助她呼吸。",
+        "focus_zh": "義項 2｜醫療用語｜正式"
+      },
+      {
+        "en": "Older buildings in this area are more prone to earthquake damage.",
+        "zh": "這一區比較舊的建築，比較容易在地震中受損。",
+        "focus_zh": "義項 1｜比較級 more prone｜新聞語境"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "prone to 後面接名詞或動詞",
+        "text_zh": "prone to errors、prone to make errors、prone to making errors 都可以；但不能說 prone of 或 prone for。"
+      },
+      {
+        "title_zh": "prone 多半指不好的傾向",
+        "text_zh": "說「她很容易交到朋友」不用 prone，要說 She makes friends easily。"
+      },
+      {
+        "title_zh": "prone 與 supine",
+        "text_zh": "醫療用語中 prone 是臉朝下趴著，supine 是臉朝上躺著，兩個常被搞反。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的介系詞：This kind of software is prone ______ crashing when memory is low.",
+      "options": [
+        "of",
+        "to",
+        "for"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "prone 固定搭配 to，後面接名詞或動名詞：prone to crashing。of 和 for 都不是正確搭配。"
+    }
+  },
+  {
+    "id": 18,
+    "executive_english_id": 251,
+    "card_word": "creativity",
+    "word": "creativity",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "創造力；創意",
+    "pronunciation": {
+      "ipa_uk": "/ˌkriː.eɪˈtɪv.ə.ti/",
+      "ipa_us": "/ˌkriː.eɪˈtɪv.ə.t̬i/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在第三音節 -tiv-，第一音節 cre- 有次重音。cre-a 兩個母音要分開讀（/kriː/ + /eɪ/），不要合成一個音。美式詞尾的 t 常讀成閃音。注意和 creative /kriˈeɪ.tɪv/ 的重音位置不同。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：creativity（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/creativity"
+        },
+        {
+          "label": "Wiktionary：creativity（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/creativity"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "創造力：想出新點子、做出原創事物的能力",
+        "en": "the ability to produce or use original and unusual ideas"
+      },
+      {
+        "pos": "noun",
+        "zh": "（作品或做法中展現的）創意",
+        "en": "the quality of being new, original and imaginative, as seen in a piece of work or a solution"
+      }
+    ],
+    "etymology": {
+      "text_zh": "creativity 出現得很晚，大約 19 世紀後期才在英語文獻中看到，是 creative 加上表示性質的 -ity 構成。creative 來自 create，而 create 可以追到拉丁文 creare「做出、使誕生、使生長」。在很長一段時間裡，「創造」主要被當成神的作為，用來形容人的能力是比較後來才普遍的。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：creativity（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/creativity"
+        },
+        {
+          "label": "Online Etymology Dictionary：create（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/create"
+        },
+        {
+          "label": "Wiktionary：creativity（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/creativity"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。creativity 最早出現的確切年分，這次無法開啟 Online Etymology Dictionary 核對（記憶中為 1870 年代），所以正文只寫「19 世紀後期」。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "encourage / foster creativity",
+        "zh": "鼓勵、培養創造力"
+      },
+      {
+        "phrase": "unleash / deploy creativity",
+        "zh": "發揮創造力（貝佐斯原句用 deploy their creativity）"
+      },
+      {
+        "phrase": "stifle / kill creativity",
+        "zh": "扼殺創造力"
+      },
+      {
+        "phrase": "a burst of creativity",
+        "zh": "一陣靈感爆發"
+      },
+      {
+        "phrase": "creativity and innovation",
+        "zh": "創意與創新（常並列）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "create",
+        "pos": "verb",
+        "zh": "創造",
+        "ipa_uk": "/kriˈeɪt/",
+        "ipa_us": "/kriˈeɪt/",
+        "note_zh": ""
+      },
+      {
+        "form": "creative",
+        "pos": "adjective",
+        "zh": "有創意的",
+        "ipa_uk": "/kriˈeɪ.tɪv/",
+        "ipa_us": "/kriˈeɪ.t̬ɪv/",
+        "note_zh": ""
+      },
+      {
+        "form": "creatively",
+        "pos": "adverb",
+        "zh": "有創意地",
+        "ipa_uk": "/kriˈeɪ.tɪv.li/",
+        "ipa_us": "/kriˈeɪ.t̬ɪv.li/",
+        "note_zh": ""
+      },
+      {
+        "form": "creation",
+        "pos": "noun",
+        "zh": "創造；作品",
+        "ipa_uk": "/kriˈeɪ.ʃən/",
+        "ipa_us": "/kriˈeɪ.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "creator",
+        "pos": "noun",
+        "zh": "創作者",
+        "ipa_uk": "/kriˈeɪ.tər/",
+        "ipa_us": "/kriˈeɪ.t̬ɚ/",
+        "note_zh": "content creator 內容創作者"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "imagination",
+        "zh": "想像力",
+        "diff_zh": "能在腦中想出畫面；creativity 更強調把想法做出來。"
+      },
+      {
+        "word": "originality",
+        "zh": "原創性",
+        "diff_zh": "強調「跟別人不一樣」，偏評價作品。"
+      },
+      {
+        "word": "inventiveness",
+        "zh": "發明力",
+        "diff_zh": "偏向想出實用的新方法、新工具。"
+      },
+      {
+        "word": "ingenuity",
+        "zh": "巧思",
+        "diff_zh": "在限制中想出聰明解法，常用於工程或日常小技巧。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "conformity",
+        "zh": "從眾、墨守成規",
+        "diff_zh": "照既有的規矩做，不追求新意。"
+      },
+      {
+        "word": "unoriginality",
+        "zh": "缺乏原創",
+        "diff_zh": "抄襲或老套。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JB-2016-001-Q01",
+        "speech_id": "JB-2016-001",
+        "speaker": "jb",
+        "speaker_name": "Jeff Bezos",
+        "speaker_zh": "貝佐斯",
+        "event": "Vanity Fair New Establishment Summit 2016: The Power of Jeff Bezos",
+        "date": "2016-10-20",
+        "timestamp": "27:08",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "official_transcript",
+        "source_url": "https://www.vanityfair.com/video/watch/the-new-establishment-summit-the-power-of-jeff-bezos",
+        "quote": "Every time you figure out some way of providing tools and services that empower other people to deploy their creativity, you're really onto something.",
+        "quote_zh": "每當你想出辦法，提供工具與服務，讓別人能發揮創造力，你就真的抓到了好方向。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Good teachers encourage creativity instead of only testing memory.",
+        "zh": "好老師會鼓勵創造力，而不只是考記憶。",
+        "focus_zh": "義項 1｜搭配 encourage creativity｜中性"
+      },
+      {
+        "en": "Too many rules can stifle creativity on a small team.",
+        "zh": "規矩太多，會扼殺小團隊的創意。",
+        "focus_zh": "義項 1｜搭配 stifle creativity｜職場"
+      },
+      {
+        "en": "I usually get a burst of creativity late at night.",
+        "zh": "我通常深夜才會靈感爆發。",
+        "focus_zh": "義項 1｜搭配 a burst of creativity｜口語"
+      },
+      {
+        "en": "The judges praised the creativity of her design.",
+        "zh": "評審稱讚她設計中的創意。",
+        "focus_zh": "義項 2｜the creativity of｜中性"
+      },
+      {
+        "en": "Cooking with leftovers takes a little creativity.",
+        "zh": "用剩菜做飯需要一點創意。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "The company holds a creativity workshop every quarter.",
+        "zh": "公司每季都會辦一場創意工作坊。",
+        "focus_zh": "名詞修飾名詞｜商務"
+      },
+      {
+        "en": "She solved the budget problem creatively by sharing tools with another team.",
+        "zh": "她很有創意地解決預算問題：和另一個團隊共用工具。",
+        "focus_zh": "詞形 creatively｜職場"
+      },
+      {
+        "en": "He's a creative person, but he struggles with deadlines.",
+        "zh": "他是很有創意的人，但很難準時交件。",
+        "focus_zh": "詞形 creative｜口語"
+      },
+      {
+        "en": "Creativity is not only for artists; engineers need it too.",
+        "zh": "創造力不只是藝術家的事，工程師也需要。",
+        "focus_zh": "義項 1｜主詞位置｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "creativity 與 creation",
+        "text_zh": "creativity 是「創造的能力」；creation 是「創造這件事」或「創造出的作品」。我的作品是 my creation，不是 my creativity。"
+      },
+      {
+        "title_zh": "creativity 通常不可數",
+        "text_zh": "說 a lot of creativity、more creativity，不說 many creativities。"
+      },
+      {
+        "title_zh": "重音位置會移動",
+        "text_zh": "create 和 creative 重音在 -a-（/kriˈeɪ/），creativity 重音移到 -tiv-，不要套用同一個重音。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The painting is her latest ______, finished just last week.",
+      "options": [
+        "creativity",
+        "creation",
+        "creative"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "這裡指「作品」，要用可數名詞 creation。creativity 是能力，不能指一件作品；creative 是形容詞，放不進 her latest ______ 的名詞位置。"
+    }
+  },
+  {
+    "id": 19,
+    "executive_english_id": 252,
+    "card_word": "alignment",
+    "word": "alignment",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "（AI）對齊；一致；排列整齊",
+    "pronunciation": {
+      "ipa_uk": "/əˈlaɪn.mənt/",
+      "ipa_us": "/əˈlaɪn.mənt/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -lign-，讀 /laɪn/。g 不發音，這是最常讀錯的地方。第一音節是很輕的 /ə/，最後的 -ment 也是弱讀 /mənt/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：alignment（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/alignment"
+        },
+        {
+          "label": "Wiktionary：alignment（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/alignment"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "（AI）對齊：讓 AI 系統的目標與行為符合人類的意圖與價值",
+        "en": "in AI, the work of making sure a system's goals and behavior match what humans intend"
+      },
+      {
+        "pos": "noun",
+        "zh": "一致、協調：想法、目標或做法互相配合",
+        "en": "agreement between people, groups or plans, so that they support the same goals"
+      },
+      {
+        "pos": "noun",
+        "zh": "排列整齊、對準",
+        "en": "an arrangement in which things are in a straight line or in the correct position relative to each other"
+      }
+    ],
+    "etymology": {
+      "text_zh": "alignment 在 18 世紀末從法文 alignement 借進英語，可以看成 align 加上 -ment。align 經古法文 alignier「排成一直線」而來：a- 表示「朝向」，ligne 是「線」，源頭是拉丁文 linea。linea 原本和 linum「亞麻」有關，指亞麻做的線，所以 line、linen、align 都是同一家族。用在 AI 上指「讓系統對準人類目標」，是近十多年才普及的專業說法。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：alignment（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/alignment"
+        },
+        {
+          "label": "Online Etymology Dictionary：align（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/align"
+        },
+        {
+          "label": "Wiktionary：alignment（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/alignment"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。AI 領域「alignment」用法開始普及的確切年代，這次沒有可靠來源可核對，所以只寫「近十多年」。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "AI alignment",
+        "zh": "AI 對齊"
+      },
+      {
+        "phrase": "in alignment with",
+        "zh": "與……一致（正式）"
+      },
+      {
+        "phrase": "out of alignment",
+        "zh": "不一致；沒對準"
+      },
+      {
+        "phrase": "get / reach alignment on",
+        "zh": "在……上取得共識（職場口語）"
+      },
+      {
+        "phrase": "progress on alignment and safety",
+        "zh": "在對齊與安全上的進展（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "align",
+        "pos": "verb",
+        "zh": "對齊；使一致",
+        "ipa_uk": "/əˈlaɪn/",
+        "ipa_us": "/əˈlaɪn/",
+        "note_zh": "align A with B"
+      },
+      {
+        "form": "aligned",
+        "pos": "adjective",
+        "zh": "一致的；對齊的",
+        "ipa_uk": "/əˈlaɪnd/",
+        "ipa_us": "/əˈlaɪnd/",
+        "note_zh": "well-aligned 目標很一致"
+      },
+      {
+        "form": "misalignment",
+        "pos": "noun",
+        "zh": "不一致；偏差",
+        "ipa_uk": "/ˌmɪs.əˈlaɪn.mənt/",
+        "ipa_us": "/ˌmɪs.əˈlaɪn.mənt/",
+        "note_zh": "在 AI 中指系統目標偏離人類意圖"
+      },
+      {
+        "form": "misaligned",
+        "pos": "adjective",
+        "zh": "不一致的；沒對準的",
+        "ipa_uk": "/ˌmɪs.əˈlaɪnd/",
+        "ipa_us": "/ˌmɪs.əˈlaɪnd/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "agreement",
+        "zh": "同意、一致",
+        "diff_zh": "一般用字；alignment 更強調「方向一致、彼此配合」。"
+      },
+      {
+        "word": "consistency",
+        "zh": "一致性",
+        "diff_zh": "前後一樣、不矛盾，偏指同一件事本身。"
+      },
+      {
+        "word": "coordination",
+        "zh": "協調",
+        "diff_zh": "強調多方配合行動，重點在過程。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "misalignment",
+        "zh": "不一致、偏差",
+        "diff_zh": "方向對不上；在 AI 語境中指系統目標偏離人類意圖。"
+      },
+      {
+        "word": "conflict",
+        "zh": "衝突",
+        "diff_zh": "比不一致更嚴重，雙方互相對立。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-006-Q04",
+        "speech_id": "SA-2026-006",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "Axios Interview",
+        "date": "2026-09-03",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.axios.com/2026/09/03/axios-interview-sam-altmans-sobering-siren",
+        "quote": "I suspect that from here on, we are going to be paced by how quickly we can make progress on alignment and safety.",
+        "quote_zh": "我懷疑從現在起，我們的節奏會被對齊與安全能進展多快所決定。"
+      },
+      {
+        "quote_id": "SA-2026-008-Q02",
+        "speech_id": "SA-2026-008",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Halftime Report: Sam Altman at OpenAI DevDay 2026",
+        "date": "2026-09-29",
+        "timestamp": "01:02",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "broadcaster_unofficial_transcript",
+        "source_url": "https://www.cnbc.com/video/2026/09/29/openais-sam-altman-on-new-models-safety-has-to-stay-ahead-of-capabilities.html",
+        "quote": "alignment, safety, monitoring, security have to stay way ahead of capabilities.",
+        "quote_zh": "對齊、安全、監測與資安，都必須遠遠走在能力前面。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Before the launch, we need alignment on who owns each task.",
+        "zh": "上線前，我們要先對「每個任務由誰負責」取得共識。",
+        "focus_zh": "義項 2｜搭配 alignment on｜職場口語"
+      },
+      {
+        "en": "Our hiring plan is in alignment with the company's long-term goals.",
+        "zh": "我們的招聘計畫和公司的長期目標一致。",
+        "focus_zh": "義項 2｜搭配 in alignment with｜正式"
+      },
+      {
+        "en": "The mechanic said my car's wheels were out of alignment.",
+        "zh": "技師說我的車輪沒對正。",
+        "focus_zh": "義項 3｜搭配 out of alignment｜口語"
+      },
+      {
+        "en": "Researchers in AI alignment study how to keep models doing what people actually want.",
+        "zh": "研究 AI 對齊的人，研究怎麼讓模型做人們真正想要的事。",
+        "focus_zh": "義項 1｜搭配 AI alignment｜科技"
+      },
+      {
+        "en": "Please align the text to the left side of the slide.",
+        "zh": "請把文字對齊投影片的左邊。",
+        "focus_zh": "詞形 align｜電腦操作"
+      },
+      {
+        "en": "The two teams were not aligned, so the project kept changing direction.",
+        "zh": "兩個團隊目標不一致，所以專案一直改方向。",
+        "focus_zh": "詞形 aligned｜職場"
+      },
+      {
+        "en": "A small misalignment in the camera ruined every photo.",
+        "zh": "相機一點點沒對準，就毀了每一張照片。",
+        "focus_zh": "詞形 misalignment｜中性"
+      },
+      {
+        "en": "Let's have a quick call to get alignment before the client meeting.",
+        "zh": "客戶會議前，我們快速通個電話對一下方向。",
+        "focus_zh": "義項 2｜搭配 get alignment｜職場口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "g 不發音",
+        "text_zh": "align /əˈlaɪn/、alignment /əˈlaɪn.mənt/，不要讀成「艾格令」。"
+      },
+      {
+        "title_zh": "拼字是 align，不是 aline",
+        "text_zh": "aline 是很舊的拼法，現代英語幾乎只用 align。"
+      },
+      {
+        "title_zh": "in alignment with，不是 in alignment to",
+        "text_zh": "表示「與……一致」用 with；動詞也一樣是 align with。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The new policy is not ______ with our company values.",
+      "options": [
+        "aligned",
+        "alignment",
+        "aligning"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "be aligned with 表示「與……一致」，要用形容詞 aligned。alignment 是名詞，要說 in alignment with；aligning 是進行式，意思不對。"
+    }
+  },
+  {
+    "id": 20,
+    "executive_english_id": 253,
+    "card_word": "cognitive",
+    "word": "cognitive",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "認知的",
+    "pronunciation": {
+      "ipa_uk": "/ˈkɒɡ.nə.tɪv/",
+      "ipa_us": "/ˈkɑːɡ.nə.t̬ɪv/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 cog-。英式母音是短的 /ɒ/，美式是 /ɑː/。g 和 n 要分開讀（cog-ni），不要讀成「扣尼」。美式詞中的 t 常讀成閃音 /t̬/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：cognitive（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/cognitive"
+        },
+        {
+          "label": "Wiktionary：cognitive（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/cognitive"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "認知的：跟思考、理解、學習、記憶有關的",
+        "en": "connected with thinking, understanding, learning and remembering"
+      }
+    ],
+    "etymology": {
+      "text_zh": "cognitive 在 16 世紀後期進入英語，來自中世紀拉丁文 cognitivus，再往上是拉丁文 cognoscere「去認識、得知」的過去分詞 cognitus。cognoscere 由 co-（加強）和 gnoscere（知道）組成，和英文的 know、recognize 同出一源。這個字在 20 世紀因為心理學的「認知科學」而大量使用。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：cognitive（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/cognitive"
+        },
+        {
+          "label": "Online Etymology Dictionary：cognition（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/cognition"
+        },
+        {
+          "label": "Wiktionary：cognitive（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/cognitive"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。cognitive 最早出現的年代，這次無法開啟 Online Etymology Dictionary 核對，「16 世紀後期」依記憶與 Wiktionary 的字源推得，未逐條確認。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "cognitive ability / skills",
+        "zh": "認知能力"
+      },
+      {
+        "phrase": "cognitive decline",
+        "zh": "認知功能退化"
+      },
+      {
+        "phrase": "cognitive load",
+        "zh": "認知負荷（一次要處理的資訊量）"
+      },
+      {
+        "phrase": "cognitive bias",
+        "zh": "認知偏誤"
+      },
+      {
+        "phrase": "at a cognitive disadvantage",
+        "zh": "在認知上處於劣勢（祖克柏原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "cognitive",
+        "pos": "adjective",
+        "zh": "認知的",
+        "ipa_uk": "/ˈkɒɡ.nə.tɪv/",
+        "ipa_us": "/ˈkɑːɡ.nə.t̬ɪv/",
+        "note_zh": ""
+      },
+      {
+        "form": "cognition",
+        "pos": "noun",
+        "zh": "認知",
+        "ipa_uk": "/kɒɡˈnɪʃ.ən/",
+        "ipa_us": "/kɑːɡˈnɪʃ.ən/",
+        "note_zh": "重音移到第二音節"
+      },
+      {
+        "form": "cognitively",
+        "pos": "adverb",
+        "zh": "在認知上",
+        "ipa_uk": "/ˈkɒɡ.nə.tɪv.li/",
+        "ipa_us": "/ˈkɑːɡ.nə.t̬ɪv.li/",
+        "note_zh": ""
+      },
+      {
+        "form": "metacognition",
+        "pos": "noun",
+        "zh": "後設認知",
+        "ipa_uk": "/ˌmet.ə.kɒɡˈnɪʃ.ən/",
+        "ipa_us": "/ˌmet̬.ə.kɑːɡˈnɪʃ.ən/",
+        "note_zh": "第一波第 9 個字"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mental",
+        "zh": "心理的、腦力的",
+        "diff_zh": "範圍較廣，也包含情緒；cognitive 只講思考與理解。"
+      },
+      {
+        "word": "intellectual",
+        "zh": "智力的、知識性的",
+        "diff_zh": "偏重知識與思辨，也可形容人「有學問」。"
+      },
+      {
+        "word": "cerebral",
+        "zh": "理性的、用腦的",
+        "diff_zh": "常形容人或作品偏理性而少感性，語氣較書面。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "emotional",
+        "zh": "情緒的",
+        "diff_zh": "與感受有關，常和 cognitive 對比使用。"
+      },
+      {
+        "word": "physical",
+        "zh": "身體的",
+        "diff_zh": "與身體有關，例如 physical vs cognitive skills。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "MZ-2025-001-Q05",
+        "speech_id": "MZ-2025-001",
+        "speaker": "mz",
+        "speaker_name": "Mark Zuckerberg",
+        "speaker_zh": "祖克柏",
+        "event": "CNBC Report",
+        "date": "2025-07-30",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q2/META-Q2-2025-Earnings-Call-Transcript.pdf",
+        "quote": "I wear contact lenses, I feel like if I didn't have my vision corrected, I'd be sort of at a cognitive disadvantage going through the world. And I think in the future, if you don't have glasses that have AI or some way to interact with AI, I think you're kind of similarly probably be at a pretty significant cognitive disadvantage compared to other people who you're working with, or competing against.",
+        "quote_zh": "我戴隱形眼鏡；若沒有矯正視力，走在世上會有點認知劣勢。我認為未來若你沒有具備人工智慧的眼鏡、或其他與人工智慧互動的方式，相對於共事或競爭的人，大概也會處於相當明顯的認知劣勢。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Regular exercise may help slow cognitive decline as we age.",
+        "zh": "規律運動可能有助於減緩年紀增長造成的認知退化。",
+        "focus_zh": "搭配 cognitive decline｜健康"
+      },
+      {
+        "en": "This app is designed to reduce the cognitive load on new users.",
+        "zh": "這個應用程式的設計，是要降低新使用者的認知負荷。",
+        "focus_zh": "搭配 cognitive load｜產品設計"
+      },
+      {
+        "en": "We all have cognitive biases that affect how we make decisions.",
+        "zh": "我們都有影響決策的認知偏誤。",
+        "focus_zh": "搭配 cognitive bias｜中性"
+      },
+      {
+        "en": "Puzzles are a fun way to build cognitive skills in children.",
+        "zh": "拼圖是培養孩子認知能力的好玩方式。",
+        "focus_zh": "搭配 cognitive skills｜教育"
+      },
+      {
+        "en": "Too many notifications put me at a cognitive disadvantage during exams.",
+        "zh": "訊息通知太多，讓我考試時腦袋跟不上。",
+        "focus_zh": "搭配 cognitive disadvantage｜口語"
+      },
+      {
+        "en": "Sleep plays a huge role in cognition and memory.",
+        "zh": "睡眠對認知與記憶影響很大。",
+        "focus_zh": "詞形 cognition｜科普"
+      },
+      {
+        "en": "The task is simple physically but cognitively demanding.",
+        "zh": "這件工作體力上不難，但很耗腦力。",
+        "focus_zh": "詞形 cognitively｜中性"
+      },
+      {
+        "en": "She studied cognitive science before moving into product design.",
+        "zh": "她轉做產品設計之前，念的是認知科學。",
+        "focus_zh": "搭配 cognitive science｜學術"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "cognitive 與 cognition 的重音不同",
+        "text_zh": "cognitive 重音在第一音節 COG-；cognition 重音在第二音節 -NI-。"
+      },
+      {
+        "title_zh": "cognitive 只放在名詞前",
+        "text_zh": "說 cognitive skills、cognitive decline；不太說 This task is cognitive，改說 This task is mentally demanding。"
+      },
+      {
+        "title_zh": "cognitive 不是 cogent",
+        "text_zh": "cogent 是「（論點）有說服力的」，只是長得像。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Learning a second language may improve your ______ flexibility.",
+      "options": [
+        "cognition",
+        "cognitive",
+        "cognitively"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "空格在名詞 flexibility 前面，要用形容詞 cognitive。cognition 是名詞；cognitively 是副詞，不能直接修飾名詞。"
+    }
+  },
+  {
+    "id": 21,
+    "executive_english_id": 254,
+    "card_word": "efficiency",
+    "word": "efficiency",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "效率",
+    "pronunciation": {
+      "ipa_uk": "/ɪˈfɪʃ.ən.si/",
+      "ipa_us": "/ɪˈfɪʃ.ən.si/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -fi-。中間的 -ci- 讀 /ʃ/（像「希」的子音），不是 /s/。第一音節是很輕的 /ɪ/，不要讀成 /e/ 或 /iː/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：efficiency（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/efficiency"
+        },
+        {
+          "label": "Wiktionary：efficiency（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/efficiency"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "效率：用較少的時間、金錢或力氣把事情做好",
+        "en": "the quality of achieving the most with the least waste of time, money or effort"
+      },
+      {
+        "pos": "noun",
+        "zh": "（機器、能源的）效率；輸出與輸入的比例",
+        "en": "the ratio of useful work or energy produced to the energy put in"
+      }
+    ],
+    "etymology": {
+      "text_zh": "efficiency 在 16 世紀後期出現，原本的意思是「造成結果的能力」，來自拉丁文 efficientia，動詞是 efficere「完成、做出」：ex-（出來）加上 facere（做）。後來工業時代談機器與能源，才發展出「投入和產出的比例」這個技術意思，接著再泛指職場與生活中的「效率」。fact、factory、effect 都是 facere 的家族。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：efficiency（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/efficiency"
+        },
+        {
+          "label": "Online Etymology Dictionary：efficient（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/efficient"
+        },
+        {
+          "label": "Wiktionary：efficiency（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/efficiency"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。「16 世紀後期」與工業時代技術意思出現的時間，這次無法開啟 Online Etymology Dictionary 核對，屬依記憶整理的大致年代。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "improve / increase efficiency",
+        "zh": "提升效率"
+      },
+      {
+        "phrase": "energy / fuel efficiency",
+        "zh": "能源效率、燃油效率"
+      },
+      {
+        "phrase": "cost efficiency",
+        "zh": "成本效益"
+      },
+      {
+        "phrase": "efficiency gains",
+        "zh": "效率上的提升"
+      },
+      {
+        "phrase": "the efficiency and the speed",
+        "zh": "效率與速度（奧特曼原句的並列）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "efficiency",
+        "pos": "noun",
+        "zh": "效率",
+        "ipa_uk": "/ɪˈfɪʃ.ən.si/",
+        "ipa_us": "/ɪˈfɪʃ.ən.si/",
+        "note_zh": ""
+      },
+      {
+        "form": "efficient",
+        "pos": "adjective",
+        "zh": "有效率的",
+        "ipa_uk": "/ɪˈfɪʃ.ənt/",
+        "ipa_us": "/ɪˈfɪʃ.ənt/",
+        "note_zh": "token efficient 在奧特曼另一句原句中出現"
+      },
+      {
+        "form": "efficiently",
+        "pos": "adverb",
+        "zh": "有效率地",
+        "ipa_uk": "/ɪˈfɪʃ.ənt.li/",
+        "ipa_us": "/ɪˈfɪʃ.ənt.li/",
+        "note_zh": ""
+      },
+      {
+        "form": "inefficiency",
+        "pos": "noun",
+        "zh": "沒效率；浪費",
+        "ipa_uk": "/ˌɪn.ɪˈfɪʃ.ən.si/",
+        "ipa_us": "/ˌɪn.ɪˈfɪʃ.ən.si/",
+        "note_zh": ""
+      },
+      {
+        "form": "inefficient",
+        "pos": "adjective",
+        "zh": "沒效率的",
+        "ipa_uk": "/ˌɪn.ɪˈfɪʃ.ənt/",
+        "ipa_us": "/ˌɪn.ɪˈfɪʃ.ənt/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "productivity",
+        "zh": "生產力",
+        "diff_zh": "看「產出多少」；efficiency 看「浪費多少」。"
+      },
+      {
+        "word": "effectiveness",
+        "zh": "成效",
+        "diff_zh": "看「有沒有達到目標」；可能有效但沒效率。"
+      },
+      {
+        "word": "economy",
+        "zh": "節省",
+        "diff_zh": "書面用法，指節省資源，如 economy of effort。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "inefficiency",
+        "zh": "沒效率",
+        "diff_zh": "浪費時間、金錢或力氣。"
+      },
+      {
+        "word": "waste",
+        "zh": "浪費",
+        "diff_zh": "更直接的說法，指資源被白白用掉。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-002-Q01",
+        "speech_id": "SA-2026-002",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Power Lunch",
+        "date": "2026-06-01",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/06/01/cnbc-exclusive-transcript-openai-ceo-sam-altman-speaks-with-cnbcs-david-faber-on-power-lunch-today.html",
+        "quote": "The coding models have so transformed how companies are doing their work and the efficiency and the speed of which they're able to build products. ... I think it's fair to say that coding is the magic right now.",
+        "quote_zh": "寫碼模型已經徹底改變公司做事方式，以及他們打造產品的效率與速度。……我認為可以公平地說，寫碼就是當下的魔法。"
+      },
+      {
+        "quote_id": "SA-2026-003-q01",
+        "speech_id": "SA-2026-003",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Squawk on the Street",
+        "date": "2026-07-09",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/07/09/cnbc-exclusive-transcript-openai-ceo-sam-altman-speaks-with-cnbcs-julia-boorstin-on-squawk-on-the-street-today.html",
+        "quote": "So, it's 54 percent more token efficient on agentic coding tasks and also, you know, as good or better as the other best models out there.",
+        "quote_zh": "因此在智能體編程任務上 token 效率高 54%，而且能力也與其他最佳模型一樣好或更好。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Switching to LED lights improved the office's energy efficiency.",
+        "zh": "換成 LED 燈之後，辦公室的能源效率提高了。",
+        "focus_zh": "義項 2｜搭配 energy efficiency｜中性"
+      },
+      {
+        "en": "The new checkout system cut waiting times and boosted efficiency.",
+        "zh": "新的結帳系統縮短了等候時間，也提升了效率。",
+        "focus_zh": "義項 1｜搭配 boost efficiency｜商務"
+      },
+      {
+        "en": "We're looking for efficiency gains, not just cheaper suppliers.",
+        "zh": "我們要找的是效率提升，不只是更便宜的供應商。",
+        "focus_zh": "義項 1｜搭配 efficiency gains｜商務"
+      },
+      {
+        "en": "This car's fuel efficiency is better than my old one's.",
+        "zh": "這台車的油耗表現比我舊車好。",
+        "focus_zh": "義項 2｜搭配 fuel efficiency｜口語"
+      },
+      {
+        "en": "She runs meetings very efficiently: twenty minutes, clear decisions, done.",
+        "zh": "她開會很有效率：二十分鐘、明確決定、結束。",
+        "focus_zh": "詞形 efficiently｜職場"
+      },
+      {
+        "en": "Printing every email is inefficient and wastes paper.",
+        "zh": "每封電子郵件都印出來，既沒效率又浪費紙。",
+        "focus_zh": "詞形 inefficient｜口語"
+      },
+      {
+        "en": "Efficiency matters, but not if it makes customers unhappy.",
+        "zh": "效率很重要，但不能讓客戶不開心。",
+        "focus_zh": "義項 1｜主詞位置｜中性"
+      },
+      {
+        "en": "The audit found several inefficiencies in the ordering process.",
+        "zh": "稽核發現訂購流程有好幾個沒效率的地方。",
+        "focus_zh": "詞形 inefficiency（可數）｜正式"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "efficient 與 effective",
+        "text_zh": "efficient 是「不浪費」，effective 是「有效果」。一個方法可能 effective（有用）但不 efficient（很花時間）。"
+      },
+      {
+        "title_zh": "efficiency 一般不可數",
+        "text_zh": "improve efficiency，不說 improve an efficiency；但指「某個沒效率的環節」時 inefficiencies 可以用複數。"
+      },
+      {
+        "title_zh": "-ci- 讀 /ʃ/",
+        "text_zh": "efficiency、efficient 中間都讀 /ʃ/，不要讀成 /s/。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The medicine was ______: the pain went away completely, although it took a week.",
+      "options": [
+        "efficient",
+        "effective",
+        "efficiency"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "藥「有效果」用 effective；花了一週，說明並不 efficient（快速不浪費）。efficiency 是名詞，放不進 was ______ 的形容詞位置。"
+    }
+  },
+  {
+    "id": 22,
+    "executive_english_id": 257,
+    "card_word": "immune",
+    "word": "immune",
+    "pos": "adjective",
+    "cefr": "B2",
+    "zh": "不受影響的；免疫的",
+    "pronunciation": {
+      "ipa_uk": "/ɪˈmjuːn/",
+      "ipa_us": "/ɪˈmjuːn/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -mune，讀 /mjuːn/，裡面有一個 /j/（像「謬恩」）。第一音節是很輕的 /ɪ/。不要讀成 /ɪˈmuːn/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：immune（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/immune"
+        },
+        {
+          "label": "Wiktionary：immune（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/immune"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "不受（不好的事）影響的",
+        "en": "not affected by something, especially something bad that affects others"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（醫學）對疾病有免疫力的",
+        "en": "protected against a particular disease because the body has resistance to it"
+      },
+      {
+        "pos": "adjective",
+        "zh": "豁免的：不必受某規定或處罰約束",
+        "en": "protected from a law, punishment or duty that applies to others"
+      }
+    ],
+    "etymology": {
+      "text_zh": "immune 在 15 世紀中期進入英語，最早的意思是「豁免的」，來自拉丁文 immunis「不必承擔公共義務、免稅的」：in- 表示「不」，munis 和 munus「義務、職責、禮物」有關。所以 immune 最初是法律、稅務上的「免除」，到 19 世紀後期醫學發展，才多了「對疾病有抵抗力」的意思。communal、municipal 也和 munus 有關。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：immune（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/immune"
+        },
+        {
+          "label": "Online Etymology Dictionary：immunity（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/immunity"
+        },
+        {
+          "label": "Wiktionary：immune（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/immune"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。醫學意思開始使用的確切年代（記憶中為 1880 年前後），這次無法開啟 Online Etymology Dictionary 核對，正文只寫「19 世紀後期」。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "be immune to",
+        "zh": "不受……影響；對……免疫"
+      },
+      {
+        "phrase": "be immune from",
+        "zh": "免於（處罰、起訴等）"
+      },
+      {
+        "phrase": "the immune system",
+        "zh": "免疫系統"
+      },
+      {
+        "phrase": "immune response",
+        "zh": "免疫反應"
+      },
+      {
+        "phrase": "no one / no company is immune",
+        "zh": "沒有人／沒有公司能倖免（皮查伊原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "immune",
+        "pos": "adjective",
+        "zh": "免疫的；不受影響的",
+        "ipa_uk": "/ɪˈmjuːn/",
+        "ipa_us": "/ɪˈmjuːn/",
+        "note_zh": ""
+      },
+      {
+        "form": "immunity",
+        "pos": "noun",
+        "zh": "免疫力；豁免權",
+        "ipa_uk": "/ɪˈmjuː.nə.ti/",
+        "ipa_us": "/ɪˈmjuː.nə.t̬i/",
+        "note_zh": "diplomatic immunity 外交豁免"
+      },
+      {
+        "form": "immunize",
+        "pos": "verb",
+        "zh": "使免疫；預防接種",
+        "ipa_uk": "/ˈɪm.jə.naɪz/",
+        "ipa_us": "/ˈɪm.jə.naɪz/",
+        "note_zh": "重音移到第一音節；英式也拼 immunise"
+      },
+      {
+        "form": "immunization",
+        "pos": "noun",
+        "zh": "預防接種",
+        "ipa_uk": "/ˌɪm.jə.naɪˈzeɪ.ʃən/",
+        "ipa_us": "/ˌɪm.jə.nəˈzeɪ.ʃən/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unaffected",
+        "zh": "不受影響的",
+        "diff_zh": "最一般的說法，沒有「本來可能受影響」的對比感。"
+      },
+      {
+        "word": "resistant",
+        "zh": "有抵抗力的",
+        "diff_zh": "能抵擋，但不一定完全不受影響；immune 語氣更絕對。"
+      },
+      {
+        "word": "exempt",
+        "zh": "被豁免的",
+        "diff_zh": "只用在規定、稅、義務上，不用在疾病。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "vulnerable",
+        "zh": "脆弱的、容易受傷的",
+        "diff_zh": "容易受到傷害或攻擊。"
+      },
+      {
+        "word": "susceptible",
+        "zh": "易受影響的",
+        "diff_zh": "容易受影響，常用於疾病或說服。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2025-002-q02",
+        "speech_id": "SP-2025-002",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "BBC The Interview",
+        "date": "2025-11-23",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.bbc.co.uk/news/articles/cwy7vrd8k4eo",
+        "quote": "I think no company is going to be immune, including us.",
+        "quote_zh": "我認為沒有任何公司能免疫，包括我們。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "No industry is immune to rising energy prices.",
+        "zh": "沒有任何產業能不受能源價格上漲影響。",
+        "focus_zh": "義項 1｜搭配 immune to｜新聞語境"
+      },
+      {
+        "en": "After chickenpox, most people are immune for life.",
+        "zh": "得過水痘之後，大部分人終身免疫。",
+        "focus_zh": "義項 2｜醫學｜中性"
+      },
+      {
+        "en": "A healthy diet helps keep your immune system strong.",
+        "zh": "健康飲食有助於維持免疫系統強健。",
+        "focus_zh": "搭配 immune system｜健康"
+      },
+      {
+        "en": "He seems immune to criticism; nothing anyone says bothers him.",
+        "zh": "他好像對批評免疫，別人說什麼都影響不了他。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Witnesses who testified were immune from prosecution.",
+        "zh": "出庭作證的證人免於被起訴。",
+        "focus_zh": "義項 3｜搭配 immune from｜法律"
+      },
+      {
+        "en": "Even top students aren't immune to exam stress.",
+        "zh": "就算是頂尖學生，也逃不過考試壓力。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Diplomats usually have immunity from local traffic fines.",
+        "zh": "外交官通常享有豁免權，不必繳當地交通罰款。",
+        "focus_zh": "詞形 immunity｜正式"
+      },
+      {
+        "en": "The clinic will immunize children against measles next month.",
+        "zh": "診所下個月會幫孩子接種麻疹疫苗。",
+        "focus_zh": "詞形 immunize｜醫療"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "immune to 與 immune from",
+        "text_zh": "對疾病或影響用 immune to（immune to the flu）；免於處罰、義務常用 immune from（immune from prosecution）。"
+      },
+      {
+        "title_zh": "immunize 的重音和 immune 不同",
+        "text_zh": "immune 重音在第二音節；immunize 重音在第一音節 IM-。"
+      },
+      {
+        "title_zh": "immune 不能直接接人當受詞",
+        "text_zh": "說 She is immune to the virus，不說 The vaccine immunes her（動詞要用 immunize）。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Small shops are not ______ to the effects of online shopping.",
+      "options": [
+        "immune",
+        "immunity",
+        "immunize"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "be immune to 表示「不受……影響」，空格要形容詞 immune。immunity 是名詞；immunize 是動詞「接種」。"
+    }
+  },
+  {
+    "id": 23,
+    "executive_english_id": 258,
+    "card_word": "elite",
+    "word": "elite",
+    "pos": "adjective",
+    "cefr": "B2",
+    "zh": "菁英的；頂尖的",
+    "pronunciation": {
+      "ipa_uk": "/iˈliːt/",
+      "ipa_us": "/ɪˈliːt/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -lite，讀 /liːt/（像「利特」），不是 /laɪt/。第一音節很輕，英式常讀 /i/ 或 /ɪ/，美式多為 /ɪ/，也有人讀 /eɪ/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：elite（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/elite"
+        },
+        {
+          "label": "Wiktionary：elite（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/elite"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "菁英的、頂尖的：屬於最優秀或最有權勢的一群",
+        "en": "belonging to the best, most skilled or most powerful group of people"
+      },
+      {
+        "pos": "noun",
+        "zh": "菁英群體（可數，常用 the elite）",
+        "en": "the richest, most powerful, best-educated or best-trained group in a society or organization"
+      }
+    ],
+    "etymology": {
+      "text_zh": "elite 在 19 世紀初從法文 élite 借進英語，意思是「挑選出來的人或東西」。法文 élite 源自古法文 eslit／elit，是動詞 eslire「選、選出」的過去分詞，再往上是拉丁文 eligere「挑出」：ex-（出來）加上 legere（選、收集）。英語的 elect、eligible、select 也都和這組字根有關。中古英語其實也有過類似拼法、表示「被選出的」，但現代用法是 19 世紀再次從法文借入的。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：elite（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/elite"
+        },
+        {
+          "label": "Online Etymology Dictionary：elect（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/elect"
+        },
+        {
+          "label": "Wiktionary：elite（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/elite"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。中古英語 elit 與現代 elite 的承接關係，各詞源資料說法不盡相同；英式第一音節 /i/ 或 /ɪ/ 的標法，這次無法直接對照劍橋頁面。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "an elite team / unit",
+        "zh": "菁英團隊、菁英部隊"
+      },
+      {
+        "phrase": "elite athletes",
+        "zh": "頂尖運動員"
+      },
+      {
+        "phrase": "the political / business elite",
+        "zh": "政治／商業菁英"
+      },
+      {
+        "phrase": "an elite university",
+        "zh": "頂尖大學"
+      },
+      {
+        "phrase": "the most elite talent-dense team",
+        "zh": "最菁英、人才最密集的團隊（祖克柏引語）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "elite",
+        "pos": "adjective / noun",
+        "zh": "菁英的；菁英群體",
+        "ipa_uk": "/iˈliːt/",
+        "ipa_us": "/ɪˈliːt/",
+        "note_zh": ""
+      },
+      {
+        "form": "elitism",
+        "pos": "noun",
+        "zh": "菁英主義",
+        "ipa_uk": "/iˈliː.tɪ.zəm/",
+        "ipa_us": "/ɪˈliː.t̬ɪ.zəm/",
+        "note_zh": "常帶貶義：看不起一般人"
+      },
+      {
+        "form": "elitist",
+        "pos": "adjective / noun",
+        "zh": "菁英主義的；菁英主義者",
+        "ipa_uk": "/iˈliː.tɪst/",
+        "ipa_us": "/ɪˈliː.t̬ɪst/",
+        "note_zh": "常帶貶義"
+      },
+      {
+        "form": "elect",
+        "pos": "verb",
+        "zh": "選舉、選出",
+        "ipa_uk": "/iˈlekt/",
+        "ipa_us": "/iˈlekt/",
+        "note_zh": "同一個拉丁字根"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "top",
+        "zh": "頂尖的",
+        "diff_zh": "口語、中性；elite 帶有「特別挑選、少數人」的感覺。"
+      },
+      {
+        "word": "select",
+        "zh": "精選的",
+        "diff_zh": "強調經過挑選、有門檻，例如 a select group。"
+      },
+      {
+        "word": "first-class",
+        "zh": "一流的",
+        "diff_zh": "強調品質好，不一定指人群。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "ordinary",
+        "zh": "普通的",
+        "diff_zh": "一般、沒有特別之處。"
+      },
+      {
+        "word": "mass",
+        "zh": "大眾的",
+        "diff_zh": "面向一般大眾，例如 mass market。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "MZ-2025-001-Q03",
+        "speech_id": "MZ-2025-001",
+        "speaker": "mz",
+        "speaker_name": "Mark Zuckerberg",
+        "speaker_zh": "祖克柏",
+        "event": "CNBC Report",
+        "date": "2025-07-30",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2025/07/30/metas-big-ai-spending-blitz-will-continue-into-2026-.html",
+        "quote": "AI's swift advancement warrants that Meta have \"the absolute best and most elite talent-dense team\" that can access the resources they need from a \"leading compute fleet.\"",
+        "quote_zh": "AI 進展如此之快，意味著 Meta 必須擁有「絕對最菁英、人才密度最高的團隊」，並能取用「領先的運算艦隊」資源。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Only elite athletes qualify for the national team.",
+        "zh": "只有頂尖運動員能入選國家隊。",
+        "focus_zh": "義項 1｜搭配 elite athletes｜中性"
+      },
+      {
+        "en": "The company built an elite team to handle its biggest clients.",
+        "zh": "公司組了一支菁英團隊，專門服務最大的客戶。",
+        "focus_zh": "義項 1｜搭配 elite team｜商務"
+      },
+      {
+        "en": "She got into an elite university but chose a smaller college closer to home.",
+        "zh": "她考上頂尖大學，卻選了離家近的小學院。",
+        "focus_zh": "義項 1｜搭配 elite university｜中性"
+      },
+      {
+        "en": "Critics say the policy only helps the business elite.",
+        "zh": "批評者說這項政策只對商業菁英有利。",
+        "focus_zh": "義項 2｜搭配 the business elite｜新聞語境"
+      },
+      {
+        "en": "The club feels a bit elitist; newcomers don't feel welcome.",
+        "zh": "那個社團有點菁英主義，新人不太覺得受歡迎。",
+        "focus_zh": "詞形 elitist｜口語"
+      },
+      {
+        "en": "Elite climbers still train for months before a big expedition.",
+        "zh": "頂尖登山者在大型遠征前，仍要訓練好幾個月。",
+        "focus_zh": "義項 1｜中性"
+      },
+      {
+        "en": "He worries that coding is becoming a skill for a small elite.",
+        "zh": "他擔心寫程式會變成少數菁英才有的技能。",
+        "focus_zh": "義項 2｜a small elite｜中性"
+      },
+      {
+        "en": "Accusations of elitism followed the decision to raise fees.",
+        "zh": "決定調漲費用之後，各界批評它太菁英主義。",
+        "focus_zh": "詞形 elitism｜正式"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "讀 /ɪˈliːt/，不是「伊萊特」",
+        "text_zh": "elite 的 -ite 讀 /iːt/，跟 lite（低卡的）不一樣。"
+      },
+      {
+        "title_zh": "the elite 指一群人",
+        "text_zh": "the elite 是集合名詞，指一群人；單指一個人要說 a member of the elite，不說 an elite。"
+      },
+      {
+        "title_zh": "elitist 多半是負面評價",
+        "text_zh": "elite 可以是稱讚；elitist、elitism 常表示「自以為高人一等」。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Some people felt the private club was ______ and unfriendly to outsiders.",
+      "options": [
+        "elite",
+        "elitist",
+        "elect"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "這裡要說「瞧不起外人的菁英主義」，帶負面評價，用 elitist。elite 只表示「頂尖的」，沒有不友善的意思；elect 是動詞「選出」。"
+    }
+  },
+  {
+    "id": 24,
+    "executive_english_id": 259,
+    "card_word": "sobering",
+    "word": "sobering",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "令人清醒的；令人沉重深思的",
+    "pronunciation": {
+      "ipa_uk": "/ˈsəʊ.bər.ɪŋ/",
+      "ipa_us": "/ˈsoʊ.bɚ.ɪŋ/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 so-。英式母音 /əʊ/、中間不讀 r；美式母音 /oʊ/、中間的 -er- 要捲舌 /ɚ/。b 後面的母音很弱，口語可能讀成兩個音節。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：sobering（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/sobering"
+        },
+        {
+          "label": "Wiktionary：sobering（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/sobering"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "令人清醒的、讓人嚴肅起來的：讓人意識到情況其實很嚴重",
+        "en": "making you feel serious and think carefully about something, often because it is worrying"
+      }
+    ],
+    "etymology": {
+      "text_zh": "sobering 是動詞 sober（使清醒）的 -ing 形式，當形容詞用。sober 在 14 世紀前後經古法文 sobre 進入英語，源頭是拉丁文 sobrius「沒喝醉的、有節制的」。有一種常見的拆法是 se-「沒有」加上 ebrius「喝醉的」，所以 sober 字面是「沒醉」；這個拆法在詞源資料中多半標為推測。從「酒醒」引申到「頭腦冷靜、嚴肅」，再到 sobering 這種「讓人一下子冷靜下來」的消息或事實。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：sober（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/sober"
+        },
+        {
+          "label": "Online Etymology Dictionary：sobering（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/sobering"
+        },
+        {
+          "label": "Wiktionary：sober（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/sober"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。sobrius = se- + ebrius 的拆法是 Wiktionary 的說法，其他資料標為推測；sobering 當形容詞開始使用的年代，這次沒有查到可靠數字。Wiktionary 沒有 sobering 的獨立字源段落。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "a sobering thought",
+        "zh": "令人沉重的念頭"
+      },
+      {
+        "phrase": "a sobering reminder",
+        "zh": "讓人清醒的提醒"
+      },
+      {
+        "phrase": "sobering statistics / figures",
+        "zh": "令人憂心的數據"
+      },
+      {
+        "phrase": "a sobering experience",
+        "zh": "讓人醒悟的經驗"
+      },
+      {
+        "phrase": "be sobering for everybody",
+        "zh": "讓每個人都嚴肅起來（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "sobering",
+        "pos": "adjective",
+        "zh": "令人清醒的、沉重的",
+        "ipa_uk": "/ˈsəʊ.bər.ɪŋ/",
+        "ipa_us": "/ˈsoʊ.bɚ.ɪŋ/",
+        "note_zh": ""
+      },
+      {
+        "form": "sober",
+        "pos": "adjective",
+        "zh": "沒喝醉的；冷靜嚴肅的",
+        "ipa_uk": "/ˈsəʊ.bər/",
+        "ipa_us": "/ˈsoʊ.bɚ/",
+        "note_zh": ""
+      },
+      {
+        "form": "sober (up)",
+        "pos": "verb",
+        "zh": "（使）酒醒；（使）冷靜",
+        "ipa_uk": "/ˈsəʊ.bər/",
+        "ipa_us": "/ˈsoʊ.bɚ/",
+        "note_zh": "sober up 是常見片語動詞"
+      },
+      {
+        "form": "sobriety",
+        "pos": "noun",
+        "zh": "清醒；節制",
+        "ipa_uk": "/səˈbraɪ.ə.ti/",
+        "ipa_us": "/səˈbraɪ.ə.t̬i/",
+        "note_zh": "重音移到第二音節"
+      },
+      {
+        "form": "soberly",
+        "pos": "adverb",
+        "zh": "冷靜地、嚴肅地",
+        "ipa_uk": "/ˈsəʊ.bə.li/",
+        "ipa_us": "/ˈsoʊ.bɚ.li/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "serious",
+        "zh": "嚴肅的",
+        "diff_zh": "一般說法；sobering 多了「本來沒想那麼嚴重，現在被點醒」的變化感。"
+      },
+      {
+        "word": "thought-provoking",
+        "zh": "發人深省的",
+        "diff_zh": "讓人思考，但不一定讓人擔心；sobering 常帶憂慮。"
+      },
+      {
+        "word": "alarming",
+        "zh": "令人警覺的",
+        "diff_zh": "比 sobering 更急、更像警報；sobering 是讓人冷靜下來想。"
+      },
+      {
+        "word": "grim",
+        "zh": "嚴峻的",
+        "diff_zh": "直接說情況很糟，語氣更重。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "reassuring",
+        "zh": "令人安心的",
+        "diff_zh": "讓人放心，正好和讓人擔心相反。"
+      },
+      {
+        "word": "encouraging",
+        "zh": "令人振奮的",
+        "diff_zh": "帶來希望與信心。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-006-Q02",
+        "speech_id": "SA-2026-006",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "Axios Interview",
+        "date": "2026-09-03",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.axios.com/2026/09/03/axios-interview-sam-altmans-sobering-siren",
+        "quote": "The next generation of models are going to be sobering for everybody. ... I think no one intellectually honest can look at what's happening and not feel the weight of responsibility in front of us.",
+        "quote_zh": "下一世代模型會讓所有人都感到沉重……我認為任何智識上誠實的人，看到現況都不可能感受不到眼前責任的重量。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It's a sobering thought that most of our data is stored by just a few companies.",
+        "zh": "想到我們大部分資料都由少數幾家公司保管，就讓人心情沉重。",
+        "focus_zh": "搭配 a sobering thought｜中性"
+      },
+      {
+        "en": "The report's sobering statistics showed how many young people can't afford housing.",
+        "zh": "報告中令人憂心的數據，顯示有多少年輕人買不起房子。",
+        "focus_zh": "搭配 sobering statistics｜新聞語境"
+      },
+      {
+        "en": "Losing my first big client was a sobering experience.",
+        "zh": "失去第一個大客戶，是一次讓我醒悟的經驗。",
+        "focus_zh": "搭配 a sobering experience｜職場"
+      },
+      {
+        "en": "The flood was a sobering reminder of how fragile our roads are.",
+        "zh": "這場水災清楚提醒我們，道路有多脆弱。",
+        "focus_zh": "搭配 a sobering reminder｜中性"
+      },
+      {
+        "en": "Seeing my credit card bill was pretty sobering.",
+        "zh": "看到信用卡帳單，我整個人清醒了。",
+        "focus_zh": "口語｜放在 be 動詞後"
+      },
+      {
+        "en": "He sobered up quickly when the police arrived.",
+        "zh": "警察一到，他很快就酒醒了。",
+        "focus_zh": "詞形 sober up｜口語"
+      },
+      {
+        "en": "She gave a sober assessment of the company's chances.",
+        "zh": "她冷靜地評估了公司的勝算。",
+        "focus_zh": "詞形 sober（冷靜的）｜商務"
+      },
+      {
+        "en": "The team listened soberly as the manager explained the budget cuts.",
+        "zh": "經理說明預算刪減時，團隊安靜嚴肅地聽著。",
+        "focus_zh": "詞形 soberly｜敘事"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "sobering 不是「讓人酒醒的」",
+        "text_zh": "雖然 sober up 是酒醒，但 sobering 幾乎都用在「讓人嚴肅起來的消息或事實」，很少真的指醒酒。"
+      },
+      {
+        "title_zh": "sobering 與 sober 的差別",
+        "text_zh": "sobering 形容「造成冷靜效果的事物」（a sobering fact）；sober 形容「本身冷靜的人或態度」（a sober person）。"
+      },
+      {
+        "title_zh": "sobriety 的重音",
+        "text_zh": "sober 重音在第一音節，sobriety 重音移到第二音節 -bri-。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The doctor's warning was ______: I finally started exercising.",
+      "options": [
+        "sober",
+        "sobering",
+        "sobriety"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "形容「讓人清醒、嚴肅起來的警告」要用 sobering。sober 形容人本身冷靜或沒醉；sobriety 是名詞，放不進形容詞位置。"
+    }
+  },
+  {
+    "id": 25,
+    "executive_english_id": 261,
+    "card_word": "automation",
+    "word": "automation",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "自動化",
+    "pronunciation": {
+      "ipa_uk": "/ˌɔː.təˈmeɪ.ʃən/",
+      "ipa_us": "/ˌɑː.t̬əˈmeɪ.ʃən/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在第三音節 -ma-，第一音節 au- 有次重音。英式 au- 讀 /ɔː/；美式多讀 /ɑː/，中間的 t 常是閃音 /t̬/。-tion 讀 /ʃən/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：automation（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/automation"
+        },
+        {
+          "label": "Wiktionary：automation（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/automation"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "自動化：用機器或電腦取代人工完成工作",
+        "en": "the use of machines and computers to do work that was previously done by people"
+      }
+    ],
+    "etymology": {
+      "text_zh": "automation 是 20 世紀中期才造出來的字，一般認為出自美國福特汽車公司的一位主管，大約在 1940 年代後期用來稱呼工廠中自動搬運、加工的流程。它被看成是 automatic 的縮短再加上 -ation，構詞不太規則。automatic、automaton 都來自希臘文 automatos「自己動的、自發的」：auto-「自己」加上一個表示「想、動」的字根。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：automation（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/automation"
+        },
+        {
+          "label": "Online Etymology Dictionary：automatic（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/automatic"
+        },
+        {
+          "label": "Wiktionary：automation（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/automation"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。造字者（Wiktionary 記為福特公司副總裁 Delmar S. Harder）與確切年分（記憶中為 1948 年），這次無法開啟 Online Etymology Dictionary 核對，所以正文只寫「1940 年代後期」。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "factory / office automation",
+        "zh": "工廠自動化、辦公室自動化"
+      },
+      {
+        "phrase": "home automation",
+        "zh": "智慧家庭自動化"
+      },
+      {
+        "phrase": "the impact of automation on jobs",
+        "zh": "自動化對工作的影響"
+      },
+      {
+        "phrase": "replaced by automation",
+        "zh": "被自動化取代"
+      },
+      {
+        "phrase": "invention and creation, not automation",
+        "zh": "發明與創造，而不是自動化（祖克柏原句的對比）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "automation",
+        "pos": "noun",
+        "zh": "自動化",
+        "ipa_uk": "/ˌɔː.təˈmeɪ.ʃən/",
+        "ipa_us": "/ˌɑː.t̬əˈmeɪ.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "automate",
+        "pos": "verb",
+        "zh": "使自動化",
+        "ipa_uk": "/ˈɔː.tə.meɪt/",
+        "ipa_us": "/ˈɑː.t̬ə.meɪt/",
+        "note_zh": "重音在第一音節"
+      },
+      {
+        "form": "automated",
+        "pos": "adjective",
+        "zh": "自動化的",
+        "ipa_uk": "/ˈɔː.tə.meɪ.tɪd/",
+        "ipa_us": "/ˈɑː.t̬ə.meɪ.t̬ɪd/",
+        "note_zh": ""
+      },
+      {
+        "form": "automatic",
+        "pos": "adjective",
+        "zh": "自動的",
+        "ipa_uk": "/ˌɔː.təˈmæt.ɪk/",
+        "ipa_us": "/ˌɑː.t̬əˈmæt̬.ɪk/",
+        "note_zh": ""
+      },
+      {
+        "form": "automatically",
+        "pos": "adverb",
+        "zh": "自動地",
+        "ipa_uk": "/ˌɔː.təˈmæt.ɪ.kəl.i/",
+        "ipa_us": "/ˌɑː.t̬əˈmæt̬.ɪ.kəl.i/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "mechanization",
+        "zh": "機械化",
+        "diff_zh": "用機器取代人力或獸力，偏指工業革命式的機器；automation 還包含電腦控制。"
+      },
+      {
+        "word": "computerization",
+        "zh": "電腦化",
+        "diff_zh": "把流程改由電腦處理，不一定完全不需人工。"
+      },
+      {
+        "word": "robotics",
+        "zh": "機器人技術",
+        "diff_zh": "是一門技術領域，不等於自動化本身。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "manual work / manual labor",
+        "zh": "人工作業",
+        "diff_zh": "由人親手完成的工作。"
+      },
+      {
+        "word": "handcraft",
+        "zh": "手工藝",
+        "diff_zh": "強調手工製作，常帶有價值感。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "MZ-2026-001-Q05",
+        "speech_id": "MZ-2026-001",
+        "speaker": "mz",
+        "speaker_name": "Mark Zuckerberg",
+        "speaker_zh": "祖克柏",
+        "event": "Cheeky Pint: Muse Wonder: Zuckerberg and Wang's $100B AI",
+        "date": "2026-10-12",
+        "timestamp": "1:07:04",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "official_transcript",
+        "source_url": "https://www.youtube.com/watch?v=XfdIhd1g6EI&t=4024s",
+        "quote": "a big part of our belief too is that the kind of highest use of superintelligence is invention and creation, not automation.",
+        "quote_zh": "我們很大一部分的信念也是：超級智慧最高的用途是發明與創造，而不是自動化。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Automation has made car factories faster and safer.",
+        "zh": "自動化讓汽車工廠更快也更安全。",
+        "focus_zh": "義項 1｜主詞位置｜中性"
+      },
+      {
+        "en": "Many people worry about the impact of automation on jobs.",
+        "zh": "很多人擔心自動化對工作的影響。",
+        "focus_zh": "搭配 impact of automation｜新聞語境"
+      },
+      {
+        "en": "We set up home automation so the lights turn off when we leave.",
+        "zh": "我們裝了智慧家庭自動化，出門時燈會自己關。",
+        "focus_zh": "搭配 home automation｜生活"
+      },
+      {
+        "en": "Let's automate the weekly report instead of copying numbers by hand.",
+        "zh": "我們把週報自動化吧，別再手動複製數字了。",
+        "focus_zh": "詞形 automate｜職場"
+      },
+      {
+        "en": "You'll get an automated reply confirming your order.",
+        "zh": "你會收到一封確認訂單的自動回覆。",
+        "focus_zh": "詞形 automated｜生活"
+      },
+      {
+        "en": "The door locks automatically at midnight.",
+        "zh": "門會在午夜自動上鎖。",
+        "focus_zh": "詞形 automatically｜中性"
+      },
+      {
+        "en": "Some tasks are hard to automate because they need human judgment.",
+        "zh": "有些工作很難自動化，因為需要人的判斷。",
+        "focus_zh": "詞形 automate｜中性"
+      },
+      {
+        "en": "Office automation freed the team to focus on customers.",
+        "zh": "辦公室自動化讓團隊能專心服務客戶。",
+        "focus_zh": "搭配 office automation｜商務"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "automation 與 automatic 的重音",
+        "text_zh": "automation 重音在 -MA-（/ˈmeɪ/）；automatic 重音在 -MAT-（/ˈmæt/）；automate 重音在第一音節。"
+      },
+      {
+        "title_zh": "automation 一般不可數",
+        "text_zh": "說 more automation、a lot of automation，不說 automations（軟體產品中指「一條自動化規則」時才偶爾用複數）。"
+      },
+      {
+        "title_zh": "automatic 與 automated",
+        "text_zh": "automatic 形容「本身會自動運作」（automatic door）；automated 強調「已被改成自動處理的流程」（automated reply）。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：We plan to ______ the invoicing process next quarter.",
+      "options": [
+        "automation",
+        "automatic",
+        "automate"
+      ],
+      "answer_index": 2,
+      "explanation_zh": "空格在 to 後面，要用動詞原形 automate。automation 是名詞；automatic 是形容詞。"
+    }
+  },
+  {
+    "id": 26,
+    "executive_english_id": 262,
+    "card_word": "distract",
+    "word": "distract",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "使分心",
+    "pronunciation": {
+      "ipa_uk": "/dɪˈstrækt/",
+      "ipa_us": "/dɪˈstrækt/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -tract，母音是 /æ/（嘴巴張大的「ㄝ」）。s 後面的 t 不送氣，聽起來接近 /d/。字尾 -ct 兩個子音都要收到，不要吞掉 t。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：distract（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/distract"
+        },
+        {
+          "label": "Wiktionary：distract（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/distract"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "使分心：把注意力從該做的事上引開",
+        "en": "to take someone's attention away from what they are doing or should be focusing on"
+      }
+    ],
+    "etymology": {
+      "text_zh": "distract 在 14 世紀後期進入英語，來自拉丁文 distractus，是 distrahere「拉向不同方向、拉開」的過去分詞：dis-「分開」加上 trahere「拉」。注意力被「往好幾個方向拉」，就是分心。早期英語中 distract 也有「使發狂」的強烈意思，今天只剩在 distraught、drive someone to distraction 這類說法裡看得到。tractor、attract、extract 都是 trahere 的家族。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：distract（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/distract"
+        },
+        {
+          "label": "Online Etymology Dictionary：distraction（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/distraction"
+        },
+        {
+          "label": "Wiktionary：distract（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/distract"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。distract 進入英語的確切年代，這次無法開啟 Online Etymology Dictionary 核對，「14 世紀後期」依記憶整理。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "distract sb from sth",
+        "zh": "讓某人從某事上分心"
+      },
+      {
+        "phrase": "be / get distracted by",
+        "zh": "被……分散注意力"
+      },
+      {
+        "phrase": "easily distracted",
+        "zh": "很容易分心"
+      },
+      {
+        "phrase": "a distraction from",
+        "zh": "讓人分心的事"
+      },
+      {
+        "phrase": "distract us from the grand prize",
+        "zh": "讓我們偏離最終目標（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "distract",
+        "pos": "verb",
+        "zh": "使分心",
+        "ipa_uk": "/dɪˈstrækt/",
+        "ipa_us": "/dɪˈstrækt/",
+        "note_zh": ""
+      },
+      {
+        "form": "distracted",
+        "pos": "adjective",
+        "zh": "分心的",
+        "ipa_uk": "/dɪˈstræk.tɪd/",
+        "ipa_us": "/dɪˈstræk.tɪd/",
+        "note_zh": ""
+      },
+      {
+        "form": "distracting",
+        "pos": "adjective",
+        "zh": "讓人分心的",
+        "ipa_uk": "/dɪˈstræk.tɪŋ/",
+        "ipa_us": "/dɪˈstræk.tɪŋ/",
+        "note_zh": ""
+      },
+      {
+        "form": "distraction",
+        "pos": "noun",
+        "zh": "讓人分心的事；分心",
+        "ipa_uk": "/dɪˈstræk.ʃən/",
+        "ipa_us": "/dɪˈstræk.ʃən/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "divert",
+        "zh": "轉移",
+        "diff_zh": "較正式，也可用在交通、資金（divert traffic）；distract 專講注意力。"
+      },
+      {
+        "word": "sidetrack",
+        "zh": "岔開話題、偏離",
+        "diff_zh": "口語，指被別的事拉走、偏離原本的計畫。"
+      },
+      {
+        "word": "disturb",
+        "zh": "打擾",
+        "diff_zh": "強調打斷別人、讓人不舒服；distract 不一定造成不快。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "focus",
+        "zh": "專注",
+        "diff_zh": "把注意力集中在一件事上。"
+      },
+      {
+        "word": "concentrate",
+        "zh": "集中精神",
+        "diff_zh": "比 focus 更強調用力集中。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2025-001-Q05",
+        "speech_id": "SA-2025-001",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "Bloomberg Interview",
+        "date": "2025-01-05",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.bloomberg.com/features/2025-sam-altman-interview/",
+        "quote": "We are here to build AGI and superintelligence and all the things that come beyond that. There are many wonderful things that are going to happen to us along the way, any of which could very reasonably distract us from the grand prize. I think it's really important not to get distracted.",
+        "quote_zh": "我們來這裡是為了打造 AGI、超智慧，以及之後的一切。沿途會有很多美妙的事，任何一件都可能合理地把我們從大獎上分心；我認為真的很重要不要分心。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Don't distract the driver while she's parking.",
+        "zh": "她在停車時，別讓她分心。",
+        "focus_zh": "基本用法｜口語"
+      },
+      {
+        "en": "I get distracted by my phone every few minutes.",
+        "zh": "我每隔幾分鐘就被手機分散注意力。",
+        "focus_zh": "搭配 get distracted by｜口語"
+      },
+      {
+        "en": "Loud music distracts me when I'm reading.",
+        "zh": "看書時，大聲的音樂會讓我分心。",
+        "focus_zh": "第三人稱單數 distracts｜中性"
+      },
+      {
+        "en": "The new project distracted the team from fixing old bugs.",
+        "zh": "新專案讓團隊沒心力修舊的程式錯誤。",
+        "focus_zh": "搭配 distract sb from sth｜職場"
+      },
+      {
+        "en": "Kids are easily distracted in the afternoon.",
+        "zh": "小孩下午很容易分心。",
+        "focus_zh": "搭配 easily distracted｜中性"
+      },
+      {
+        "en": "A walk can be a healthy distraction from stress.",
+        "zh": "散個步可以是讓人暫時忘掉壓力的好方法。",
+        "focus_zh": "詞形 distraction｜生活"
+      },
+      {
+        "en": "The flashing ad on the page is really distracting.",
+        "zh": "頁面上閃爍的廣告真的很讓人分心。",
+        "focus_zh": "詞形 distracting｜口語"
+      },
+      {
+        "en": "Try to stay focused and don't let small complaints distract you.",
+        "zh": "盡量保持專注，別讓小抱怨分散你的注意力。",
+        "focus_zh": "let sth distract you｜職場"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "distracted 與 distracting",
+        "text_zh": "人覺得分心用 distracted（I'm distracted）；造成分心的東西用 distracting（The noise is distracting）。"
+      },
+      {
+        "title_zh": "distract 與 detract",
+        "text_zh": "detract from 是「減損（價值）」：The scratch detracts from its value。和 distract 只差一個字母。"
+      },
+      {
+        "title_zh": "distract from，不是 distract of",
+        "text_zh": "把注意力「從……引開」用 from。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Sorry, I wasn't listening. I was ______ by the noise outside.",
+      "options": [
+        "distracting",
+        "distracted",
+        "distraction"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "人「被分散注意力」用被動的 distracted by。distracting 形容讓人分心的東西；distraction 是名詞。"
+    }
+  },
+  {
+    "id": 27,
+    "executive_english_id": 263,
+    "card_word": "integrate",
+    "word": "integrate",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "整合；融入",
+    "pronunciation": {
+      "ipa_uk": "/ˈɪn.tɪ.ɡreɪt/",
+      "ipa_us": "/ˈɪn.t̬ə.ɡreɪt/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 IN-。英式第二音節是 /tɪ/；美式弱化成 /t̬ə/，t 常讀成閃音，聽起來像「印ㄉㄜ葛瑞特」。最後的 -grate 讀 /ɡreɪt/，和 great 同音。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：integrate（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/integrate"
+        },
+        {
+          "label": "Wiktionary：integrate（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/integrate"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "整合：把不同部分結合成一個能一起運作的整體",
+        "en": "to combine two or more things so that they work together or become one whole"
+      },
+      {
+        "pos": "verb",
+        "zh": "融入：讓人（或自己）成為某個群體、社會的一部分",
+        "en": "to become, or help someone become, an accepted part of a group or society"
+      }
+    ],
+    "etymology": {
+      "text_zh": "integrate 在 17 世紀前期開始當動詞使用（更早在 15 世紀有過形容詞用法），來自拉丁文 integrare「使完整、修復、重新開始」，再往上是 integer「完整的、未受損的」。integer 可以拆成 in-「不」加上與「碰觸」有關的字根，字面是「沒被碰過、完好的」。所以 integrate 就是「把東西變回完整的一體」。integer（整數）、integral、integrity（正直、完整）都是同一家人。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：integrate（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/integrate"
+        },
+        {
+          "label": "Online Etymology Dictionary：integer（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/integer"
+        },
+        {
+          "label": "Wiktionary：integrate（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/integrate"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。integer 的 in- 加「碰觸」字根拆法是詞源資料常見的說明，這次未能開啟 Online Etymology Dictionary 逐條核對；動詞年代（1638）依 Wiktionary。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "integrate A into B",
+        "zh": "把 A 整合進 B"
+      },
+      {
+        "phrase": "integrate A with B",
+        "zh": "把 A 和 B 整合起來"
+      },
+      {
+        "phrase": "fully / seamlessly integrated",
+        "zh": "完全／無縫整合的"
+      },
+      {
+        "phrase": "integrate into society / a team",
+        "zh": "融入社會、團隊"
+      },
+      {
+        "phrase": "integrate superintelligence into our day-to-day lives",
+        "zh": "把超級智慧融入日常生活（祖克柏原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "integrate",
+        "pos": "verb",
+        "zh": "整合；融入",
+        "ipa_uk": "/ˈɪn.tɪ.ɡreɪt/",
+        "ipa_us": "/ˈɪn.t̬ə.ɡreɪt/",
+        "note_zh": ""
+      },
+      {
+        "form": "integration",
+        "pos": "noun",
+        "zh": "整合；融合",
+        "ipa_uk": "/ˌɪn.tɪˈɡreɪ.ʃən/",
+        "ipa_us": "/ˌɪn.t̬əˈɡreɪ.ʃən/",
+        "note_zh": "重音移到 -GRA-"
+      },
+      {
+        "form": "integrated",
+        "pos": "adjective",
+        "zh": "整合的",
+        "ipa_uk": "/ˈɪn.tɪ.ɡreɪ.tɪd/",
+        "ipa_us": "/ˈɪn.t̬ə.ɡreɪ.t̬ɪd/",
+        "note_zh": ""
+      },
+      {
+        "form": "integral",
+        "pos": "adjective",
+        "zh": "不可或缺的",
+        "ipa_uk": "/ˈɪn.tɪ.ɡrəl/",
+        "ipa_us": "/ˈɪn.t̬ə.ɡrəl/",
+        "note_zh": "an integral part of"
+      },
+      {
+        "form": "integrity",
+        "pos": "noun",
+        "zh": "正直；完整性",
+        "ipa_uk": "/ɪnˈteɡ.rə.ti/",
+        "ipa_us": "/ɪnˈteɡ.rə.t̬i/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "combine",
+        "zh": "結合",
+        "diff_zh": "最一般的說法，不強調結合後能「一起運作」。"
+      },
+      {
+        "word": "incorporate",
+        "zh": "納入",
+        "diff_zh": "把一部分加進更大的整體，較正式。"
+      },
+      {
+        "word": "merge",
+        "zh": "合併",
+        "diff_zh": "兩個東西合成一個，常用於公司或資料；原本的界線會消失。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "separate",
+        "zh": "分開",
+        "diff_zh": "讓原本在一起的東西分離。"
+      },
+      {
+        "word": "isolate",
+        "zh": "隔離",
+        "diff_zh": "讓某部分孤立、不與其他部分接觸。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "MZ-2025-001-Q06",
+        "speech_id": "MZ-2025-001",
+        "speaker": "mz",
+        "speaker_name": "Mark Zuckerberg",
+        "speaker_zh": "祖克柏",
+        "event": "CNBC Report",
+        "date": "2025-07-30",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q2/META-Q2-2025-Earnings-Call-Transcript.pdf",
+        "quote": "I think that AI glasses are going to be the main way that we integrate superintelligence into our day-to-day lives, so it's important to have all these different styles that appeal to different people in different settings.",
+        "quote_zh": "我認為人工智慧眼鏡會是我們把超智慧整合進日常生活的主要方式，因此需要各種風格以吸引不同情境的人。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The new app integrates with your calendar, so meetings appear automatically.",
+        "zh": "新應用程式能和你的行事曆整合，會議會自動出現。",
+        "focus_zh": "義項 1｜搭配 integrate with｜科技"
+      },
+      {
+        "en": "We need to integrate customer feedback into the next design.",
+        "zh": "我們要把客戶意見整合進下一版設計。",
+        "focus_zh": "義項 1｜搭配 integrate A into B｜職場"
+      },
+      {
+        "en": "It took me a few months to integrate into the new team.",
+        "zh": "我花了幾個月才融入新團隊。",
+        "focus_zh": "義項 2｜搭配 integrate into a team｜口語"
+      },
+      {
+        "en": "Schools help immigrant children integrate into society.",
+        "zh": "學校幫助移民孩子融入社會。",
+        "focus_zh": "義項 2｜搭配 integrate into society｜中性"
+      },
+      {
+        "en": "The payment system is fully integrated with our website.",
+        "zh": "付款系統已和我們的網站完全整合。",
+        "focus_zh": "詞形 integrated｜商務"
+      },
+      {
+        "en": "Data integration is the hardest part of the project.",
+        "zh": "資料整合是這個專案最難的部分。",
+        "focus_zh": "詞形 integration｜科技"
+      },
+      {
+        "en": "Good communication is an integral part of leadership.",
+        "zh": "良好溝通是領導力中不可或缺的一部分。",
+        "focus_zh": "詞形 integral｜正式"
+      },
+      {
+        "en": "She's known for her integrity; she never cuts corners.",
+        "zh": "她以正直出名，從不偷工減料。",
+        "focus_zh": "詞形 integrity｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "integrate into 與 integrate with",
+        "text_zh": "把東西放進更大的整體用 into；讓兩個系統互相連動用 with。"
+      },
+      {
+        "title_zh": "重音會移動",
+        "text_zh": "integrate、integrated 重音在第一音節；integration 重音移到 -GRA-；integrity 重音在第二音節 -TEG-。"
+      },
+      {
+        "title_zh": "integrity 不是「整合度」",
+        "text_zh": "integrity 最常見的意思是「正直、誠信」；「整合」的名詞是 integration。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The company values honesty and ______ above everything else.",
+      "options": [
+        "integration",
+        "integrity",
+        "integral"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "和 honesty 並列、表示「正直、誠信」的是 integrity。integration 是「整合」；integral 是形容詞「不可或缺的」。"
+    }
+  },
+  {
+    "id": 28,
+    "executive_english_id": 277,
+    "card_word": "encapsulation",
+    "word": "encapsulation",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "精要的概括；封裝",
+    "pronunciation": {
+      "ipa_uk": "/ɪnˌkæp.sjəˈleɪ.ʃən/",
+      "ipa_us": "/ɪnˌkæp.səˈleɪ.ʃən/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在第四音節 -la-，第二音節 -cap- 有次重音。英式 -su- 讀 /sjə/（帶一點「優」音），美式多讀 /sə/。-tion 讀 /ʃən/。動詞 encapsulate 重音則在 -CAP-。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：encapsulation（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/encapsulation"
+        },
+        {
+          "label": "Wiktionary：encapsulation（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/encapsulation"
+        }
+      ],
+      "checked_on": "2026-12-21"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "精要的概括：用很短的話把重點說清楚",
+        "en": "a short description or expression that captures the most important facts or ideas about something"
+      },
+      {
+        "pos": "noun",
+        "zh": "封裝；包在外殼裡（技術用語，含程式設計）",
+        "en": "the act of enclosing something in a capsule or covering; in programming, hiding the internal details of an object"
+      }
+    ],
+    "etymology": {
+      "text_zh": "encapsulation 是動詞 encapsulate 加上 -ion 構成的名詞。encapsulate 大約在 19 世紀中期出現，由 en-「放進」、capsule「小盒子、膠囊」和動詞字尾 -ate 組成，字面是「裝進小盒子」。capsule 來自拉丁文 capsula，是 capsa「盒子、箱子」的小稱。把一大堆內容裝進一個小容器，就引申成「用一句話濃縮概括」。case（箱子）、cash 也和 capsa 有關。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：encapsulate（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/encapsulate"
+        },
+        {
+          "label": "Online Etymology Dictionary：capsule（2026-12-21 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/capsule"
+        },
+        {
+          "label": "Wiktionary：encapsulate（2026-12-21 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/encapsulate"
+        }
+      ],
+      "uncertain_zh": "2026-12-21 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。encapsulate 與 encapsulation 最早出現的年代，這次無法開啟 Online Etymology Dictionary 核對，只寫「19 世紀中期」；Wiktionary 的 encapsulation 詞條沒有列國際音標，英式 /sjə/ 與美式 /sə/ 的標法依劍橋詞典 encapsulate 的慣例推得，未逐頁核對。",
+      "checked_on": "2026-12-21"
+    },
+    "collocations": [
+      {
+        "phrase": "a brief / neat encapsulation of",
+        "zh": "對……簡潔的概括"
+      },
+      {
+        "phrase": "the perfect encapsulation of",
+        "zh": "……的最佳寫照"
+      },
+      {
+        "phrase": "encapsulate the idea / spirit of",
+        "zh": "概括……的想法／精神"
+      },
+      {
+        "phrase": "data encapsulation",
+        "zh": "資料封裝（程式設計用語）"
+      },
+      {
+        "phrase": "a better, brief encapsulation",
+        "zh": "更好、更簡短的概括（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "encapsulation",
+        "pos": "noun",
+        "zh": "概括；封裝",
+        "ipa_uk": "/ɪnˌkæp.sjəˈleɪ.ʃən/",
+        "ipa_us": "/ɪnˌkæp.səˈleɪ.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "encapsulate",
+        "pos": "verb",
+        "zh": "概括；封裝",
+        "ipa_uk": "/ɪnˈkæp.sjə.leɪt/",
+        "ipa_us": "/ɪnˈkæp.sə.leɪt/",
+        "note_zh": ""
+      },
+      {
+        "form": "encapsulated",
+        "pos": "adjective",
+        "zh": "被封裝的；被概括的",
+        "ipa_uk": "/ɪnˈkæp.sjə.leɪ.tɪd/",
+        "ipa_us": "/ɪnˈkæp.sə.leɪ.t̬ɪd/",
+        "note_zh": ""
+      },
+      {
+        "form": "capsule",
+        "pos": "noun",
+        "zh": "膠囊；小盒子",
+        "ipa_uk": "/ˈkæp.sjuːl/",
+        "ipa_us": "/ˈkæp.səl/",
+        "note_zh": "time capsule 時光膠囊"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "summary",
+        "zh": "摘要",
+        "diff_zh": "一般說法，可以很長；encapsulation 強調「很短卻抓到精髓」。"
+      },
+      {
+        "word": "distillation",
+        "zh": "精煉、濃縮",
+        "diff_zh": "把很多內容提煉成精華，書面感更強。"
+      },
+      {
+        "word": "epitome",
+        "zh": "典型、縮影",
+        "diff_zh": "指「某一類事物的完美代表」，不是一段話。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "elaboration",
+        "zh": "詳細說明",
+        "diff_zh": "把內容展開、說得更詳細。"
+      },
+      {
+        "word": "expansion",
+        "zh": "擴充",
+        "diff_zh": "把簡短的內容延伸變長。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-009-Q06",
+        "speech_id": "SA-2026-009",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "Cheeky Pint: Why Sam Altman is against a single superintelligence",
+        "date": "2026-10-29",
+        "timestamp": "48:53",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "official_transcript",
+        "source_url": "https://www.youtube.com/watch?v=iMsUcCYNKqY&t=2933s",
+        "quote": "Emmett Shear said to me years ago that what he wanted was a really thoughtful and challenging, but still respectful, senior coworker. And I have still not heard a better, brief encapsulation than that.",
+        "quote_zh": "Emmett Shear 多年前跟我說，他想要的是一個真正有思考、能挑戰你，但仍保持尊重的資深同事。到現在我還沒聽過比這更精簡的概括。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Her one-line answer was a neat encapsulation of the whole debate.",
+        "zh": "她一句話就把整場辯論概括得很漂亮。",
+        "focus_zh": "義項 1｜搭配 a neat encapsulation of｜中性"
+      },
+      {
+        "en": "That photo is the perfect encapsulation of our summer trip.",
+        "zh": "那張照片就是我們夏天旅行的最佳寫照。",
+        "focus_zh": "義項 1｜搭配 the perfect encapsulation of｜口語"
+      },
+      {
+        "en": "Can you encapsulate the plan in two sentences for the CEO?",
+        "zh": "你能用兩句話幫執行長概括這個計畫嗎？",
+        "focus_zh": "詞形 encapsulate｜職場"
+      },
+      {
+        "en": "The slogan encapsulates what the brand stands for.",
+        "zh": "這句標語概括了這個品牌的理念。",
+        "focus_zh": "詞形 encapsulate｜商務"
+      },
+      {
+        "en": "Encapsulation lets programmers change the inside of a class without breaking other code.",
+        "zh": "封裝讓工程師可以修改類別內部，而不弄壞其他程式碼。",
+        "focus_zh": "義項 2｜程式設計"
+      },
+      {
+        "en": "The medicine is encapsulated so it's easier to swallow.",
+        "zh": "這種藥做成膠囊，比較容易吞。",
+        "focus_zh": "詞形 encapsulated｜醫療"
+      },
+      {
+        "en": "We buried a time capsule in the school garden.",
+        "zh": "我們在學校花園埋了一個時光膠囊。",
+        "focus_zh": "相關字 capsule｜生活"
+      },
+      {
+        "en": "I've never heard a clearer encapsulation of good teamwork.",
+        "zh": "我從沒聽過把好的團隊合作概括得這麼清楚的說法。",
+        "focus_zh": "義項 1｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "encapsulation 不是「摘要報告」",
+        "text_zh": "它強調「很短、抓到精髓」的一句話或一個畫面；長篇的摘要用 summary。"
+      },
+      {
+        "title_zh": "動詞與名詞的重音不同",
+        "text_zh": "encapsulate 重音在 -CAP-；encapsulation 主重音移到 -LA-。"
+      },
+      {
+        "title_zh": "拼字是 -sul-，不是 -sol-",
+        "text_zh": "跟 capsule 一樣拼 caps-u-le，常被誤寫成 encapsolate。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：His speech was a brilliant ______ of everything the team had learned.",
+      "options": [
+        "encapsulate",
+        "encapsulation",
+        "capsule"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "a brilliant ______ of 需要名詞，表示「精要的概括」，用 encapsulation。encapsulate 是動詞；capsule 是「膠囊、小盒子」，意思不對。"
+    }
   }
 ]
