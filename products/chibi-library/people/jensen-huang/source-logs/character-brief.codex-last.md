@@ -1,1 +1,0 @@
-已將黃仁勳的固定外型規格寫入 [character-brief.md](/workspace/celebrity-chibi-library-staging/people/jensen-huang/source-logs/character-brief.md)，涵蓋畫風、五官、髮型、服裝、比例、配色、表情基調與禁用元素。

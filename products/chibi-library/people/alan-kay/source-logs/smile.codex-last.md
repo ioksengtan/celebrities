@@ -1,1 +1,0 @@
-Saved [smile.png](/workspace/celebrity-chibi-library-staging/people/alan-kay/raw/smile.png) as a **1254 × 1254** transparent PNG. The built-in `image_gen` tool used the approved base to create the closed-mouth smile variant. The tool did not report a model name.

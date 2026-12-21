@@ -1,3 +1,0 @@
-Generated one image with the built-in `image_gen` tool and saved it to [people/alan-kay/raw/base.png](/workspace/celebrity-chibi-library-staging/people/alan-kay/raw/base.png). The PNG is **1254 × 1254 pixels** with a transparent background.
-
-I used the Alan Kay sheet for the character design and the Jensen Huang image for style and framing. The generated figure faces forward with relaxed arms and a straight, closed mouth.

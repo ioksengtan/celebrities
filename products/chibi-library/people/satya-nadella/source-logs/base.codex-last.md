@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254 px** PNG to [people/satya-nadella/raw/base.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/base.png). Generated with the built-in `image_gen` tool.

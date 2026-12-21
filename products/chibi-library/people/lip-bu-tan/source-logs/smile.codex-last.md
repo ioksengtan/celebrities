@@ -1,1 +1,0 @@
-Generated one **1254 × 1254** transparent PNG with the built-in `image_gen` tool and saved it as [smile.png](/workspace/celebrity-chibi-library-staging/people/lip-bu-tan/raw/smile.png). The tool did not report a model version.

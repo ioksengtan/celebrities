@@ -1,1 +1,0 @@
-Saved one **1254 × 1254 px** transparent PNG at [people/mark-zuckerberg/raw/wave.png](/workspace/celebrity-chibi-library-staging/people/mark-zuckerberg/raw/wave.png). I used the built-in `image_gen` tool, which did not expose a model name. No other workspace files were modified.

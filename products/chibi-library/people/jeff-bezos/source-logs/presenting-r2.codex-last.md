@@ -1,1 +1,0 @@
-Saved one transparent **1254 × 1254 px** PNG using the built-in **image_gen** tool. The model name wasn’t shown. [presenting.png](/workspace/celebrity-chibi-library-staging/people/jeff-bezos/raw/presenting.png)

@@ -1,1 +1,0 @@
-Saved [surprised.png](/workspace/celebrity-chibi-library-staging/people/reid-hoffman/raw/surprised.png) as a **1254 × 1254** transparent PNG using the built-in `image_gen` tool. The tool reported no model name.

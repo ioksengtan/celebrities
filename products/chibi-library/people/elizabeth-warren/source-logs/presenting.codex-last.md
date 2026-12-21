@@ -1,1 +1,0 @@
-Created one transparent **1254 × 1254 pixel** PNG with the built-in `image_gen` tool and saved it as [presenting.png](/workspace/celebrity-chibi-library-staging/people/elizabeth-warren/raw/presenting.png).

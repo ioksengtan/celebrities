@@ -1,1 +1,0 @@
-Saved [wave.png](/workspace/celebrity-chibi-library-staging/people/satya-nadella/raw/wave.png), a **1254 × 1254** transparent PNG generated with the built-in `image_gen` tool.

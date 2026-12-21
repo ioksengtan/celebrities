@@ -1,1 +1,0 @@
-Saved [wave.png](/workspace/celebrity-chibi-library-staging/people/lip-bu-tan/raw/wave.png) as a **1254 × 1254** transparent PNG. I used the built-in `image_gen` tool. The model name wasn’t shown.

@@ -1,1 +1,0 @@
-Generated one image with the built-in `image_gen` tool and saved it as [wave.png](/workspace/celebrity-chibi-library-staging/people/lisa-su/raw/wave.png). The transparent PNG is **1254 × 1254 pixels**.
