@@ -164,3 +164,11 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - 講者對照：`products/core/core.js`、金句與名人詞彙頁的 `SPEAKERS` 新增 `hl`，並補講者顏色。
 - 導讀：`editorials/HL-2026-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `HL-2026-001`。
 - 詞彙卡排程：金句 id 96–98 排 2026-12-21，名人詞彙 id 237–241（reshore、reliant、consequential、slogan、vet）排 2026-12-21。
+
+## Sam Altman × David Senra 訪談導讀與語錄（2026-12-21）
+
+- `SA-2026-004`（既有場次，先前沒有語錄與導讀）：原記為「Dealroom.co Interview」2026-08-24，追到原始出處為 David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉，2026-08-23 發布。官方節目頁（含完整逐字稿）存於 `transcript_url` 與新欄位 `official_episode_url`，官方 YouTube 存於 `video_url`，Dealroom 摘要頁移到新欄位 `secondary_coverage_url`；主持人記在 `interlocutor`。
+- **收 6 則語錄**（`SA-2026-004-Q01`…`Q06`），`source_type` 為 `official_transcript`，`status` 為 `pending_human_check`（未對影片校聽、無時間碼，因此沒有建立時間戳記索引檔）。依 `core.js` 現行規則暫不上語錄牆。
+- 金句卡 9 的 quote 由 Dealroom 轉述改為官方逐字稿原句。
+- 導讀：`editorials/SA-2026-004.md`；短摘要：`prod001_summary_zh_draft.json` 的 `SA-2026-004`。
+- 詞彙卡排程：金句 id 99–101 排 2026-12-21，名人詞彙 id 242–246（conviction、emulate、veneer、subsume、precipice）排 2026-12-21。

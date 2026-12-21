@@ -121,11 +121,11 @@
     "zh": "平台，而非產品",
     "def_en": "A strategic pivot from selling one flagship product to becoming the underlying infrastructure other products and companies build on.",
     "def_zh": "從主打單一產品轉向成為其他產品與公司賴以建構的底層基礎設施的策略轉型。",
-    "quote": "OpenAI as a platform, not a product — even if it means killing Sora and Atlas to fund compute.",
-    "context": "奧特曼在這次訪談中證實 OpenAI 為了資助算力，決定收掉 Sora 與 Atlas 兩項產品，凸顯平台化策略背後真實的取捨代價。",
+    "quote": "Actually, I think we should be more of a platform company than a product company.",
+    "context": "語錄 SA-2026-004-Q06。原句取自 David Senra 訪談節目官方逐字稿（official_transcript）。Altman 說 OpenAI 要提供「一個直接介面＋一個 API」，不去做每一個產品類別；並舉例為了把算力留給 Codex 等更重要的方向，收掉了 Sora 與瀏覽器 Atlas。",
     "speaker": "sa",
-    "event": "Dealroom.co Interview",
-    "date": "2026-08-24"
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23"
   },
   {
     "id": 10,
@@ -1374,5 +1374,47 @@
     "speaker": "hl",
     "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
     "date": "2026-12-17"
+  },
+  {
+    "id": 99,
+    "cat": "quote",
+    "rarity": "rare",
+    "term": "Harder Than the Tech Nerds Realize",
+    "zh": "比科技宅想像的還難",
+    "def_en": "Altman's point about adoption: even when a better technology exists, habits keep people doing things the old way. He remembers people still going to Blockbuster after Netflix started shipping DVDs.",
+    "def_zh": "Altman 談科技普及：就算更好的技術已經出現，習慣仍會讓人照舊做事。他記得 Netflix 開始寄 DVD 之後，還是有人去 Blockbuster 租片。tech nerds 是「科技宅」的口語說法。",
+    "quote": "And that is an example that has stuck in my head of force of habit and the way people do things and changing behavior. It's just much harder than the tech nerds realize.",
+    "context": "語錄 SA-2026-004-Q01。原句取自 David Senra 訪談節目官方逐字稿（official_transcript），章節「Why Adoption Moves Slowly」。",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23"
+  },
+  {
+    "id": 100,
+    "cat": "biz",
+    "rarity": "legendary",
+    "term": "Kill Good Ideas",
+    "zh": "砍掉好點子",
+    "def_en": "To stop working on good projects so that time, people and money can go to the few great ones. Altman calls it the hardest lesson for any entrepreneur.",
+    "def_zh": "停掉「還不錯」的專案，把時間、人力與資源留給少數真正重要的方向。Altman 說這是創業者最難學會的一課，並以收掉 Sora 與 Atlas 為例。",
+    "quote": "sacrificing the good ideas to go after the great ideas is kind of the hardest lesson for any entrepreneur or business to learn. It sucks to kill good ideas.",
+    "context": "語錄 SA-2026-004-Q05。原句取自 David Senra 訪談節目官方逐字稿（official_transcript），章節「OpenAI’s Platform Strategy & Killing Good Ideas」。",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23"
+  },
+  {
+    "id": 101,
+    "cat": "biz",
+    "rarity": "rare",
+    "term": "The Power Law",
+    "zh": "冪次法則",
+    "def_en": "The pattern in investing (and, Altman says, in AI research) where a tiny number of bets produce most of the results, so your single best bet can outperform all the others combined.",
+    "def_zh": "創投常說的規律：極少數押注貢獻了大部分成果，最好的一筆可以勝過其他全部加總。Altman 說管理研究計畫也是如此。",
+    "quote": "your best investment will outperform all of your other investments put together.",
+    "context": "語錄 SA-2026-004-Q02。原句取自 David Senra 訪談節目官方逐字稿（official_transcript），章節「Models, Compute, Power Laws & Non-Consensus Talent」。",
+    "speaker": "sa",
+    "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+    "date": "2026-08-23"
   }
 ]

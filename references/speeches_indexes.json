@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-12-18"
+    "updated_date": "2026-12-21"
   },
   "topic_index": [
     {
@@ -620,7 +620,7 @@
     },
     {
       "topic": "compute",
-      "count": 3,
+      "count": 4,
       "speeches": [
         {
           "id": "EM-2026-001",
@@ -641,6 +641,13 @@
           "speaker": "sam_altman",
           "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
           "date": "2026-09-02",
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
           "type": "interview"
         }
       ]
@@ -790,7 +797,7 @@
     },
     {
       "topic": "ai risks",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "EM-2026-006",
@@ -804,6 +811,13 @@
           "speaker": "sam_altman",
           "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
           "date": "2026-09-02",
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
           "type": "interview"
         }
       ]
@@ -1049,8 +1063,8 @@
         {
           "id": "SA-2026-004",
           "speaker": "sam_altman",
-          "event": "Dealroom.co Interview",
-          "date": "2026-08-24",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
           "type": "interview"
         }
       ]
@@ -1062,8 +1076,8 @@
         {
           "id": "SA-2026-004",
           "speaker": "sam_altman",
-          "event": "Dealroom.co Interview",
-          "date": "2026-08-24",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
           "type": "interview"
         }
       ]
@@ -1291,13 +1305,20 @@
     },
     {
       "topic": "ai adoption",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "SN-UNDATED-001",
           "speaker": "satya_nadella",
           "event": "Satya Nadella on the AI Doomer Slowdown, Microsoft’s Master Plan & Who Wins AI",
           "date": null,
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
           "type": "interview"
         }
       ]
@@ -1443,7 +1464,7 @@
     },
     {
       "topic": "entrepreneurship",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "JB-2001-001",
@@ -1457,6 +1478,13 @@
           "speaker": "sam_altman",
           "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
           "date": "2026-09-02",
+          "type": "interview"
+        },
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
           "type": "interview"
         }
       ]
@@ -2487,6 +2515,32 @@
           "type": "interview"
         }
       ]
+    },
+    {
+      "topic": "research management",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "non-consensus bets",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "date": "2026-08-23",
+          "type": "interview"
+        }
+      ]
     }
   ],
   "timeline_index": [
@@ -2851,7 +2905,7 @@
         {
           "id": "SA-2026-004",
           "speaker": "sam_altman",
-          "event": "Dealroom.co Interview",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
           "type": "interview"
         }
       ]
@@ -3571,6 +3625,13 @@
       "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
       "date": "2026-09-02",
       "quote": "I think it is non-negotiable that you have to use it. The economic growth and benefit to people that can come from this, the value to a country is too high to ignore."
+    },
+    {
+      "id": "SA-2026-004",
+      "speaker": "sam_altman",
+      "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+      "date": "2026-08-23",
+      "quote": "Actually, I think we should be more of a platform company than a product company."
     }
   ],
   "length_index": {
@@ -3664,7 +3725,7 @@
       ]
     },
     "medium": {
-      "count": 22,
+      "count": 21,
       "speeches": [
         {
           "id": "JH-2026-001",
@@ -3719,12 +3780,6 @@
           "speaker": "sam_altman",
           "event": "OpenAI Town Hall",
           "word_count": 9000
-        },
-        {
-          "id": "SA-2026-004",
-          "speaker": "sam_altman",
-          "event": "Dealroom.co Interview",
-          "word_count": 7000
         },
         {
           "id": "SA-2026-005",
@@ -3878,7 +3933,7 @@
       ]
     },
     "very_long": {
-      "count": 4,
+      "count": 5,
       "speeches": [
         {
           "id": "EM-2025-001",
@@ -3903,6 +3958,12 @@
           "speaker": "mark_zuckerberg",
           "event": "Cheeky Pint: Muse Wonder: Zuckerberg and Wang's $100B AI",
           "word_count": 27000
+        },
+        {
+          "id": "SA-2026-004",
+          "speaker": "sam_altman",
+          "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+          "word_count": 16600
         }
       ]
     }

@@ -9,7 +9,7 @@
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-12-18"
+    "updated_date": "2026-12-21"
   },
   "speakers": {
     "jensen_huang": {
@@ -850,25 +850,47 @@
     {
       "id": "SA-2026-004",
       "speaker": "sam_altman",
-      "date": "2026-08-24",
-      "event": "Dealroom.co Interview",
-      "location": "",
+      "date": "2026-08-23",
+      "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+      "location": "OpenAI 研究大樓（San Francisco）",
       "type": "interview",
-      "duration_minutes": 45,
+      "duration_minutes": 76,
       "topics": [
         "OpenAI as platform",
-        "killing Sora/Atlas for compute"
+        "killing Sora/Atlas for compute",
+        "compute",
+        "research management",
+        "non-consensus bets",
+        "ai risks",
+        "entrepreneurship",
+        "ai adoption"
       ],
-      "key_quotes": [],
-      "transcript_url": "https://app.dealroom.co/news/note/sam-altman-on-openai-a-platform-not-a-product-killing-sora-and-atlas-to-fund-compute",
-      "video_url": "",
+      "key_quotes": [
+        "SA-2026-004-Q01",
+        "SA-2026-004-Q02",
+        "SA-2026-004-Q03",
+        "SA-2026-004-Q04",
+        "SA-2026-004-Q05",
+        "SA-2026-004-Q06"
+      ],
+      "transcript_url": "https://www.davidsenra.com/episode/sam-altman",
+      "video_url": "https://www.youtube.com/watch?v=kG8AoExkX40",
       "language": "en",
-      "word_count_estimate": 7000,
+      "word_count_estimate": 16600,
       "product_tags": [
         "interview",
         "strategy",
         "platform"
-      ]
+      ],
+      "interlocutor": "David Senra",
+      "interlocutor_title": "Podcast 主持人（David Senra 節目，前作 Founders）",
+      "official_episode_url": "https://www.davidsenra.com/episode/sam-altman",
+      "secondary_coverage_url": "https://app.dealroom.co/news/note/sam-altman-on-openai-a-platform-not-a-product-killing-sora-and-atlas-to-fund-compute",
+      "editorial_path": "references/editorials/SA-2026-004.md",
+      "source_type": "official_transcript",
+      "verification_status": "pending_human_check",
+      "notes_zh": "原始出處（2026-12-21 追查）：本庫原本記為「Dealroom.co Interview」、日期 2026-08-24，原 transcript_url 是 Dealroom 的新聞摘要頁（app.dealroom.co，需登入，本輪 403），不是訪談本身。循 Zeniteq 2026-08-24 報導（引用 David Senra 在 X 上分享的片段，並註明訪談 2026-08-23 發布）追到原始出處：David Senra 的訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉，官方節目頁 https://www.davidsenra.com/episode/sam-altman 標示 2026-08-23，附章節、摘要與標示說話人的完整逐字稿；YouTube 官方上傳 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）。因此 date 改為 2026-08-23（節目發布日；錄製日未公布），event 改為節目名稱，transcript_url 改為官方節目頁，video_url 補上官方影片，Dealroom 頁移到 secondary_coverage_url。地點依 Altman 在節目中說「This is the research building that we're in, and it's where I sit」，寫為 OpenAI 研究大樓（城市為推定）。duration_minutes 76：官方章節最後一段起於 1:15:57，未對影片核對實際片長；word_count_estimate 16600 依官方逐字稿說話段落字數（含主持人與節目贊助口播約略）計算，長度分類由 medium 改為 very_long。6 則語錄英文為官方逐字稿 Sam Altman 段落的逐字子字串（程式比對各出現 1 次），source_type 為 official_transcript；本輪 YouTube 擋自動化存取，未對影片或字幕校聽、無時間碼，status 為 pending_human_check。逐字稿中 Altman 說「last year, for example, we killed Sora」，但 Sora 停止服務是 2026-03（與節目同一年），可能是口誤、逐字稿誤植或錄製時間較早，待校聽確認。談權力集中風險的段落含對同業的批評，不收為語錄。金句卡 9（Platform, Not a Product）原本的「quote」是 Dealroom 標題式的轉述，不是原話，已改為官方逐字稿原句。",
+      "processed_date": "2026-12-21"
     },
     {
       "id": "SA-2026-005",
