@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-22",
   "publisher": {
     "name_zh": "名人塗鴉牆",
     "name_en": "Class of Celebrities"
@@ -7,6 +7,35 @@
   "label": "站方整理的公共新聞",
   "comment_disclaimer": "依公開發言整理，非本人留言",
   "news": [
+    {
+      "id": "news-2026-12-21-huang-yearend-memo",
+      "datetime": "2026-12-21",
+      "date_precision": "day",
+      "title_zh": "黃仁勳寄年終電子郵件給 NVIDIA 全體員工，多家媒體取得並報導",
+      "summary_zh": "2026 年 12 月 21 日（美國時間，星期一），NVIDIA 創辦人兼執行長黃仁勳寄出一封年終電子郵件給 NVIDIA 全體員工。這是 CNN Business、Business Insider、GamesBeat 等多家主流媒體取得並報導的公司員工內部信，NVIDIA 未在官方網站或官方部落格公開發表。依報導概述，信中黃仁勳祝員工假期愉快，談到近幾週對員工的艱難與自己的謙卑，為個人疏失向員工致歉，並表示會努力重新贏得員工信任；信中也回顧 NVIDIA 今年的產品與技術成果，提到公司將以新的董事會監督，以及合規、安全與情報部門的新主管，加強保護公司技術，並表示自己全力投入。CNN Business 報導指出，信中沒有進一步說明這些改變的細節。",
+      "summary_checked": "每一項事實都對過下列來源（2026-12-22 以 curl 打開，三者皆 HTTP 200）：寄出日期 2026-12-21 星期一、收件對象為員工 → CNN Business、Business Insider；收件對象為全體員工 → GamesBeat；媒體取得（CNN 取得、GamesBeat 經消息來源提供、Business Insider 引述熟悉該信的消息來源）→ 三家報導；年終祝員工假期愉快 → GamesBeat、CNN Business、Business Insider；近幾週艱難與謙卑 → GamesBeat；為個人疏失致歉 → CNN Business、Business Insider、GamesBeat；努力重新贏得信任 → Business Insider、GamesBeat；回顧今年產品與技術成果 → GamesBeat；新的董事會監督與合規、安全、情報部門新主管、加強保護技術 → CNN Business、Business Insider、GamesBeat；信中未進一步說明細節 → CNN Business；全力投入 → GamesBeat、Business Insider（標題）。NVIDIA 未在官方網站或官方部落格公開發表 → 同日打開 NVIDIA 新聞室最新消息頁與 NVIDIA 官方部落格首頁，未見此信；三家報導也都說明是取得的信件。Celebrities 素材編號 JH-2026-009 對應的 Celebrities 拉取請求第 67 號仍在依法律顧問要求修改、尚未合併；本卡片不收錄內部信原句，comments 留空。",
+      "reports": [
+        {
+          "source_name": "CNN Business",
+          "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+          "url": "https://www.cnn.com/2026/12/21/tech/nvidia-jensen-huang-end-of-year-email",
+          "date": "2026-12-21"
+        },
+        {
+          "source_name": "Business Insider",
+          "title": "Nvidia CEO Jensen Huang tells staff he let them down and he's 'all in'",
+          "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+          "date": "2026-12-21"
+        },
+        {
+          "source_name": "GamesBeat",
+          "title": "Jensen Huang tells Nvidia employees these weeks have been ‘humbling for me’",
+          "url": "https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/",
+          "date": "2026-12-21"
+        }
+      ],
+      "comments": []
+    },
     {
       "id": "news-2026-12-03-huang-senate-banking",
       "datetime": "2026-12-03T10:00:00-05:00",
