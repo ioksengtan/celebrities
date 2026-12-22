@@ -3447,5 +3447,131 @@
     "source_label_zh": "據主持方官方節目頁逐字稿",
     "status": "pending_human_check",
     "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：49:17 OpenAI’s Platform Strategy & Killing Good Ideas（官方章節表）。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+  },
+  {
+    "quote_id": "JH-2026-009-Q01",
+    "speech_id": "JH-2026-009",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21",
+    "quote": "The last several weeks have been incredibly difficult for you and humbling for me.",
+    "quote_lang": "en",
+    "quote_zh": "過去幾個星期，對你們來說非常艱難，對我來說則是一段令人謙卑、深刻反省的日子。",
+    "why_notable_zh": "年終信祝福員工休假之後的第一句正題。用 difficult for you 與 humbling for me 兩個對稱片語，把員工承受的壓力和自己的反省分開講。humbling 是「讓人謙卑、自我反省的」。",
+    "tags": [
+      "道歉",
+      "領導",
+      "內部信"
+    ],
+    "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據多家主流媒體刊登的員工內部信（非官方公開稿）",
+    "status": "verified",
+    "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，只收 6 則短句。"
+  },
+  {
+    "quote_id": "JH-2026-009-Q02",
+    "speech_id": "JH-2026-009",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21",
+    "quote": "Being back at the company is a privilege I do not take for granted.",
+    "quote_lang": "en",
+    "quote_zh": "能夠回到公司，是我不會視為理所當然的榮幸。",
+    "why_notable_zh": "他在致歉之後談復職的一句。a privilege I do not take for granted 是「不視為理所當然的榮幸」，常用來表達珍惜與感謝。CNN 報導亦逐字引用本句。",
+    "tags": [
+      "復職",
+      "珍惜",
+      "內部信"
+    ],
+    "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據多家主流媒體刊登的員工內部信（非官方公開稿）",
+    "status": "verified",
+    "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。另有 CNN Business 以本句（或其中片段）作為報導引文或標題用語。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，只收 6 則短句。"
+  },
+  {
+    "quote_id": "JH-2026-009-Q03",
+    "speech_id": "JH-2026-009",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21",
+    "quote": "AI helps people do what was once impossible. That's why we must keep AI open.",
+    "quote_lang": "en",
+    "quote_zh": "人工智慧幫助人們做到過去不可能的事，這就是我們必須讓人工智慧保持開放的原因。",
+    "why_notable_zh": "回顧開放模型之後的主張句。前一句講人工智慧的價值，後一句用 That's why 帶出立場，是常見的「理由 → 結論」兩句式。",
+    "tags": [
+      "開放模型",
+      "人工智慧",
+      "內部信"
+    ],
+    "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據多家主流媒體刊登的員工內部信（非官方公開稿）",
+    "status": "verified",
+    "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，只收 6 則短句。"
+  },
+  {
+    "quote_id": "JH-2026-009-Q04",
+    "speech_id": "JH-2026-009",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21",
+    "quote": "In 33 years, we've grown from a scrappy startup into essential infrastructure.",
+    "quote_lang": "en",
+    "quote_zh": "33 年來，我們從一家刻苦打拚的新創公司，成長為不可或缺的基礎設施。",
+    "why_notable_zh": "信件後段回顧公司歷程的一句。grow from A into B 表示「從 A 成長為 B」；scrappy 形容資源少但拚勁足。CNN 報導亦逐字引用本句。",
+    "tags": [
+      "公司歷程",
+      "基礎設施",
+      "內部信"
+    ],
+    "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據多家主流媒體刊登的員工內部信（非官方公開稿）",
+    "status": "verified",
+    "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。另有 CNN Business 以本句（或其中片段）作為報導引文或標題用語。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，只收 6 則短句。"
+  },
+  {
+    "quote_id": "JH-2026-009-Q05",
+    "speech_id": "JH-2026-009",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21",
+    "quote": "We are strengthening how we protect our technology, with new board oversight and new compliance, security and intelligence leadership.",
+    "quote_lang": "en",
+    "quote_zh": "我們正在強化保護技術的方式，包括新增董事會監督，以及合規、安全與情報部門的新主管。",
+    "why_notable_zh": "信中談公司治理的具體承諾。with 後面列出兩項做法：董事會層級的監督，以及合規、安全、情報三個部門的新領導人。board oversight 是公司治理常見用語。",
+    "tags": [
+      "公司治理",
+      "技術保護",
+      "內部信"
+    ],
+    "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據多家主流媒體刊登的員工內部信（非官方公開稿）",
+    "status": "verified",
+    "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，只收 6 則短句。"
+  },
+  {
+    "quote_id": "JH-2026-009-Q06",
+    "speech_id": "JH-2026-009",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21",
+    "quote": "I'm all in.",
+    "quote_lang": "en",
+    "quote_zh": "我全力以赴。",
+    "why_notable_zh": "信件結尾前獨立成段的一句，Business Insider 與 Bloomberg 的報導網址標題也用了 all in 這個說法。all in 原指撲克全押，引申為「全心全力投入」。",
+    "tags": [
+      "承諾",
+      "結尾",
+      "內部信"
+    ],
+    "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+    "source_type": "third_party_transcript_news_checked",
+    "source_label_zh": "據多家主流媒體刊登的員工內部信（非官方公開稿）",
+    "status": "verified",
+    "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。另有 Business Insider、Bloomberg 以本句（或其中片段）作為報導引文或標題用語。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，只收 6 則短句。"
   }
 ]

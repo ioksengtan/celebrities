@@ -1710,5 +1710,47 @@
     "speaker": "em",
     "event": "世界經濟論壇 2026 達沃斯 — Conversation with Elon Musk（與拉里·芬克）",
     "date": "2026-01-22"
+  },
+  {
+    "id": 123,
+    "cat": "quote",
+    "rarity": "rare",
+    "term": "A Privilege I Do Not Take for Granted",
+    "zh": "不視為理所當然的榮幸",
+    "def_en": "In his year-end note to employees, Huang describes returning to NVIDIA as a privilege. To \"take something for granted\" is to stop noticing its value because you assume it will always be there; saying you do not take it for granted shows gratitude.",
+    "def_zh": "黃仁勳在年終員工信中，把回到 NVIDIA 形容為一種榮幸。take something for granted 是「把某件事視為理所當然」，因為以為它一直都在而忽略它的可貴；說 I do not take it for granted，就是表達珍惜與感謝。",
+    "quote": "Being back at the company is a privilege I do not take for granted.",
+    "context": "語錄 JH-2026-009-Q02。文字依 Business Insider 與 GamesBeat 刊登的員工內部信全文逐字比對（third_party_transcript_news_checked）；這是多家主流媒體取得並交叉核對的內部信，非官方公開稿，NVIDIA 沒有公開發布。",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 124,
+    "cat": "biz",
+    "rarity": "rare",
+    "term": "From Scrappy Startup to Essential Infrastructure",
+    "zh": "從刻苦新創到不可或缺的基礎設施",
+    "def_en": "Huang sums up NVIDIA's 33 years as a move from a small, hard-fighting startup to something others rely on every day. \"Scrappy\" describes a team with few resources but plenty of determination; \"essential infrastructure\" is the basic system that everything else depends on.",
+    "def_zh": "黃仁勳用一句話總結 NVIDIA 的 33 年：從資源有限、拚勁十足的小新創，變成別人每天依賴的系統。scrappy 形容資源少但很拚的團隊；essential infrastructure 指其他一切都要依靠的基礎設施。",
+    "quote": "In 33 years, we've grown from a scrappy startup into essential infrastructure.",
+    "context": "語錄 JH-2026-009-Q04。文字依 Business Insider 與 GamesBeat 刊登的員工內部信全文逐字比對（third_party_transcript_news_checked）；這是多家主流媒體取得並交叉核對的內部信，非官方公開稿，NVIDIA 沒有公開發布。",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21"
+  },
+  {
+    "id": 125,
+    "cat": "quote",
+    "rarity": "common",
+    "term": "I'm All In",
+    "zh": "我全力以赴",
+    "def_en": "A three-word line that stands as its own paragraph near the end of Huang's year-end note. \"All in\" comes from poker, where a player bets every chip; in everyday English it means you are fully committed.",
+    "def_zh": "黃仁勳年終員工信接近結尾、獨立成段的三個字。all in 源自撲克的「全押」，日常英語引申為「全心投入、毫無保留」。",
+    "quote": "I'm all in.",
+    "context": "語錄 JH-2026-009-Q06。文字依 Business Insider 與 GamesBeat 刊登的員工內部信全文逐字比對（third_party_transcript_news_checked）；這是多家主流媒體取得並交叉核對的內部信，非官方公開稿，NVIDIA 沒有公開發布。",
+    "speaker": "jh",
+    "event": "NVIDIA 年終員工信（Happy Holidays）",
+    "date": "2026-12-21"
   }
 ]

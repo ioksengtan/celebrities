@@ -2,14 +2,14 @@
   "metadata": {
     "created_date": "2026-09-06",
     "time_range": "2001-05 to 2026-12",
-    "total_entries": 53,
+    "total_entries": 54,
     "categories": [
       "keynote",
       "interview",
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-12-21"
+    "updated_date": "2026-12-22"
   },
   "speakers": {
     "jensen_huang": {
@@ -34,7 +34,8 @@
         "JH-2026-005",
         "JH-2026-006",
         "JH-2026-007",
-        "JH-2026-008"
+        "JH-2026-008",
+        "JH-2026-009"
       ]
     },
     "elon_musk": {
@@ -1864,6 +1865,54 @@
       "verification_status": "transcript_text_verified",
       "notes_zh": "美國參議院銀行、住宅及都市事務委員會聽證會，2026-12-17（星期四）上午 9:00（美東時間），Washington D.C. 哈特參議院辦公大樓 216 室，公開會議、混合形式。證人僅美國商務部長 Howard Lutnick 一人；主席 Tim Scott，首席少數黨成員 Elizabeth Warren。type：本場是國會聽證會證詞，依 JH-2026-008 先例標 interview（宣誓證詞加委員問答），未新增類別。主要出處：委員會聽證會頁 https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/ （正式名稱、日期、時間、地點、證人）與官方書面證詞 https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf （列入紀錄的書面聲明全文）。委員會官方錄影為 Senate ISVP（filename=banking121726）。video_url 用 CNBC Television 頻道影片〈Commerce Sec. Howard Lutnick testifies on his handling of AI chip exports — 12/17/2026〉https://www.youtube.com/watch?v=8rfPOTqJ6A4（oEmbed 確認頻道 CNBC Television）。逐字稿：正式印刷紀錄尚未公布，transcript_url 設 null。Tech Policy Press 媒體整理逐字稿 https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/ 自述為自動產生、可能有錯，只作參考，本庫不轉貼其內容；本環境取得的該頁文字在參議員 Gallego 提問處中斷，後半段未能比對。收 6 則語錄：Q01–Q04 取自官方書面證詞原文（official_transcript，verified）；場次 verification_status 依 JH-2026-008 先例標 transcript_text_verified（文字已對官方書面證詞，問答未對影片校聽）；Q05–Q06 為問答口頭回答，依第三方逐字稿並（Q05）對照洛杉磯時報（third_party_transcript_news_checked，pending_human_check）。書面證詞與口頭開場用字不同，例如 9 月 11 日後的喪禮天數書面寫 45 天、口頭說 40 天，因此書面語錄不當作口頭原話。duration_minutes 與 word_count_estimate 設 null：全場長度與字數未核對（PBS 報導為三個多小時）。涉及特定人士犯罪指控、私人關係與 Cantor Fitzgerald 利益衝突指控的問答不收。未下載影片、音訊或字幕檔。入庫 2026-12-18（台北時間）。",
       "processed_date": "2026-12-18"
+    },
+    {
+      "id": "JH-2026-009",
+      "speaker": "jensen_huang",
+      "date": "2026-12-21",
+      "event": "NVIDIA 年終員工信（Happy Holidays）",
+      "location": "NVIDIA 內部電子郵件（寄給全體員工）",
+      "type": null,
+      "duration_minutes": null,
+      "topics": [
+        "leadership",
+        "corporate governance",
+        "open models",
+        "ai safety",
+        "vera rubin",
+        "physical AI",
+        "ai factories",
+        "space computing"
+      ],
+      "key_quotes": [
+        "JH-2026-009-Q01",
+        "JH-2026-009-Q02",
+        "JH-2026-009-Q03",
+        "JH-2026-009-Q04",
+        "JH-2026-009-Q05",
+        "JH-2026-009-Q06"
+      ],
+      "transcript_url": null,
+      "video_url": null,
+      "language": "en",
+      "word_count_estimate": 496,
+      "product_tags": [
+        "leadership",
+        "strategy",
+        "internal memo"
+      ],
+      "coverage_urls": [
+        "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+        "https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/",
+        "https://www.cnn.com/2026/12/21/tech/nvidia-jensen-huang-end-of-year-email",
+        "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in"
+      ],
+      "source_nature_zh": "多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）",
+      "editorial_path": "references/editorials/JH-2026-009.md",
+      "source_type": "third_party_transcript_news_checked",
+      "verification_status": "transcript_text_verified",
+      "notes_zh": "NVIDIA 創辦人兼執行長黃仁勳於美東時間 2026-12-21（星期一）寄給全體員工的年終信，開頭稱呼 Dear NVIDIANs，結尾為 Happy holidays, everyone。公開報導沒有寫出信件主旨，因此 event 寫「年終員工信」，括號內 Happy Holidays 取自信末祝福，不是主旨。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）。NVIDIA 沒有公開發布這封信；CNN 報導寫明 The New York Times 最先報導、CNN 取得信件並節錄；Business Insider 與 GamesBeat 刊登全文，兩家全文在空白正規化後完全相同。Bloomberg 報導本環境回應 HTTP 403，未能讀取內文，只列為報導連結。所有報導網址存於 coverage_urls。GamesBeat 刊登的是信件全文，不是逐字稿，因此不設 reference_transcript_url；單場頁「原始來源」退回第一則語錄的 source_url，標為「原文」。背景（依報導，客觀轉述）：CNN 報導黃仁勳於 2026-11-12 短暫卸下執行長職務，不到兩週後復職；Business Insider 報導他之後曾赴國會接受質詢（CNN 稱為 12 月初，即本庫 JH-2026-008 參議院銀行委員會聽證會）。CNN 報導信件於週一（2026-12-21）寄出。個人風波的細節不收、不轉述。type：這是書面內部信，現有類別（metadata.categories：keynote、interview、panel、town_hall）沒有對應項目，為避免單場頁顯示不精確的類別名稱，type 暫設 null，待決定書面信件的類別顯示方式。transcript_url、video_url、duration_minutes 設 null（書面信件，沒有逐字稿、影片或長度）。word_count_estimate 496：依 Business Insider 與 GamesBeat 刊登全文以空白分隔計算，含稱謂 Dear NVIDIANs 與署名 Jensen（不含兩者為 493 詞）；另一種計法為 497 詞，差異來自斷詞方式。本庫不收信件全文、不建立 references/transcripts/ 檔案，只收 6 則短句 JH-2026-009-Q01…Q06（合計 77 詞，約占全文 15.5%），英文以程式比對為兩家刊登全文的逐字子字串、各出現 1 次，source_type 為 third_party_transcript_news_checked，status 為 verified。信中談開放與安全的段落只在導讀以中文概述。入庫 2026-12-22（台北時間）。",
+      "processed_date": "2026-12-22"
     }
   ]
 }

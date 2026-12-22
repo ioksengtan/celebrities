@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-22（黃仁勳 2026 年終員工信 JH-2026-009 導讀與語錄）
+
+- 新增場次 `JH-2026-009`：NVIDIA 執行長黃仁勳於美東時間 2026-12-21 寄給全體員工的年終信。總場次 53→54。
+- **來源性質**：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章），NVIDIA 沒有公開發布。Business Insider 與 GamesBeat 刊登全文（空白正規化後逐字相同），CNN Business 節錄並寫明 The New York Times 最先報導；Bloomberg 本環境 HTTP 403，只列連結。網址存於 `coverage_urls`，來源性質存於 `source_nature_zh`。
+- **不收全文**，只收 6 則短句（`JH-2026-009-Q01`…`Q06`，合計 77 詞，約占全文 15.5%），程式比對為兩家全文的逐字子字串、各出現 1 次；`source_type: third_party_transcript_news_checked`、`status: verified`。
+- `type` 暫設 `null`：這是書面內部信，現有類別沒有對應項目，為避免單場頁顯示不精確的類別名稱，`type` 暫設 `null`，待決定書面信件的類別顯示方式。
+- 導讀 `references/editorials/JH-2026-009.md`，短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 123–125（A Privilege I Do Not Take for Granted／From Scrappy Startup to Essential Infrastructure／I'm All In）、名人詞彙 id 282–286（humbling、privilege、scrappy、oversight、take for granted），排 2026-12-29。原規劃的 transparency 不在 6 則短句內，而名人詞彙頁會把例句顯示為講者署名的引文，自編例句會造成誤植，因此改收出自 Q02 的 take for granted。
+
+---
+
 ## 2026-12-21（Sam Altman × David Senra 訪談 SA-2026-004 導讀與語錄）
 
 - 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出上次留下的 `SA-2026-004`。總場次不變（53）。

@@ -172,3 +172,12 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - 金句卡 9 的 quote 由 Dealroom 轉述改為官方逐字稿原句。
 - 導讀：`editorials/SA-2026-004.md`；短摘要：`prod001_summary_zh_draft.json` 的 `SA-2026-004`。
 - 詞彙卡排程：金句 id 99–101 排 2026-12-21，名人詞彙 id 242–246（conviction、emulate、veneer、subsume、precipice）排 2026-12-21。
+
+## 黃仁勳 2026 年終員工信導讀與語錄（2026-12-22）
+
+- 新增場次 `JH-2026-009`：NVIDIA 執行長黃仁勳於美東時間 2026-12-21 寄給全體員工的年終信（`event`：NVIDIA 年終員工信（Happy Holidays）；公開報導沒有寫出主旨，Happy Holidays 取自信末祝福）。總場次 53→54。
+- **來源性質**（`source_nature_zh`）：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章），NVIDIA 沒有公開發布。報導網址存於新欄位 `coverage_urls`（Business Insider、GamesBeat 刊登全文；CNN Business 節錄，寫明 The New York Times 最先報導；Bloomberg 本環境 HTTP 403，只列連結）。GamesBeat 刊登的是信件全文，不是逐字稿，因此不設 `reference_transcript_url`；單場頁「原始來源」退回第一則語錄的 `source_url`，標為「原文」。
+- `type` 暫設 `null`：這是書面內部信，現有類別沒有對應項目，為避免單場頁顯示不精確的類別名稱，`type` 暫設 `null`，待決定書面信件的類別顯示方式（單場頁在 `type` 為空時不顯示類別）。`transcript_url`、`video_url`、`duration_minutes` 為 `null`；`word_count_estimate` 496（依媒體刊登全文、含稱謂與署名，以空白分隔計算）。
+- **不收全文**，也不建立 `transcripts/` 檔案。**收 6 則短句**（`JH-2026-009-Q01`…`Q06`，合計 77 詞），英文以程式比對為 Business Insider 與 GamesBeat 刊登全文的逐字子字串、各出現 1 次；`source_type` 為 `third_party_transcript_news_checked`，`status` 為 `verified`（書面信件，沒有口語校聽問題，無時間碼）。
+- 導讀：`editorials/JH-2026-009.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2026-009`。
+- 詞彙卡排程：金句 id 123–125 排 2026-12-29，名人詞彙 id 282–286（humbling、privilege、scrappy、oversight、take for granted）排 2026-12-29。
