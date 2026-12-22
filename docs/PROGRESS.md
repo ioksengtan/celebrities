@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-22（黃仁勳 2026 年終員工信 JH-2026-009 導讀與語錄）
+
+- 新增場次 `JH-2026-009`：NVIDIA 執行長黃仁勳於美東時間 2026-12-21 寄給全體員工的年終信。總場次 53→54。
+- **來源性質**：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章），NVIDIA 沒有公開發布。Business Insider 與 GamesBeat 刊登全文（空白正規化後逐字相同），CNN Business 節錄並寫明 The New York Times 最先報導；Bloomberg 有相關報導，但本環境回應 HTTP 403，未取得其刊登內容。網址存於 `coverage_urls`，來源性質存於 `source_nature_zh`。
+- **不收全文**，只收 6 則短句（原 `JH-2026-009-Q01`…`Q06`，合計 77 詞，約占全文 15.5%）；同日依法律顧問審查刪除 Q01、Q03、Q05，只保留 `JH-2026-009-Q02`、`JH-2026-009-Q04`、`JH-2026-009-Q06`（合計 29 詞，約占全文 5.8%），程式比對為兩家全文的逐字子字串、各出現 1 次；`source_type: third_party_transcript_news_checked`、`status: verified`。
+- `type` 暫設 `null`：這是書面內部信，現有類別沒有對應項目，為避免單場頁顯示不精確的類別名稱，`type` 暫設 `null`，待決定書面信件的類別顯示方式。
+- 導讀 `references/editorials/JH-2026-009.md`，短摘要列入 `prod001_summary_zh_draft.json`。
+- 詞彙卡：金句 id 123–125（A Privilege I Do Not Take for Granted／From Scrappy Startup to Essential Infrastructure／I'm All In）、名人詞彙原 id 282–286（humbling、privilege、scrappy、oversight、take for granted），排 2026-12-29。原規劃的 transparency 不在 6 則短句內，而名人詞彙頁會把例句顯示為講者署名的引文，自編例句會造成誤植，因此改收出自 Q02 的 take for granted。
+
+- 同日依法律顧問審查修正（拉取請求第 67 號）：刪除語錄 Q01、Q03、Q05；導讀改為站方中文概述。名人詞彙刪除 humbling 與 oversight，保留 privilege、scrappy、take for granted 並改編為 282、283、284；名人詞彙每日排程規定恰好 5 張，因此從 Q04 逐字句補 essential（285）與 startup（286），2026-12-29 仍排 282–286 共 5 張；金句 123–125 不變（分別出自 Q02、Q04、Q06）。導讀「背景與來源性質」與保留語錄的 `source_label_zh` 補註：「此為媒體取得並報導的公司內部信，NVIDIA 未在官方網站或官方部落格公開發表。」單場頁「原始來源」對本場改標「媒體刊登全文（Business Insider）」。`event` 改為「NVIDIA 年終員工信」。背景描述依 CNN 頁面改為：CNN 報導他在 12 月初曾在國會山莊接受議員提問；CNN 頁面圖片說明寫他於 2026 年 12 月 10 日赴美國眾議院常設情報委員會接受訪談。
+
+---
+
 ## 2026-12-21（Sam Altman × David Senra 訪談 SA-2026-004 導讀與語錄）
 
 - 從尚未處理的場次（沒有導讀、沒有語錄，且不在避開／需審／hold 名單）中挑出上次留下的 `SA-2026-004`。總場次不變（53）。

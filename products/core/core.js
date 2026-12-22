@@ -292,7 +292,7 @@
       ? speechHref(paths, entry.speech_id, qid)
       : "";
     const source = entry.source_url
-      ? '<a class="btn action source" href="' + escapeHtml(entry.source_url) + '" target="_blank" rel="noopener noreferrer">原文</a>'
+      ? '<a class="btn action source" href="' + escapeHtml(entry.source_url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(entry.source_link_label_zh || "原文") + '</a>'
       : "";
     const speechBtn = speechLink && !options.hideSpeech
       ? '<a class="btn action" href="' + escapeHtml(speechLink) + '">單場</a>'
