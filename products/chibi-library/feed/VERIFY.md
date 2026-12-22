@@ -174,3 +174,45 @@
 - Schumer 同日另一則 X 貼文（2128538488341417989，稱黃仁勳在 Bloomberg 採訪時說謊）：已打開核對，但每人只收一則，選了直接評論聽證會的那則。
 - Ro Khanna 的 X 貼文：內容是要求彈劾商務部長 Lutnick，沒有直接指向黃仁勳或這場聽證會的發言內容，不收。
 - 12 位中的 Sam Altman、Satya Nadella、Lisa Su、Reid Hoffman、Mark Zuckerberg、Tim Cook、Sundar Pichai、Lip-Bu Tan、Alan Kay、Jeff Bezos：用搜尋引擎查過，沒找到他們針對 12 月 3 日聽證會的公開發言。12 位中對聽證會有回應的只有黃仁勳本人、Warren、Musk。
+
+## 新聞 3：news-2026-12-21-huang-yearend-memo（黃仁勳 2026 年終員工內部信）
+
+核對日期：2026-12-22（台北時間）。
+核對方法：用一般 curl（一般瀏覽器 User-Agent）打開下列報導，沒有登入、沒有繞過付費牆；從 meta 與 JSON-LD 讀標題與發布日期，再把內文段落轉純文字閱讀。暫存檔沒有放進倉庫。Bloomberg 不列入。
+
+### 來源
+| 來源 | HTTP 狀態 | 最終網址 | 頁面標題（JSON-LD headline） | 發布日期 |
+|---|---|---|---|---|
+| CNN Business | 200 | `https://edition.cnn.com/2026/12/21/tech/nvidia-jensen-huang-end-of-year-email`（由 www.cnn.com 轉址；canonical 為 www.cnn.com 原網址，卡片用 canonical） | ‘I let you down’: Nvidia CEO promises board and compliance oversight | 2026-12-21T20:58:12Z（article:published_time 與 JSON-LD 一致） |
+| Business Insider | 200 | `https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12`（無轉址） | Nvidia CEO Jensen Huang tells staff he let them down and he's 'all in'（`<title>` 為同句首字大寫版本） | 2026-12-21T19:19:34Z（JSON-LD） |
+| GamesBeat | 200 | `https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/`（無轉址） | Jensen Huang tells Nvidia employees these weeks have been ‘humbling for me’ | 2026-12-22T01:10:00Z（article:published_time 與 JSON-LD）；頁面顯示日期為 December 21, 2026（美國太平洋時間 12-21 17:10），卡片寫 2026-12-21 |
+
+三個來源都讀到內文。報導標題含有媒體自己引用的極短片語，卡片 `reports[].title` 依規定照錄報導原標題，不另外引用內部信句子。
+
+### 摘要事實
+| 事實 | 核對來源（實際打開） |
+|---|---|
+| 2026-12-21（美國時間，星期一）寄出電子郵件給員工 | CNN Business（星期一寄給員工的假期信）、Business Insider（星期一早上的電子郵件） |
+| 收件對象為 NVIDIA 全體員工 | GamesBeat（寄給全體員工的信） |
+| 多家主流媒體取得並報導：CNN 取得、GamesBeat 經消息來源提供、Business Insider 引述熟悉該信的消息來源 | 三家報導 |
+| NVIDIA 未在官方網站或官方部落格公開發表 | 2026-12-22 打開 NVIDIA 新聞室最新消息頁與 NVIDIA 官方部落格首頁（皆 200），未見此信；三家報導都說明是取得的信件；法律審查紀錄也記載 NVIDIA 沒有在官方網站公開 |
+| 年終祝員工假期愉快 | GamesBeat、CNN Business、Business Insider |
+| 談到近幾週對員工的艱難與自己的謙卑 | GamesBeat |
+| 為個人疏失向員工致歉 | CNN Business、Business Insider、GamesBeat |
+| 表示會努力重新贏得員工信任 | Business Insider、GamesBeat |
+| 回顧 NVIDIA 今年的產品與技術成果 | GamesBeat |
+| 以新的董事會監督及合規、安全、情報部門新主管加強保護技術 | CNN Business、Business Insider、GamesBeat |
+| 表示自己全力投入 | GamesBeat、Business Insider（標題） |
+| 信中沒有進一步說明這些改變的細節 | CNN Business |
+
+摘要由站方以中文概述，不逐字引用英文原句、不逐句直譯原信段落、不寫動機或推測。報導提及的私人風波細節一律不寫，摘要只用「個人疏失」這個中性概述。
+
+### 留言
+`comments` 為 `[]`。理由（依法律顧問審查紀錄「（二）名人塗鴉牆 products/chibi-library/feed/news.json 規劃」）：
+- 內部信不是公開發言。`comment_disclaimer` 固定為「依公開發言整理，非本人留言」，`SCHEMA.md` 定義留言是名人「本人公開說過的話」，網站畫面說明也寫留言是名人針對新聞事件本人公開說過的話；把內部信短句放進 `comments[]`，即使加註也和固定聲明及畫面說明矛盾，讀者容易誤以為是黃仁勳在牆上公開留話。
+- `quote_original` 必須逐字引用，等於在另一個產品再次逐字散布未公開發表的內部信，增加著作權與公開發表權的風險；審查明確建議不收，放入則該部分屬著作紅。
+- 依審查條件，也不放新聞照片、媒體標誌或信件截圖。
+
+### 法律審查與相關素材
+- 法律審查紀錄：`celebrities-pr67-jensen-huang-internal-memo-legal-review.md`，SHA-256 `402c138751869d8bba73aff994378d004dce1371f3901480805a4439184f5307`。本卡片依其「（二）」節的規劃條件撰寫；條件 5 要求正式寫入後連同檔案 SHA-256 送審。
+- Celebrities 素材編號 JH-2026-009 對應的 Celebrities 拉取請求第 67 號，仍在依法律顧問要求修改，尚未合併。本卡片不依賴該拉取請求的內容，不收錄內部信原句，也沒有轉貼整封信。
