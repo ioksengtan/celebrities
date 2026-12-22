@@ -1870,7 +1870,7 @@
       "id": "JH-2026-009",
       "speaker": "jensen_huang",
       "date": "2026-12-21",
-      "event": "NVIDIA 年終員工信（Happy Holidays）",
+      "event": "NVIDIA 年終員工信",
       "location": "NVIDIA 內部電子郵件（寄給全體員工）",
       "type": null,
       "duration_minutes": null,
@@ -1885,11 +1885,8 @@
         "space computing"
       ],
       "key_quotes": [
-        "JH-2026-009-Q01",
         "JH-2026-009-Q02",
-        "JH-2026-009-Q03",
         "JH-2026-009-Q04",
-        "JH-2026-009-Q05",
         "JH-2026-009-Q06"
       ],
       "transcript_url": null,
@@ -1911,8 +1908,9 @@
       "editorial_path": "references/editorials/JH-2026-009.md",
       "source_type": "third_party_transcript_news_checked",
       "verification_status": "transcript_text_verified",
-      "notes_zh": "NVIDIA 創辦人兼執行長黃仁勳於美東時間 2026-12-21（星期一）寄給全體員工的年終信，開頭稱呼 Dear NVIDIANs，結尾為 Happy holidays, everyone。公開報導沒有寫出信件主旨，因此 event 寫「年終員工信」，括號內 Happy Holidays 取自信末祝福，不是主旨。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）。NVIDIA 沒有公開發布這封信；CNN 報導寫明 The New York Times 最先報導、CNN 取得信件並節錄；Business Insider 與 GamesBeat 刊登全文，兩家全文在空白正規化後完全相同。Bloomberg 報導本環境回應 HTTP 403，未能讀取內文，只列為報導連結。所有報導網址存於 coverage_urls。GamesBeat 刊登的是信件全文，不是逐字稿，因此不設 reference_transcript_url；單場頁「原始來源」退回第一則語錄的 source_url，標為「原文」。背景（依報導，客觀轉述）：CNN 報導黃仁勳於 2026-11-12 短暫卸下執行長職務，不到兩週後復職；Business Insider 報導他之後曾赴國會接受質詢（CNN 稱為 12 月初，即本庫 JH-2026-008 參議院銀行委員會聽證會）。CNN 報導信件於週一（2026-12-21）寄出。個人風波的細節不收、不轉述。type：這是書面內部信，現有類別（metadata.categories：keynote、interview、panel、town_hall）沒有對應項目，為避免單場頁顯示不精確的類別名稱，type 暫設 null，待決定書面信件的類別顯示方式。transcript_url、video_url、duration_minutes 設 null（書面信件，沒有逐字稿、影片或長度）。word_count_estimate 496：依 Business Insider 與 GamesBeat 刊登全文以空白分隔計算，含稱謂 Dear NVIDIANs 與署名 Jensen（不含兩者為 493 詞）；另一種計法為 497 詞，差異來自斷詞方式。本庫不收信件全文、不建立 references/transcripts/ 檔案，只收 6 則短句 JH-2026-009-Q01…Q06（合計 77 詞，約占全文 15.5%），英文以程式比對為兩家刊登全文的逐字子字串、各出現 1 次，source_type 為 third_party_transcript_news_checked，status 為 verified。信中談開放與安全的段落只在導讀以中文概述。入庫 2026-12-22（台北時間）。",
-      "processed_date": "2026-12-22"
+      "notes_zh": "NVIDIA 創辦人兼執行長黃仁勳於美東時間 2026-12-21（星期一）寄給全體員工的年終信，開頭稱呼 Dear NVIDIANs，結尾為 Happy holidays, everyone。公開報導未載明信件主旨；信末祝福語為 Happy Holidays。因此 event 只寫「NVIDIA 年終員工信」。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）。NVIDIA 沒有公開發布這封信；CNN 報導寫明 The New York Times 最先報導、CNN 取得信件並節錄；Business Insider 與 GamesBeat 刊登全文，兩家全文在空白正規化後完全相同。Bloomberg 報導本環境回應 HTTP 403，未能讀取內文，只列為報導連結。所有報導網址存於 coverage_urls。GamesBeat 刊登的是信件全文，不是逐字稿，因此不設 reference_transcript_url；單場頁「原始來源」退回第一則語錄的 source_url，並依 source_link_label_zh 標為「媒體刊登全文（Business Insider）」。背景（依報導，客觀轉述）：CNN 報導黃仁勳於 2026-11-12 短暫卸下執行長職務，不到兩週後復職；CNN 報導他在 12 月初曾在國會山莊接受議員提問；CNN 頁面圖片說明寫他於 2026 年 12 月 10 日赴美國眾議院常設情報委員會接受訪談。CNN 報導信件於週一（2026-12-21）寄出。個人風波的細節不收、不轉述。type：這是書面內部信，現有類別（metadata.categories：keynote、interview、panel、town_hall）沒有對應項目，為避免單場頁顯示不精確的類別名稱，type 暫設 null，待決定書面信件的類別顯示方式。transcript_url、video_url、duration_minutes 設 null（書面信件，沒有逐字稿、影片或長度）。word_count_estimate 496：依 Business Insider 與 GamesBeat 刊登全文以空白分隔計算，含稱謂 Dear NVIDIANs 與署名 Jensen（不含兩者為 493 詞）；另一種計法為 497 詞，差異來自斷詞方式。本庫不收信件全文、不建立 references/transcripts/ 檔案，依法律顧問審查只收 3 則短句 JH-2026-009-Q02、JH-2026-009-Q04、JH-2026-009-Q06（合計 29 詞，約占全文 5.8%），英文以程式比對為兩家刊登全文的逐字子字串、各出現 1 次，source_type 為 third_party_transcript_news_checked，status 為 verified。信中談開放與安全、致歉反省與公司治理的段落只在導讀以中文概述。此為媒體取得並報導的公司內部信，NVIDIA 未在官方網站或官方部落格公開發表。入庫 2026-12-22（台北時間）。",
+      "processed_date": "2026-12-22",
+      "source_link_label_zh": "媒體刊登全文（Business Insider）"
     }
   ]
 }

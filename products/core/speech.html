@@ -358,7 +358,7 @@
       });
       if (!rows.length) {
         const first = quotes.find((q) => q.source_url);
-        if (first) rows.push(["原文", first.source_url]);
+        if (first) rows.push([speech.source_link_label_zh || first.source_link_label_zh || "原文", first.source_url]);
       }
       if (!rows.length) return "";
       return (
@@ -409,7 +409,7 @@
         const youtube = isYouTube(q.source_url);
         const stamp = q.timestamp ? String(q.timestamp) : "";
         origin =
-          '<a class="sq-origin" href="' + CoreUI.escapeHtml(q.source_url) + '" target="_blank" rel="noopener noreferrer">原文' +
+          '<a class="sq-origin" href="' + CoreUI.escapeHtml(q.source_url) + '" target="_blank" rel="noopener noreferrer">' + CoreUI.escapeHtml(q.source_link_label_zh || "原文") +
             (youtube && stamp ? " " + CoreUI.escapeHtml(stamp) : "") + " ↗</a>" +
           (!youtube && stamp ? '<span class="sq-time">時間點 ' + CoreUI.escapeHtml(stamp) + "</span>" : "");
       }
