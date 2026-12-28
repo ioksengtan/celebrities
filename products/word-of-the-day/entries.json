@@ -977,7 +977,7 @@
         "date": "2026-02-19",
         "timestamp": null,
         "timestamp_precision": null,
-        "source_type": null,
+        "source_type": "official_transcript",
         "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
         "quote": "We are on the cusp of hyperprogress and new discoveries that can help emerging economies leapfrog legacy gaps.",
         "quote_zh": "我們正站在超速進展與新發現的臨界點，可幫助新興經濟體躍過舊有落差。"

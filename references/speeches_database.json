@@ -9,7 +9,7 @@
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-12-22"
+    "updated_date": "2026-12-28"
   },
   "speakers": {
     "jensen_huang": {
@@ -1018,24 +1018,42 @@
       "speaker": "sundar_pichai",
       "date": "2026-02-19",
       "event": "AI Impact Summit 2026 - Opening Ceremony",
-      "location": "",
+      "location": "Bharat Mandapam, New Delhi, India",
       "type": "keynote",
-      "duration_minutes": 30,
+      "duration_minutes": 8,
       "topics": [
         "responsible AI",
-        "inclusive AI"
+        "inclusive AI",
+        "ai for science and health",
+        "ai impact on jobs",
+        "ai adoption"
       ],
-      "key_quotes": [],
+      "key_quotes": [
+        "SP-2026-001-q01",
+        "SP-2026-001-q02",
+        "SP-2026-001-q03",
+        "SP-2026-001-q04",
+        "SP-2026-001-q05",
+        "SP-2026-001-q06",
+        "SP-2026-001-q07",
+        "SP-2026-001-q08"
+      ],
       "transcript_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
       "video_url": "https://www.youtube.com/watch?v=hUwGHyoEYgY",
       "language": "en",
-      "word_count_estimate": 4500,
+      "word_count_estimate": 976,
       "product_tags": [
         "keynote",
         "responsible AI",
         "summit",
         "policy"
-      ]
+      ],
+      "host_channel_video_url": "https://www.youtube.com/watch?v=evckYh9_pGQ",
+      "editorial_path": "references/editorials/SP-2026-001.md",
+      "source_type": "official_transcript",
+      "verification_status": "verified",
+      "processed_date": "2026-12-28",
+      "notes_zh": "原始出處（2026-12-28 追查）：Google 官方部落格講稿，編者註標明 as prepared for delivery，是事先備妥的文字，不是現場逐字記錄；現場用字略有出入（對照第三方逐字稿與 BusinessToday 引述）。video_url 是 CNN-News18 的直播轉播（oEmbed 確認頻道），不是 Google 或主辦方上傳；主辦方 IndiaAI 頻道影片存於 host_channel_video_url，搜尋結果標示片長 4:18，應非完整致詞。YouTube 擋自動化存取，未校聽、無時間碼。word_count_estimate 由 4500 更正為 976（官方講稿實際字數）；duration_minutes 由 30 改為 8，是依字數推估，不是實測。地點依 BusinessToday 報導補上。官方頁面另有 Google AI 產生的摘要，不是 Pichai 的話，不得當作語錄。"
     },
     {
       "id": "MZ-2024-001",

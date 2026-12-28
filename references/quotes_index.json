@@ -405,7 +405,10 @@
     "quote_zh": "要打造真正對人人有幫助的 AI，我們必須大膽追求、負責任地推進，並共同走過這個關鍵時刻。",
     "why_notable_zh": "整場演說三段結構（bold/responsible/together）的總綱",
     "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
-    "status": "verified"
+    "status": "verified",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
   },
   {
     "quote_id": "SP-2026-001-q04",
@@ -417,7 +420,10 @@
     "quote_zh": "我們不能讓數位落差變成 AI 落差。",
     "why_notable_zh": "公平／基礎建設段落金句",
     "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
-    "status": "verified"
+    "status": "verified",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
   },
   {
     "quote_id": "SP-2026-001-q03",
@@ -429,7 +435,10 @@
     "quote_zh": "我們正站在超速進展與新發現的臨界點，可幫助新興經濟體躍過舊有落差。",
     "why_notable_zh": "Hyperprogress 造詞出處",
     "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
-    "status": "verified"
+    "status": "verified",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
   },
   {
     "quote_id": "SP-2026-001-q02",
@@ -441,7 +450,10 @@
     "quote_zh": "這是我們一生中最大的平台轉移。",
     "why_notable_zh": "世代定位用語",
     "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
-    "status": "verified"
+    "status": "verified",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
   },
   {
     "quote_id": "SP-2026-001-q01",
@@ -453,7 +465,10 @@
     "quote_zh": "沒有任何科技比 AI 更讓我夢想遠大。",
     "why_notable_zh": "官方標題句／演說高潮",
     "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
-    "status": "verified"
+    "status": "verified",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
   },
   {
     "quote_id": "EM-2026-004-Q01",
@@ -3513,5 +3528,68 @@
     "status": "verified",
     "verification_note": "本則出自黃仁勳於美東時間 2026-12-21 寄給 NVIDIA 全體員工的年終內部信。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）；NVIDIA 沒有公開發布。CNN 報導寫明 The New York Times 最先報導、CNN 取得信件。英文以 Business Insider（https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12）與 GamesBeat（https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/）刊登的全文為準；兩家全文在空白正規化後完全相同，2026-12-22（台北時間）以程式比對，本則在兩家全文中各逐字出現 1 次。另有 Business Insider、Bloomberg 以本句（或其中片段）作為報導引文或標題用語。source_type 標 third_party_transcript_news_checked，指第三方媒體刊登的文字並經多家媒體交叉核對；這是書面信件，不是演講逐字稿，沒有口語校聽問題，因此 status 為 verified、沒有時間碼。本庫不收信件全文，依法律顧問審查只收 3 則短句（JH-2026-009-Q02、Q04、Q06），合計 29 詞，約占全文 5.8%。此為媒體取得並報導的公司內部信，NVIDIA 未在官方網站或官方部落格公開發表。",
     "source_link_label_zh": "媒體刊登全文（Business Insider）"
+  },
+  {
+    "quote_id": "SP-2026-001-q06",
+    "speech_id": "SP-2026-001",
+    "speaker": "sp",
+    "event": "AI Impact Summit 2026",
+    "date": "2026-02-19",
+    "quote": "Seeing a Waymo ride through my 83-year-old dad's eyes, I saw the progress in a whole new light.",
+    "quote_lang": "en",
+    "quote_zh": "透過我 83 歲爸爸的眼睛看搭 Waymo 這件事，我用全新的眼光看到了進步。",
+    "why_notable_zh": "用家人的反應說明技術進展，是演說開場的個人故事。in a whole new light（用全新的眼光）是常用片語。",
+    "tags": [
+      "自駕車",
+      "家人",
+      "開場故事"
+    ],
+    "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "status": "verified",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
+  },
+  {
+    "quote_id": "SP-2026-001-q07",
+    "speech_id": "SP-2026-001",
+    "speaker": "sp",
+    "event": "AI Impact Summit 2026",
+    "date": "2026-02-19",
+    "quote": "Demis Hassabis and his team at Google DeepMind asked an audacious question: \"how could we use AI to solve this?\"",
+    "quote_lang": "en",
+    "quote_zh": "Demis Hassabis 和他在 Google DeepMind 的團隊問了一個大膽的問題：「我們可以怎麼用 AI 解決這件事？」",
+    "why_notable_zh": "談 AlphaFold 的起點：突破來自敢問的問題。audacious 比 bold 更強，帶有「大膽到讓人意外」的語氣。",
+    "tags": [
+      "AlphaFold",
+      "科學",
+      "提問"
+    ],
+    "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "status": "verified",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
+  },
+  {
+    "quote_id": "SP-2026-001-q08",
+    "speech_id": "SP-2026-001",
+    "speaker": "sp",
+    "event": "AI Impact Summit 2026",
+    "date": "2026-02-19",
+    "quote": "I know we have the capability to do this. And looking at the leaders here today, I believe we also have the will.",
+    "quote_lang": "en",
+    "quote_zh": "我知道我們有能力做到。看著今天在場的領袖，我相信我們也有這個意願。",
+    "why_notable_zh": "結尾用 capability（能力）對 will（意願），把責任交回給台下的各國領袖。",
+    "tags": [
+      "結尾",
+      "合作",
+      "領導"
+    ],
+    "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+    "source_type": "official_transcript",
+    "source_label_zh": "據 Google 官方部落格講稿（事先備妥稿）",
+    "status": "verified",
+    "verification_note": "文字以 Google 官方部落格刊出的講稿（https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/，編者註標明 as prepared for delivery）為準，2026-12-28 以程式比對為逐字子字串且只出現 1 次。這是事先備妥的講稿，不是現場逐字記錄，現場用字可能略有出入。未對影片校聽、無時間碼。"
   }
 ]
