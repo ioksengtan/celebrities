@@ -11,7 +11,7 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-12-22"
+    "updated_date": "2026-12-28"
   },
   "topic_index": [
     {
@@ -1202,7 +1202,7 @@
     },
     {
       "topic": "ai impact on jobs",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "SP-2025-002",
@@ -1210,6 +1210,13 @@
           "event": "BBC The Interview",
           "date": "2025-11-23",
           "type": "interview"
+        },
+        {
+          "id": "SP-2026-001",
+          "speaker": "sundar_pichai",
+          "event": "AI Impact Summit 2026 - Opening Ceremony",
+          "date": "2026-02-19",
+          "type": "keynote"
         }
       ]
     },
@@ -1319,7 +1326,7 @@
     },
     {
       "topic": "ai adoption",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "SN-UNDATED-001",
@@ -1334,6 +1341,13 @@
           "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
           "date": "2026-08-23",
           "type": "interview"
+        },
+        {
+          "id": "SP-2026-001",
+          "speaker": "sundar_pichai",
+          "event": "AI Impact Summit 2026 - Opening Ceremony",
+          "date": "2026-02-19",
+          "type": "keynote"
         }
       ]
     },
@@ -2044,7 +2058,7 @@
     },
     {
       "topic": "ai for science and health",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "SA-2026-007",
@@ -2052,6 +2066,13 @@
           "event": "Vanity Fair Fair Game: Sam Altman Sees the Future. Are We In It? (Part 1 of 2)",
           "date": "2026-10-05",
           "type": "interview"
+        },
+        {
+          "id": "SP-2026-001",
+          "speaker": "sundar_pichai",
+          "event": "AI Impact Summit 2026 - Opening Ceremony",
+          "date": "2026-02-19",
+          "type": "keynote"
         }
       ]
     },
@@ -3719,6 +3740,13 @@
       "event": "NVIDIA 年終員工信",
       "date": "2026-12-21",
       "quote": "In 33 years, we've grown from a scrappy startup into essential infrastructure."
+    },
+    {
+      "id": "SP-2026-001",
+      "speaker": "sundar_pichai",
+      "event": "AI Impact Summit 2026 - Opening Ceremony",
+      "date": "2026-02-19",
+      "quote": "And no technology has me dreaming bigger than AI."
     }
   ],
   "length_index": {
@@ -3759,7 +3787,7 @@
           "id": "SP-2026-001",
           "speaker": "sundar_pichai",
           "event": "AI Impact Summit 2026 - Opening Ceremony",
-          "word_count": 4500
+          "word_count": 976
         },
         {
           "id": "MZ-2025-001",

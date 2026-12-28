@@ -402,9 +402,9 @@
     "cefr": "B2"
   },
   {
-    "word": "regulate",
-    "zh": "監管",
-    "pos": "verb",
+    "word": "regulator",
+    "zh": "監管機關；監管者",
+    "pos": "noun",
     "cefr": "B2"
   },
   {
@@ -438,10 +438,10 @@
     "cefr": "C1"
   },
   {
-    "word": "generational",
-    "zh": "世代性的",
-    "pos": "adj",
-    "cefr": "B2"
+    "word": "glimmer",
+    "zh": "微光；一絲跡象",
+    "pos": "noun",
+    "cefr": "C1"
   },
   {
     "word": "fortunate",

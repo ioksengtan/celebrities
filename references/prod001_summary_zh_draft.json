@@ -352,5 +352,17 @@
     ],
     "draft_note": "繁體中文導讀；來源性質為多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）。內容依 Business Insider 與 GamesBeat 刊登的全文（兩家逐字相同）與 CNN 節錄；本庫不收全文，依法律顧問審查只收 3 則短句（JH-2026-009-Q02、Q04、Q06，合計 29 詞，約占全文 5.8%）。個人風波細節不收。此為媒體取得並報導的公司內部信，NVIDIA 未在官方網站或官方部落格公開發表。Bloomberg 有相關報導，但本環境回應 HTTP 403，未取得其刊登內容。",
     "char_count": 376
+  },
+  {
+    "speech_id": "SP-2026-001",
+    "summary_zh": "2026 年 2 月 19 日，Google 執行長 Sundar Pichai 在新德里 AI Impact Summit 開幕式致詞。他從學生時代搭火車經過 Vizag 的回憶說起，帶到 Google 正在當地興建的 AI 樞紐，並說「沒有任何科技比 AI 更讓我夢想遠大」。他提醒好結果不會自動發生，主張大膽追求、負責推進、一起行動：以 AlphaFold 說明大膽提問的價值，呼籲別讓數位落差變成 AI 落差，也承認 AI 會重塑勞動力。最後他說能力已經具備，也相信在場領袖有意願，現在要一起動手做。",
+    "based_on": [
+      "official_transcript"
+    ],
+    "source_urls": [
+      "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/"
+    ],
+    "draft_note": "繁體中文導讀；內容與語錄依 Google 官方部落格事先備妥的講稿，未對影片校聽、無時間碼。",
+    "char_count": 254
   }
 ]

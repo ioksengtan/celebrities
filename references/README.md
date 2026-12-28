@@ -182,3 +182,11 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - 導讀：`editorials/JH-2026-009.md`；短摘要：`prod001_summary_zh_draft.json` 的 `JH-2026-009`。
 - 詞彙卡排程：金句 id 123–125 排 2026-12-29，名人詞彙 id 282–286（privilege、scrappy、take for granted、essential、startup）排 2026-12-29。
 - 2026-12-22 依法律顧問審查修正：刪除 `JH-2026-009-Q01`、`JH-2026-009-Q03`、`JH-2026-009-Q05`，只保留 CNN Business 已逐字引用的 Q02、Q04 與結尾極短句 Q06；導讀原引用這三句的位置改為站方中文概述。名人詞彙刪除 humbling（原 282，例句為 Q01）與 oversight（原 285，例句為 Q05），保留的 privilege、scrappy、take for granted 改編為 282、283、284；因名人詞彙每日排程規定恰好 5 張，從 Q04 逐字句補 essential（285）與 startup（286），例句都是 Q02 或 Q04 的逐字句或片段。保留語錄的 `source_label_zh` 補上來源性質標示；`event` 改為「NVIDIA 年終員工信」。
+
+## Sundar Pichai AI Impact Summit 致詞導讀與語錄（2026-12-28）
+
+- `SP-2026-001`（既有場次，先前有 5 則語錄、沒有導讀）：2026-02-19，新德里 Bharat Mandapam。原始出處為 Google 官方部落格講稿（`transcript_url`），是事先備妥稿，不是現場逐字記錄。官方頁面上的 Google AI 摘要不是 Pichai 的話，不得當作語錄或例句。
+- `video_url` 為 CNN-News18 直播轉播；主辦方 IndiaAI 頻道短片存於新欄位 `host_channel_video_url`。
+- 語錄共 8 則（`q01`…`q08`），`source_type` 為 `official_transcript`，`status` 為 `verified`，無時間碼。
+- 導讀：`editorials/SP-2026-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `SP-2026-001`。
+- 詞彙卡排程：金句 id 126–128、名人詞彙 id 287–291 排 2026-12-30；另更正金句卡 20 與名人詞彙 68、73、74、80、96、98。

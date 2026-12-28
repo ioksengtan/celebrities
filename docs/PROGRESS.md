@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-28（Sundar Pichai AI Impact Summit 致詞 SP-2026-001 導讀與語錄）
+
+- **選題**：沒有導讀也沒有語錄的場次，只剩 hold／避開／需審名單上的（以及與 EM-2026-002 同場的 EM-2026-003），所以改從「有語錄、沒有導讀」的場次挑出 `SP-2026-001`，也是 Pichai 的第一篇導讀。總場次不變（54）。
+- **出處追查**：原始出處是 Google 官方部落格講稿 https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/ ，編者註標明 as prepared for delivery，不是現場逐字記錄。原 `video_url` 是 CNN-News18 直播轉播（保留）；主辦方 IndiaAI 頻道影片存於新欄位 `host_channel_video_url`，片長標示 4:18，應非完整致詞。
+- **場次欄位更正**：`word_count_estimate` 4500→976（官方講稿實際字數）、`duration_minutes` 30→8（依字數推估）、補 `location`、`key_quotes`，主題新增 3 個並同步索引。
+- **語錄**：新增 `SP-2026-001-q06`…`q08`，既有 q01–q05 重新比對並補上來源標示；8 則都是官方講稿逐字子字串，`verified`。
+- **修正舊卡**（原本的引文或例句不是 Pichai 的原話）：
+  - 金句卡 20：引文是站方轉述，改為講稿原句，標題改為 Everyone Has Access。
+  - 名人詞彙 68、74：例句出自官方頁面上 Google AI 產生的摘要，且 regulate、generational 不在講稿中，改收講稿用過的 regulator、glimmer；`quiz-blocks/word_bank.json` 同步。
+  - 名人詞彙 73、80、96、98：例句是改寫，改回講稿原文。
+- 詞彙卡：金句 id 126–128（In a Whole New Light／An Audacious Question／The Capability and the Will）、名人詞彙 id 287–291（blind spot、compress、navigate、upwards of、step up），排 2026-12-30。
+- **待人工處理**：YouTube 擋自動化存取，未校聽、無時間碼、片長未實測。`SA-2026-001`、`EM-2026-005` 是否解除 hold 待決定。
+
+---
+
 ## 2026-12-22（黃仁勳 2026 年終員工信 JH-2026-009 導讀與語錄）
 
 - 新增場次 `JH-2026-009`：NVIDIA 執行長黃仁勳於美東時間 2026-12-21 寄給全體員工的年終信。總場次 53→54。
