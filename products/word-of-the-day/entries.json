@@ -6946,5 +6946,3181 @@
       "answer_index": 1,
       "explanation_zh": "a brilliant ______ of 需要名詞，表示「精要的概括」，用 encapsulation。encapsulate 是動詞；capsule 是「膠囊、小盒子」，意思不對。"
     }
+  },
+  {
+    "id": 29,
+    "executive_english_id": 63,
+    "card_word": "breakthrough",
+    "word": "breakthrough",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "突破；重大進展",
+    "pronunciation": {
+      "ipa_uk": "/ˈbreɪk.θruː/",
+      "ipa_us": "/ˈbreɪk.θruː/",
+      "kk": "ˈbrekθru",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一音節 break-。th 是舌尖輕咬的無聲 /θ/，不要讀成 /s/ 或 /t/。-through 讀 /θruː/，和 threw 同音。美式字尾母音較短，Wiktionary 標作 /u/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：breakthrough（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/breakthrough"
+        },
+        {
+          "label": "Wiktionary：breakthrough（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/breakthrough"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "重大突破：讓問題得以解決、讓進展成為可能的重要發現或發展",
+        "en": "an important discovery or development that helps solve a problem or makes progress possible"
+      },
+      {
+        "pos": "noun",
+        "zh": "突圍；打破僵局（談判、比賽、軍事）",
+        "en": "an occasion when someone gets past a barrier or ends a deadlock"
+      }
+    ],
+    "etymology": {
+      "text_zh": "breakthrough 是 break「打破」和 through「穿過」組成的複合字，也就是把動詞片語 break through「衝破、穿過」變成名詞：打穿一道牆，前面的路就通了。德文 Durchbruch、荷蘭文 doorbraak 也是同樣「穿過＋破」的組法。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：breakthrough（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/breakthrough"
+        },
+        {
+          "label": "Wiktionary：breakthrough（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/breakthrough"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。breakthrough 當名詞最早出現的年代，這次無法開啟 Online Etymology Dictionary 核對，Wiktionary 也沒有列年代，所以不寫年代。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a major / real breakthrough",
+        "zh": "重大／真正的突破"
+      },
+      {
+        "phrase": "make / achieve a breakthrough",
+        "zh": "取得突破"
+      },
+      {
+        "phrase": "a breakthrough in (research, talks…)",
+        "zh": "在（研究、談判……）上的突破"
+      },
+      {
+        "phrase": "a technological / scientific breakthrough",
+        "zh": "技術／科學上的突破"
+      },
+      {
+        "phrase": "a breakthrough year / moment",
+        "zh": "突破的一年／關鍵時刻（名詞放在名詞前）"
+      },
+      {
+        "phrase": "a real breakthrough in terms of capabilities",
+        "zh": "在能力上真正的突破（皮查伊原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "breakthrough",
+        "pos": "noun",
+        "zh": "突破",
+        "ipa_uk": "/ˈbreɪk.θruː/",
+        "ipa_us": "/ˈbreɪk.θruː/",
+        "note_zh": ""
+      },
+      {
+        "form": "break through",
+        "pos": "phrasal verb",
+        "zh": "突破；衝破",
+        "ipa_uk": "/breɪk ˈθruː/",
+        "ipa_us": "/breɪk ˈθruː/",
+        "note_zh": "動詞片語分開寫，過去式 broke through"
+      },
+      {
+        "form": "break",
+        "pos": "verb",
+        "zh": "打破",
+        "ipa_uk": "/breɪk/",
+        "ipa_us": "/breɪk/",
+        "note_zh": ""
+      },
+      {
+        "form": "through",
+        "pos": "preposition",
+        "zh": "穿過",
+        "ipa_uk": "/θruː/",
+        "ipa_us": "/θruː/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "advance",
+        "zh": "進展",
+        "diff_zh": "較中性，可大可小；breakthrough 強調關鍵、跳躍式的一步。"
+      },
+      {
+        "word": "milestone",
+        "zh": "里程碑",
+        "diff_zh": "標誌某個階段已經達成，不一定是新發現。"
+      },
+      {
+        "word": "discovery",
+        "zh": "發現",
+        "diff_zh": "找到原本不知道的東西；breakthrough 強調因此讓難題往前推進。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "setback",
+        "zh": "挫折",
+        "diff_zh": "讓進度倒退的事件。"
+      },
+      {
+        "word": "stalemate",
+        "zh": "僵局",
+        "diff_zh": "雙方都動不了、沒有進展的狀態。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2025-001-q01",
+        "speech_id": "SP-2025-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "Bloomberg Tech Summit",
+        "date": "2025-06-05",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://singjupost.com/transcript-of-sundar-pichai-on-future-of-ai-antitrust-and-privacy/",
+        "quote": "I think 2.5 was a real breakthrough in terms of capabilities and it's at the frontier of where the models are.",
+        "quote_zh": "我認為 2.5 在能力上是真正的突破，已處於模型前沿。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After months of failed tests, the lab finally made a breakthrough.",
+        "zh": "經過幾個月失敗的測試，實驗室終於有了突破。",
+        "focus_zh": "義項 1｜搭配 make a breakthrough｜科研"
+      },
+      {
+        "en": "The new battery is a major breakthrough in electric cars.",
+        "zh": "這種新電池是電動車的一大突破。",
+        "focus_zh": "義項 1｜搭配 a breakthrough in｜科技"
+      },
+      {
+        "en": "Talks between the two companies reached a breakthrough late last night.",
+        "zh": "兩家公司的協商昨晚深夜終於打破僵局。",
+        "focus_zh": "義項 2｜談判｜商務"
+      },
+      {
+        "en": "Learning to ask for help was a personal breakthrough for me.",
+        "zh": "學會開口求助，是我個人的一大突破。",
+        "focus_zh": "義項 1｜個人成長｜口語"
+      },
+      {
+        "en": "2026 was her breakthrough year as a writer.",
+        "zh": "2026 年是她作家生涯的突破之年。",
+        "focus_zh": "名詞放在名詞前 breakthrough year｜生活"
+      },
+      {
+        "en": "Doctors call the treatment a breakthrough for patients with rare diseases.",
+        "zh": "醫生說這項療法對罕見疾病患者是一大突破。",
+        "focus_zh": "義項 1｜醫療"
+      },
+      {
+        "en": "Our app broke through the 1,000-user mark this week.",
+        "zh": "我們的應用程式這週突破了一千名使用者。",
+        "focus_zh": "動詞片語 break through｜職場"
+      },
+      {
+        "en": "Don't expect a breakthrough every week; steady progress matters too.",
+        "zh": "別期待每週都有突破，穩定的進步也很重要。",
+        "focus_zh": "義項 1｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "名詞連寫，動詞分開",
+        "text_zh": "名詞 breakthrough 是一個字；動詞要用片語 break through，過去式 broke through。不要寫 We breakthroughed。"
+      },
+      {
+        "title_zh": "搭配的動詞是 make／achieve",
+        "text_zh": "說「取得突破」用 make a breakthrough 或 achieve a breakthrough，不說 do a breakthrough。"
+      },
+      {
+        "title_zh": "領域用 in",
+        "text_zh": "「在某領域的突破」用 a breakthrough in cancer research，不要用 of。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Scientists say the new vaccine is a major ______ in the fight against the virus.",
+      "options": [
+        "break through",
+        "breakthrough",
+        "breakdown"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "a major ______ 需要名詞，表示「重大突破」，用 breakthrough。break through 是兩個字的動詞片語；breakdown 是「故障、崩潰」，意思相反。"
+    }
+  },
+  {
+    "id": 30,
+    "executive_english_id": 118,
+    "card_word": "headwind",
+    "word": "headwind",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "逆風；不利因素",
+    "pronunciation": {
+      "ipa_uk": "/ˈhed.wɪnd/",
+      "ipa_us": "/ˈhed.wɪnd/",
+      "kk": "ˈhɛdwɪnd",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一音節 head-，-wind 有次重音（Wiktionary 標作 /ˈhɛdˌwɪnd/）。wind 讀 /wɪnd/，和「風」相同，不是「上發條」的 /waɪnd/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：headwind（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/headwind"
+        },
+        {
+          "label": "Wiktionary：headwind（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/headwind"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "逆風：迎面吹來、阻礙前進的風",
+        "en": "a wind that blows towards you as you move, making it harder to go forward"
+      },
+      {
+        "pos": "noun",
+        "zh": "不利因素（常用複數 headwinds）：讓進展或成長變得更吃力的情況，多用於商業、經濟",
+        "en": "a condition or situation that makes progress or growth more difficult"
+      }
+    ],
+    "etymology": {
+      "text_zh": "headwind 由 head「頭、前方」和 wind「風」組成，也就是從正前方迎面吹來的風。Wiktionary 把它追溯到古英語 hēafodwind，並列出古諾斯語 höfuðvindr 為同源字。商業新聞把「逆風」比喻成「不利因素」，相反的 tailwind（從後面吹來的順風）則比喻有利因素。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：headwind（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/headwind"
+        },
+        {
+          "label": "Wiktionary：headwind（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/headwind"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。古英語 hēafodwind 的說法依 Wiktionary；「不利因素」這個比喻用法從什麼時候開始流行，這次沒有查到可靠資料，所以不寫年代。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "face headwinds",
+        "zh": "面臨不利因素"
+      },
+      {
+        "phrase": "a strong / major headwind",
+        "zh": "強勁的逆風；重大的不利因素"
+      },
+      {
+        "phrase": "economic / market headwinds",
+        "zh": "經濟／市場上的不利因素"
+      },
+      {
+        "phrase": "a headwind for (an industry)",
+        "zh": "對（某產業）的不利因素"
+      },
+      {
+        "phrase": "despite the headwinds",
+        "zh": "儘管逆風"
+      },
+      {
+        "phrase": "It's definitely a headwind.",
+        "zh": "這絕對是逆風（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "headwind",
+        "pos": "noun",
+        "zh": "逆風；不利因素",
+        "ipa_uk": "/ˈhed.wɪnd/",
+        "ipa_us": "/ˈhed.wɪnd/",
+        "note_zh": ""
+      },
+      {
+        "form": "tailwind",
+        "pos": "noun",
+        "zh": "順風；有利因素",
+        "ipa_uk": "/ˈteɪl.wɪnd/",
+        "ipa_us": "/ˈteɪl.wɪnd/",
+        "note_zh": "反義字，同樣的組法"
+      },
+      {
+        "form": "crosswind",
+        "pos": "noun",
+        "zh": "側風",
+        "ipa_uk": "/ˈkrɒs.wɪnd/",
+        "ipa_us": "/ˈkrɑːs.wɪnd/",
+        "note_zh": "同樣的組法"
+      },
+      {
+        "form": "wind",
+        "pos": "noun",
+        "zh": "風",
+        "ipa_uk": "/wɪnd/",
+        "ipa_us": "/wɪnd/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "obstacle",
+        "zh": "障礙",
+        "diff_zh": "擋在路上的具體阻礙；headwind 是持續的逆向壓力，還能前進，只是更吃力。"
+      },
+      {
+        "word": "setback",
+        "zh": "挫折",
+        "diff_zh": "已經發生、讓進度倒退的事件。"
+      },
+      {
+        "word": "challenge",
+        "zh": "挑戰",
+        "diff_zh": "中性，常帶正面、可以克服的意味。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "tailwind",
+        "zh": "順風；有利因素",
+        "diff_zh": "從後面推著你前進的力量。"
+      },
+      {
+        "word": "boost",
+        "zh": "助力",
+        "diff_zh": "讓情況突然變好的推力。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-003-q02",
+        "speech_id": "SA-2026-003",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Squawk on the Street",
+        "date": "2026-07-09",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/07/09/cnbc-exclusive-transcript-openai-ceo-sam-altman-speaks-with-cnbcs-julia-boorstin-on-squawk-on-the-street-today.html",
+        "quote": "It's definitely a headwind. There's no way around that. It means we have to be even smarter and deliver more algorithmic gains to combat the upward infrastructure costs and still have a declining price to the customer.",
+        "quote_zh": "這絕對是逆風，無法迴避。意味我們必須更聰明，用更多演算法增益對抗上升的基礎設施成本，同時仍讓客戶價格下降。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Our plane landed late because of a strong headwind.",
+        "zh": "因為強勁的逆風，我們的班機晚到了。",
+        "focus_zh": "義項 1｜旅行"
+      },
+      {
+        "en": "Cycling home against a headwind is exhausting.",
+        "zh": "頂著逆風騎腳踏車回家很累。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Retailers face serious headwinds as shoppers spend less.",
+        "zh": "消費者花錢變少，零售業面臨嚴峻的不利因素。",
+        "focus_zh": "義項 2｜搭配 face headwinds｜商務"
+      },
+      {
+        "en": "Higher interest rates are a major headwind for home buyers.",
+        "zh": "利率上升對購屋族是一大不利因素。",
+        "focus_zh": "義項 2｜搭配 a major headwind for｜財經"
+      },
+      {
+        "en": "Despite the headwinds, the small startup kept growing.",
+        "zh": "儘管逆風，那家小新創仍持續成長。",
+        "focus_zh": "搭配 despite the headwinds｜職場"
+      },
+      {
+        "en": "A weaker currency can be a tailwind for exporters.",
+        "zh": "貨幣走弱對出口商可能是順風。",
+        "focus_zh": "反義字 tailwind｜財經"
+      },
+      {
+        "en": "The CFO warned of currency headwinds next quarter.",
+        "zh": "財務長提醒下一季會有匯率方面的不利因素。",
+        "focus_zh": "義項 2｜財報用語"
+      },
+      {
+        "en": "Rain and a headwind made the last kilometer the hardest.",
+        "zh": "下雨加上逆風，讓最後一公里最難跑。",
+        "focus_zh": "義項 1｜運動"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "wind 讀「風」的音",
+        "text_zh": "headwind 的 wind 讀 /wɪnd/，不要讀成 wind up（上發條、收尾）的 /waɪnd/。"
+      },
+      {
+        "title_zh": "財經新聞常用複數",
+        "text_zh": "說「面臨不利因素」常用複數 face headwinds；單數 a headwind 也可以，指某一個不利因素。"
+      },
+      {
+        "title_zh": "不要和 tailwind 混用",
+        "text_zh": "有利的條件是 tailwind（順風）；headwind 永遠是不利的。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Rising rent is a big ______ for small restaurants this year.",
+      "options": [
+        "tailwind",
+        "headwind",
+        "windfall"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "房租上漲是不利因素，用 headwind。tailwind 是順風、有利因素；windfall 是「意外之財」，意思不對。"
+    }
+  },
+  {
+    "id": 31,
+    "executive_english_id": 283,
+    "card_word": "scrappy",
+    "word": "scrappy",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "刻苦打拚的；資源少但很有拚勁的",
+    "pronunciation": {
+      "ipa_uk": "/ˈskræp.i/",
+      "ipa_us": "/ˈskræp.i/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 scrap-。sc 讀 /sk/，a 是嘴巴張大的 /æ/。雙寫的 pp 只讀一個 /p/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：scrappy（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/scrappy"
+        },
+        {
+          "label": "Wiktionary：scrappy（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/scrappy"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "（非正式）有拚勁的、敢衝的：資源不多，但很有決心、肯拚",
+        "en": "having few resources but a lot of determination and fighting spirit"
+      },
+      {
+        "pos": "adjective",
+        "zh": "零碎的、凌亂的：由片段拼湊、缺乏條理",
+        "en": "made of small pieces; untidy, incomplete or badly organized"
+      }
+    ],
+    "etymology": {
+      "text_zh": "Wiktionary 把 scrappy 分析為 scrap 加形容詞字尾 -y。scrap 有兩個主要意思：「碎片、殘渣」（經中古英語來自古諾斯語 skrap，與「刮」有關），所以 scrappy 有「零零碎碎的」意思；scrap 在口語裡也指「打架、扭打」，scrappy「肯拚、好鬥」的意思就跟這個用法相連。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：scrappy（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/scrappy"
+        },
+        {
+          "label": "Online Etymology Dictionary：scrap（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/scrap"
+        },
+        {
+          "label": "Wiktionary：scrappy（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/scrappy"
+        },
+        {
+          "label": "Wiktionary：scrap（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/scrap"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。Wiktionary 的 scrappy 詞條只寫「scrap + -y」，沒有分開說明兩個意思各自來自哪個 scrap；scrap 作「打架」解的來源，Wiktionary 標為「可能來自」，說法並不確定，這裡也不下定論。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a scrappy startup / team",
+        "zh": "拚勁十足的新創／團隊"
+      },
+      {
+        "phrase": "a scrappy underdog",
+        "zh": "拚勁十足的黑馬"
+      },
+      {
+        "phrase": "scrappy and resourceful",
+        "zh": "肯拚又會想辦法"
+      },
+      {
+        "phrase": "a scrappy game / performance",
+        "zh": "打得很零亂的比賽／表現（貶義）"
+      },
+      {
+        "phrase": "grown from a scrappy startup into…",
+        "zh": "從一家刻苦打拚的新創成長為……（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "scrappy",
+        "pos": "adjective",
+        "zh": "有拚勁的；零碎的",
+        "ipa_uk": "/ˈskræp.i/",
+        "ipa_us": "/ˈskræp.i/",
+        "note_zh": ""
+      },
+      {
+        "form": "scrappiness",
+        "pos": "noun",
+        "zh": "拚勁；零亂",
+        "ipa_uk": "/ˈskræp.i.nəs/",
+        "ipa_us": "/ˈskræp.i.nəs/",
+        "note_zh": ""
+      },
+      {
+        "form": "scrap",
+        "pos": "noun",
+        "zh": "碎片；（口語）打架",
+        "ipa_uk": "/skræp/",
+        "ipa_us": "/skræp/",
+        "note_zh": "當動詞是「廢棄、取消」"
+      },
+      {
+        "form": "scrapper",
+        "pos": "noun",
+        "zh": "（口語）敢拚、好鬥的人",
+        "ipa_uk": "/ˈskræp.ər/",
+        "ipa_us": "/ˈskræp.ɚ/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "gritty",
+        "zh": "有韌性的",
+        "diff_zh": "強調咬牙撐下去；scrappy 多了「小蝦米、資源少」的感覺。"
+      },
+      {
+        "word": "feisty",
+        "zh": "潑辣有活力的",
+        "diff_zh": "帶點脾氣、敢頂嘴，常形容人的個性。"
+      },
+      {
+        "word": "resourceful",
+        "zh": "足智多謀的",
+        "diff_zh": "強調會想辦法，不一定有「拚鬥」的味道。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "complacent",
+        "zh": "自滿的",
+        "diff_zh": "覺得現狀很好、不再努力。"
+      },
+      {
+        "word": "well-resourced",
+        "zh": "資源充足的",
+        "diff_zh": "不是個性相反，而是處境相反：不缺錢、不缺人。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-009-Q04",
+        "speech_id": "JH-2026-009",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "NVIDIA 年終員工信",
+        "date": "2026-12-21",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": "third_party_transcript_news_checked",
+        "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+        "quote": "In 33 years, we've grown from a scrappy startup into essential infrastructure.",
+        "quote_zh": "33 年來，我們從一家刻苦打拚的新創公司，成長為不可或缺的基礎設施。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "We were a scrappy team of five working out of a garage.",
+        "zh": "我們當時是五個人在車庫裡打拚的小團隊。",
+        "focus_zh": "義項 1｜創業"
+      },
+      {
+        "en": "The scrappy underdog beat the champions in the final.",
+        "zh": "那支拚勁十足的黑馬在決賽打敗了冠軍隊。",
+        "focus_zh": "義項 1｜搭配 a scrappy underdog｜運動"
+      },
+      {
+        "en": "She's small but scrappy, and she never gives up on a point.",
+        "zh": "她個子小但很拚，每一分都不放棄。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "A scrappy marketing plan can still work if you know your customers.",
+        "zh": "預算不多的克難行銷計畫，只要了解顧客，還是能成功。",
+        "focus_zh": "義項 1｜商務"
+      },
+      {
+        "en": "His notes were too scrappy to study from.",
+        "zh": "他的筆記太零散，沒辦法拿來讀。",
+        "focus_zh": "義項 2｜校園"
+      },
+      {
+        "en": "It was a scrappy game with lots of mistakes on both sides.",
+        "zh": "那是一場雙方失誤都很多、打得很零亂的比賽。",
+        "focus_zh": "義項 2｜搭配 a scrappy game｜運動"
+      },
+      {
+        "en": "Startups need to stay scrappy even after they raise money.",
+        "zh": "新創就算募到資金，也要保持拚勁。",
+        "focus_zh": "義項 1｜職場"
+      },
+      {
+        "en": "I love her scrappiness: no budget, no excuses.",
+        "zh": "我很欣賞她的拚勁：沒預算，也不找藉口。",
+        "focus_zh": "詞形 scrappiness｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "褒貶要看形容的對象",
+        "text_zh": "形容團隊、新創、選手 scrappy 多半是稱讚「很拚」；形容報告、筆記、比賽 scrappy 通常是批評「零亂、不完整」。"
+      },
+      {
+        "title_zh": "不要和 crappy 搞混",
+        "text_zh": "crappy 是粗俗口語「爛的」，拼字只差一個 s，正式場合說錯會很尷尬。"
+      },
+      {
+        "title_zh": "不是 shabby",
+        "text_zh": "shabby 是「破舊的」，多形容衣服、房子；scrappy 形容人或組織的拚勁。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：With only two engineers and no office, the ______ startup still shipped its app in three months.",
+      "options": [
+        "scrappy",
+        "shabby",
+        "complacent"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "資源少卻很拚，用 scrappy。shabby 是「破舊的」，不形容公司的拚勁；complacent 是「自滿的」，和句意相反。"
+    }
+  },
+  {
+    "id": 32,
+    "executive_english_id": 208,
+    "card_word": "timid",
+    "word": "timid",
+    "pos": "adjective",
+    "cefr": "B2",
+    "zh": "膽怯的；畏首畏尾的",
+    "pronunciation": {
+      "ipa_uk": "/ˈtɪm.ɪd/",
+      "ipa_us": "/ˈtɪm.ɪd/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 ti-。兩個 i 都讀短音 /ɪ/；-mid 不要讀成 /maɪd/。英美讀音相同。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：timid（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/timid"
+        },
+        {
+          "label": "Wiktionary：timid（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/timid"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "膽小、怯生生的：缺乏勇氣或自信，容易緊張",
+        "en": "shy and nervous; lacking courage or confidence"
+      },
+      {
+        "pos": "adjective",
+        "zh": "畏首畏尾的：做事、決策太保守，不敢大膽行動",
+        "en": "not willing to take risks or make bold changes"
+      }
+    ],
+    "etymology": {
+      "text_zh": "timid 來自中古法語 timide，源自拉丁文 timidus「充滿恐懼的」，再來自 timēre「害怕」。intimidate「恫嚇」也是同一家族：拉丁文 in-「使、進入」加 timidus，就是「讓人害怕」。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：timid（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/timid"
+        },
+        {
+          "label": "Wiktionary：timid（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/timid"
+        },
+        {
+          "label": "Wiktionary：intimidate（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/intimidate"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。timid 進入英文的年代這次無法開啟 Online Etymology Dictionary 核對，所以不寫年代。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a timid child / voice / smile",
+        "zh": "膽小的孩子／怯生生的聲音、笑容"
+      },
+      {
+        "phrase": "timid about (doing) something",
+        "zh": "對（做）某事感到膽怯"
+      },
+      {
+        "phrase": "too timid to (do)",
+        "zh": "太膽小而不敢（做）"
+      },
+      {
+        "phrase": "a timid approach / response / policy",
+        "zh": "保守的做法／回應／政策"
+      },
+      {
+        "phrase": "many people are timid",
+        "zh": "很多人畏首畏尾（艾倫·凱原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "timid",
+        "pos": "adjective",
+        "zh": "膽怯的",
+        "ipa_uk": "/ˈtɪm.ɪd/",
+        "ipa_us": "/ˈtɪm.ɪd/",
+        "note_zh": ""
+      },
+      {
+        "form": "timidly",
+        "pos": "adverb",
+        "zh": "膽怯地",
+        "ipa_uk": "/ˈtɪm.ɪd.li/",
+        "ipa_us": "/ˈtɪm.ɪd.li/",
+        "note_zh": ""
+      },
+      {
+        "form": "timidity",
+        "pos": "noun",
+        "zh": "膽怯",
+        "ipa_uk": "/tɪˈmɪd.ə.ti/",
+        "ipa_us": "/tɪˈmɪd.ə.t̬i/",
+        "note_zh": "重音移到第二音節"
+      },
+      {
+        "form": "intimidate",
+        "pos": "verb",
+        "zh": "恫嚇；使害怕",
+        "ipa_uk": "/ɪnˈtɪm.ɪ.deɪt/",
+        "ipa_us": "/ɪnˈtɪm.ə.deɪt/",
+        "note_zh": "同源字"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "shy",
+        "zh": "害羞的",
+        "diff_zh": "主要指社交上怕生；timid 範圍更廣，也包括不敢冒險。"
+      },
+      {
+        "word": "cautious",
+        "zh": "謹慎的",
+        "diff_zh": "中性甚至正面；timid 帶有「太保守、太膽小」的負面意味。"
+      },
+      {
+        "word": "fearful",
+        "zh": "害怕的",
+        "diff_zh": "強調心裡的恐懼情緒本身。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "bold",
+        "zh": "大膽的",
+        "diff_zh": "敢冒險、敢做決定。"
+      },
+      {
+        "word": "confident",
+        "zh": "有自信的",
+        "diff_zh": "相信自己做得到。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "AK-2026-001-Q01",
+        "speech_id": "AK-2026-001",
+        "speaker": "ak",
+        "speaker_name": "Alan Kay",
+        "speaker_zh": "艾倫·凱",
+        "event": "Alan Kay (Turing Award Winner): Xerox PARC, Steve Jobs, Dijkstra（The Peterman Pod 第 E076 集）",
+        "date": "2026-11-23",
+        "timestamp": "33:42",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=GR9i8o4FwGw&t=2022s",
+        "quote": "When Fortune magazine asked me to give them a sentence about Steve, I said, \"Steve understands desire.\" And the other thing is he was indomitable. When he wanted something to happen, he would shoot anybody in the knees to get there. And many people are timid out in the business world. And he was not timid.",
+        "quote_zh": "《財星》雜誌請我用一句話形容賈伯斯時，我說：「Steve 懂得人的慾望。」另一點是他百折不撓。只要他想讓某件事發生，他不惜朝任何人的膝蓋開槍也要達成（比喻不擇手段）。商場上很多人畏首畏尾，而他從不膽怯。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The timid puppy hid behind the sofa when guests arrived.",
+        "zh": "客人來的時候，那隻膽小的小狗躲到沙發後面。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "He gave a timid smile and said hello.",
+        "zh": "他怯生生地笑了一下，說了聲哈囉。",
+        "focus_zh": "義項 1｜搭配 a timid smile"
+      },
+      {
+        "en": "Don't be timid about asking questions in class.",
+        "zh": "上課有問題就問，別不好意思。",
+        "focus_zh": "義項 1｜搭配 timid about｜校園"
+      },
+      {
+        "en": "The board said the new plan was too timid to fix the real problem.",
+        "zh": "董事會認為新計畫太保守，解決不了真正的問題。",
+        "focus_zh": "義項 2｜搭配 too timid to｜商務"
+      },
+      {
+        "en": "A timid response from the government only made investors more nervous.",
+        "zh": "政府畏首畏尾的回應反而讓投資人更緊張。",
+        "focus_zh": "義項 2｜時事"
+      },
+      {
+        "en": "She knocked timidly on her manager's door.",
+        "zh": "她怯怯地敲了主管的門。",
+        "focus_zh": "詞形 timidly｜職場"
+      },
+      {
+        "en": "His timidity cost him the chance to lead the project.",
+        "zh": "他的膽怯讓他失去帶領專案的機會。",
+        "focus_zh": "詞形 timidity｜職場"
+      },
+      {
+        "en": "Bigger rivals tried to intimidate the small company.",
+        "zh": "較大的競爭對手試圖恫嚇那家小公司。",
+        "focus_zh": "同源字 intimidate｜商務"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "timid 不是「謙虛」",
+        "text_zh": "謙虛是 humble 或 modest；timid 是缺乏勇氣，常帶負面評價。"
+      },
+      {
+        "title_zh": "膽怯是天性，被嚇到是 intimidated",
+        "text_zh": "說自己個性膽小用 I'm timid；說某個場合讓你害怕、被震懾，用 I feel intimidated，不說 I'm timided。"
+      },
+      {
+        "title_zh": "「太膽小而不敢做」用 too timid to",
+        "text_zh": "例如 too timid to speak up；不要寫 timid to speak up 少了 too，意思會不完整。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：He was too ______ to speak up in the meeting, so his good idea was never heard.",
+      "options": [
+        "timid",
+        "timidly",
+        "intimidate"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "too ______ to 中間要放形容詞，用 timid。timidly 是副詞；intimidate 是動詞「恫嚇」，詞性和意思都不對。"
+    }
+  },
+  {
+    "id": 33,
+    "executive_english_id": 73,
+    "card_word": "leapfrog",
+    "word": "leapfrog",
+    "pos": "verb",
+    "cefr": "C1",
+    "zh": "跳躍式超越；越級跳過",
+    "pronunciation": {
+      "ipa_uk": "/ˈliːp.frɒɡ/",
+      "ipa_us": "/ˈliːp.frɑːɡ/",
+      "kk": "ˈlipfrɔg",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一音節 leap-，ea 讀長音 /iː/。英式 frog 讀 /frɒɡ/；美式讀 /frɑːɡ/，也有人讀 /frɔːɡ/。過去式 leapfrogged 的 -ged 讀 /ɡd/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：leapfrog（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/leapfrog"
+        },
+        {
+          "label": "Wiktionary：leapfrog（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/leapfrog"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "越級超越：跳過中間階段，快速超過別人或直接趕上更先進的水準",
+        "en": "to get ahead of others quickly, or to skip stages and move straight to a more advanced level"
+      },
+      {
+        "pos": "noun",
+        "zh": "跳背遊戲：一人彎腰，另一人手撐其背跳過去",
+        "en": "a children's game in which players take turns jumping over others who are bending down"
+      }
+    ],
+    "etymology": {
+      "text_zh": "leapfrog 由 leap「跳」和 frog「青蛙」組成，原本是跳背遊戲的名稱：像青蛙一樣從別人背上跳過去。Wiktionary 收的引文中，1700 年出版的英法字典已經出現 Leap-frog 這個遊戲名。後來從「從別人頭上跳過去」引申為動詞「越級超越、跳過中間階段」。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：leapfrog（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/leapfrog"
+        },
+        {
+          "label": "Wiktionary：leapfrog（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/leapfrog"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。1700 年的例子取自 Wiktionary 詞條的引文；動詞「超越」的用法從什麼時候開始，這次無法開啟 Online Etymology Dictionary 核對，所以不寫年代。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "leapfrog rivals / the competition",
+        "zh": "超越對手"
+      },
+      {
+        "phrase": "leapfrog (over) a stage / a generation",
+        "zh": "跳過一個階段／一個世代"
+      },
+      {
+        "phrase": "leapfrog into first place",
+        "zh": "一舉躍升第一名"
+      },
+      {
+        "phrase": "play leapfrog",
+        "zh": "玩跳背遊戲"
+      },
+      {
+        "phrase": "leapfrog legacy gaps",
+        "zh": "躍過舊有落差（皮查伊原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "leapfrog",
+        "pos": "verb",
+        "zh": "越級超越",
+        "ipa_uk": "/ˈliːp.frɒɡ/",
+        "ipa_us": "/ˈliːp.frɑːɡ/",
+        "note_zh": "也可當名詞「跳背遊戲」"
+      },
+      {
+        "form": "leapfrogging",
+        "pos": "noun",
+        "zh": "跨越式發展",
+        "ipa_uk": "/ˈliːp.frɒɡ.ɪŋ/",
+        "ipa_us": "/ˈliːp.frɑː.ɡɪŋ/",
+        "note_zh": ""
+      },
+      {
+        "form": "leap",
+        "pos": "verb",
+        "zh": "跳",
+        "ipa_uk": "/liːp/",
+        "ipa_us": "/liːp/",
+        "note_zh": "過去式 leapt 或 leaped"
+      },
+      {
+        "form": "frog",
+        "pos": "noun",
+        "zh": "青蛙",
+        "ipa_uk": "/frɒɡ/",
+        "ipa_us": "/frɑːɡ/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "overtake",
+        "zh": "超越",
+        "diff_zh": "從後面追上再超過，不強調「跳過中間階段」。"
+      },
+      {
+        "word": "bypass",
+        "zh": "繞過",
+        "diff_zh": "避開某個步驟或障礙，不一定超越別人。"
+      },
+      {
+        "word": "jump ahead of",
+        "zh": "搶到……前面",
+        "diff_zh": "口語說法，意思最接近，但較少用在國家、產業的發展。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "lag behind",
+        "zh": "落後",
+        "diff_zh": "跟不上別人的進度。"
+      },
+      {
+        "word": "fall behind",
+        "zh": "被拉開距離",
+        "diff_zh": "原本並駕齊驅，後來落後。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2026-001-q03",
+        "speech_id": "SP-2026-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "AI Impact Summit 2026",
+        "date": "2026-02-19",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": "official_transcript",
+        "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+        "quote": "We are on the cusp of hyperprogress and new discoveries that can help emerging economies leapfrog legacy gaps.",
+        "quote_zh": "我們正站在超速進展與新發現的臨界點，可幫助新興經濟體躍過舊有落差。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Many countries leapfrogged landlines and went straight to mobile phones.",
+        "zh": "許多國家跳過市話，直接進入手機時代。",
+        "focus_zh": "義項 1｜搭配 leapfrog a stage｜科技"
+      },
+      {
+        "en": "The small brand leapfrogged its rivals with one viral product.",
+        "zh": "那個小品牌靠一個爆紅產品超越了對手。",
+        "focus_zh": "義項 1｜搭配 leapfrog rivals｜商務"
+      },
+      {
+        "en": "Our team leapfrogged into first place after the last match.",
+        "zh": "上一場比賽後，我們隊一舉躍升第一名。",
+        "focus_zh": "搭配 leapfrog into first place｜運動"
+      },
+      {
+        "en": "She leapfrogged two levels and became a director at 30.",
+        "zh": "她連跳兩級，三十歲就當上處長。",
+        "focus_zh": "義項 1｜職場"
+      },
+      {
+        "en": "The kids were playing leapfrog in the park.",
+        "zh": "孩子們在公園玩跳背遊戲。",
+        "focus_zh": "義項 2（名詞）｜生活"
+      },
+      {
+        "en": "Mobile payments helped the city leapfrog older banking systems.",
+        "zh": "行動支付讓這座城市跳過了舊式銀行系統。",
+        "focus_zh": "義項 1｜金融"
+      },
+      {
+        "en": "Leapfrogging is possible, but it still needs good infrastructure.",
+        "zh": "跨越式發展是可能的，但仍需要良好的基礎建設。",
+        "focus_zh": "詞形 leapfrogging｜時事"
+      },
+      {
+        "en": "Don't try to leapfrog the basics; learn the grammar first.",
+        "zh": "別想跳過基礎，先把文法學好。",
+        "focus_zh": "義項 1｜學習"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "過去式要重複 g",
+        "text_zh": "leapfrog 的過去式和進行式是 leapfrogged、leapfrogging，不寫 leapfroged。"
+      },
+      {
+        "title_zh": "可以直接接受詞",
+        "text_zh": "leapfrog 是及物動詞，直接說 leapfrog rivals；也常說 leapfrog over something，但不加 to。"
+      },
+      {
+        "title_zh": "不是「插隊」",
+        "text_zh": "jump the queue 是不守規矩插隊；leapfrog 多半是正面地快速超越或跳過舊階段。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：With cheap solar panels, some villages ______ the old power grid and went straight to clean energy.",
+      "options": [
+        "leapfrogged",
+        "lagged behind",
+        "leaped frog"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "跳過舊電網、直接用上乾淨能源，是「越級跳過」，用 leapfrogged。lagged behind 是「落後」，意思相反；leaped frog 不是英文說法。"
+    }
+  },
+  {
+    "id": 34,
+    "executive_english_id": 154,
+    "card_word": "commodity",
+    "word": "commodity",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "大宗商品；同質化的東西",
+    "pronunciation": {
+      "ipa_uk": "/kəˈmɒd.ə.ti/",
+      "ipa_us": "/kəˈmɑː.də.t̬i/",
+      "kk": "kəˈmɑdətɪ",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二音節 -mod-。英式母音 /ɒ/，美式 /ɑː/。美式 t 夾在母音之間常閃音化，聽起來像很輕的 d。字首 com- 弱讀 /kə/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：commodity（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/commodity"
+        },
+        {
+          "label": "Wiktionary：commodity（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/commodity"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "商品；大宗商品：可以買賣的原物料或產品，例如石油、小麥、黃金",
+        "en": "a substance or product that can be traded, especially a raw material such as oil, wheat or gold"
+      },
+      {
+        "pos": "noun",
+        "zh": "同質化的東西：到處都有、彼此差異很小，只能拚價格的產品或服務",
+        "en": "a product or service so widely available and similar that people choose mainly on price"
+      },
+      {
+        "pos": "noun",
+        "zh": "寶貴的東西（比喻，常搭配 precious、rare）",
+        "en": "something useful or valuable, e.g. time or trust"
+      }
+    ],
+    "etymology": {
+      "text_zh": "commodity 經中古英語 commoditee、英法語（Anglo-Norman）commoditee，來自拉丁文 commoditās「便利、合宜」。commoditās 來自 commodus「合適的、方便的」，由 com-「一起」和 modus「尺度、方式」組成，原意是「合乎尺度、剛剛好」。從「方便、有用的東西」引申成「可交易的貨物」。commodious「寬敞的」也來自 commodus。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：commodity（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/commodity"
+        },
+        {
+          "label": "Wiktionary：commodity（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/commodity"
+        },
+        {
+          "label": "Wiktionary：commodious（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/commodious"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。commodus = com- + modus 的拆法是在 Wiktionary 的 commodious 詞條核對的；commodity 詞條只以字源樹呈現，沒有逐層展開。commodity 進入英文的年代這次無法核對，所以不寫年代。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "commodity prices",
+        "zh": "大宗商品價格"
+      },
+      {
+        "phrase": "a precious / rare commodity",
+        "zh": "珍貴的／稀缺的東西"
+      },
+      {
+        "phrase": "become a commodity",
+        "zh": "變得同質化、只能拚價格"
+      },
+      {
+        "phrase": "commodity market / trading",
+        "zh": "大宗商品市場／交易"
+      },
+      {
+        "phrase": "the new commodity",
+        "zh": "新的大宗商品（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "commodity",
+        "pos": "noun",
+        "zh": "大宗商品；同質化的東西",
+        "ipa_uk": "/kəˈmɒd.ə.ti/",
+        "ipa_us": "/kəˈmɑː.də.t̬i/",
+        "note_zh": "複數 commodities"
+      },
+      {
+        "form": "commoditize",
+        "pos": "verb",
+        "zh": "使同質化",
+        "ipa_uk": "/kəˈmɒd.ɪ.taɪz/",
+        "ipa_us": "/kəˈmɑː.də.taɪz/",
+        "note_zh": "英式也拼 commoditise"
+      },
+      {
+        "form": "commoditization",
+        "pos": "noun",
+        "zh": "同質化",
+        "ipa_uk": "/kəˌmɒd.ɪ.taɪˈzeɪ.ʃən/",
+        "ipa_us": "/kəˌmɑː.də.t̬əˈzeɪ.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "commodious",
+        "pos": "adjective",
+        "zh": "寬敞的",
+        "ipa_uk": "/kəˈməʊ.di.əs/",
+        "ipa_us": "/kəˈmoʊ.di.əs/",
+        "note_zh": "同源，但意思不同"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "goods",
+        "zh": "貨物",
+        "diff_zh": "泛指商品，形式上是複數；commodity 偏指原物料或標準化商品。"
+      },
+      {
+        "word": "product",
+        "zh": "產品",
+        "diff_zh": "強調被製造出來、可以有品牌差異；commodity 則差異很小。"
+      },
+      {
+        "word": "staple",
+        "zh": "主要商品；必需品",
+        "diff_zh": "指日常必需的基本品，例如米、鹽。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "luxury",
+        "zh": "奢侈品",
+        "diff_zh": "稀少、有差異、價格高。"
+      },
+      {
+        "word": "differentiated product",
+        "zh": "差異化產品",
+        "diff_zh": "靠獨特之處而不是低價取勝。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-003-Q03",
+        "speech_id": "JH-2026-003",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "GTC 2026 Keynote",
+        "date": "2026-03-16",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.investing.com/news/transcripts/nvidia-at-gtc-2026-ai-expansion-and-strategic-partnerships-93CH-4564073",
+        "quote": "Tokens are the new commodity, and like all commodities, once it reaches an inflection, once it becomes mature or it becomes maturing, it will segment into different parts.",
+        "quote_zh": "Token 就是新的大宗商品；如同所有商品，一旦到達拐點、開始成熟，就會細分成不同層級。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Oil and wheat are two of the most traded commodities in the world.",
+        "zh": "石油和小麥是全球交易量最大的兩種大宗商品。",
+        "focus_zh": "義項 1｜財經"
+      },
+      {
+        "en": "Commodity prices rose sharply after the storm.",
+        "zh": "暴風過後，大宗商品價格大漲。",
+        "focus_zh": "搭配 commodity prices｜時事"
+      },
+      {
+        "en": "For busy parents, sleep is a precious commodity.",
+        "zh": "對忙碌的父母來說，睡眠是很珍貴的東西。",
+        "focus_zh": "義項 3｜搭配 a precious commodity｜生活"
+      },
+      {
+        "en": "Basic web hosting has become a commodity, so companies compete on price.",
+        "zh": "基本的網站代管已經同質化，業者只能拚價格。",
+        "focus_zh": "義項 2｜搭配 become a commodity｜科技"
+      },
+      {
+        "en": "We don't want our coffee to be seen as just another commodity.",
+        "zh": "我們不希望自家咖啡被看成隨處可得的普通商品。",
+        "focus_zh": "義項 2｜品牌行銷"
+      },
+      {
+        "en": "Cheap sensors have commoditized smart home devices.",
+        "zh": "便宜的感測器讓智慧家電變得同質化。",
+        "focus_zh": "詞形 commoditize｜科技"
+      },
+      {
+        "en": "She works on the commodity trading desk at a bank.",
+        "zh": "她在銀行的大宗商品交易部門工作。",
+        "focus_zh": "搭配 commodity trading｜職場"
+      },
+      {
+        "en": "Trust is a rare commodity in online reviews.",
+        "zh": "網路評價裡，可信度是稀缺的東西。",
+        "focus_zh": "義項 3｜搭配 a rare commodity｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "現代英文的 commodity 不是「便利」",
+        "text_zh": "雖然拉丁字源有「便利」的意思，現代英文說便利要用 convenience；commodity 是「商品」。"
+      },
+      {
+        "title_zh": "複數是 commodities",
+        "text_zh": "字尾 -y 前是子音，複數改成 -ies。"
+      },
+      {
+        "title_zh": "比喻義要加冠詞和形容詞",
+        "text_zh": "說時間很珍貴，要說 Time is a precious commodity；只說 Time is commodity 不自然。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：When every store sells nearly the same phone charger, the charger becomes a ______.",
+      "options": [
+        "commodity",
+        "commodious",
+        "comedy"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "產品到處都有、差異很小，就成了 commodity。commodious 是形容詞「寬敞的」；comedy 是「喜劇」，只是拼字像。"
+    }
+  },
+  {
+    "id": 35,
+    "executive_english_id": 160,
+    "card_word": "adoption",
+    "word": "adoption",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "採用；普及；收養",
+    "pronunciation": {
+      "ipa_uk": "/əˈdɒp.ʃən/",
+      "ipa_us": "/əˈdɑːp.ʃən/",
+      "kk": "əˈdɑpʃən",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二音節 -dop-。英式母音 /ɒ/，美式 /ɑː/。字首 a- 弱讀 /ə/，-tion 讀 /ʃən/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：adoption（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/adoption"
+        },
+        {
+          "label": "Wiktionary：adoption（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/adoption"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "採用、普及：開始使用新的產品、方法或技術",
+        "en": "the act of starting to use a new product, idea, method or technology"
+      },
+      {
+        "pos": "noun",
+        "zh": "收養：依法把別人的孩子接到家裡當自己的孩子養育",
+        "en": "the legal process of taking another person's child into your family as your own"
+      },
+      {
+        "pos": "noun",
+        "zh": "正式通過：提案、規定被正式接受",
+        "en": "the formal acceptance of a proposal, rule or plan"
+      }
+    ],
+    "etymology": {
+      "text_zh": "adoption 借自法語 adoption，源自拉丁文 adoptio，和動詞 adoptāre「收養、選定」相關；也可以看成 adopt 加名詞字尾 -ion。拉丁文 adoptāre 一般拆成 ad-「向」加 optāre「選擇」，字面是「選來歸給自己」，所以「收養孩子」和「採用新方法」都是「選定並接納」。option「選項」也和 optāre 有關。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：adoption（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/adoption"
+        },
+        {
+          "label": "Online Etymology Dictionary：adopt（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/adopt"
+        },
+        {
+          "label": "Wiktionary：adoption（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/adoption"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。Wiktionary 的 adoption 詞條只寫到「與 adoptāre 相關」，ad- + optāre 的拆法這次沒能在 Online Etymology Dictionary 逐頁核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "widespread / broad / mass adoption",
+        "zh": "廣泛的／大規模的普及"
+      },
+      {
+        "phrase": "the adoption of (a technology, policy…)",
+        "zh": "（某技術、政策……）的採用"
+      },
+      {
+        "phrase": "adoption rate",
+        "zh": "採用率"
+      },
+      {
+        "phrase": "speed up / drive adoption",
+        "zh": "加快／推動普及"
+      },
+      {
+        "phrase": "an adoption agency",
+        "zh": "收養機構"
+      },
+      {
+        "phrase": "for broad adoption",
+        "zh": "要大規模普及（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "adoption",
+        "pos": "noun",
+        "zh": "採用；收養",
+        "ipa_uk": "/əˈdɒp.ʃən/",
+        "ipa_us": "/əˈdɑːp.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "adopt",
+        "pos": "verb",
+        "zh": "採用；收養",
+        "ipa_uk": "/əˈdɒpt/",
+        "ipa_us": "/əˈdɑːpt/",
+        "note_zh": ""
+      },
+      {
+        "form": "adopted",
+        "pos": "adjective",
+        "zh": "被收養的；被採用的",
+        "ipa_uk": "/əˈdɒp.tɪd/",
+        "ipa_us": "/əˈdɑːp.tɪd/",
+        "note_zh": "adopted child 養子女"
+      },
+      {
+        "form": "adoptive",
+        "pos": "adjective",
+        "zh": "收養方的",
+        "ipa_uk": "/əˈdɒp.tɪv/",
+        "ipa_us": "/əˈdɑːp.tɪv/",
+        "note_zh": "adoptive parents 養父母"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "uptake",
+        "zh": "採用程度",
+        "diff_zh": "強調有多少人開始使用，常用在政策和產品數據。"
+      },
+      {
+        "word": "acceptance",
+        "zh": "接受",
+        "diff_zh": "心理上的接受，不一定實際開始使用。"
+      },
+      {
+        "word": "implementation",
+        "zh": "導入、實施",
+        "diff_zh": "強調把方法真正執行起來的過程。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "rejection",
+        "zh": "拒絕",
+        "diff_zh": "決定不用、不接受。"
+      },
+      {
+        "word": "abandonment",
+        "zh": "放棄",
+        "diff_zh": "原本在用，後來不用了。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-003-q03",
+        "speech_id": "SA-2026-003",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Squawk on the Street",
+        "date": "2026-07-09",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/07/09/cnbc-exclusive-transcript-openai-ceo-sam-altman-speaks-with-cnbcs-julia-boorstin-on-squawk-on-the-street-today.html",
+        "quote": "So, I think for broad adoption, getting well-understood safety at the level of when you get on an airplane, it's not going to crash. I think that's important.",
+        "quote_zh": "我認為要大規模普及，安全必須達到你登上飛機時那種被充分理解的程度——它不會墜毀。這很重要。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Cheaper prices helped speed up the adoption of electric scooters.",
+        "zh": "價格降低加快了電動機車的普及。",
+        "focus_zh": "義項 1｜搭配 the adoption of｜科技"
+      },
+      {
+        "en": "The app's adoption rate among teachers was higher than expected.",
+        "zh": "這款應用程式在老師之間的採用率比預期高。",
+        "focus_zh": "搭配 adoption rate｜教育"
+      },
+      {
+        "en": "Mass adoption won't happen until the product is easy to use.",
+        "zh": "產品要好用，才可能大規模普及。",
+        "focus_zh": "搭配 mass adoption｜商務"
+      },
+      {
+        "en": "They chose adoption after years of trying to have a baby.",
+        "zh": "試了多年想生孩子之後，他們選擇了收養。",
+        "focus_zh": "義項 2｜家庭"
+      },
+      {
+        "en": "The adoption agency checks every family carefully.",
+        "zh": "收養機構會仔細審核每個家庭。",
+        "focus_zh": "搭配 adoption agency｜社會"
+      },
+      {
+        "en": "The council voted for the adoption of the new parking rules.",
+        "zh": "議會投票通過了新的停車規定。",
+        "focus_zh": "義項 3｜時事"
+      },
+      {
+        "en": "Our company adopted a four-day week as a trial.",
+        "zh": "我們公司試行每週四天工作制。",
+        "focus_zh": "詞形 adopt｜職場"
+      },
+      {
+        "en": "My adoptive parents never hid my story from me.",
+        "zh": "我的養父母從沒向我隱瞞我的身世。",
+        "focus_zh": "詞形 adoptive｜家庭"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "adopt 和 adapt 不一樣",
+        "text_zh": "adopt 是「採用、收養」，名詞 adoption；adapt 是「適應、改編」，名詞 adaptation。兩個字只差一個母音，很容易寫錯。"
+      },
+      {
+        "title_zh": "adopted 和 adoptive 的方向相反",
+        "text_zh": "被收養的孩子是 adopted child；收養孩子的父母是 adoptive parents。"
+      },
+      {
+        "title_zh": "介系詞用 of",
+        "text_zh": "說「AI 的採用」是 the adoption of AI，不說 the adoption to AI。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Better safety features are key to the wider ______ of self-driving cars.",
+      "options": [
+        "adaptation",
+        "adoption",
+        "adoptive"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "「自駕車更廣泛的採用、普及」用 adoption。adaptation 是「適應、改編」；adoptive 是形容詞「收養方的」，詞性和意思都不對。"
+    }
+  },
+  {
+    "id": 36,
+    "executive_english_id": 178,
+    "card_word": "swashbuckling",
+    "word": "swashbuckling",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "敢衝敢闖的；帶點冒險豪氣的",
+    "pronunciation": {
+      "ipa_uk": "/ˈswɒʃˌbʌk.lɪŋ/",
+      "ipa_us": "/ˈswɑːʃˌbʌk.lɪŋ/",
+      "kk": "ˈswɑʃbʌklɪŋ",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "主重音在第一音節 swash-，-buck- 有次重音。英式 swash 讀 /swɒʃ/，美式 /swɑːʃ/。-ling 的 l 緊接在 k 後面，不要多加母音讀成 buck-e-ling。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：swashbuckling（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/swashbuckling"
+        },
+        {
+          "label": "Wiktionary：swashbuckling（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/swashbuckling"
+        },
+        {
+          "label": "Wiktionary：swashbuckler（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/swashbuckler"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "敢衝敢闖、帶冒險豪氣的（形容人或做事風格）",
+        "en": "bold, daring and adventurous, often in an exciting or showy way"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（電影、小說）劍客冒險類的、充滿刀光劍影的",
+        "en": "(of a film or story) full of exciting adventure and sword fights"
+      }
+    ],
+    "etymology": {
+      "text_zh": "Wiktionary 說 swashbuckling 是從 swashbuckler 逆構出來的，好像 swashbuckler 是 swashbuckle 加 -er 組成。swashbuckler 由 swash「猛擊、拍打」和 buckler「小圓盾」組成：拿劍拍打盾牌、虛張聲勢的人。後來在冒險故事裡，這個字指瀟灑的劍客英雄，swashbuckling 也就成了「豪氣冒險」的形容詞。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：swashbuckler（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/swashbuckler"
+        },
+        {
+          "label": "Wiktionary：swashbuckling（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/swashbuckling"
+        },
+        {
+          "label": "Wiktionary：swashbuckler（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/swashbuckler"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。Wiktionary 的 swashbuckling 與 swashbuckler 詞條都沒有列國際音標，這裡的英式與美式標音依劍橋詞典的標音方式整理，未逐頁核對；swashbuckler 從「逞兇的人」轉為「劍客英雄」的語意變化與年代，這次無法開啟 Online Etymology Dictionary 核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a swashbuckling hero / adventure",
+        "zh": "劍客英雄／冒險故事"
+      },
+      {
+        "phrase": "a swashbuckling style / approach",
+        "zh": "敢衝敢闖的作風"
+      },
+      {
+        "phrase": "a swashbuckling entrepreneur",
+        "zh": "敢衝敢闖的創業家"
+      },
+      {
+        "phrase": "a swashbuckling film",
+        "zh": "劍客冒險片"
+      },
+      {
+        "phrase": "be a little bit swashbuckling",
+        "zh": "帶點闖蕩冒險的豪氣（貝佐斯原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "swashbuckling",
+        "pos": "adjective",
+        "zh": "敢衝敢闖的；劍客冒險的",
+        "ipa_uk": "/ˈswɒʃˌbʌk.lɪŋ/",
+        "ipa_us": "/ˈswɑːʃˌbʌk.lɪŋ/",
+        "note_zh": ""
+      },
+      {
+        "form": "swashbuckler",
+        "pos": "noun",
+        "zh": "劍客英雄；敢衝的冒險家",
+        "ipa_uk": "/ˈswɒʃˌbʌk.lər/",
+        "ipa_us": "/ˈswɑːʃˌbʌk.lɚ/",
+        "note_zh": ""
+      },
+      {
+        "form": "swash",
+        "pos": "verb",
+        "zh": "猛擊；（水）拍濺",
+        "ipa_uk": "/swɒʃ/",
+        "ipa_us": "/swɑːʃ/",
+        "note_zh": ""
+      },
+      {
+        "form": "buckler",
+        "pos": "noun",
+        "zh": "小圓盾",
+        "ipa_uk": "/ˈbʌk.lər/",
+        "ipa_us": "/ˈbʌk.lɚ/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "daring",
+        "zh": "大膽的",
+        "diff_zh": "一般用法；swashbuckling 多了「瀟灑、帶戲劇感」的味道。"
+      },
+      {
+        "word": "adventurous",
+        "zh": "愛冒險的",
+        "diff_zh": "中性，形容喜歡嘗試新事物。"
+      },
+      {
+        "word": "dashing",
+        "zh": "瀟灑的",
+        "diff_zh": "強調外表與風度，不一定冒險。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "cautious",
+        "zh": "謹慎的",
+        "diff_zh": "做事小心、避免風險。"
+      },
+      {
+        "word": "timid",
+        "zh": "膽怯的",
+        "diff_zh": "不敢冒險，帶負面意味。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JB-2010-001-Q03",
+        "speech_id": "JB-2010-001",
+        "speaker": "jb",
+        "speaker_name": "Jeff Bezos",
+        "speaker_zh": "貝佐斯",
+        "event": "Princeton University 2010 Baccalaureate Address: We Are What We Choose",
+        "date": "2010-05-30",
+        "timestamp": "16:41",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "official_transcript",
+        "source_url": "https://www.youtube.com/watch?v=Duml1SHJqNE&t=1001s",
+        "quote": "Will you play it safe, or will you be a little bit swashbuckling?",
+        "quote_zh": "你會選擇穩穩求安全，還是帶點闖蕩冒險的豪氣？"
+      }
+    ],
+    "examples": [
+      {
+        "en": "He loved swashbuckling pirate movies as a kid.",
+        "zh": "他小時候很愛看海盜冒險電影。",
+        "focus_zh": "義項 2｜娛樂"
+      },
+      {
+        "en": "The swashbuckling hero jumped from the ship with his sword.",
+        "zh": "那位劍客英雄拿著劍從船上跳下。",
+        "focus_zh": "義項 2｜搭配 a swashbuckling hero｜文學"
+      },
+      {
+        "en": "Her swashbuckling style made the startup famous and a little risky.",
+        "zh": "她敢衝敢闖的作風讓新創出了名，也帶點風險。",
+        "focus_zh": "義項 1｜搭配 a swashbuckling style｜商務"
+      },
+      {
+        "en": "Investors like a swashbuckling founder until things go wrong.",
+        "zh": "投資人喜歡敢衝的創辦人，直到出問題為止。",
+        "focus_zh": "義項 1｜財經"
+      },
+      {
+        "en": "Our trip was less swashbuckling than we'd planned: it rained for days.",
+        "zh": "我們的旅行沒有原本計畫的那麼刺激：連下好幾天雨。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Every swashbuckler needs a loyal friend.",
+        "zh": "每個冒險英雄都需要一個忠心的朋友。",
+        "focus_zh": "詞形 swashbuckler｜文學"
+      },
+      {
+        "en": "The coach wanted a more swashbuckling attack in the second half.",
+        "zh": "教練希望下半場的進攻更大膽奔放。",
+        "focus_zh": "義項 1｜運動"
+      },
+      {
+        "en": "Sometimes a careful plan beats a swashbuckling one.",
+        "zh": "有時候謹慎的計畫勝過衝勁十足的計畫。",
+        "focus_zh": "義項 1｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "語氣誇張、帶戲劇感",
+        "text_zh": "swashbuckling 有冒險電影的畫面感，正式商業文件很少用；稱讚別人敢冒險，用 bold 或 daring 比較穩妥。"
+      },
+      {
+        "title_zh": "拼字是 swash + buckle",
+        "text_zh": "中間是 -buck-，不是 -bock-；結尾 -ling 前沒有 e。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The film is a ______ adventure full of pirates and sword fights.",
+      "options": [
+        "swashbuckling",
+        "swashbuckler",
+        "timid"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "a ______ adventure 需要形容詞，表示「劍客冒險類的」，用 swashbuckling。swashbuckler 是名詞「劍客英雄」；timid 是「膽怯的」，意思相反。"
+    }
+  },
+  {
+    "id": 37,
+    "executive_english_id": 221,
+    "card_word": "imperative",
+    "word": "imperative",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "極為必要的；迫切必要的",
+    "pronunciation": {
+      "ipa_uk": "/ɪmˈper.ə.tɪv/",
+      "ipa_us": "/ɪmˈper.ə.t̬ɪv/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -per-，不在 im-。中間的 a 弱讀 /ə/。美式 t 夾在母音之間常閃音化，聽起來像很輕的 d。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：imperative（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/imperative"
+        },
+        {
+          "label": "Wiktionary：imperative（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/imperative"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "極為必要的、刻不容緩的",
+        "en": "extremely important and needing to be done or dealt with immediately"
+      },
+      {
+        "pos": "noun",
+        "zh": "必須做的事；當務之急",
+        "en": "something that must be done; an urgent need"
+      },
+      {
+        "pos": "noun",
+        "zh": "（文法）祈使語氣、祈使句",
+        "en": "the form of a verb used for giving orders, e.g. \"Sit down.\""
+      }
+    ],
+    "etymology": {
+      "text_zh": "imperative 借自晚期拉丁文 imperātīvus「命令的」，來自動詞 imperāre「命令」。emperor「皇帝」、empire「帝國」也都和 imperāre 有關：皇帝就是「下命令的人」。從「命令式的」引申為「非做不可的」，文法上的「祈使語氣」也保留了「命令」的原意。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：imperative（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/imperative"
+        },
+        {
+          "label": "Wiktionary：imperative（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/imperative"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。Wiktionary 的 imperative 詞條只以字源樹呈現，imperāre 再往下怎麼拆，這次沒能在 Online Etymology Dictionary 逐頁核對，所以不寫；與 emperor、empire 同源是依一般字源說法，未逐頁核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "it is imperative that (someone do…)",
+        "zh": "（某人）務必……"
+      },
+      {
+        "phrase": "it is imperative to (do)",
+        "zh": "務必要（做）"
+      },
+      {
+        "phrase": "a moral / economic / strategic imperative",
+        "zh": "道德上的／經濟上的／戰略上的當務之急"
+      },
+      {
+        "phrase": "the imperative mood",
+        "zh": "祈使語氣"
+      },
+      {
+        "phrase": "imperative for (something)",
+        "zh": "對（某事）極為必要（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "imperative",
+        "pos": "adjective",
+        "zh": "極為必要的；祈使的",
+        "ipa_uk": "/ɪmˈper.ə.tɪv/",
+        "ipa_us": "/ɪmˈper.ə.t̬ɪv/",
+        "note_zh": "也可當名詞"
+      },
+      {
+        "form": "imperatively",
+        "pos": "adverb",
+        "zh": "命令式地；迫切地",
+        "ipa_uk": "/ɪmˈper.ə.tɪv.li/",
+        "ipa_us": "/ɪmˈper.ə.t̬ɪv.li/",
+        "note_zh": ""
+      },
+      {
+        "form": "imperial",
+        "pos": "adjective",
+        "zh": "帝國的；皇帝的",
+        "ipa_uk": "/ɪmˈpɪə.ri.əl/",
+        "ipa_us": "/ɪmˈpɪr.i.əl/",
+        "note_zh": "同源，意思不同"
+      },
+      {
+        "form": "empire",
+        "pos": "noun",
+        "zh": "帝國",
+        "ipa_uk": "/ˈem.paɪər/",
+        "ipa_us": "/ˈem.paɪr/",
+        "note_zh": "同源"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "essential",
+        "zh": "不可或缺的",
+        "diff_zh": "強調少了就不行；imperative 更強調緊迫、非立刻做不可。"
+      },
+      {
+        "word": "crucial",
+        "zh": "關鍵的",
+        "diff_zh": "強調決定成敗。"
+      },
+      {
+        "word": "urgent",
+        "zh": "緊急的",
+        "diff_zh": "強調時間上急迫，不一定最重要。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "optional",
+        "zh": "可選擇的",
+        "diff_zh": "做不做都可以。"
+      },
+      {
+        "word": "unnecessary",
+        "zh": "不必要的",
+        "diff_zh": "沒有需要。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-008-Q01",
+        "speech_id": "JH-2026-008",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+        "date": "2026-12-03",
+        "timestamp": "16:50",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "official_transcript",
+        "source_url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+        "quote": "America must win the global AI competition. This is imperative for our national security and our economic prosperity.",
+        "quote_zh": "美國必須贏得全球人工智慧競賽。這對我們的國家安全和經濟繁榮都極為必要。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It is imperative that every passenger wear a seat belt.",
+        "zh": "每位乘客都務必繫上安全帶。",
+        "focus_zh": "義項 1｜搭配 it is imperative that｜正式"
+      },
+      {
+        "en": "It's imperative to back up your files before the update.",
+        "zh": "更新之前一定要先備份檔案。",
+        "focus_zh": "搭配 it is imperative to｜科技"
+      },
+      {
+        "en": "Cutting costs has become an economic imperative for the airline.",
+        "zh": "削減成本已成為這家航空公司在經濟上的當務之急。",
+        "focus_zh": "義項 2｜搭配 an economic imperative｜商務"
+      },
+      {
+        "en": "Speed is imperative when a customer's account is hacked.",
+        "zh": "客戶帳號被盜時，處理速度至關重要。",
+        "focus_zh": "義項 1｜職場"
+      },
+      {
+        "en": "Doctors say early treatment is imperative for this illness.",
+        "zh": "醫生說這種病一定要及早治療。",
+        "focus_zh": "義項 1｜醫療"
+      },
+      {
+        "en": "\"Close the door\" is a sentence in the imperative.",
+        "zh": "「把門關上」是祈使句。",
+        "focus_zh": "義項 3｜文法"
+      },
+      {
+        "en": "Protecting children online is a moral imperative.",
+        "zh": "在網路上保護兒童是道德上的責任。",
+        "focus_zh": "搭配 a moral imperative｜社會"
+      },
+      {
+        "en": "For a small team, staying focused is imperative.",
+        "zh": "對小團隊來說，保持專注是必要的。",
+        "focus_zh": "義項 1｜中性"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "it is imperative that 後面用原形動詞",
+        "text_zh": "正式寫法是 It is imperative that he be on time、that she submit the form，動詞不加 -s、不用 is；英式口語也可用 should be。"
+      },
+      {
+        "title_zh": "不要和 imperial 混淆",
+        "text_zh": "imperial 是「帝國的、皇帝的」，兩個字同源但意思完全不同。"
+      },
+      {
+        "title_zh": "不直接形容人",
+        "text_zh": "不說 He is imperative。要說某人必須做某事，用 It is imperative for him to…。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：It is ______ that we finish the safety check before the plane takes off.",
+      "options": [
+        "imperative",
+        "imperial",
+        "imperatively"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "It is ______ that… 需要形容詞，表示「務必、極為必要」，用 imperative。imperial 是「帝國的」；imperatively 是副詞，放在這裡文法不對。"
+    }
+  },
+  {
+    "id": 38,
+    "executive_english_id": 103,
+    "card_word": "audacious",
+    "word": "audacious",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "大膽的；無畏的",
+    "pronunciation": {
+      "ipa_uk": "/ɔːˈdeɪ.ʃəs/",
+      "ipa_us": "/ɑːˈdeɪ.ʃəs/",
+      "kk": "ɑˈdeʃəs",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二音節 -da-，讀 /deɪ/。字首 au- 英式讀 /ɔː/；美式讀 /ɔː/ 或 /ɑː/（Wiktionary 兩種都列）。-cious 讀 /ʃəs/。名詞 audacity 重音也在第二音節，但母音變成 /æ/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：audacious（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/audacious"
+        },
+        {
+          "label": "Wiktionary：audacious（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/audacious"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "大膽的、敢冒險的（正面：有勇氣、出人意料）",
+        "en": "showing a willingness to take risks or do something bold and surprising"
+      },
+      {
+        "pos": "adjective",
+        "zh": "大膽無禮的；厚顏的（負面）",
+        "en": "showing a shocking lack of respect"
+      }
+    ],
+    "etymology": {
+      "text_zh": "Wiktionary 說 audacious 在 16 世紀由拉丁文 audācia「大膽」加上字尾 -ious 構成，可能受中古法語 audacieux 影響。audācia 來自 audāx「大膽的」，再來自 audēre「敢於」。名詞 audacity 也來自同一個字根。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：audacious（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/audacious"
+        },
+        {
+          "label": "Wiktionary：audacious（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/audacious"
+        },
+        {
+          "label": "Wiktionary：audacity（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/audacity"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。「16 世紀」依 Wiktionary 詞條；確切的最早使用年份這次無法開啟 Online Etymology Dictionary 核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "an audacious plan / goal / move",
+        "zh": "大膽的計畫／目標／舉動"
+      },
+      {
+        "phrase": "an audacious bid / attempt",
+        "zh": "大膽的出價／嘗試"
+      },
+      {
+        "phrase": "have the audacity to (do)",
+        "zh": "竟敢（做）（名詞 audacity，常帶貶義）"
+      },
+      {
+        "phrase": "an audacious claim",
+        "zh": "大膽（甚至厚顏）的說法"
+      },
+      {
+        "phrase": "an audacious question",
+        "zh": "大膽的問題（皮查伊原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "audacious",
+        "pos": "adjective",
+        "zh": "大膽的",
+        "ipa_uk": "/ɔːˈdeɪ.ʃəs/",
+        "ipa_us": "/ɑːˈdeɪ.ʃəs/",
+        "note_zh": ""
+      },
+      {
+        "form": "audacity",
+        "pos": "noun",
+        "zh": "大膽；厚顏",
+        "ipa_uk": "/ɔːˈdæs.ə.ti/",
+        "ipa_us": "/ɑːˈdæs.ə.t̬i/",
+        "note_zh": "have the audacity to 竟敢"
+      },
+      {
+        "form": "audaciously",
+        "pos": "adverb",
+        "zh": "大膽地",
+        "ipa_uk": "/ɔːˈdeɪ.ʃəs.li/",
+        "ipa_us": "/ɑːˈdeɪ.ʃəs.li/",
+        "note_zh": ""
+      },
+      {
+        "form": "audaciousness",
+        "pos": "noun",
+        "zh": "大膽",
+        "ipa_uk": "/ɔːˈdeɪ.ʃəs.nəs/",
+        "ipa_us": "/ɑːˈdeɪ.ʃəs.nəs/",
+        "note_zh": "比 audacity 少用"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "bold",
+        "zh": "大膽的",
+        "diff_zh": "一般用法；audacious 更誇張、更令人吃驚。"
+      },
+      {
+        "word": "daring",
+        "zh": "敢冒險的",
+        "diff_zh": "強調不怕危險；audacious 常帶「出人意料」。"
+      },
+      {
+        "word": "brazen",
+        "zh": "厚顏無恥的",
+        "diff_zh": "只有負面意思。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "timid",
+        "zh": "膽怯的",
+        "diff_zh": "不敢冒險。"
+      },
+      {
+        "word": "cautious",
+        "zh": "謹慎的",
+        "diff_zh": "做事小心、避免風險。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2026-001-q07",
+        "speech_id": "SP-2026-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "AI Impact Summit 2026",
+        "date": "2026-02-19",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": "official_transcript",
+        "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+        "quote": "Demis Hassabis and his team at Google DeepMind asked an audacious question: \"how could we use AI to solve this?\"",
+        "quote_zh": "Demis Hassabis 和他在 Google DeepMind 的團隊問了一個大膽的問題：「我們可以怎麼用 AI 解決這件事？」"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Landing on the moon was an audacious goal in the 1960s.",
+        "zh": "在 1960 年代，登陸月球是個大膽的目標。",
+        "focus_zh": "義項 1｜搭配 an audacious goal｜歷史"
+      },
+      {
+        "en": "The startup made an audacious bid to buy its biggest rival.",
+        "zh": "那家新創大膽出價，想收購最大的競爭對手。",
+        "focus_zh": "搭配 an audacious bid｜商務"
+      },
+      {
+        "en": "Quitting her job to sail around the world was an audacious move.",
+        "zh": "辭職去環遊世界航海，是個很大膽的決定。",
+        "focus_zh": "搭配 an audacious move｜生活"
+      },
+      {
+        "en": "He had the audacity to ask for a raise on his first day.",
+        "zh": "他第一天上班就敢要求加薪。",
+        "focus_zh": "詞形 audacity｜搭配 have the audacity to｜職場"
+      },
+      {
+        "en": "The thief's audacious escape was all over the news.",
+        "zh": "那名小偷大膽的脫逃登上各大新聞。",
+        "focus_zh": "義項 1｜時事"
+      },
+      {
+        "en": "Some called the claim audacious; others called it dishonest.",
+        "zh": "有人說這個說法很大膽，有人說它不誠實。",
+        "focus_zh": "義項 2｜中性"
+      },
+      {
+        "en": "Set one audacious goal for the year and break it into small steps.",
+        "zh": "為今年設定一個大膽目標，再拆成小步驟。",
+        "focus_zh": "義項 1｜自我成長"
+      },
+      {
+        "en": "The architect audaciously put a park on the roof.",
+        "zh": "建築師大膽地把公園蓋在屋頂上。",
+        "focus_zh": "詞形 audaciously｜設計"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "褒貶要看語境",
+        "text_zh": "an audacious plan 多半是稱讚「有膽識」；have the audacity to 多半是說人「竟敢、臉皮厚」。"
+      },
+      {
+        "title_zh": "拼字與名詞",
+        "text_zh": "形容詞拼 audacious（-cious），不寫 audatious；名詞是 audacity，不是 audaciousity。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Sending a tiny team to climb the mountain in winter was an ______ plan, but it worked.",
+      "options": [
+        "audacious",
+        "audacity",
+        "audible"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "an ______ plan 需要形容詞「大膽的」，用 audacious。audacity 是名詞；audible 是「聽得見的」，只是拼字像。"
+    }
+  },
+  {
+    "id": 39,
+    "executive_english_id": 272,
+    "card_word": "superhuman",
+    "word": "superhuman",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "超乎常人的；超越人類水準的",
+    "pronunciation": {
+      "ipa_uk": "/ˌsuː.pəˈhjuː.mən/",
+      "ipa_us": "/ˌsuː.pɚˈhjuː.mən/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在第三音節 -hu-，super- 有次重音。英式 -per- 讀 /pə/，美式捲舌 /pɚ/。-hu- 讀 /hjuː/，和 human 一樣。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：superhuman（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/superhuman"
+        },
+        {
+          "label": "Wiktionary：superhuman（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/superhuman"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "超乎常人的：力量、能力或努力遠遠超過一般人",
+        "en": "having much greater power, skill or ability than a normal human"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（機器、AI）超越人類水準的：在某項任務上表現比人更好",
+        "en": "(of a machine or AI) performing a task better than humans can"
+      }
+    ],
+    "etymology": {
+      "text_zh": "Wiktionary 說 superhuman 借自中世紀拉丁文 superhūmānus，也可以拆成字首 super-「在上、超過」加上 human「人類」。super- 來自拉丁文 super「在……之上」；human 經法語來自拉丁文 hūmānus。字面就是「超過人類的」。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：superhuman（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/superhuman"
+        },
+        {
+          "label": "Wiktionary：superhuman（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/superhuman"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。Wiktionary 的 superhuman 詞條只有錄音、沒有列國際音標，這裡的標音依劍橋詞典的標音方式整理，未逐頁核對；superhuman 進入英文的年代這次無法開啟 Online Etymology Dictionary 核對，所以不寫。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "superhuman strength / effort",
+        "zh": "超乎常人的力氣／努力"
+      },
+      {
+        "phrase": "superhuman ability / performance",
+        "zh": "超越常人的能力／表現"
+      },
+      {
+        "phrase": "reach superhuman levels",
+        "zh": "達到超越人類的水準"
+      },
+      {
+        "phrase": "superhuman AI",
+        "zh": "超越人類的 AI"
+      },
+      {
+        "phrase": "getting superhuman in many of their capabilities",
+        "zh": "在許多能力上變得超越人類（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "superhuman",
+        "pos": "adjective",
+        "zh": "超乎常人的",
+        "ipa_uk": "/ˌsuː.pəˈhjuː.mən/",
+        "ipa_us": "/ˌsuː.pɚˈhjuː.mən/",
+        "note_zh": ""
+      },
+      {
+        "form": "human",
+        "pos": "adjective",
+        "zh": "人類的；人性的",
+        "ipa_uk": "/ˈhjuː.mən/",
+        "ipa_us": "/ˈhjuː.mən/",
+        "note_zh": "也可當名詞「人」"
+      },
+      {
+        "form": "superhero",
+        "pos": "noun",
+        "zh": "超級英雄",
+        "ipa_uk": "/ˈsuː.pəˌhɪə.rəʊ/",
+        "ipa_us": "/ˈsuː.pɚˌhɪr.oʊ/",
+        "note_zh": "同字首 super-"
+      },
+      {
+        "form": "superintelligence",
+        "pos": "noun",
+        "zh": "超級智慧",
+        "ipa_uk": "/ˌsuː.pər.ɪnˈtel.ɪ.dʒəns/",
+        "ipa_us": "/ˌsuː.pɚ.ɪnˈtel.ə.dʒəns/",
+        "note_zh": "同字首；名人詞彙也收錄"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "extraordinary",
+        "zh": "非凡的",
+        "diff_zh": "泛指「不尋常」，不一定超過人類極限。"
+      },
+      {
+        "word": "exceptional",
+        "zh": "傑出的",
+        "diff_zh": "在人類之中特別突出，仍在人類範圍內。"
+      },
+      {
+        "word": "godlike",
+        "zh": "神一般的",
+        "diff_zh": "更誇張，常帶文學或諷刺意味。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "ordinary",
+        "zh": "普通的",
+        "diff_zh": "一般人的水準。"
+      },
+      {
+        "word": "subhuman",
+        "zh": "低於人類水準的",
+        "diff_zh": "常帶強烈貶義，形容人時要非常小心。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-006-Q03",
+        "speech_id": "SA-2026-006",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "Axios Interview",
+        "date": "2026-09-03",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.axios.com/2026/09/03/axios-interview-sam-altmans-sobering-siren",
+        "quote": "These models are getting superhuman in many of their capabilities, and we are just sailing in unknown waters.",
+        "quote_zh": "這些模型在許多能力上正變得超人類，而我們正航行在未知水域。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It took superhuman effort to finish the report overnight.",
+        "zh": "一夜之間完成報告，需要超乎常人的努力。",
+        "focus_zh": "搭配 superhuman effort｜職場"
+      },
+      {
+        "en": "The mother found superhuman strength to lift the fallen shelf.",
+        "zh": "那位媽媽爆發出超乎常人的力氣，抬起倒下的架子。",
+        "focus_zh": "搭配 superhuman strength｜新聞"
+      },
+      {
+        "en": "Chess programs reached superhuman levels many years ago.",
+        "zh": "西洋棋程式很多年前就達到超越人類的水準。",
+        "focus_zh": "義項 2｜搭配 reach superhuman levels｜科技"
+      },
+      {
+        "en": "Nobody expects you to be superhuman; take a break.",
+        "zh": "沒人要求你當超人，休息一下吧。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Her memory for names seems almost superhuman.",
+        "zh": "她記人名的能力簡直超乎常人。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Some experts worry about superhuman AI that people can't control.",
+        "zh": "有些專家擔心出現人類無法控制、超越人類的 AI。",
+        "focus_zh": "搭配 superhuman AI｜時事"
+      },
+      {
+        "en": "Marathon runners can look superhuman, but they train for years.",
+        "zh": "馬拉松選手看起來像超人，但他們是苦練多年。",
+        "focus_zh": "義項 1｜運動"
+      },
+      {
+        "en": "Kids love superheroes because they do superhuman things.",
+        "zh": "小孩喜歡超級英雄，因為他們會做超乎常人的事。",
+        "focus_zh": "相關字 superhero｜生活"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "主要是形容詞，不是「超人」",
+        "text_zh": "漫畫裡的「超人」是 Superman；superhuman 主要當形容詞，說人像超人可用 Nobody is superhuman。"
+      },
+      {
+        "title_zh": "連寫成一個字",
+        "text_zh": "寫 superhuman，不要拆成 super human。"
+      },
+      {
+        "title_zh": "AI 語境的介系詞",
+        "text_zh": "說 AI 在某方面超越人類，常用 superhuman at chess 或 superhuman in many capabilities。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Lifting a car with your bare hands would take ______ strength.",
+      "options": [
+        "superhuman",
+        "Superman",
+        "superhero"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "______ strength 需要形容詞「超乎常人的」，用 superhuman。Superman 是漫畫角色名；superhero 是名詞「超級英雄」。"
+    }
+  },
+  {
+    "id": 40,
+    "executive_english_id": 135,
+    "card_word": "fungible",
+    "word": "fungible",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "可替代的；可互換的；通用的",
+    "pronunciation": {
+      "ipa_uk": "/ˈfʌn.dʒɪ.bəl/",
+      "ipa_us": "/ˈfʌn.dʒə.bəl/",
+      "kk": "ˈfʌndʒɪbəl",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第一音節 fun-。g 讀 /dʒ/（像 judge 的 j），不是硬音 /ɡ/。-ible 弱讀，Wiktionary 英美都標作 /ˈfʌndʒɪbəl/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：fungible（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/fungible"
+        },
+        {
+          "label": "Wiktionary：fungible（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/fungible"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "可替代的、可互換的：同類的東西價值相同，可以一對一交換（原為法律、金融用語）",
+        "en": "(of goods, money or assets) able to be replaced by another identical item of the same value"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（延伸）通用的、可靈活調度的：同一種資源能用在許多不同用途",
+        "en": "able to be used flexibly for many different purposes"
+      }
+    ],
+    "etymology": {
+      "text_zh": "Wiktionary（並引 Online Etymology Dictionary）說 fungible 在 1765 年當名詞、1818 年當形容詞開始使用，借自中世紀拉丁文 fungibilis，由拉丁文 fungī（fungor）「履行、執行職責」加上 -ible「能夠」組成。它原本是法律術語，可追溯到羅馬法的 res fungibiles「可替代之物」：借一袋米，可以用另一袋同樣的米來「履行」償還。function「功能」也來自 fungī。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：fungible（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/fungible"
+        },
+        {
+          "label": "Wiktionary：fungible（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/fungible"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。1765 年與 1818 年這兩個年份是從 Wiktionary 轉引 Online Etymology Dictionary 的說法，本環境無法直接開啟 Online Etymology Dictionary 核對；function 同源是依一般字源說法，未逐頁核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "fungible goods / assets",
+        "zh": "可互換的商品／資產"
+      },
+      {
+        "phrase": "fully / highly fungible",
+        "zh": "完全／高度可互換"
+      },
+      {
+        "phrase": "fungible across (uses, projects)",
+        "zh": "可在（各用途、各專案）之間靈活調度"
+      },
+      {
+        "phrase": "money is fungible",
+        "zh": "錢是可互換的"
+      },
+      {
+        "phrase": "non-fungible token (NFT)",
+        "zh": "非同質化代幣"
+      },
+      {
+        "phrase": "We are fungible, meaning that…",
+        "zh": "我們是可互換的，意思是……（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "fungible",
+        "pos": "adjective",
+        "zh": "可互換的",
+        "ipa_uk": "/ˈfʌn.dʒɪ.bəl/",
+        "ipa_us": "/ˈfʌn.dʒə.bəl/",
+        "note_zh": ""
+      },
+      {
+        "form": "fungibility",
+        "pos": "noun",
+        "zh": "可替代性",
+        "ipa_uk": "/ˌfʌn.dʒɪˈbɪl.ə.ti/",
+        "ipa_us": "/ˌfʌn.dʒəˈbɪl.ə.t̬i/",
+        "note_zh": ""
+      },
+      {
+        "form": "non-fungible",
+        "pos": "adjective",
+        "zh": "不可互換的；非同質化的",
+        "ipa_uk": "/ˌnɒnˈfʌn.dʒɪ.bəl/",
+        "ipa_us": "/ˌnɑːnˈfʌn.dʒə.bəl/",
+        "note_zh": ""
+      },
+      {
+        "form": "function",
+        "pos": "noun",
+        "zh": "功能",
+        "ipa_uk": "/ˈfʌŋk.ʃən/",
+        "ipa_us": "/ˈfʌŋk.ʃən/",
+        "note_zh": "同源字"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "interchangeable",
+        "zh": "可互換的",
+        "diff_zh": "日常用字；fungible 偏金融、法律、經濟語境。"
+      },
+      {
+        "word": "replaceable",
+        "zh": "可取代的",
+        "diff_zh": "強調能被換掉，常帶「不重要」的意味。"
+      },
+      {
+        "word": "versatile",
+        "zh": "用途廣的",
+        "diff_zh": "對應義項 2，強調多才多藝，不涉及「等值交換」。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "unique",
+        "zh": "獨一無二的",
+        "diff_zh": "沒有東西可以代替。"
+      },
+      {
+        "word": "non-fungible",
+        "zh": "非同質化的",
+        "diff_zh": "每一個都有自己的特徵，不能一對一交換。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-006-Q02",
+        "speech_id": "JH-2026-006",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "CNBC Mad Money Interview",
+        "date": "2026-08-26",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/08/26/cnbc-transcript-nvidia-founder-ceo-jensen-huang-speaks-with-cnbcs-jim-cramer-on-mad-money-today.html",
+        "quote": "We are fungible, meaning that you can use Nvidia across the entire life cycle of AI, from data processing, pre-training, post-training, all the way to deploying the AI agents. ... We literally run every single model. We're the only company that I know that runs every single frontier model, every closed model, every open model.",
+        "quote_zh": "我們是可互換的：你可以在人工智慧全生命週期用輝達——從資料處理、預訓練、後訓練一路到部署代理人。……我們幾乎跑每一個模型；就我所知，我們是唯一能跑每一個前沿、封閉與開源模型的公司。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Money is fungible: a dollar from savings spends the same as a dollar from a gift.",
+        "zh": "錢是可互換的：存款的一塊錢和別人送的一塊錢，花起來都一樣。",
+        "focus_zh": "義項 1｜搭配 money is fungible｜理財"
+      },
+      {
+        "en": "Gold bars of the same weight and purity are fungible.",
+        "zh": "同重量、同純度的金條可以互相替代。",
+        "focus_zh": "義項 1｜金融"
+      },
+      {
+        "en": "A concert ticket for a specific seat isn't really fungible.",
+        "zh": "指定座位的演唱會門票並不是真正可以互換的。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Each NFT is a non-fungible token with its own record.",
+        "zh": "每個 NFT 都是有獨立紀錄的非同質化代幣。",
+        "focus_zh": "詞形 non-fungible｜科技"
+      },
+      {
+        "en": "Our engineers are fungible across projects, so we can move fast.",
+        "zh": "我們的工程師可以在各專案之間靈活調度，所以行動很快。",
+        "focus_zh": "義項 2｜搭配 fungible across｜職場"
+      },
+      {
+        "en": "Treating people as fungible can hurt team morale.",
+        "zh": "把人當成可以隨意替換的零件，會傷害團隊士氣。",
+        "focus_zh": "義項 1｜管理"
+      },
+      {
+        "en": "Cloud servers are highly fungible: if one fails, another takes over.",
+        "zh": "雲端伺服器高度可互換：一台故障，另一台就接手。",
+        "focus_zh": "搭配 highly fungible｜科技"
+      },
+      {
+        "en": "The fungibility of oil makes it easy to trade worldwide.",
+        "zh": "石油的可替代性讓它很容易在全球交易。",
+        "focus_zh": "詞形 fungibility｜財經"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "和 fungus（真菌）無關",
+        "text_zh": "拼字很像，但 fungible 來自拉丁文 fungī「履行」，和 fungus、fungal 沒有關係。"
+      },
+      {
+        "title_zh": "g 讀 /dʒ/",
+        "text_zh": "讀 /ˈfʌn.dʒɪ.bəl/，不要讀成硬音 g 的 fun-gi-ble。"
+      },
+      {
+        "title_zh": "說人 fungible 可能失禮",
+        "text_zh": "形容員工「可互換」常聽起來像「隨時可以被取代」；稱讚人能做很多事，用 versatile 比較好。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Because one share of the same stock is exactly like another, shares are said to be ______.",
+      "options": [
+        "fungible",
+        "fungal",
+        "unique"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "每一股都一樣、可以一對一交換，就是 fungible。fungal 是「真菌的」，只是拼字像；unique 是「獨一無二的」，意思相反。"
+    }
+  },
+  {
+    "id": 41,
+    "executive_english_id": 264,
+    "card_word": "irrationality",
+    "word": "irrationality",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "非理性；不合理",
+    "pronunciation": {
+      "ipa_uk": "/ɪˌræʃ.ənˈæl.ə.ti/",
+      "ipa_us": "/ɪˌræʃ.əˈnæl.ə.t̬i/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在第四音節 -nal-，第二音節 -ra- 有次重音。ra 讀 /ræʃ/，a 是嘴巴張大的 /æ/。開頭 ir- 雖然拼兩個 r，只讀一個 /r/。美式 t 夾在母音之間常閃音化。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：irrationality（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/irrationality"
+        },
+        {
+          "label": "Wiktionary：irrationality（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/irrationality"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "非理性：不是根據理由或事實的想法或行為",
+        "en": "thinking or behaviour that is not based on reason or facts"
+      },
+      {
+        "pos": "noun",
+        "zh": "（市場、經濟）非理性現象：價格或行為被情緒帶動、脫離基本面",
+        "en": "in markets, behaviour or prices driven by emotion rather than facts"
+      }
+    ],
+    "etymology": {
+      "text_zh": "Wiktionary 說 irrationality 是 irrational 加名詞字尾 -ity，也可以看成 ir- 加 rationality。irrational 來自拉丁文 irratiōnālis：ir- 是否定字首 in- 在 r 前面的變體，ratiōnālis 是「有理性的」，再來自 ratio「計算、理由」。reason（理由）和 ratio（比率）也都和 ratio 有關。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：irrational（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/irrational"
+        },
+        {
+          "label": "Wiktionary：irrationality（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/irrationality"
+        },
+        {
+          "label": "Wiktionary：irrational（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/irrational"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。Wiktionary 的 irrationality 詞條只列美式標音，英式標音依劍橋詞典的標音方式整理，未逐頁核對；reason 與 ratio 同源是依一般字源說法，這次沒能在 Online Etymology Dictionary 逐頁核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "elements of irrationality",
+        "zh": "非理性的成分（皮查伊原句的用法）"
+      },
+      {
+        "phrase": "market irrationality",
+        "zh": "市場的非理性"
+      },
+      {
+        "phrase": "a moment of irrationality",
+        "zh": "一時的不理性"
+      },
+      {
+        "phrase": "human irrationality",
+        "zh": "人性中的非理性"
+      },
+      {
+        "phrase": "irrational exuberance",
+        "zh": "非理性繁榮（市場用語）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "irrationality",
+        "pos": "noun",
+        "zh": "非理性",
+        "ipa_uk": "/ɪˌræʃ.ənˈæl.ə.ti/",
+        "ipa_us": "/ɪˌræʃ.əˈnæl.ə.t̬i/",
+        "note_zh": ""
+      },
+      {
+        "form": "irrational",
+        "pos": "adjective",
+        "zh": "不理性的",
+        "ipa_uk": "/ɪˈræʃ.ən.əl/",
+        "ipa_us": "/ɪˈræʃ.ən.əl/",
+        "note_zh": ""
+      },
+      {
+        "form": "irrationally",
+        "pos": "adverb",
+        "zh": "不理性地",
+        "ipa_uk": "/ɪˈræʃ.ən.əl.i/",
+        "ipa_us": "/ɪˈræʃ.ən.əl.i/",
+        "note_zh": ""
+      },
+      {
+        "form": "rational",
+        "pos": "adjective",
+        "zh": "理性的",
+        "ipa_uk": "/ˈræʃ.ən.əl/",
+        "ipa_us": "/ˈræʃ.ən.əl/",
+        "note_zh": "反義的字根"
+      },
+      {
+        "form": "rationality",
+        "pos": "noun",
+        "zh": "理性",
+        "ipa_uk": "/ˌræʃ.ənˈæl.ə.ti/",
+        "ipa_us": "/ˌræʃ.əˈnæl.ə.t̬i/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "unreason",
+        "zh": "不講理",
+        "diff_zh": "書面、文學用語。"
+      },
+      {
+        "word": "absurdity",
+        "zh": "荒謬",
+        "diff_zh": "強調可笑、說不通。"
+      },
+      {
+        "word": "illogicality",
+        "zh": "不合邏輯",
+        "diff_zh": "強調推理出錯；irrationality 更常指被情緒帶著走。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "rationality",
+        "zh": "理性",
+        "diff_zh": "根據理由與事實判斷。"
+      },
+      {
+        "word": "reason",
+        "zh": "理智",
+        "diff_zh": "思考、判斷的能力。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2025-002-q03",
+        "speech_id": "SP-2025-002",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "BBC The Interview",
+        "date": "2025-11-23",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.bbc.co.uk/news/articles/cwy7vrd8k4eo",
+        "quote": "I expect AI to be the same. So I think it's both rational and there are elements of irrationality through a moment like this.",
+        "quote_zh": "我預期人工智慧也會如此。所以我認為這一刻既理性，也有非理性的成分。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "There's a lot of irrationality in how we spend money when we're stressed.",
+        "zh": "壓力大時，我們花錢的方式常常很不理性。",
+        "focus_zh": "義項 1｜理財"
+      },
+      {
+        "en": "Fear of flying is a common irrationality: driving is far more dangerous.",
+        "zh": "怕坐飛機是很常見的非理性恐懼：開車其實危險多了。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Economists study market irrationality during bubbles.",
+        "zh": "經濟學家研究泡沫期間的市場非理性。",
+        "focus_zh": "義項 2｜搭配 market irrationality｜財經"
+      },
+      {
+        "en": "In a moment of irrationality, I bought three pairs of the same shoes.",
+        "zh": "一時衝動，我買了三雙一模一樣的鞋。",
+        "focus_zh": "搭配 a moment of irrationality｜口語"
+      },
+      {
+        "en": "Good design accepts human irrationality instead of fighting it.",
+        "zh": "好的設計接受人性中的非理性，而不是和它對抗。",
+        "focus_zh": "搭配 human irrationality｜設計"
+      },
+      {
+        "en": "It's irrational to check your phone every two minutes.",
+        "zh": "每兩分鐘就看一次手機是不理性的。",
+        "focus_zh": "詞形 irrational｜生活"
+      },
+      {
+        "en": "Try to make the decision rationally, not when you're angry.",
+        "zh": "試著理性地做決定，不要在生氣時做。",
+        "focus_zh": "相關字 rationally｜職場"
+      },
+      {
+        "en": "Prices kept rising, and analysts warned of irrational exuberance.",
+        "zh": "價格一路上漲，分析師警告這是非理性繁榮。",
+        "focus_zh": "搭配 irrational exuberance｜財經"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "拼字有兩個 r",
+        "text_zh": "irrational、irrationality 是 ir- 加 rational，所以有兩個 r，不寫 irational。"
+      },
+      {
+        "title_zh": "不理性不等於有情緒",
+        "text_zh": "有情緒不一定不理性；irrationality 指缺乏理由、違反事實的判斷。說人「很情緒化」用 emotional。"
+      },
+      {
+        "title_zh": "可數與不可數",
+        "text_zh": "泛指「非理性」時不可數（There is irrationality in…）；指某一種不理性的想法時可以說 an irrationality。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Buying a stock only because everyone else is buying it shows a kind of ______.",
+      "options": [
+        "rationality",
+        "irrationality",
+        "irritation"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "只因為別人買就跟著買，不是根據事實判斷，是 irrationality。rationality 是「理性」，意思相反；irritation 是「惱怒」，只是拼字像。"
+    }
+  },
+  {
+    "id": 42,
+    "executive_english_id": 282,
+    "card_word": "privilege",
+    "word": "privilege",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "榮幸；特權；特殊的機會",
+    "pronunciation": {
+      "ipa_uk": "/ˈprɪv.əl.ɪdʒ/",
+      "ipa_us": "/ˈprɪv.əl.ɪdʒ/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 priv-。中間的母音很弱，口語常幾乎省略，聽起來像兩個音節 PRIV-lij（Wiktionary 也列 /ˈprɪv.lɪdʒ/）。結尾 -lege 讀 /lɪdʒ/，不是 /liːdʒ/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：privilege（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/privilege"
+        },
+        {
+          "label": "Wiktionary：privilege（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/privilege"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "榮幸：讓人覺得幸運、光榮的特殊機會",
+        "en": "a special opportunity to do something that makes you feel lucky or honoured"
+      },
+      {
+        "pos": "noun",
+        "zh": "特權、特殊待遇：只有特定的人或團體才有的權利或好處",
+        "en": "a special right or advantage that only one person or group has"
+      },
+      {
+        "pos": "noun",
+        "zh": "（不可數）優勢地位：因財富、出身等帶來的社會優勢",
+        "en": "the advantages that wealth, background or social class can bring"
+      }
+    ],
+    "etymology": {
+      "text_zh": "privilege 經中古英語、英法語與古法語 privilege，來自拉丁文 prīvilēgium「針對（或有利於）某個人的法令」，由 prīvus「個人的、私人的」加 lēx（字幹 lēg-）「法律」組成。字面是「只為一個人訂的法」，所以有「特權」的意思，後來也用來說「難得的榮幸」。Wiktionary 也提到它取代了古英語的 frēols。private「私人的」、legal「法律的」分別和兩個字根有關。",
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary：privilege（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/privilege"
+        },
+        {
+          "label": "Wiktionary：privilege（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/privilege"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 與 Online Etymology Dictionary 兩個網站對本環境的自動讀取都回應 HTTP 403，沒能當天逐頁開啟；國際音標依劍橋詞典的標音方式整理，並以 Wiktionary 的英式（RP）與美式（GA）標音交叉核對；字源以 Wiktionary 詞條交叉核對。上線前建議人工開啟兩個詞典頁面再看一次。privilege 進入英文的年代這次無法開啟 Online Etymology Dictionary 核對，所以不寫年代；private、legal 的同源關係依一般字源說法，未逐頁核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "it's a privilege to (do)",
+        "zh": "能（做）……是一種榮幸"
+      },
+      {
+        "phrase": "have the privilege of (doing)",
+        "zh": "有幸（做）……"
+      },
+      {
+        "phrase": "special privileges",
+        "zh": "特別待遇；特權"
+      },
+      {
+        "phrase": "a rare privilege",
+        "zh": "難得的榮幸"
+      },
+      {
+        "phrase": "a privilege I do not take for granted",
+        "zh": "我不會視為理所當然的榮幸（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "privilege",
+        "pos": "noun",
+        "zh": "榮幸；特權",
+        "ipa_uk": "/ˈprɪv.əl.ɪdʒ/",
+        "ipa_us": "/ˈprɪv.əl.ɪdʒ/",
+        "note_zh": "也可當動詞「給予優先」"
+      },
+      {
+        "form": "privileged",
+        "pos": "adjective",
+        "zh": "享有特權的；感到榮幸的",
+        "ipa_uk": "/ˈprɪv.əl.ɪdʒd/",
+        "ipa_us": "/ˈprɪv.əl.ɪdʒd/",
+        "note_zh": ""
+      },
+      {
+        "form": "underprivileged",
+        "pos": "adjective",
+        "zh": "弱勢的；資源較少的",
+        "ipa_uk": "/ˌʌn.dəˈprɪv.əl.ɪdʒd/",
+        "ipa_us": "/ˌʌn.dɚˈprɪv.əl.ɪdʒd/",
+        "note_zh": ""
+      },
+      {
+        "form": "private",
+        "pos": "adjective",
+        "zh": "私人的",
+        "ipa_uk": "/ˈpraɪ.vət/",
+        "ipa_us": "/ˈpraɪ.vət/",
+        "note_zh": "同源字"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "honour",
+        "zh": "榮譽、榮幸",
+        "diff_zh": "美式拼 honor，更正式；privilege 強調「能做這件事很幸運」。"
+      },
+      {
+        "word": "advantage",
+        "zh": "優勢",
+        "diff_zh": "一般的有利條件，不一定是專屬於某些人。"
+      },
+      {
+        "word": "right",
+        "zh": "權利",
+        "diff_zh": "人人應有；privilege 是少數人才有，或是被給予、可以被收回的。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "disadvantage",
+        "zh": "劣勢",
+        "diff_zh": "處於不利的地位。"
+      },
+      {
+        "word": "burden",
+        "zh": "負擔",
+        "diff_zh": "不是榮幸，而是不得不承擔的事。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-009-Q02",
+        "speech_id": "JH-2026-009",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "NVIDIA 年終員工信",
+        "date": "2026-12-21",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": "third_party_transcript_news_checked",
+        "source_url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+        "quote": "Being back at the company is a privilege I do not take for granted.",
+        "quote_zh": "能夠回到公司，是我不會視為理所當然的榮幸。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "It's a privilege to work with such a talented team.",
+        "zh": "能和這麼有才華的團隊共事，是我的榮幸。",
+        "focus_zh": "義項 1｜搭配 it's a privilege to｜職場"
+      },
+      {
+        "en": "I had the privilege of meeting my favorite author last week.",
+        "zh": "上週我有幸見到我最喜歡的作家。",
+        "focus_zh": "搭配 have the privilege of｜生活"
+      },
+      {
+        "en": "Members get special privileges, like early entry.",
+        "zh": "會員享有特別待遇，例如提早入場。",
+        "focus_zh": "義項 2｜搭配 special privileges｜消費"
+      },
+      {
+        "en": "Driving is a privilege, not a right.",
+        "zh": "開車是一種許可，不是天生的權利。",
+        "focus_zh": "義項 2｜交通"
+      },
+      {
+        "en": "He lost his phone privileges after failing the test.",
+        "zh": "考試不及格後，他被取消了用手機的權利。",
+        "focus_zh": "義項 2｜家庭"
+      },
+      {
+        "en": "Growing up with books at home is a privilege many kids don't have.",
+        "zh": "在家裡有書可讀的環境長大，是很多孩子沒有的優勢。",
+        "focus_zh": "義項 3｜教育"
+      },
+      {
+        "en": "She felt privileged to speak at the ceremony.",
+        "zh": "她很榮幸能在典禮上致詞。",
+        "focus_zh": "詞形 privileged｜正式"
+      },
+      {
+        "en": "The charity offers free classes for underprivileged students.",
+        "zh": "這個慈善團體為弱勢學生提供免費課程。",
+        "focus_zh": "詞形 underprivileged｜社會"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "拼字是 -lege，不是 -ledge",
+        "text_zh": "寫 privilege，不寫 priviledge；這個錯字很常見，可能是受到 knowledge 的影響。"
+      },
+      {
+        "title_zh": "privileged 有時帶批評意味",
+        "text_zh": "說某人 privileged 可能被理解成「含著金湯匙、不知人間疾苦」；想表達「我很榮幸」，說 I feel privileged to… 或 It's a privilege to… 比較清楚。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：It was a real ______ to hear her speak in person.",
+      "options": [
+        "privilege",
+        "privileged",
+        "priority"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "a real ______ 需要名詞「榮幸」，用 privilege。privileged 是形容詞；priority 是「優先事項」，意思不對。"
+    }
   }
 ]
