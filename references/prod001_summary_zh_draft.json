@@ -391,5 +391,45 @@
     ],
     "draft_note": "繁體中文導讀；節目資訊依 No Priors 官方影片觀看頁，發布日與片長依觀看頁。語錄（JH-2026-010-Q01、Q02、Q03）以程式比對為官方影片 YouTube 平台自動字幕的逐字子字串；本場無官方逐字稿，時間碼為字幕段起點，未對影片全片校聽，非 fully verified。開頭約 0:34–2:02 談個人與家庭私事的段落不收、不轉述。",
     "char_count": 326
+  },
+  {
+    "speech_id": "DH-2026-001",
+    "summary_zh": "Google DeepMind 共同創辦人、2024 年諾貝爾化學獎共同得主哈薩比斯，2026 年 12 月 3 日應 MIT McGovern Institute 之邀，在 MIT Kresge Auditorium 與 MIT 校長 Sally Kornbluth 對談，官方影片於 12 月 8 日發布。本庫收錄 3 則語錄：他重申 DeepMind「第一步解開智慧、第二步用它解決其他一切」的使命說法；說自己一直覺得 AI 或許是人類史上最重大的技術；也表示非常相信人類聰明才智的力量。MIT News 以「在 AI 時代當科學家意味著什麼」為題報導這場活動。",
+    "based_on": [
+      "uploaded_captions",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://www.youtube.com/watch?v=G7MF3xXwti8",
+      "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    ],
+    "draft_note": "繁體中文導讀；活動日期與地點依 MIT News 報導，發布日與片長依官方影片觀看頁。語錄（DH-2026-001-Q01、Q02、Q03）由專案經理對官方影片 YouTube 上傳英文字幕（en-US，非自動產生）逐字核對為子字串；本場無官方逐字稿，時間碼為字幕段起點，未對影片全片校聽，非 fully verified。摘要只就收錄語錄與場次資訊整理，不是全場摘要。",
+    "char_count": 284
+  },
+  {
+    "speech_id": "EM-2026-008",
+    "summary_zh": "iConnections 主辦的 TomorrowX Summit 2026（Austin）第二天壓軸場次，馬斯克從中國以視訊連線，與 Atreides 的 Gavin Baker、Valor Equity Partners 的 Antonio Gracias 對談，影片於 2026 年 11 月 18 日發布。影片標題是「為什麼未來應該讓你慶幸自己活著」。本庫收錄 3 則語錄：他說人生不能只是解決一個又一個惱人的難題；說自己做事方式的不同之處是真的動手做實體的工作；也坦言做出實用的人形機器人非常困難。",
+    "based_on": [
+      "platform_auto_captions",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://www.youtube.com/watch?v=DY8clym2-jQ"
+    ],
+    "draft_note": "繁體中文導讀；活動資訊依主辦方 iConnections 官方影片觀看頁，發布日與片長依觀看頁。語錄（EM-2026-008-Q01、Q02、Q03）由專案經理對官方影片 YouTube 平台自動字幕逐字核對為子字串；本場無官方逐字稿，時間碼為字幕段起點，未對影片全片校聽，非 fully verified。主持人個人私事與其他公司人事的段落不收、不轉述。摘要只就收錄語錄與場次資訊整理，不是全場摘要。",
+    "char_count": 254
+  },
+  {
+    "speech_id": "DA-2026-001",
+    "summary_zh": "CBS《60 Minutes》2026 年 12 月 13 日發布的延長版專訪中，Anthropic 共同創辦人暨執行長阿莫迪談 AI 的本質、好處與發展速度。本庫收錄 3 則語錄：他把打造 AI 模型比作種植物，而不是設計橋梁；說 AI 能治癒疾病、帶來物質上的富足；並用「東西愈快，就讓下一樣東西愈快做出來」描述技術自我加速的循環。",
+    "based_on": [
+      "platform_auto_captions",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://www.youtube.com/watch?v=drOg1MMECHI"
+    ],
+    "draft_note": "繁體中文導讀；節目資訊依 60 Minutes 官方影片觀看頁，發布日與片長依觀看頁。語錄（DA-2026-001-Q01、Q02、Q03）由專案經理對官方影片 YouTube 平台自動字幕逐字核對為子字串；本場無官方逐字稿，時間碼為字幕段起點，未對影片全片校聽，非 fully verified。開頭約 0:00–5:32 談童年與家人，不收；涉及政治人物的段落不收。摘要只就收錄語錄與場次資訊整理，不是全場摘要。",
+    "char_count": 168
   }
 ]

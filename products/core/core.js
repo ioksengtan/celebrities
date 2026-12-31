@@ -13,7 +13,9 @@
     rh: { key: "rh", db: "reid_hoffman", name: "Reid Hoffman", short: "霍夫曼", company: "LinkedIn / Greylock" },
     ak: { key: "ak", db: "alan_kay", name: "Alan Kay", short: "艾倫·凱", company: "Xerox PARC" },
     hl: { key: "hl", db: "howard_lutnick", name: "Howard Lutnick", short: "盧特尼克", company: "U.S. Department of Commerce" },
-    ls: { key: "ls", db: "lisa_su", name: "Lisa Su", short: "蘇姿丰", company: "AMD" }
+    ls: { key: "ls", db: "lisa_su", name: "Lisa Su", short: "蘇姿丰", company: "AMD" },
+    dh: { key: "dh", db: "demis_hassabis", name: "Demis Hassabis", short: "哈薩比斯", company: "Google DeepMind" },
+    da: { key: "da", db: "dario_amodei", name: "Dario Amodei", short: "阿莫迪", company: "Anthropic" }
   };
 
   const QUOTE_LANG_NAMES = {

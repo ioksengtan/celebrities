@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-31（哈薩比斯 MIT 對談 DH-2026-001、馬斯克 TomorrowX Summit 對談 EM-2026-008、阿莫迪 60 Minutes 延長版專訪 DA-2026-001 入庫）
+
+- 新增 3 場，總場次 56→59，`updated_date` 2026-12-31；`speeches_indexes.json` 的主題、時間、類型、產品標籤、語錄、長度（DH medium、EM medium、DA long）與講者摘要已同步。
+- `DH-2026-001`：MIT McGovern Institute for Brain Research 主辦，Demis Hassabis 與 MIT 校長 Sally Kornbluth 對談，官方影片 https://www.youtube.com/watch?v=G7MF3xXwti8 。MIT News 載明活動 2026-12-03 舉行，影片 2026-12-08 發布；`date` 採活動日。新增講者 `demis_hassabis`（代碼 `dh`，色票淺 `#8A4B08`／深 `#E3A45A`）。核對依據是官方影片 YouTube 上傳版英文字幕，`source_type: uploaded_captions`；`products/shared/content-schema.json` 的語錄來源類型清單與每日一字頁的來源類型中文對照補上此值。
+- `EM-2026-008`：iConnections 主辦的 TomorrowX Summit 2026，Elon Musk 從中國以視訊連線，與 Gavin Baker、Antonio Gracias 對談，官方影片 https://www.youtube.com/watch?v=DY8clym2-jQ ，2026-11-18 發布。主持人談到個人私事的片段與片尾談到其他公司人事的段落不引用、不轉述。
+- `DA-2026-001`：CBS《60 Minutes》延長版專訪〈Extended Interview: Anthropic CEO Dario Amodei〉，官方影片 https://www.youtube.com/watch?v=drOg1MMECHI ，2026-12-13 發布。新增講者 `dario_amodei`（代碼 `da`，色票淺 `#0B5CAD`／深 `#7FB8F0`）。開頭約 0:00–5:32 談童年與家人，不收。
+- **語錄**：每場 3 則，共 9 則，以程式比對為字幕的逐字子字串、各出現 1 次，`verified`，時間碼為字幕段起點，未對影片全片校聽。EM、DA 依平台自動字幕（`platform_auto_captions`）。
+- 詞彙卡：Keynote Lexicon id 135–143；Executive English id 302–316，例句都是該場語錄的逐字句或片段。**不排程**，未改任何 `daily_schedule.json`。
+- 未建立 `references/transcripts/` 檔案、未加入人物圖片。
+
+---
+
 ## 2026-12-31（蘇姿丰 TomorrowX Summit 對談 LS-2026-001、黃仁勳 No Priors 特別集 JH-2026-010 入庫）
 
 - 新增 2 場，總場次 54→56，`updated_date` 2026-12-31；`speeches_indexes.json` 的主題、時間、類型、產品標籤、語錄、長度（LS short、JH medium）與講者摘要已同步。

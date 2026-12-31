@@ -45,6 +45,8 @@
     .w-quote[data-speaker="es"]{ border-left-color: var(--es); } .w-quote[data-speaker="rh"]{ border-left-color: var(--rh); }
     .w-quote[data-speaker="ak"]{ border-left-color: var(--ak); }
     .w-quote[data-speaker="ls"]{ border-left-color: var(--ls); }
+    .w-quote[data-speaker="dh"]{ border-left-color: var(--dh); }
+    .w-quote[data-speaker="da"]{ border-left-color: var(--da); }
     .w-quote .en { font-family: "Fraunces", Georgia, serif; font-size: 17px; font-weight: 500; line-height: 1.45; margin: 0 0 6px; }
     .w-quote .zh { color: var(--muted); font-size: 14.5px; margin: 0 0 8px; }
     .w-quote .meta { font-size: 12.5px; color: var(--muted); line-height: 1.6; margin: 0 0 8px; }
@@ -127,7 +129,7 @@
   (async () => {
     const LC = window.LearningCore;
     const SOURCE_TYPE_ZH = {
-      official_transcript: "官方逐字稿或書面證詞", publisher_auto_transcript: "出版者自動逐字稿", platform_auto_captions: "平台自動字幕",
+      official_transcript: "官方逐字稿或書面證詞", publisher_auto_transcript: "出版者自動逐字稿", platform_auto_captions: "平台自動字幕", uploaded_captions: "官方影片上傳字幕",
       broadcaster_unofficial_transcript: "電視台非官方逐字稿", user_provided_transcript: "使用者提供的逐字稿", host_page_note: "主辦方頁面摘錄"
     };
     const PRECISION_ZH = { caption_word_alignment: "字幕逐詞對齊", caption_segment_start: "字幕段落起點", transcript_segment: "逐字稿段落" };

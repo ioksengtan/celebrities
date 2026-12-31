@@ -23,6 +23,8 @@
   --ak: #7B3F96;
   --hl: #0F6E6E;
   --ls: #4A6B00;
+  --dh: #8A4B08;
+  --da: #0B5CAD;
   color-scheme: light dark;
 }
 
@@ -52,6 +54,8 @@
     --ak: #E0A6F0;
     --hl: #6FD3D3;
     --ls: #B8E35A;
+    --dh: #E3A45A;
+    --da: #7FB8F0;
   }
 }
 
@@ -497,6 +501,8 @@ details.why p { margin: 8px 0 0; }
 .quote-card[data-speaker="ak"] { border-left-color: var(--ak); }
 .quote-card[data-speaker="hl"] { border-left-color: var(--hl); }
 .quote-card[data-speaker="ls"] { border-left-color: var(--ls); }
+.quote-card[data-speaker="dh"] { border-left-color: var(--dh); }
+.quote-card[data-speaker="da"] { border-left-color: var(--da); }
 
 .quote-en,
 .quote-original {

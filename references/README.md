@@ -201,3 +201,15 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
   - `LS-2026-001-Q01`：派工文字為大寫開頭、句末加句點，但字幕正片是小寫「we're」開頭、generational 後接「in terms of …」沒有句點，片頭預告的相近句子又夾有 [music] 標記，派工原文不是字幕子字串；改收正片原樣「we're not seeing something that looks cyclical. We're seeing something that looks generational」。派工原記 8:24（504 秒），因起始字在 8:16 字幕段，依 AK-2026-001 前例改記 8:16（496 秒）。
 - 導讀：`editorials/LS-2026-001.md`、`editorials/JH-2026-010.md`；短摘要：`prod001_summary_zh_draft.json` 的 `LS-2026-001`、`JH-2026-010`。
 - 詞彙卡：金句 id 129–134、名人詞彙 id 292–301，**本次不排程**（每日排程另案處理，未改任何 `daily_schedule.json`）。`quiz-blocks/word_bank.json` 是固定題庫，前例新增場次都沒有同步，本次也不改。
+
+## 哈薩比斯 MIT 對談、馬斯克 TomorrowX Summit 對談與阿莫迪 60 Minutes 延長版專訪入庫（2026-12-31）
+
+- 新增場次 `DH-2026-001`：MIT McGovern Institute for Brain Research 主辦，Demis Hassabis（哈薩比斯）與 MIT 校長 Sally Kornbluth 對談。官方影片為主辦方 McGovern Institute 頻道〈Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)〉https://www.youtube.com/watch?v=G7MF3xXwti8 。**日期寫法：MIT News 報導載明活動於 2026-12-03 在 MIT Kresge Auditorium 舉行，`date` 採活動日；影片 2026-12-08 發布。** 本庫 `date_kind` 目前只有 `publish`，活動日的場次依前例不設 `date_kind`。片長 2894 秒（48 分 14 秒），記 48 分鐘。對談者 Sally Kornbluth 以 `interlocutor` 記錄。
+- 新增講者 `demis_hassabis`（代碼 `dh`，色票淺 `#8A4B08`／深 `#E3A45A`）與 `dario_amodei`（代碼 `da`，色票淺 `#0B5CAD`／深 `#7FB8F0`）。`products/core/core.js`、`site.css`、`keynote-lexicon.html`、`executive-english.html` 與 `word-of-the-day.html` 補上兩個代碼。
+- `DH-2026-001` 沒有官方逐字稿，核對依據是官方影片 YouTube 提供的上傳版英文字幕（字幕軌 en-US，列在 Available subtitles，非自動產生），`source_type: uploaded_captions`，不標 `platform_auto_captions`。`products/shared/content-schema.json` 的語錄來源類型清單加入 `uploaded_captions`，每日一字頁的來源類型中文對照加入「官方影片上傳字幕」。
+- 新增場次 `EM-2026-008`：iConnections 主辦的 TomorrowX Summit 2026，Elon Musk（馬斯克）從中國以視訊連線，與 Gavin Baker（Atreides）、Antonio Gracias（Valor Equity Partners）對談。官方影片 https://www.youtube.com/watch?v=DY8clym2-jQ （2026-11-18 發布，片長 3303 秒，記 55 分鐘）。`date` 採發布日、`date_kind: "publish"`，活動 11 月 17–18 日記於 `date_note_zh`。主持人談到個人私事的片段與片尾談到其他公司人事的段落不引用、不轉述。
+- 新增場次 `DA-2026-001`：CBS《60 Minutes》延長版專訪〈Extended Interview: Anthropic CEO Dario Amodei〉，官方影片 https://www.youtube.com/watch?v=drOg1MMECHI （2026-12-13 發布，片長 4861 秒，記 81 分鐘）。`date` 採發布日，錄製日期不明。開頭約 0:00–5:32 談童年與家人，不收。
+- EM-2026-008 與 DA-2026-001 沒有官方逐字稿，核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕（`source_type: platform_auto_captions`）。
+- **每場收 3 則語錄**，都以程式比對為字幕的逐字子字串（區分大小寫）、各出現 1 次，大小寫與標點照字幕原樣；`status: verified`，`verification_status: transcript_text_verified`。時間碼為引文起始字所在字幕段的起點。
+- 導讀：`editorials/DH-2026-001.md`、`editorials/EM-2026-008.md`、`editorials/DA-2026-001.md`；短摘要：`prod001_summary_zh_draft.json` 的同名三筆。
+- 詞彙卡：Keynote Lexicon id 135–143、Executive English id 302–316，**本次不排程**（每日排程另案處理，未改任何 `daily_schedule.json`）。`quiz-blocks/word_bank.json` 不改。字幕全文只存在倉庫外，不建立 `transcripts/` 檔案。
