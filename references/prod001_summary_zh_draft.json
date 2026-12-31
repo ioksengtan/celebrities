@@ -364,5 +364,32 @@
     ],
     "draft_note": "繁體中文導讀；內容與語錄依 Google 官方部落格事先備妥的講稿，未對影片校聽、無時間碼。",
     "char_count": 254
+  },
+  {
+    "speech_id": "LS-2026-001",
+    "summary_zh": "AMD 董事長暨執行長蘇姿丰在 iConnections 主辦的 TomorrowX Summit 2026（Austin，她的家鄉）與 T. Rowe Price 的 Dom Rizzo 台上對談，影片於 2026 年 11 月 18 日發布。她回顧 AMD 押注高效能運算與小晶片的路線，說資料中心已成為 AMD 的主要業務。被問到 AI 是否泡沫時，她認為這是五十年來最具變革性的技術，眼前的需求是世代性的，不像一般的半導體週期。她也談到出口管制要兼顧國家安全與讓世界採用美國的 AI 技術堆疊，主張用對的算力處理對的工作負載，並說今年是代理人工智慧之年，讓 CPU 重新變得重要。最後她希望讓一般美國人從科學發現與醫療中感受到 AI 的好處。本場收 3 則已核對的語錄。",
+    "based_on": [
+      "platform_auto_captions",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://www.youtube.com/watch?v=MtFNcfB4JEU"
+    ],
+    "draft_note": "繁體中文導讀；活動資訊依主辦方 iConnections 官方影片觀看頁與說明欄，發布日與片長依觀看頁。語錄（LS-2026-001-Q01、Q02、Q03）以程式比對為官方影片 YouTube 平台自動字幕的逐字子字串；本場無官方逐字稿，時間碼為字幕段起點，未對影片全片校聽，非 fully verified。第三方逐字稿只當參考，未作依據。數字與產品名稱依自動字幕，可能有辨識誤差。",
+    "char_count": 339
+  },
+  {
+    "speech_id": "JH-2026-010",
+    "summary_zh": "2026 年 12 月 22 日發布的 No Priors 播客特別集中，黃仁勳與主持人 Sarah Guo、Gavin Baker 長談復職後的方向。他把 AI 比作五層蛋糕，主張美國要在每一層領先，並說 AI 讓美國有機會再次成為建造者的國家。談到國家安全，他說 NVIDIA 已從科技公司變成關鍵基礎設施公司，將在有疑慮的地方改租不賣、保有技術所有權並全程監控；並說要用行動重建信任，設立直接向董事會報告的法遵長、延攬情報界人才。他也主張網路安全大多應交給開放、免費的模型，說明 NVIDIA 的開放模型布局。最後他談組織：最自豪的是打造所有機器的機器，也就是公司本身，並說明不設接班人選、改設臨時營運團隊的接班規劃。本場收 3 則已核對的語錄。",
+    "based_on": [
+      "platform_auto_captions",
+      "official_video"
+    ],
+    "source_urls": [
+      "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+      "https://traffic.megaphone.fm/PDP9010028082.mp3"
+    ],
+    "draft_note": "繁體中文導讀；節目資訊依 No Priors 官方影片觀看頁，發布日與片長依觀看頁。語錄（JH-2026-010-Q01、Q02、Q03）以程式比對為官方影片 YouTube 平台自動字幕的逐字子字串；本場無官方逐字稿，時間碼為字幕段起點，未對影片全片校聽，非 fully verified。開頭約 0:34–2:02 談個人與家庭私事的段落不收、不轉述。",
+    "char_count": 326
   }
 ]

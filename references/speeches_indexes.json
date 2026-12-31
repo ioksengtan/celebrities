@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created_date": "2026-09-06",
-    "total_speeches": 54,
+    "total_speeches": 56,
     "index_types": [
       "topic_index",
       "timeline_index",
@@ -11,12 +11,12 @@
       "quotes_index",
       "length_index"
     ],
-    "updated_date": "2026-12-28"
+    "updated_date": "2026-12-31"
   },
   "topic_index": [
     {
       "topic": "ai infrastructure",
-      "count": 5,
+      "count": 6,
       "speeches": [
         {
           "id": "JH-2025-001",
@@ -52,6 +52,13 @@
           "event": "Inside Blackstone: Former Google CEO Eric Schmidt: The Road to Superintelligence",
           "date": "2026-09-29",
           "type": "interview"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
         }
       ]
     },
@@ -77,7 +84,7 @@
     },
     {
       "topic": "agentic ai",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "JH-2025-001",
@@ -92,6 +99,13 @@
           "event": "GTC Taipei 2026 Keynote",
           "date": "2026-06-01",
           "type": "keynote"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
         }
       ]
     },
@@ -439,13 +453,20 @@
     },
     {
       "topic": "ai demand",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2026-006",
           "speaker": "jensen_huang",
           "event": "CNBC Mad Money Interview",
           "date": "2026-08-26",
+          "type": "interview"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
           "type": "interview"
         }
       ]
@@ -634,7 +655,7 @@
     },
     {
       "topic": "compute",
-      "count": 4,
+      "count": 5,
       "speeches": [
         {
           "id": "EM-2026-001",
@@ -662,6 +683,13 @@
           "speaker": "sam_altman",
           "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
           "date": "2026-08-23",
+          "type": "interview"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
           "type": "interview"
         }
       ]
@@ -1413,7 +1441,7 @@
     },
     {
       "topic": "semiconductors",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "LBT-2026-001",
@@ -1428,12 +1456,19 @@
           "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-17",
           "type": "interview"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
         }
       ]
     },
     {
       "topic": "leadership",
-      "count": 4,
+      "count": 5,
       "speeches": [
         {
           "id": "LBT-2026-001",
@@ -1462,6 +1497,13 @@
           "event": "NVIDIA 年終員工信",
           "date": "2026-12-21",
           "type": null
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
+          "type": "interview"
         }
       ]
     },
@@ -2475,7 +2517,7 @@
     },
     {
       "topic": "open models",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "JH-2025-002",
@@ -2490,12 +2532,19 @@
           "event": "NVIDIA 年終員工信",
           "date": "2026-12-21",
           "type": null
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
+          "type": "interview"
         }
       ]
     },
     {
       "topic": "export controls",
-      "count": 2,
+      "count": 4,
       "speeches": [
         {
           "id": "JH-2026-008",
@@ -2509,13 +2558,27 @@
           "speaker": "howard_lutnick",
           "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-17",
+          "type": "interview"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
           "type": "interview"
         }
       ]
     },
     {
       "topic": "national security",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "JH-2026-008",
@@ -2529,6 +2592,13 @@
           "speaker": "howard_lutnick",
           "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "date": "2026-12-17",
+          "type": "interview"
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
           "type": "interview"
         }
       ]
@@ -2607,7 +2677,7 @@
     },
     {
       "topic": "corporate governance",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JH-2026-009",
@@ -2615,6 +2685,13 @@
           "event": "NVIDIA 年終員工信",
           "date": "2026-12-21",
           "type": null
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
+          "type": "interview"
         }
       ]
     },
@@ -2628,6 +2705,58 @@
           "event": "NVIDIA 年終員工信",
           "date": "2026-12-21",
           "type": null
+        }
+      ]
+    },
+    {
+      "topic": "american ai stack",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "succession planning",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "cybersecurity",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "us manufacturing",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "date": "2026-12-22",
+          "type": "interview"
         }
       ]
     }
@@ -3067,7 +3196,7 @@
     },
     {
       "month": "2026-11",
-      "count": 4,
+      "count": 5,
       "speeches": [
         {
           "id": "SN-2026-001",
@@ -3092,12 +3221,18 @@
           "speaker": "alan_kay",
           "event": "Alan Kay (Turing Award Winner): Xerox PARC, Steve Jobs, Dijkstra（The Peterman Pod 第 E076 集）",
           "type": "interview"
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "type": "interview"
         }
       ]
     },
     {
       "month": "2026-12",
-      "count": 3,
+      "count": 4,
       "speeches": [
         {
           "id": "JH-2026-008",
@@ -3116,6 +3251,12 @@
           "speaker": "jensen_huang",
           "event": "NVIDIA 年終員工信",
           "type": null
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "type": "interview"
         }
       ]
     },
@@ -3190,7 +3331,9 @@
           "speaker": "howard_lutnick",
           "event": "Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "type": "interview"
-        }
+        },
+        "LS-2026-001",
+        "JH-2026-010"
       ],
       "panel": [
         "EM-2026-002",
@@ -3203,7 +3346,7 @@
     },
     "counts": {
       "keynote": 10,
-      "interview": 39,
+      "interview": 41,
       "panel": 2,
       "town_hall": 2
     }
@@ -3225,7 +3368,8 @@
         "JH-2024-001"
       ],
       "AI infrastructure": [
-        "JH-2024-001"
+        "JH-2024-001",
+        "LS-2026-001"
       ],
       "agentic AI": [
         "JH-2025-001",
@@ -3290,7 +3434,9 @@
         "SN-2026-001",
         "SN-2026-002",
         "RH-2026-001",
-        "AK-2026-001"
+        "AK-2026-001",
+        "LS-2026-001",
+        "JH-2026-010"
       ],
       "enterprise": [
         "JH-2026-002",
@@ -3335,17 +3481,21 @@
         "JH-2026-007",
         "SA-2026-004",
         "SN-UNDATED-001",
-        "JH-2026-009"
+        "JH-2026-009",
+        "JH-2026-010"
       ],
       "geopolitics": [
         "JH-2026-007",
         "EM-2026-007",
         "JH-2026-008",
-        "HL-2026-001"
+        "HL-2026-001",
+        "LS-2026-001",
+        "JH-2026-010"
       ],
       "podcast": [
         "EM-2025-001",
-        "AK-2026-001"
+        "AK-2026-001",
+        "JH-2026-010"
       ],
       "politics": [
         "EM-2025-001"
@@ -3464,7 +3614,8 @@
         "SP-2026-001"
       ],
       "summit": [
-        "SP-2026-001"
+        "SP-2026-001",
+        "LS-2026-001"
       ],
       "Acquired": [
         "MZ-2024-001"
@@ -3488,10 +3639,12 @@
         "SA-2026-009",
         "SN-2026-001",
         "AK-2026-001",
-        "JH-2026-009"
+        "JH-2026-009",
+        "JH-2026-010"
       ],
       "semiconductors": [
-        "LBT-2026-001"
+        "LBT-2026-001",
+        "LS-2026-001"
       ],
       "career": [
         "LBT-2026-001",
@@ -3547,7 +3700,7 @@
     "counts": {
       "keynote": 9,
       "technical": 1,
-      "AI infrastructure": 1,
+      "AI infrastructure": 2,
       "agentic AI": 2,
       "token economics": 1,
       "policy": 6,
@@ -3555,7 +3708,7 @@
       "consumer": 1,
       "CES": 1,
       "product launch": 1,
-      "interview": 35,
+      "interview": 37,
       "enterprise": 2,
       "economics": 1,
       "GTC": 1,
@@ -3567,9 +3720,9 @@
       "CNBC": 5,
       "market": 1,
       "demand": 1,
-      "strategy": 4,
-      "geopolitics": 4,
-      "podcast": 2,
+      "strategy": 5,
+      "geopolitics": 6,
+      "podcast": 3,
       "politics": 1,
       "robots": 2,
       "AGI": 1,
@@ -3606,14 +3759,14 @@
       "jobs": 1,
       "environment": 1,
       "responsible AI": 1,
-      "summit": 1,
+      "summit": 2,
       "Acquired": 1,
       "Meta strategy": 1,
       "VR/AR": 1,
       "spending": 1,
       "AI safety": 1,
-      "leadership": 7,
-      "semiconductors": 1,
+      "leadership": 8,
+      "semiconductors": 2,
       "career": 11,
       "life advice": 9,
       "town_hall": 1,
@@ -3747,11 +3900,25 @@
       "event": "AI Impact Summit 2026 - Opening Ceremony",
       "date": "2026-02-19",
       "quote": "And no technology has me dreaming bigger than AI."
+    },
+    {
+      "id": "LS-2026-001",
+      "speaker": "lisa_su",
+      "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+      "date": "2026-11-18",
+      "quote": "we're not seeing something that looks cyclical. We're seeing something that looks generational"
+    },
+    {
+      "id": "JH-2026-010",
+      "speaker": "jensen_huang",
+      "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+      "date": "2026-12-22",
+      "quote": "we're gonna rebuild trust through action."
     }
   ],
   "length_index": {
     "short": {
-      "count": 15,
+      "count": 16,
       "speeches": [
         {
           "id": "JH-2026-006",
@@ -3842,11 +4009,17 @@
           "speaker": "jensen_huang",
           "event": "NVIDIA 年終員工信",
           "word_count": 496
+        },
+        {
+          "id": "LS-2026-001",
+          "speaker": "lisa_su",
+          "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+          "word_count": 4500
         }
       ]
     },
     "medium": {
-      "count": 21,
+      "count": 22,
       "speeches": [
         {
           "id": "JH-2026-001",
@@ -3973,6 +4146,12 @@
           "speaker": "jensen_huang",
           "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
           "word_count": 9000
+        },
+        {
+          "id": "JH-2026-010",
+          "speaker": "jensen_huang",
+          "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "word_count": 6700
         }
       ]
     },
@@ -4101,7 +4280,7 @@
         "agentic AI",
         "inference"
       ],
-      "total_speeches": 12,
+      "total_speeches": 13,
       "entries": [
         "JH-2024-001",
         "JH-2025-001",
@@ -4114,7 +4293,8 @@
         "JH-2026-006",
         "JH-2026-007",
         "JH-2026-008",
-        "JH-2026-009"
+        "JH-2026-009",
+        "JH-2026-010"
       ]
     },
     "elon_musk": {
@@ -4337,6 +4517,24 @@
       "total_speeches": 1,
       "entries": [
         "HL-2026-001"
+      ]
+    },
+    "lisa_su": {
+      "name": "Lisa Su",
+      "title": "Chair and CEO",
+      "company": "AMD",
+      "topics": [
+        "ai infrastructure",
+        "ai demand",
+        "semiconductors",
+        "export controls",
+        "american ai stack",
+        "agentic ai",
+        "compute"
+      ],
+      "total_speeches": 1,
+      "entries": [
+        "LS-2026-001"
       ]
     }
   }
