@@ -1359,12 +1359,12 @@
     "quote": "we don't want to build for one or two customers",
     "quote_zh": "我們不想只為一、兩個客戶建設。",
     "why_notable_zh": "作為超大規模雲端業者，資本支出應服務長尾與大量第三方，不能只當一兩家模型公司的供應商——否則不算真正的事業。",
-    "source_url": "https://www.youtube.com/watch?v=hdcsTeCFE0I&t=1460s",
-    "timestamp": "24:20",
-    "timestamp_precision": "transcript_segment",
-    "source_type": "user_provided_transcript",
-    "status": "draft",
-    "verification_note": "摘自使用者逐字稿；時間碼為段落起點，尚未對影片校聽。"
+    "source_url": "https://www.youtube.com/watch?v=hdcsTeCFE0I&t=1465s",
+    "timestamp": "24:25",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 All-In Podcast 頻道影片 https://www.youtube.com/watch?v=hdcsTeCFE0I （〈Satya Nadella on the AI Doomer Slowdown, Microsoft’s Master Plan & Who Wins AI〉，頁面 HTTP 200，2026-09-15 上傳，只有 YouTube 自動字幕）自動字幕（en-orig，以 yt-dlp 不登入取得）的逐詞子字串（出現 1 次）。原始影片時間碼 24:25 由自動字幕逐詞時間對齊取得（原庫 24:20 為使用者逐字稿段落起點）。字幕原文為「we are calibrating our capex in such a way that we don't we don't want to build for one or two customers right so we want to build for the long tail」，本庫自第二次「we don't」起收，說話人依上下文（資本支出、hyperscaler）為 Satya Nadella。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。"
   },
   {
     "quote_id": "LBT-2026-001-Q01",
@@ -1444,7 +1444,7 @@
     "timestamp_precision": "transcript_segment",
     "source_type": "publisher_auto_transcript",
     "status": "draft",
-    "verification_note": "已用程式核對：英文原句已對照 A Bit Personal 官方節目頁所附 Substack 自動轉錄（https://abitpersonalpod.substack.com/p/lip-bu-tan-from-nuclear-engineer）核對（說話人標籤 SPEAKER_00＝Lip-Bu Tan），時間碼 36:01 為 Substack 自動轉錄所在段落起點（詞級起點 36:02）；未對音檔全片校聽。原話出自 Lip-Bu Tan 轉述導師之言，說話人歸屬需上下文，依規則標 draft；上牆時需標明為轉述，而非 Lip-Bu Tan 本人主張。"
+    "verification_note": "已用程式核對：英文原句已對照 A Bit Personal 官方節目頁（https://abitpersonalpod.substack.com/p/lip-bu-tan-from-nuclear-engineer，2026-12-31 HTTP 200）所附 Substack 自動轉錄（transcription.json，HTTP 200）核對，為逐字子字串（說話人標籤 SPEAKER_00＝Lip-Bu Tan），時間碼 36:01 為所在段落起點（詞級起點 36:02）；未對音檔全片校聽。2026-12-31 再核上下文：原句為「He said, Lippo, if you make 70% of the decision right, you're a damn good CEO.」，是 Lip-Bu Tan 轉述導師「Mushi」（轉錄稿說此人曾在 Cadence、後任 Xilinx 執行長，與 Moshe Gavrielov 經歷相符，但節目中未說全名，未獨立核實）的建議，不是他本人的主張，依規則維持 draft；上牆時需標明為轉述。"
   },
   {
     "quote_id": "LBT-2026-001-Q06",
@@ -1651,8 +1651,8 @@
     "timestamp": "21:08",
     "timestamp_precision": "caption_word_alignment",
     "source_type": "platform_auto_captions",
-    "status": "draft",
-    "verification_note": "已用程式核對：英文原句為平台自動字幕（YouTube 自動產生）的逐字子字串（出現 1 次；來源 https://www.youtube.com/watch?v=7quzqqnz13s）。原始影片時間碼 21:08 由 YouTube 自動字幕逐詞時間對齊取得。合輯（https://youtu.be/7TWKKww-F30）C08 段使用此內容，但出處標原始場次。僅有平台自動字幕，無官方逐字稿；未對影片全程校聽。自動字幕含填充詞「um」，句子為口語連續片段，上牆前宜對影片校聽確認斷句。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31 複核）：英文原句為平台自動字幕（YouTube 自動產生，en-orig，以 yt-dlp 不登入取得）的逐字子字串（出現 1 次；來源 https://www.youtube.com/watch?v=7quzqqnz13s ，GeekWire 頻道〈Jeff Bezos speaks with students at the opening of the Apollo exhibit at The Museum of Flight〉）。原始影片時間碼 21:08 由 YouTube 自動字幕逐詞時間對齊取得。合輯（https://youtu.be/7TWKKww-F30）C08 段使用此內容，但出處標原始場次。字幕在 21:15 的獨立字幕塊作「proud」，21:19 的字幕塊作「of」，兩詞都在，接起來即「proud of」；先前一度誤判句尾缺「proud」，複核原始字幕檔後確認逐字吻合。僅有平台自動字幕，無官方逐字稿；未對影片全程校聽。自動字幕含填充詞「um」，句子為口語連續片段。"
   },
   {
     "quote_id": "JB-2017-003-Q01",
@@ -2397,10 +2397,11 @@
     ],
     "source_url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
     "timestamp": "10:20",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 The Pragmatic Engineer 節目頁筆記",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Satya Nadella · The Pragmatic Engineer〈Software engineering after code becomes cheap with Satya Nadella〉（Gergely Orosz 主持）· 2026-11-16 · 官方節目頁 https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes。本則英文文字取自官方節目頁 takeaways 第 11 點中、主持人 Gergely Orosz 以引號整理呈現的句子（source_type：host_page_note，標示「據 The Pragmatic Engineer 節目頁筆記」），屬節目頁筆記而非講者逐字口語；2026-11-19 重讀官方節目頁對照文字一致（無開頭的「And so」）。影片定位連結 https://www.youtube.com/watch?v=0NE89Nzfk20&t=620s 僅供定位對應段落之用。status 為 pending_human_check。"
+    "timestamp_precision": "transcript_segment",
+    "source_type": "publisher_auto_transcript",
+    "source_label_zh": "據 The Pragmatic Engineer 官方節目頁 Substack 自動轉錄",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 The Pragmatic Engineer 官方節目頁 https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes（HTTP 200）所附 Substack 自動轉錄（transcription.json，HTTP 200）的逐字子字串（出現 1 次；說話人標籤 SPEAKER_00＝Satya Nadella，主持人 Gergely Orosz 為 SPEAKER_01，依開場介紹與「a CEO like me」判定）。時間碼 10:20 為自動轉錄所在段落起點（詞級起點 10:23）。口語本句前有「And so」，本庫自句中截取。節目頁 takeaways 第 11 點的整理引文與此一致。YouTube 影片 https://www.youtube.com/watch?v=0NE89Nzfk20&t=682s （頻道 The Pragmatic Engineer，HTTP 200）自動字幕逐詞序列一致，影片時間碼為 11:22（影片比節目頁音檔多約 1 分鐘片頭，原庫影片定位連結 t=620s 不準）。自動轉錄可能有辨識誤差；未對音檔全片校聽。"
   },
   {
     "quote_id": "SN-2026-001-Q06",
@@ -2408,9 +2409,9 @@
     "speaker": "sn",
     "event": "The Pragmatic Engineer（Gergely Orosz 主持）: Software engineering after code becomes cheap with Satya Nadella",
     "date": "2026-11-16",
-    "quote": "If I could change the ratio of my “talk” to “do,” I would. This is the time.",
+    "quote": "If I could change the ratio of my “talk” to “do,” I would do it. This is the time.",
     "quote_lang": "en",
-    "quote_zh": "如果我能改變自己「說」與「做」的比例，我會。就是現在這個時候。",
+    "quote_zh": "如果我能改變自己「說」與「做」的比例，我會這麼做。就是現在這個時候。",
     "why_notable_zh": "給工程師的收束建議：少停留在談論、少追熱潮，多親手去做。連執行長都說，若能提高自己「做」相對於「說」的比重，他會這麼做，而且就是現在。",
     "tags": [
       "建議",
@@ -2418,11 +2419,12 @@
       "職業發展"
     ],
     "source_url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
-    "timestamp": "59:43",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 The Pragmatic Engineer 節目頁筆記",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Satya Nadella · The Pragmatic Engineer〈Software engineering after code becomes cheap with Satya Nadella〉（Gergely Orosz 主持）· 2026-11-16 · 官方節目頁 https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes。本則英文文字取自官方節目頁 takeaways 第 12 點中、主持人 Gergely Orosz 以引號整理呈現的句子（source_type：host_page_note，標示「據 The Pragmatic Engineer 節目頁筆記」），屬節目頁筆記而非講者逐字口語；2026-11-19 重讀官方節目頁對照文字一致，句尾為「I would.」（非「I would do it」），talk 與 do 依官方頁用 curly 引號。影片定位連結 https://www.youtube.com/watch?v=0NE89Nzfk20&t=3583s 僅供定位對應段落之用。status 為 pending_human_check。"
+    "timestamp": "59:42",
+    "timestamp_precision": "transcript_segment",
+    "source_type": "publisher_auto_transcript",
+    "source_label_zh": "據 The Pragmatic Engineer 官方節目頁 Substack 自動轉錄",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句依 The Pragmatic Engineer 官方節目頁 https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes（HTTP 200）所附 Substack 自動轉錄（transcription.json，HTTP 200；說話人標籤 SPEAKER_00＝Satya Nadella），自動轉錄原文為「If I could change the ratio of my talk to do, I would do it. This is the time.」，時間碼 59:42 為所在段落起點。原庫文字依節目頁 takeaways 第 12 點的整理引文，句尾作「I would.」；口語實為「I would do it.」，本輪改為口語原文，talk 與 do 的引號沿用節目頁寫法（屬標點，不是口語用字）。口語本句前為「Quite frankly, that's kind of what I would even say for me.」。YouTube 影片 https://www.youtube.com/watch?v=0NE89Nzfk20&t=3641s （HTTP 200）自動字幕在 1:00:41 作「if i could change the ratio of my you know talk to do i would do it this is the time」，同樣是「I would do it」，只多了口語填充語「you know」（本庫略去）。自動轉錄可能有辨識誤差；未對音檔全片校聽。"
   },
   {
     "quote_id": "SN-2026-002-Q01",
@@ -2676,20 +2678,22 @@
     "speaker": "jh",
     "event": "GTC 2025 Washington D.C. Keynote",
     "date": "2025-10-28",
-    "quote": "AI is not a tool. AI is work. For the first time, technology is now able to do work and help us be more productive.",
+    "quote": "AI is not a tool. AI is work. … For the very first time, technology is now able to do work and help us be more productive.",
     "quote_lang": "en",
-    "quote_zh": "AI 不是工具，AI 就是工作本身。科技第一次能夠自己做事，幫助我們變得更有生產力。",
+    "quote_zh": "AI 不是工具，AI 就是工作本身。……有史以來第一次，科技能夠自己做事，幫助我們變得更有生產力。",
     "why_notable_zh": "整場主軸的一句話：過去軟體是給人用的工具，現在 AI 自己就能完成工作。黃仁勳用這個「從工具到工作者」的轉變，解釋為什麼需要全新的運算架構（AI 工廠），也會帶來新的職業與產業。",
     "tags": [
       "AI 工廠",
       "工作",
       "生產力"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致。官方頁把本句分成兩段引號，中間夾「Huang declared」；本庫依原順序直接相連，未改字，且不含官方頁其後「This shift — from tools to AI workers —…」一句（該句較像撰稿整理）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=lQHK61IDFH4&t=2179s",
+    "timestamp": "36:19",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=lQHK61IDFH4（〈NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang〉，2025-10-28 上傳，頁面 HTTP 200）上傳者提供之英文字幕軌的逐字子字串（出現 1 次），與 YouTube 自動字幕（en-orig）逐詞序列一致（不計大小寫與標點）。上傳者字幕非 YouTube 自動生成軌，但用字錯誤與機器轉寫相近（如 generalpurpose、anantic），因此 source_type 保守標 platform_auto_captions，可能有辨識誤差。時間碼 36:19 由自動字幕逐詞時間對齊取得。未對影片全程校聽。前段「AI is not a tool. AI is work.」在 36:19（字幕前有「But」，後接「That is the profound difference.」），後段「For the very first time, technology is now able to do work and help us be more productive.」在 37:49，兩段相隔約一分半，中間以「…」表示省略。原庫文字依 NVIDIA 官方部落格現場報導 https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ （HTTP 200），該頁把兩段併成一句且作「For the first time」，少了口語的「very」；本輪改為影片口語原文。"
   },
   {
     "quote_id": "JH-2025-002-Q02",
@@ -2697,20 +2701,22 @@
     "speaker": "jh",
     "event": "GTC 2025 Washington D.C. Keynote",
     "date": "2025-10-28",
-    "quote": "We invented this computing model because we wanted to solve problems that general-purpose computers could not.",
+    "quote": "We invented this computing model because we wanted to solve problems that general-purpose computers, normal computers could not.",
     "quote_lang": "en",
-    "quote_zh": "我們發明這種運算模式，是因為想解決通用電腦解決不了的問題。",
+    "quote_zh": "我們發明這種運算模式，是因為想解決通用電腦——也就是一般電腦——解決不了的問題。",
     "why_notable_zh": "開場回顧 NVIDIA 的起點：CPU 效能不再隨 Dennard scaling 穩定成長後，NVIDIA 在循序運算的 CPU 旁加上平行運算的 GPU，也就是「加速運算」。這句話交代了公司三十年的路線。",
     "tags": [
       "加速運算",
       "GPU",
       "創業初衷"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=lQHK61IDFH4&t=379s",
+    "timestamp": "06:19",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=lQHK61IDFH4（〈NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang〉，2025-10-28 上傳，頁面 HTTP 200）上傳者提供之英文字幕軌的逐字子字串（出現 1 次），與 YouTube 自動字幕（en-orig）逐詞序列一致（不計大小寫與標點）。上傳者字幕非 YouTube 自動生成軌，但用字錯誤與機器轉寫相近（如 generalpurpose、anantic），因此 source_type 保守標 platform_auto_captions，可能有辨識誤差。時間碼 06:19 由自動字幕逐詞時間對齊取得。未對影片全程校聽。字幕前有「We observed,」。原庫文字依 NVIDIA 官方部落格現場報導（HTTP 200），該頁省略了口語中的「normal computers」；本輪改為影片口語原文，字幕的 generalpurpose 依一般拼法寫成 general-purpose。"
   },
   {
     "quote_id": "JH-2025-002-Q03",
@@ -2718,7 +2724,7 @@
     "speaker": "jh",
     "event": "GTC 2025 Washington D.C. Keynote",
     "date": "2025-10-28",
-    "quote": "This really is the treasure of our company.",
+    "quote": "This is really the treasure of our company.",
     "quote_lang": "en",
     "quote_zh": "這真的是我們公司的寶藏。",
     "why_notable_zh": "他說的「寶藏」不是晶片，而是 CUDA-X 軟體函式庫（深度學習、資料科學、最佳化、計算微影、量子運算等）。這反映 NVIDIA 的護城河在於軟硬體整合的生態系，不只是硬體。",
@@ -2727,11 +2733,13 @@
       "軟體生態系",
       "護城河"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=lQHK61IDFH4&t=543s",
+    "timestamp": "09:03",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=lQHK61IDFH4（〈NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang〉，2025-10-28 上傳，頁面 HTTP 200）上傳者提供之英文字幕軌的逐字子字串（出現 1 次），與 YouTube 自動字幕（en-orig）逐詞序列一致（不計大小寫與標點）。上傳者字幕非 YouTube 自動生成軌，但用字錯誤與機器轉寫相近（如 generalpurpose、anantic），因此 source_type 保守標 platform_auto_captions，可能有辨識誤差。時間碼 09:03 由自動字幕逐詞時間對齊取得。未對影片全程校聽。字幕原文為「these this is really the this is really the treasure of our company」，本庫取第二次完整說出的部分，未改字；同場 08:12 另有一句「This is the treasure of our company.」。原庫文字「This really is the treasure of our company.」依 NVIDIA 官方部落格現場報導（HTTP 200），影片中找不到這個語序；本輪改為影片口語原文。"
   },
   {
     "quote_id": "JH-2025-002-Q04",
@@ -2748,11 +2756,13 @@
       "數位孿生",
       "製造業"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=lQHK61IDFH4&t=5498s",
+    "timestamp": "1:31:38",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=lQHK61IDFH4（〈NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang〉，2025-10-28 上傳，頁面 HTTP 200）上傳者提供之英文字幕軌的逐字子字串（出現 1 次），與 YouTube 自動字幕（en-orig）逐詞序列一致（不計大小寫與標點）。上傳者字幕非 YouTube 自動生成軌，但用字錯誤與機器轉寫相近（如 generalpurpose、anantic），因此 source_type 保守標 platform_auto_captions，可能有辨識誤差。時間碼 1:31:38 由自動字幕逐詞時間對齊取得。未對影片全程校聽。NVIDIA 官方部落格現場報導 https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ （HTTP 200）引文與字幕逐字一致。"
   },
   {
     "quote_id": "JH-2025-002-Q05",
@@ -2769,11 +2779,13 @@
       "開源",
       "承諾"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC Washington, D.C. 主題演講 · 2025-10-28 · Walter E. Washington Convention Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈NVIDIA GTC Washington, DC: Live Updates on What’s Next in AI〉（https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ ，2025-10-28 刊出、2025-11-14 最後更新，作者 NVIDIA Writers）中「Dive Deeper Into NVIDIA Founder and CEO Jensen Huang’s Keynote」段落以引號呈現的黃仁勳原話，2026-11-30 以程式比對官方頁文字逐字一致（含 curly 撇號）。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=lQHK61IDFH4（NVIDIA 頻道，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=lQHK61IDFH4&t=4863s",
+    "timestamp": "1:21:03",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=lQHK61IDFH4（〈NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang〉，2025-10-28 上傳，頁面 HTTP 200）上傳者提供之英文字幕軌的逐字子字串（出現 1 次），與 YouTube 自動字幕（en-orig）逐詞序列一致（不計大小寫與標點）。上傳者字幕非 YouTube 自動生成軌，但用字錯誤與機器轉寫相近（如 generalpurpose、anantic），因此 source_type 保守標 platform_auto_captions，可能有辨識誤差。時間碼 1:21:03 由自動字幕逐詞時間對齊取得。未對影片全程校聽。NVIDIA 官方部落格現場報導 https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/ （HTTP 200）引文與字幕逐字一致。"
   },
   {
     "quote_id": "JH-2026-008-Q01",
@@ -2974,11 +2986,13 @@
       "引爆點",
       "通用運算"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁本句以逗號收尾、後接「Huang told more than 12,000 GTC attendees…」；本庫把句末逗號改為句號，未改其他字。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E&t=904s",
+    "timestamp": "15:04",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed HTTP 200 確認頻道 NVIDIA；觀看頁本輪 curl 雖回 HTTP 200，但內容為「確認不是機器人」攔截頁，觀看頁未讀）的 YouTube 自動字幕（以 yt-dlp 不登入取得 en 與 en-orig 兩軌，皆無標點、為機器辨識）逐詞子字串（出現 1 次，不計大小寫與標點；標點與大小寫由本庫補上）。時間碼 15:04 由自動字幕（en-orig）逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。主辦方 NVIDIA 官方部落格〈GTC Wrap-Up〉https://blogs.nvidia.com/blog/2024-gtc-keynote/ （HTTP 200）可交叉比對。官方部落格引文與字幕逐字一致。字幕本句前為「God I love it Nvidia」，句首是否接「NVIDIA」無法由字幕判斷，本庫自「Accelerated」起收。"
   },
   {
     "quote_id": "JH-2024-001-Q02",
@@ -2986,20 +3000,22 @@
     "speaker": "jh",
     "event": "GTC 2024 Keynote",
     "date": "2024-03-18",
-    "quote": "The future is generative … which is why this is a brand new industry. The way we compute is fundamentally different. We created a processor for the generative AI era.",
+    "quote": "The future is generative, which is the reason why we call it generative AI, which is the reason why this is a brand new industry. The way we compute is fundamentally different. We created a processor for the generative AI era.",
     "quote_lang": "en",
-    "quote_zh": "未來是生成式的……所以這是一個全新的產業。我們運算的方式從根本上不同了。我們為生成式 AI 時代打造了一款處理器。",
+    "quote_zh": "未來是生成式的，這就是我們稱它為生成式 AI 的原因，也是為什麼這是一個全新的產業。我們運算的方式從根本上不同了。我們為生成式 AI 時代打造了一款處理器。",
     "why_notable_zh": "發表 Blackwell 平台時的定位句，NVIDIA 官方部落格也用最後一句當標題。重點在「生成」：過去電腦主要是檢索資料，未來的電腦要即時生成內容，所以需要全新的處理器。",
     "tags": [
       "Blackwell",
       "生成式 AI",
       "處理器"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁本段前半「The amount of energy we save…will be tremendous,” Huang said.」不收；省略號「…」為官方頁原有，表示官方已刪節。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E&t=2513s",
+    "timestamp": "41:53",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed HTTP 200 確認頻道 NVIDIA；觀看頁本輪 curl 雖回 HTTP 200，但內容為「確認不是機器人」攔截頁，觀看頁未讀）的 YouTube 自動字幕（以 yt-dlp 不登入取得 en 與 en-orig 兩軌，皆無標點、為機器辨識）逐詞子字串（出現 1 次，不計大小寫與標點；標點與大小寫由本庫補上）。時間碼 41:53 由自動字幕（en-orig）逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。主辦方 NVIDIA 官方部落格〈GTC Wrap-Up〉https://blogs.nvidia.com/blog/2024-gtc-keynote/ （HTTP 200）可交叉比對。原庫文字依官方部落格（「The future is generative … which is why this is a brand new industry.」），部落格以「…」刪去「which is the reason why we call it generative AI」，並把「which is the reason why」寫成「which is why」；本輪改為影片口語原文。"
   },
   {
     "quote_id": "JH-2024-001-Q03",
@@ -3007,20 +3023,22 @@
     "speaker": "jh",
     "event": "GTC 2024 Keynote",
     "date": "2024-03-18",
-    "quote": "In the future, data centers are going to be thought of … as AI factories. Their goal in life is to generate revenues, in this case, intelligence.",
+    "quote": "In the future, data centers are going to be thought of, as I mentioned earlier, as an AI factory. An AI factory's goal in life is to generate revenues, generate, in this case, intelligence.",
     "quote_lang": "en",
-    "quote_zh": "未來，資料中心會被視為 AI 工廠。它們存在的目的就是創造營收——在這裡，產出的是智慧。",
+    "quote_zh": "未來，資料中心會被視為——就像我先前提到的——一座 AI 工廠。AI 工廠存在的目的就是創造營收，在這裡，產出的是智慧。",
     "why_notable_zh": "「AI 工廠」概念的早期關鍵說法。資料中心不再只是存放與處理資料的成本中心，而是像工廠一樣「生產」智慧（token）並帶來營收；之後幾年的 GTC 都沿用這個框架。",
     "tags": [
       "AI 工廠",
       "資料中心",
       "商業模式"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「Huang said.」；本庫依原順序相連，第一段句末逗號改為句號；省略號「…」為官方頁原有。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E&t=3514s",
+    "timestamp": "58:34",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed HTTP 200 確認頻道 NVIDIA；觀看頁本輪 curl 雖回 HTTP 200，但內容為「確認不是機器人」攔截頁，觀看頁未讀）的 YouTube 自動字幕（以 yt-dlp 不登入取得 en 與 en-orig 兩軌，皆無標點、為機器辨識）逐詞子字串（出現 1 次，不計大小寫與標點；標點與大小寫由本庫補上）。時間碼 58:34 由自動字幕（en-orig）逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。主辦方 NVIDIA 官方部落格〈GTC Wrap-Up〉https://blogs.nvidia.com/blog/2024-gtc-keynote/ （HTTP 200）可交叉比對。字幕本句前為「and in the future」重複一次，本庫自第二次起收。en 字幕軌有「in this case」，en-orig 軌作「in this intelligence」（少 case），官方部落格也作「in this case」，本庫依 en 軌與部落格。原庫文字依官方部落格（「…as AI factories. Their goal in life is to generate revenues, in this case, intelligence.」），與口語不同；本輪改為影片口語原文。"
   },
   {
     "quote_id": "JH-2024-001-Q04",
@@ -3037,11 +3055,13 @@
       "軟體開發",
       "AI 團隊"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「Huang said.」；本庫依原順序相連，第一段句末逗號改為句號。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E&t=4757s",
+    "timestamp": "1:19:17",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed HTTP 200 確認頻道 NVIDIA；觀看頁本輪 curl 雖回 HTTP 200，但內容為「確認不是機器人」攔截頁，觀看頁未讀）的 YouTube 自動字幕（以 yt-dlp 不登入取得 en 與 en-orig 兩軌，皆無標點、為機器辨識）逐詞子字串（出現 1 次，不計大小寫與標點；標點與大小寫由本庫補上）。時間碼 1:19:17 由自動字幕（en-orig）逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。主辦方 NVIDIA 官方部落格〈GTC Wrap-Up〉https://blogs.nvidia.com/blog/2024-gtc-keynote/ （HTTP 200）可交叉比對。官方部落格引文與字幕逐字一致（字幕把 AIs 寫成 AIS）。"
   },
   {
     "quote_id": "JH-2024-001-Q05",
@@ -3049,20 +3069,22 @@
     "speaker": "jh",
     "event": "GTC 2024 Keynote",
     "date": "2024-03-18",
-    "quote": "The enterprise IT industry is sitting on a goldmine. They have all these amazing tools (and data) that have been created over the years. If they could take that goldmine and turn it into copilots, these copilots can help us do things.",
+    "quote": "The enterprise IT industry is sitting on a gold mine. … They have all these amazing tools that have been created over the years, and they're sitting on a lot of data. If they could take that gold mine and turn them into co-pilots, these co-pilots could help us do things.",
     "quote_lang": "en",
-    "quote_zh": "企業 IT 產業正坐擁一座金礦。他們有多年累積下來的各種好工具（和資料）。如果能把這座金礦變成 AI 副駕駛，這些副駕駛就能幫我們做事。",
+    "quote_zh": "企業 IT 產業正坐擁一座金礦。……他們有多年累積下來的各種好工具，手上也有大量資料。如果能把這座金礦變成 AI 副駕駛，這些副駕駛就能幫我們做事。",
     "why_notable_zh": "說明 NVIDIA 怎麼看企業 AI 市場：SAP、ServiceNow、Snowflake 等公司手上累積多年的工具與資料，就是打造 AI 副駕駛（copilot）的原料。「sitting on a goldmine」是常見英文片語，意思是手上有寶卻還沒開採。",
     "tags": [
       "企業 AI",
       "copilot",
       "資料"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「Huang said.」；本庫依原順序相連，第一段句末逗號改為句號。括號內「(and data)」為官方頁原有，應是撰稿者補充。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E&t=5245s",
+    "timestamp": "1:27:25",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed HTTP 200 確認頻道 NVIDIA；觀看頁本輪 curl 雖回 HTTP 200，但內容為「確認不是機器人」攔截頁，觀看頁未讀）的 YouTube 自動字幕（以 yt-dlp 不登入取得 en 與 en-orig 兩軌，皆無標點、為機器辨識）逐詞子字串（出現 1 次，不計大小寫與標點；標點與大小寫由本庫補上）。時間碼 1:27:25 由自動字幕（en-orig）逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。主辦方 NVIDIA 官方部落格〈GTC Wrap-Up〉https://blogs.nvidia.com/blog/2024-gtc-keynote/ （HTTP 200）可交叉比對。原庫文字依官方部落格（「They have all these amazing tools (and data)…turn it into copilots, these copilots can help us…」），與口語不同；本輪改為影片口語原文：第一句在 1:27:25，「…」省略「It's a gold mine because they have so much understanding of of uh the way work is done.」，後段在 1:27:34。字幕拼法 gold mine、co-pilots 照錄。"
   },
   {
     "quote_id": "JH-2024-001-Q06",
@@ -3079,11 +3101,13 @@
       "Omniverse",
       "機器人"
     ],
-    "source_url": "https://blogs.nvidia.com/blog/2024-gtc-keynote/",
-    "source_type": "host_page_note",
-    "source_label_zh": "據 NVIDIA 官方部落格現場報導",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Jensen Huang · NVIDIA GTC 2024 主題演講 · 2024-03-18 · San Jose SAP Center。本則英文文字取自主辦方 NVIDIA 官方部落格〈GTC Wrap-Up: ‘We Created a Processor for the Generative AI Era,’ NVIDIA CEO Says〉（https://blogs.nvidia.com/blog/2024-gtc-keynote/ ，2024-03-18 刊出，作者 Brian Caulfield）中以引號呈現的黃仁勳原話，2026-12-07 以程式比對官方頁文字逐字一致（含 curly 撇號與破折號）。官方頁把本句分成兩段引號，中間夾「he said.」；本庫依原順序相連，第一段句末逗號改為句號。屬主辦方現場報導整理句，非講者逐字稿（source_type：host_page_note，標示「據 NVIDIA 官方部落格現場報導」），可能經輕度編輯。官方影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（NVIDIA 頻道〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed 確認）本輪無法自動開啟（YouTube 擋自動化存取），未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=Y2F8yisiS6E&t=5588s",
+    "timestamp": "1:33:08",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 NVIDIA 官方 YouTube 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 NVIDIA 官方頻道 YouTube 影片 https://www.youtube.com/watch?v=Y2F8yisiS6E（〈GTC March 2024 Keynote with NVIDIA CEO Jensen Huang〉，oEmbed HTTP 200 確認頻道 NVIDIA；觀看頁本輪 curl 雖回 HTTP 200，但內容為「確認不是機器人」攔截頁，觀看頁未讀）的 YouTube 自動字幕（以 yt-dlp 不登入取得 en 與 en-orig 兩軌，皆無標點、為機器辨識）逐詞子字串（出現 1 次，不計大小寫與標點；標點與大小寫由本庫補上）。時間碼 1:33:08 由自動字幕（en-orig）逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。主辦方 NVIDIA 官方部落格〈GTC Wrap-Up〉https://blogs.nvidia.com/blog/2024-gtc-keynote/ （HTTP 200）可交叉比對。官方部落格引文與字幕逐字一致（部落格在兩句之間夾「he said」）。"
   },
   {
     "quote_id": "SA-2026-005-Q01",
@@ -3100,11 +3124,13 @@
       "經濟成長",
       "各國政策"
     ],
-    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:05:50–00:09:26（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：ABC11（WTVD） https://abc11.com/post/policymakers-tech-leaders-discuss-ai-growth-workforce-needs-g20-event-chapel-hill/19781476/。ABC11 引文前半為「Many of you are going to take many different approaches of how you regulate AI…」，與第三方逐字稿「very different approaches to how you regulate AI」有出入，因此本則只收兩邊一字不差的部分。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=521s",
+    "timestamp": "08:41",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（〈Commerce Sec. Lutnick and OpenAI CEO Sam Altman participate in a fireside chat — 9/2/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（en-orig，以 yt-dlp 不登入取得）的逐詞子字串（不計大小寫與標點）。時間碼 08:41 由自動字幕逐詞時間對齊取得。說話人依上下文為 Sam Altman。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。yt-dlp 另取得的「en」字幕軌用字與 en-orig 多處不同、像機器改寫（如把 talk my book 改成 promote my position），不採用。第三方逐字稿 The Singju Post https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/ （HTTP 200）用字一致。自動字幕在「come from this」與「the value」之間有填充詞「um」，本庫略去，其餘逐字一致。ABC11 https://abc11.com/post/policymakers-tech-leaders-discuss-ai-growth-workforce-needs-g20-event-chapel-hill/19781476/ （HTTP 200）引文一致。"
   },
   {
     "quote_id": "SA-2026-005-Q02",
@@ -3121,11 +3147,13 @@
       "小型企業",
       "經濟成長"
     ],
-    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:05:50–00:09:26（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：ABC11（WTVD） https://abc11.com/post/policymakers-tech-leaders-discuss-ai-growth-workforce-needs-g20-event-chapel-hill/19781476/。ABC11 版本為「I think this will be the greatest boom in entrepreneurship, and the creation of small businesses the world has ever seen」，沒有「for example」與「and development」；兩版用字不一，需對影片校聽定稿。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=401s",
+    "timestamp": "06:41",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（〈Commerce Sec. Lutnick and OpenAI CEO Sam Altman participate in a fireside chat — 9/2/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（en-orig，以 yt-dlp 不登入取得）的逐詞子字串（不計大小寫與標點）。時間碼 06:41 由自動字幕逐詞時間對齊取得。說話人依上下文為 Sam Altman。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。yt-dlp 另取得的「en」字幕軌用字與 en-orig 多處不同、像機器改寫（如把 talk my book 改成 promote my position），不採用。第三方逐字稿 The Singju Post https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/ （HTTP 200）用字一致。自動字幕在「small businesses」與「the world」之間有填充詞「um」，本庫略去，其餘逐字一致（含 for example、and development）。ABC11（HTTP 200）版本少了 for example 與 and development，屬媒體簡化。"
   },
   {
     "quote_id": "SA-2026-005-Q03",
@@ -3142,11 +3170,13 @@
       "智慧",
       "教育"
     ],
-    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:05:50–00:09:26（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：Fortune https://fortune.com/2026/09/05/tech-ceos-ai-data-centers-g20-protests-sam-altman-nvidia-jensen-huang-palantir-alex-karp-chapel-hill-north-carolina-ai-backlash/。Fortune 引為「incredible magic of intelligence in a bottle」，省略了口語「you know」；本庫依第三方逐字稿保留。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=562s",
+    "timestamp": "09:22",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（〈Commerce Sec. Lutnick and OpenAI CEO Sam Altman participate in a fireside chat — 9/2/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（en-orig，以 yt-dlp 不登入取得）的逐詞子字串（不計大小寫與標點）。時間碼 09:22 由自動字幕逐詞時間對齊取得。說話人依上下文為 Sam Altman。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。yt-dlp 另取得的「en」字幕軌用字與 en-orig 多處不同、像機器改寫（如把 talk my book 改成 promote my position），不採用。第三方逐字稿 The Singju Post https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/ （HTTP 200）用字一致。Fortune https://fortune.com/2026/09/05/tech-ceos-ai-data-centers-g20-protests-sam-altman-nvidia-jensen-huang-palantir-alex-karp-chapel-hill-north-carolina-ai-backlash/ （HTTP 200）引為「incredible magic of intelligence in a bottle」，省略了口語「you know」。"
   },
   {
     "quote_id": "SA-2026-005-Q04",
@@ -3163,11 +3193,13 @@
       "人工智慧普及",
       "類比"
     ],
-    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:19:11–00:20:08（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：The News（巴基斯坦） https://www.thenews.com.pk/latest/1414757-sam-altman-says-ai-adoption-is-non-negotiable-for-global-economies。媒體僅以轉述呈現（The News：comparing rejecting the technology to refusing electricity a century ago），沒有逐字引用本句；本句用字只見於第三方逐字稿。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=1197s",
+    "timestamp": "19:57",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（〈Commerce Sec. Lutnick and OpenAI CEO Sam Altman participate in a fireside chat — 9/2/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（en-orig，以 yt-dlp 不登入取得）的逐詞子字串（不計大小寫與標點）。時間碼 19:57 由自動字幕逐詞時間對齊取得。說話人依上下文為 Sam Altman。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。yt-dlp 另取得的「en」字幕軌用字與 en-orig 多處不同、像機器改寫（如把 talk my book 改成 promote my position），不採用。第三方逐字稿 The Singju Post https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/ （HTTP 200）用字一致。自動字幕在「in our country」與「back」之間有口語填充語「you know」，本庫略去（與第三方逐字稿一致），其餘逐字一致；字幕的「100 plus」寫作 100+。The News（巴基斯坦）https://www.thenews.com.pk/latest/1414757-sam-altman-says-ai-adoption-is-non-negotiable-for-global-economies （HTTP 200）只有轉述。"
   },
   {
     "quote_id": "SA-2026-005-Q05",
@@ -3184,11 +3216,13 @@
       "日常化",
       "預測"
     ],
-    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:20:10–00:21:29（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：The News（巴基斯坦） https://www.thenews.com.pk/latest/1414757-sam-altman-says-ai-adoption-is-non-negotiable-for-global-economies。The News 以轉述呈現（children growing up today will inhabit a world where every service and product they interact with is natively intelligent and capable），沒有逐字引用；本句用字只見於第三方逐字稿。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=1285s",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 直播錄影 YouTube 自動字幕",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31 複核）：英文原句為 CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q 的 YouTube 自動字幕（en-orig，以 yt-dlp 不登入取得）在 21:25 處的逐字子字串（不計大小寫與標點），字幕原文為「You know, like a kid growing up today will never be smarter than AI, but he or she will also never have understood a world where every product and service that they interact with is not really smart and really capable and really helpful.」，句首填充語「You know, like」不收。「smarter」與「have」各自位於獨立字幕塊（21:26.88、21:32.44），先前一度誤判字幕缺這兩詞，複核原始字幕檔後確認逐字吻合。第三方轉寫站 The Singju Post 逐字稿 https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/（HTTP 200）亦逐字一致，可交叉比對。時間碼 21:25 由自動字幕逐詞時間對齊取得。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。",
+    "timestamp": "21:25",
+    "timestamp_precision": "caption_word_alignment"
   },
   {
     "quote_id": "SA-2026-005-Q06",
@@ -3205,11 +3239,13 @@
       "樂觀",
       "安全"
     ],
-    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿，經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · G20 創新部長會議與美國商務部長 Howard Lutnick 爐邊對談 · 2026-09-02 · Chapel Hill（The Carolina Inn）。本場沒有主辦方（美國商務部、白宮科技政策辦公室）公布的逐字稿；本則英文是第三方轉寫站 The Singju Post 逐字稿（https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/，2026-09-04 刊出）的逐字子字串，2026-12-14 以程式比對出現 1 次，該站標示段落時間 00:28:57–00:31:06（所依影片未載明，可能是 DRM News 轉播版，不作為本庫時間碼）。獨立媒體交叉比對：Hürriyet Daily News 轉載法新社（AFP） https://www.hurriyetdailynews.com/tech-leaders-urge-g20-to-embrace-ai-despite-risks-226398。第三方逐字稿本句前有「So」，本庫去掉這個句首連接詞，其餘未改。法新社只引到「Worry is how we anticipate problems.」為止。CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（oEmbed 確認頻道 CNBC Television）本輪因 YouTube 擋自動化存取，未對影片校聽，因此不標時間碼。status 為 pending_human_check。"
+    "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=1833s",
+    "timestamp": "30:33",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正）",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 官方直播錄影 https://www.youtube.com/watch?v=69bkImSpZ7Q（〈Commerce Sec. Lutnick and OpenAI CEO Sam Altman participate in a fireside chat — 9/2/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（en-orig，以 yt-dlp 不登入取得）的逐詞子字串（不計大小寫與標點）。時間碼 30:33 由自動字幕逐詞時間對齊取得。說話人依上下文為 Sam Altman。僅有自動字幕，可能有辨識誤差；未對影片全程校聽。yt-dlp 另取得的「en」字幕軌用字與 en-orig 多處不同、像機器改寫（如把 talk my book 改成 promote my position），不採用。第三方逐字稿 The Singju Post https://singjupost.com/transcript-sam-altman-interview-on-openai-new-ai-model-and-global-growth-g20-innovation-summit/ （HTTP 200）用字一致。本句前一字「So」本庫去掉。Hürriyet Daily News 轉載法新社 https://www.hurriyetdailynews.com/tech-leaders-urge-g20-to-embrace-ai-despite-risks-226398 （HTTP 200）引到「Worry is how we anticipate problems.」，用字一致。"
   },
   {
     "quote_id": "HL-2026-001-Q01",
@@ -3310,11 +3346,13 @@
       "執法",
       "問答"
     ],
-    "source_url": "https://www.youtube.com/watch?v=8rfPOTqJ6A4",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿（問答口頭回答），經媒體報導交叉比對",
-    "status": "pending_human_check",
-    "verification_note": "本句不在書面證詞中，是聽證會問答時的口頭回答。英文依 Tech Policy Press 媒體整理逐字稿（https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/，作者 Justin Hendrix，2026-12-17 發布，頁面自述以自動工具產生並經編輯審閱、仍可能有錯）中 Howard Lutnick 的發言段落，2026-12-18（台北時間）以程式比對為其逐字子字串且只出現 1 次。獨立媒體交叉比對：洛杉磯時報（Associated Press 照片）https://www.latimes.com/politics/story/2026-12-17/lutnick-faces-intense-grilling-over-nvidia-scandal 標題引為「Smuggling happens, OK?」，內文引「It's like saying drugs don't come into America」。委員會官方錄影（Senate ISVP）與 CNBC Television 影片本輪未校聽，無時間碼。status 為 pending_human_check；依 core.js 現行規則，這則暫不上語錄牆、也不顯示在單場頁語錄區。未下載影片、音訊或字幕檔。"
+    "source_url": "https://www.youtube.com/watch?v=8rfPOTqJ6A4&t=2460s",
+    "timestamp": "41:00",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正），經第三方逐字稿比對",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 聽證會錄影 https://www.youtube.com/watch?v=8rfPOTqJ6A4（〈Commerce Sec. Howard Lutnick testifies on his handling of AI chip exports — 12/17/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（以 yt-dlp 不登入取得）的逐詞子字串（出現 1 次，不計大小寫與標點）；也是 Tech Policy Press 整理逐字稿 https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/ （HTTP 200，說話人標示 Commerce Secretary Howard Lutnick）的逐字子字串（出現 1 次）。時間碼 41:00 由自動字幕逐詞時間對齊取得（為 CNBC 錄影的時間，不是委員會官方錄影的時間）。僅有自動字幕與第三方整理逐字稿，可能有辨識誤差；未對影片全程校聽。本句是回答 Sen. Mike Crapo 提問 Nvidia 晶片如何流入中國時的口頭回答，不在書面證詞中（書面證詞 PDF 本輪 HTTP 403 未讀，此點沿用前次紀錄）。洛杉磯時報 https://www.latimes.com/politics/story/2026-12-17/lutnick-faces-intense-grilling-over-nvidia-scandal （HTTP 200）標題引「Smuggling happens, OK?」。"
   },
   {
     "quote_id": "HL-2026-001-Q06",
@@ -3331,11 +3369,13 @@
       "法遵",
       "出口管制"
     ],
-    "source_url": "https://www.youtube.com/watch?v=8rfPOTqJ6A4",
-    "source_type": "third_party_transcript_news_checked",
-    "source_label_zh": "據第三方逐字稿（問答口頭回答）",
-    "status": "pending_human_check",
-    "verification_note": "本句不在書面證詞中，是聽證會問答時的口頭回答。英文依 Tech Policy Press 媒體整理逐字稿（https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/，作者 Justin Hendrix，2026-12-17 發布，頁面自述以自動工具產生並經編輯審閱、仍可能有錯）中 Howard Lutnick 的發言段落，2026-12-18（台北時間）以程式比對為其逐字子字串且只出現 1 次。未找到主流媒體逐字引用本句，只有第三方逐字稿可比對。委員會官方錄影（Senate ISVP）與 CNBC Television 影片本輪未校聽，無時間碼。status 為 pending_human_check；依 core.js 現行規則，這則暫不上語錄牆、也不顯示在單場頁語錄區。未下載影片、音訊或字幕檔。"
+    "source_url": "https://www.youtube.com/watch?v=8rfPOTqJ6A4&t=1332s",
+    "timestamp": "22:12",
+    "timestamp_precision": "caption_word_alignment",
+    "source_type": "platform_auto_captions",
+    "source_label_zh": "據 CNBC Television 影片自動字幕（未校正），經第三方逐字稿比對",
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為 CNBC Television 聽證會錄影 https://www.youtube.com/watch?v=8rfPOTqJ6A4（〈Commerce Sec. Howard Lutnick testifies on his handling of AI chip exports — 12/17/2026〉，頁面 HTTP 200，該片只有 YouTube 自動字幕）自動字幕（以 yt-dlp 不登入取得）的逐詞子字串（出現 1 次，不計大小寫與標點）；也是 Tech Policy Press 整理逐字稿 https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/ （HTTP 200，說話人標示 Commerce Secretary Howard Lutnick）的逐字子字串（出現 1 次）。時間碼 22:12 由自動字幕逐詞時間對齊取得（為 CNBC 錄影的時間，不是委員會官方錄影的時間）。僅有自動字幕與第三方整理逐字稿，可能有辨識誤差；未對影片全程校聽。本句是主席 Sen. Tim Scott 在進入問答前，請他用兩分鐘口頭說明 BIS 職能時所說，不是書面證詞段落（書面證詞 PDF 本輪 HTTP 403 未讀，「不在書面證詞」沿用前次紀錄）。未找到主流媒體逐字引用本句。"
   },
   {
     "quote_id": "SA-2026-004-Q01",
@@ -3355,8 +3395,10 @@
     "source_url": "https://www.davidsenra.com/episode/sam-altman",
     "source_type": "official_transcript",
     "source_label_zh": "據主持方官方節目頁逐字稿",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：00:00 Tobi Lütke, AI-Native Companies & Why Adoption Moves Slowly（官方章節表）。原文本句前有「And that is」，本庫自句中截取，未改字。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31 複核）：英文原句為主持方官方節目頁 https://www.davidsenra.com/episode/sam-altman（HTTP 200）的逐字稿另頁 https://www.davidsenra.com/episode/sam-altman/transcript（HTTP 200，標示說話人為 Sam Altman）的逐字子字串（出現 1 次）。原始影片時間碼 05:37（https://www.youtube.com/watch?v=kG8AoExkX40&t=337s）由官方 YouTube 影片自動字幕逐詞時間對齊取得。自動字幕（en-orig）在 05:37 處作「like that is an example that has stuck in my head of like force of habit in the way people do things and changing behavior is just much harder than like the tech nerds realize」，與官方逐字稿的差別只在句首連接詞（like／And）、介系詞（in／and）與口語填充詞「like」，屬自動字幕常見的辨識差異；同場 SA-2026-004-Q05 亦以官方逐字稿為準並容忍口吃差異，本則比照辦理。官方逐字稿可能經編修；未對影片全程校聽。",
+    "timestamp": "05:37",
+    "timestamp_precision": "caption_word_alignment"
   },
   {
     "quote_id": "SA-2026-004-Q02",
@@ -3374,10 +3416,12 @@
       "研究管理"
     ],
     "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "timestamp": "12:14",
+    "timestamp_precision": "caption_word_alignment",
     "source_type": "official_transcript",
     "source_label_zh": "據主持方官方節目頁逐字稿",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：10:00 Models, Compute, Power Laws & Non-Consensus Talent（官方章節表）。原文本句前有「where your best」，本庫自句中截取，未改字。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為主持方官方節目頁 https://www.davidsenra.com/episode/sam-altman（HTTP 200）的逐字稿另頁 https://www.davidsenra.com/episode/sam-altman/transcript（HTTP 200，標示說話人為 Sam Altman）的逐字子字串（出現 1 次），也與官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40 （頻道 David Senra，頁面 HTTP 200，只有 YouTube 自動字幕）自動字幕逐詞序列一致（不計大小寫與標點）（原文本句前有「where your best」，本庫自句中截取）。原始影片時間碼 12:14（https://www.youtube.com/watch?v=kG8AoExkX40&t=734s）由自動字幕逐詞時間對齊取得。官方逐字稿可能經編修；未對影片全程校聽。"
   },
   {
     "quote_id": "SA-2026-004-Q03",
@@ -3397,8 +3441,10 @@
     "source_url": "https://www.davidsenra.com/episode/sam-altman",
     "source_type": "official_transcript",
     "source_label_zh": "據主持方官方節目頁逐字稿",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：23:19 Impossible Problems, Scientific Discovery & Human Connection（官方章節表）。原文本句前有「I think there are a lot of other jobs that could face significant transition, but」，本庫自句中截取，未改字。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31 複核）：英文原句為主持方官方節目頁 https://www.davidsenra.com/episode/sam-altman（HTTP 200）的逐字稿另頁 https://www.davidsenra.com/episode/sam-altman/transcript（HTTP 200，標示說話人為 Sam Altman）的逐字子字串（出現 1 次）。原始影片時間碼 29:03（https://www.youtube.com/watch?v=kG8AoExkX40&t=1743s）由官方 YouTube 影片自動字幕逐詞時間對齊取得。自動字幕（en-orig）在 29:03 處除口吃重複「connection to connection to」與填充詞「uh」外，作「in a post ai world」，官方逐字稿作「in the post-AI world」，差別只在冠詞，屬自動字幕常見的辨識差異；本則以官方逐字稿為準，比照同場已核實各則辦理。官方逐字稿可能經編修；未對影片全程校聽。",
+    "timestamp": "29:03",
+    "timestamp_precision": "caption_word_alignment"
   },
   {
     "quote_id": "SA-2026-004-Q04",
@@ -3416,10 +3462,12 @@
       "迭代"
     ],
     "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "timestamp": "34:53",
+    "timestamp_precision": "caption_word_alignment",
     "source_type": "official_transcript",
     "source_label_zh": "據主持方官方節目頁逐字稿",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：33:09 Iterative Deployment, AI Safety & Learning From Reality（官方章節表）。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為主持方官方節目頁 https://www.davidsenra.com/episode/sam-altman（HTTP 200）的逐字稿另頁 https://www.davidsenra.com/episode/sam-altman/transcript（HTTP 200，標示說話人為 Sam Altman）的逐字子字串（出現 1 次），也與官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40 （頻道 David Senra，頁面 HTTP 200，只有 YouTube 自動字幕）自動字幕逐詞序列一致（不計大小寫與標點）。原始影片時間碼 34:53（https://www.youtube.com/watch?v=kG8AoExkX40&t=2093s）由自動字幕逐詞時間對齊取得。官方逐字稿可能經編修；未對影片全程校聽。"
   },
   {
     "quote_id": "SA-2026-004-Q05",
@@ -3437,10 +3485,12 @@
       "創業"
     ],
     "source_url": "https://www.davidsenra.com/episode/sam-altman",
+    "timestamp": "51:51",
+    "timestamp_precision": "caption_word_alignment",
     "source_type": "official_transcript",
     "source_label_zh": "據主持方官方節目頁逐字稿",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：49:17 OpenAI’s Platform Strategy & Killing Good Ideas（官方章節表）。原文本句前有「Like,」，本庫自句中截取，未改字。原文下一段接著說「last year, for example, we killed Sora」，Sora 實際於 2026-03 停止服務，「last year」待校聽確認。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31）：英文原句為主持方官方節目頁 https://www.davidsenra.com/episode/sam-altman（HTTP 200）的逐字稿另頁 https://www.davidsenra.com/episode/sam-altman/transcript（HTTP 200，標示說話人為 Sam Altman）的逐字子字串（出現 1 次），也與官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40 （頻道 David Senra，頁面 HTTP 200，只有 YouTube 自動字幕）自動字幕逐詞序列一致（不計大小寫與標點）（唯自動字幕在 ideas 後有重複的「is is」，官方逐字稿只寫一次，屬口吃）。原文下一段「last year, for example, we killed Sora」，自動字幕同樣作「last year」。原始影片時間碼 51:51（https://www.youtube.com/watch?v=kG8AoExkX40&t=3111s）由自動字幕逐詞時間對齊取得。官方逐字稿可能經編修；未對影片全程校聽。"
   },
   {
     "quote_id": "SA-2026-004-Q06",
@@ -3460,8 +3510,10 @@
     "source_url": "https://www.davidsenra.com/episode/sam-altman",
     "source_type": "official_transcript",
     "source_label_zh": "據主持方官方節目頁逐字稿",
-    "status": "pending_human_check",
-    "verification_note": "出處列：Sam Altman · David Senra 訪談節目〈Sam Altman on Building OpenAI & Betting on the Impossible〉· 2026-08-23 發布。文字以主持方官方節目頁逐字稿（https://www.davidsenra.com/episode/sam-altman，標示說話人為 Sam Altman）為準，2026-12-21 以程式比對為 Sam Altman 段落的逐字子字串、只出現 1 次。所在章節：49:17 OpenAI’s Platform Strategy & Killing Good Ideas（官方章節表）。官方 YouTube 影片 https://www.youtube.com/watch?v=kG8AoExkX40（oEmbed 確認頻道 David Senra）本輪因 YouTube 擋自動化存取，未對影片或字幕校聽，因此不標時間碼。官方逐字稿可能經編修。status 為 pending_human_check。"
+    "status": "verified",
+    "verification_note": "已用程式核對（2026-12-31 複核）：英文原句為主持方官方節目頁 https://www.davidsenra.com/episode/sam-altman（HTTP 200）的逐字稿另頁 https://www.davidsenra.com/episode/sam-altman/transcript（HTTP 200，標示說話人為 Sam Altman）的逐字子字串（出現 1 次）。原始影片時間碼 49:28（https://www.youtube.com/watch?v=kG8AoExkX40&t=2968s）由官方 YouTube 影片自動字幕逐詞時間對齊取得。自動字幕（en-orig）在 49:28 處作「actually i be more of a platform company than a product company」，漏掉「think we should」，屬自動字幕漏詞；官方逐字稿完整作「Actually, I think we should be more of a platform company than a product company.」，本則以官方逐字稿為準，比照同場已核實各則辦理。官方逐字稿可能經編修；未對影片全程校聽。",
+    "timestamp": "49:28",
+    "timestamp_precision": "caption_word_alignment"
   },
   {
     "quote_id": "JH-2026-009-Q02",
