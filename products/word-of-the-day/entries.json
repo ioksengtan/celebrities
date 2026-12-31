@@ -10122,5 +10122,3184 @@
       "answer_index": 0,
       "explanation_zh": "a real ______ 需要名詞「榮幸」，用 privilege。privileged 是形容詞；priority 是「優先事項」，意思不對。"
     }
+  },
+  {
+    "id": 43,
+    "executive_english_id": 292,
+    "card_word": "cyclical",
+    "word": "cyclical",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "週期性的；隨景氣循環起伏的",
+    "pronunciation": {
+      "ipa_uk": "/ˈsɪk.lɪ.kəl/",
+      "ipa_us": "/ˈsɪk.lɪ.kəl/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節。Cambridge 英美都列兩種讀法：較常見的 /ˈsɪk.lɪ.kəl/（第一音節像 sick），以及 /ˈsaɪ.klɪ.kəl/（第一音節像 cycle 的 /saɪ/）。名詞 cycle 一定讀 /ˈsaɪ.kəl/，形容詞 cyclical 反而常讀短音 /ɪ/，這是最容易唸錯的地方。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：cyclical（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/cyclical"
+        },
+        {
+          "label": "Wiktionary：cyclical（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/cyclical"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "週期性的：照一定順序發生、而且會一再重複的",
+        "en": "happening in a particular order and repeating regularly"
+      },
+      {
+        "pos": "adjective",
+        "zh": "（經濟、商業）隨景氣循環的：會有一段好、一段差，規律起伏",
+        "en": "going up and down in a regular pattern of good periods followed by bad periods, especially in business or the economy"
+      }
+    ],
+    "etymology": {
+      "text_zh": "cyclical 是 cyclic「循環的」加上形容詞字尾 -al。cyclic 經法文 cyclique 或拉丁文 cyclicus，源自希臘文 kyklikos；再往前是 kyklos「圓圈、輪子」。英文的 cycle、bicycle、encyclopedia（原意是「一整圈的教育」）都是同一個家族，Wiktionary 也把 wheel 列為遠親。",
+      "sources": [
+        {
+          "label": "Wiktionary：cyclical（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/cyclical"
+        },
+        {
+          "label": "Online Etymology Dictionary：cyclical（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/cyclical"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。cyclical 與 cyclic 的差別：兩者都可說「週期性的」，經濟新聞多用 cyclical，數學、化學多用 cyclic；這是一般用法觀察，不是詞典明文規定。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "cyclical industry / business",
+        "zh": "週期性產業／生意"
+      },
+      {
+        "phrase": "cyclical downturn",
+        "zh": "週期性的景氣下滑"
+      },
+      {
+        "phrase": "cyclical demand",
+        "zh": "週期性的需求"
+      },
+      {
+        "phrase": "cyclical stocks",
+        "zh": "景氣循環股"
+      },
+      {
+        "phrase": "cyclical rather than structural",
+        "zh": "是週期性的，不是結構性的"
+      },
+      {
+        "phrase": "something that looks cyclical",
+        "zh": "看起來像週期起伏的東西（蘇姿丰原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "cyclical",
+        "pos": "adjective",
+        "zh": "週期性的",
+        "ipa_uk": "/ˈsɪk.lɪ.kəl/",
+        "ipa_us": "/ˈsɪk.lɪ.kəl/",
+        "note_zh": ""
+      },
+      {
+        "form": "cyclic",
+        "pos": "adjective",
+        "zh": "循環的；週期性的",
+        "ipa_uk": "/ˈsɪk.lɪk/",
+        "ipa_us": "/ˈsɪk.lɪk/",
+        "note_zh": "也可讀 /ˈsaɪ.klɪk/"
+      },
+      {
+        "form": "cyclically",
+        "pos": "adverb",
+        "zh": "週期性地",
+        "ipa_uk": "/ˈsɪk.lɪ.kəl.i/",
+        "ipa_us": "/ˈsɪk.lɪ.kəl.i/",
+        "note_zh": ""
+      },
+      {
+        "form": "cycle",
+        "pos": "noun",
+        "zh": "週期；循環",
+        "ipa_uk": "/ˈsaɪ.kəl/",
+        "ipa_us": "/ˈsaɪ.kəl/",
+        "note_zh": "注意名詞讀長音 /aɪ/"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "periodic",
+        "zh": "定期的",
+        "diff_zh": "強調每隔一段時間就發生，不一定有「起伏」的意思。"
+      },
+      {
+        "word": "recurring",
+        "zh": "反覆出現的",
+        "diff_zh": "只說會一再出現，不一定按固定順序。"
+      },
+      {
+        "word": "seasonal",
+        "zh": "季節性的",
+        "diff_zh": "週期固定在一年中的某個季節。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "structural",
+        "zh": "結構性的",
+        "diff_zh": "經濟上指根本、長期的改變，不會自己回彈。"
+      },
+      {
+        "word": "permanent",
+        "zh": "永久的",
+        "diff_zh": "一旦改變就不會再回來。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "LS-2026-001-Q01",
+        "speech_id": "LS-2026-001",
+        "speaker": "ls",
+        "speaker_name": "Lisa Su",
+        "speaker_zh": "蘇姿丰",
+        "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+        "date": "2026-11-18",
+        "timestamp": "8:16",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=496s",
+        "quote": "we're not seeing something that looks cyclical. We're seeing something that looks generational",
+        "quote_zh": "我們看到的不像是週期性的起伏，而是世代性的變化。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Tourism here is very cyclical, busy in summer and quiet in winter.",
+        "zh": "這裡的觀光業週期性很強，夏天忙、冬天冷清。",
+        "focus_zh": "義項 2｜生活"
+      },
+      {
+        "en": "Chip makers have always lived with cyclical demand.",
+        "zh": "晶片廠一直都得面對週期性的需求起伏。",
+        "focus_zh": "搭配 cyclical demand｜產業"
+      },
+      {
+        "en": "Analysts think the slowdown is cyclical, not permanent.",
+        "zh": "分析師認為這次放緩是週期性的，不是永久的。",
+        "focus_zh": "義項 2｜對比 permanent｜財經"
+      },
+      {
+        "en": "My energy seems cyclical: I feel tired every afternoon around three.",
+        "zh": "我的精神好像有週期，每天下午三點左右就會累。",
+        "focus_zh": "義項 1｜口語"
+      },
+      {
+        "en": "Fashion trends are cyclical, so keep your old jeans.",
+        "zh": "流行是會循環的，舊牛仔褲先留著吧。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Investors often sell cyclical stocks before a recession.",
+        "zh": "投資人常在經濟衰退前賣出景氣循環股。",
+        "focus_zh": "搭配 cyclical stocks｜財經"
+      },
+      {
+        "en": "The report asks whether the job losses are cyclical or structural.",
+        "zh": "報告探討這波失業是週期性的還是結構性的。",
+        "focus_zh": "搭配 cyclical or structural｜職場"
+      },
+      {
+        "en": "The moon has a cyclical pattern that repeats about every 29 days.",
+        "zh": "月亮的變化約每 29 天循環一次。",
+        "focus_zh": "義項 1｜自然"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "名詞 cycle 和形容詞 cyclical 母音不同",
+        "text_zh": "cycle 讀 /ˈsaɪ.kəl/，cyclical 常讀 /ˈsɪk.lɪ.kəl/。不要因為字首一樣就把 cyclical 唸成「賽」開頭；雖然 Cambridge 也收 /ˈsaɪ/ 的讀法，但短音較常見。"
+      },
+      {
+        "title_zh": "不要寫成 cyclicle",
+        "text_zh": "cyclical 的字尾是 -ical（和 typical、logical 一樣），不是 -icle（像 article）。"
+      },
+      {
+        "title_zh": "cyclical 不等於 regular",
+        "text_zh": "regular 只說「規律的」；cyclical 強調「一輪一輪重複、而且有起伏」。說「我每天規律運動」用 regular，不用 cyclical。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Car sales are ______: they rise when the economy is strong and fall when it is weak.",
+      "options": [
+        "cyclical",
+        "cycling",
+        "circular"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "句子描述「隨景氣好壞規律起伏」，用 cyclical（週期性的）。cycling 是「騎自行車」；circular 是「圓形的」或「繞圈子的（論證）」，都不符合。"
+    }
+  },
+  {
+    "id": 44,
+    "executive_english_id": 293,
+    "card_word": "generational",
+    "word": "generational",
+    "pos": "adjective",
+    "cefr": "C1",
+    "zh": "世代的；世代性的（影響整個世代的）",
+    "pronunciation": {
+      "ipa_uk": "/ˌdʒen.əˈreɪ.ʃən.əl/",
+      "ipa_us": "/ˌdʒen.əˈreɪ.ʃən.əl/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第三音節 -ra-（/ˈreɪ/），第一音節 gen- 有次重音。g 讀 /dʒ/。字尾 -tional 弱讀成 /ʃən.əl/，口語常聽起來像 /ʃnəl/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：generational（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/generational"
+        },
+        {
+          "label": "Wiktionary：generational（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/generational"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "zh": "世代的：和不同世代（年齡層）有關的",
+        "en": "relating to different generations of people"
+      },
+      {
+        "pos": "adjective",
+        "zh": "世代性的：規模大、持續久，足以影響一整個世代的（常用來和短期起伏對比）",
+        "en": "so large and long-lasting that it shapes a whole generation, rather than being a short-term change"
+      }
+    ],
+    "etymology": {
+      "text_zh": "generational 是 generation「世代」加上形容詞字尾 -al。generation 經中古英語 generacioun、古法文 generacion，來自拉丁文 generātiō，動詞 generāre「生育、產生」。所以「一個世代」原本就是「同一批被生出來的人」。generate、general、gene 都和它有關係。",
+      "sources": [
+        {
+          "label": "Wiktionary：generational（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/generational"
+        },
+        {
+          "label": "Online Etymology Dictionary：generational（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/generational"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。義項 2「世代性的（長期、結構性的）」屬於商業與科技界的延伸用法；Cambridge 只列「和不同世代有關」這個基本義，延伸義是依名詞卡與實際語境整理。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "generational change / shift",
+        "zh": "世代性的轉變"
+      },
+      {
+        "phrase": "generational gap / divide",
+        "zh": "世代鴻溝"
+      },
+      {
+        "phrase": "generational wealth",
+        "zh": "可傳承好幾代的財富"
+      },
+      {
+        "phrase": "a generational opportunity",
+        "zh": "一個世代才一次的機會"
+      },
+      {
+        "phrase": "generational differences",
+        "zh": "世代差異"
+      },
+      {
+        "phrase": "something that looks generational",
+        "zh": "看起來是世代性的東西（蘇姿丰原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "generational",
+        "pos": "adjective",
+        "zh": "世代的",
+        "ipa_uk": "/ˌdʒen.əˈreɪ.ʃən.əl/",
+        "ipa_us": "/ˌdʒen.əˈreɪ.ʃən.əl/",
+        "note_zh": ""
+      },
+      {
+        "form": "generation",
+        "pos": "noun",
+        "zh": "世代；一代人",
+        "ipa_uk": "/ˌdʒen.əˈreɪ.ʃən/",
+        "ipa_us": "/ˌdʒen.əˈreɪ.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "generationally",
+        "pos": "adverb",
+        "zh": "以世代而言",
+        "ipa_uk": "/ˌdʒen.əˈreɪ.ʃən.əl.i/",
+        "ipa_us": "/ˌdʒen.əˈreɪ.ʃən.əl.i/",
+        "note_zh": ""
+      },
+      {
+        "form": "intergenerational",
+        "pos": "adjective",
+        "zh": "跨世代的",
+        "ipa_uk": "/ˌɪn.tə.dʒen.əˈreɪ.ʃən.əl/",
+        "ipa_us": "/ˌɪn.t̬ɚ.dʒen.əˈreɪ.ʃən.əl/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "long-term",
+        "zh": "長期的",
+        "diff_zh": "只講時間長；generational 還帶「影響一整代人」的份量。"
+      },
+      {
+        "word": "once-in-a-generation",
+        "zh": "一個世代才一次的",
+        "diff_zh": "強調罕見；generational 也可以只是「和世代有關」。"
+      },
+      {
+        "word": "structural",
+        "zh": "結構性的",
+        "diff_zh": "經濟用語，強調根本改變，沒有「世代」的意象。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "cyclical",
+        "zh": "週期性的",
+        "diff_zh": "會一輪一輪起伏、不久就回來的變化，蘇姿丰原句正是用這組對比。"
+      },
+      {
+        "word": "temporary",
+        "zh": "暫時的",
+        "diff_zh": "很快就會結束的。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "LS-2026-001-Q01",
+        "speech_id": "LS-2026-001",
+        "speaker": "ls",
+        "speaker_name": "Lisa Su",
+        "speaker_zh": "蘇姿丰",
+        "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+        "date": "2026-11-18",
+        "timestamp": "8:16",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=496s",
+        "quote": "we're not seeing something that looks cyclical. We're seeing something that looks generational",
+        "quote_zh": "我們看到的不像是週期性的起伏，而是世代性的變化。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "There is a big generational gap in how we use social media.",
+        "zh": "我們使用社群媒體的方式有很大的世代差距。",
+        "focus_zh": "義項 1｜搭配 generational gap｜生活"
+      },
+      {
+        "en": "My grandmother and I laugh about our generational differences.",
+        "zh": "我和奶奶常拿彼此的世代差異開玩笑。",
+        "focus_zh": "義項 1｜家庭"
+      },
+      {
+        "en": "Many economists call the shift to clean energy a generational change.",
+        "zh": "許多經濟學家把轉向乾淨能源稱為世代性的轉變。",
+        "focus_zh": "義項 2｜財經"
+      },
+      {
+        "en": "For our small town, the new railway is a generational opportunity.",
+        "zh": "對我們這個小鎮來說，新鐵路是一個世代才一次的機會。",
+        "focus_zh": "義項 2｜搭配 a generational opportunity"
+      },
+      {
+        "en": "Buying a home is harder now, and the problem feels generational.",
+        "zh": "現在買房更難了，這問題感覺是整個世代的。",
+        "focus_zh": "義項 2｜口語"
+      },
+      {
+        "en": "The museum runs an intergenerational program for kids and seniors.",
+        "zh": "博物館辦了給孩子和長輩一起參加的跨世代活動。",
+        "focus_zh": "字族 intergenerational｜社區"
+      },
+      {
+        "en": "Some families hope to build generational wealth through property.",
+        "zh": "有些家庭希望靠房地產累積能傳好幾代的財富。",
+        "focus_zh": "搭配 generational wealth｜理財"
+      },
+      {
+        "en": "Our team is mixed generationally, from fresh graduates to people near retirement.",
+        "zh": "我們團隊年齡層很廣，從社會新鮮人到快退休的人都有。",
+        "focus_zh": "字族 generationally｜職場"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "generational 不是 generative",
+        "text_zh": "generative 是「生成的」（例如 generative AI 生成式 AI）；generational 是「世代的」。兩個字長得像，意思完全不同。"
+      },
+      {
+        "title_zh": "「代溝」常說 generation gap",
+        "text_zh": "固定說法是 generation gap（名詞當形容詞），generational gap 也可以，但 generation gap 更常見。不要寫成 generating gap。"
+      },
+      {
+        "title_zh": "重音不在第一音節",
+        "text_zh": "不要讀成 /ˈdʒen.ə.reɪ.ʃən.əl/；主重音落在 -ra-，和 generation 一樣。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Experts say this is not a short boom but a ______ shift that will last for decades.",
+      "options": [
+        "generative",
+        "generational",
+        "general"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "「持續數十年、影響一整代」的轉變，用 generational（世代性的）。generative 是「生成的」；general 是「一般的、整體的」，都不符合句意。"
+    }
+  },
+  {
+    "id": 45,
+    "executive_english_id": 294,
+    "card_word": "firm believer",
+    "word": "believer",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "信徒；堅信……的人",
+    "pronunciation": {
+      "ipa_uk": "/bɪˈliː.vər/",
+      "ipa_us": "/bɪˈliː.vɚ/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -lie-，讀長音 /iː/。英式字尾 -er 不捲舌讀 /ə/，美式捲舌讀 /ɚ/。第一音節 be- 弱讀為 /bɪ/，不要讀成 /biː/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：believer（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/believer"
+        },
+        {
+          "label": "Wiktionary：believer（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/believer"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "堅信者：強烈相信某件事是對的、有效的人（常用 a (firm/great) believer in）",
+        "en": "a person who strongly believes that something is right, good or effective"
+      },
+      {
+        "pos": "noun",
+        "zh": "信徒：有宗教信仰的人",
+        "en": "a person who has a religious belief"
+      }
+    ],
+    "etymology": {
+      "text_zh": "believer 是動詞 believe「相信」加上表示「做……的人」的字尾 -er。Wiktionary 列出中古英語 bilevar、bileever 等寫法。believe 本身來自古英語 belīefan；Wiktionary 把它拆成 be- 加上和 leave「准許」相關的字根，原意接近「認可、珍視」。",
+      "sources": [
+        {
+          "label": "Wiktionary：believer（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/believer"
+        },
+        {
+          "label": "Online Etymology Dictionary：believer（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/believer"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。本日以名詞卡「firm believer」中的 believer 當標題字；believe 與 leave「准許」的關聯依 Wiktionary 說法，屬較早期的字源推論。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a firm believer in",
+        "zh": "堅信……的人"
+      },
+      {
+        "phrase": "a great / strong believer in",
+        "zh": "非常相信……的人"
+      },
+      {
+        "phrase": "a true believer",
+        "zh": "死忠信徒；真心相信的人"
+      },
+      {
+        "phrase": "make a believer out of someone",
+        "zh": "讓某人心服口服、轉而相信"
+      },
+      {
+        "phrase": "a believer in hard work",
+        "zh": "相信努力的人"
+      },
+      {
+        "phrase": "I'm a firm believer in having…",
+        "zh": "我堅信要有……（蘇姿丰原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "believer",
+        "pos": "noun",
+        "zh": "堅信者；信徒",
+        "ipa_uk": "/bɪˈliː.vər/",
+        "ipa_us": "/bɪˈliː.vɚ/",
+        "note_zh": ""
+      },
+      {
+        "form": "believe",
+        "pos": "verb",
+        "zh": "相信",
+        "ipa_uk": "/bɪˈliːv/",
+        "ipa_us": "/bɪˈliːv/",
+        "note_zh": ""
+      },
+      {
+        "form": "belief",
+        "pos": "noun",
+        "zh": "信念；信仰",
+        "ipa_uk": "/bɪˈliːf/",
+        "ipa_us": "/bɪˈliːf/",
+        "note_zh": "名詞字尾是 f，不是 ve"
+      },
+      {
+        "form": "believable",
+        "pos": "adjective",
+        "zh": "可信的",
+        "ipa_uk": "/bɪˈliː.və.bəl/",
+        "ipa_us": "/bɪˈliː.və.bəl/",
+        "note_zh": ""
+      },
+      {
+        "form": "disbelief",
+        "pos": "noun",
+        "zh": "不相信；難以置信",
+        "ipa_uk": "/ˌdɪs.bɪˈliːf/",
+        "ipa_us": "/ˌdɪs.bɪˈliːf/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "advocate",
+        "zh": "提倡者",
+        "diff_zh": "會公開推廣、替某件事發聲；believer 只說心裡相信。"
+      },
+      {
+        "word": "supporter",
+        "zh": "支持者",
+        "diff_zh": "支持某人或某團體，不一定是「相信某個做法有效」。"
+      },
+      {
+        "word": "fan",
+        "zh": "粉絲；愛好者",
+        "diff_zh": "口語，偏喜歡；believer 偏信念。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "skeptic",
+        "zh": "懷疑論者",
+        "diff_zh": "對某件事抱持懷疑、不輕易相信的人。"
+      },
+      {
+        "word": "doubter",
+        "zh": "懷疑者",
+        "diff_zh": "口語，對某事有疑慮的人。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "LS-2026-001-Q02",
+        "speech_id": "LS-2026-001",
+        "speaker": "ls",
+        "speaker_name": "Lisa Su",
+        "speaker_zh": "蘇姿丰",
+        "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+        "date": "2026-11-18",
+        "timestamp": "17:08",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=1028s",
+        "quote": "I'm a firm believer in having the right compute for the right workload",
+        "quote_zh": "我堅信要讓對的工作負載搭配對的算力。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "I'm a firm believer in eating breakfast every day.",
+        "zh": "我堅信每天都要吃早餐。",
+        "focus_zh": "搭配 a firm believer in｜生活"
+      },
+      {
+        "en": "My manager is a great believer in short meetings.",
+        "zh": "我的主管非常相信開會要短。",
+        "focus_zh": "搭配 a great believer in｜職場"
+      },
+      {
+        "en": "She was a skeptic at first, but the results made a believer out of her.",
+        "zh": "她一開始很懷疑，但結果讓她心服口服。",
+        "focus_zh": "搭配 make a believer out of｜口語"
+      },
+      {
+        "en": "He is a believer in learning by doing.",
+        "zh": "他相信做中學。",
+        "focus_zh": "義項 1｜教育"
+      },
+      {
+        "en": "The church welcomes believers and visitors alike.",
+        "zh": "這間教堂歡迎信徒，也歡迎一般訪客。",
+        "focus_zh": "義項 2｜宗教"
+      },
+      {
+        "en": "Only true believers stayed with the startup through the hard years.",
+        "zh": "只有真心相信的人陪這家新創熬過艱難的幾年。",
+        "focus_zh": "搭配 a true believer｜創業"
+      },
+      {
+        "en": "I'm not a big believer in luck; I think preparation matters more.",
+        "zh": "我不太相信運氣，我覺得準備更重要。",
+        "focus_zh": "否定用法｜口語"
+      },
+      {
+        "en": "Even my dad became a believer after trying the new phone.",
+        "zh": "連我爸試用新手機之後都被說服了。",
+        "focus_zh": "義項 1｜家庭"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "believer 後面接 in",
+        "text_zh": "「堅信某事」說 a believer in something，例如 a believer in exercise；不要寫成 a believer of exercise。"
+      },
+      {
+        "title_zh": "名詞 belief 與動詞 believe",
+        "text_zh": "belief 是名詞（信念）、believe 是動詞（相信）。不要寫 I belief it，也不要寫 my strong believe。"
+      },
+      {
+        "title_zh": "in 後面的動詞要加 -ing",
+        "text_zh": "in 是介系詞，後面接動詞要用 -ing：a firm believer in having a plan，不是 in have a plan。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：My coach is a firm ______ in rest days; she says muscles grow when you recover.",
+      "options": [
+        "belief",
+        "believer",
+        "believe"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "a firm ______ in 需要「人」的名詞，表示「堅信……的人」，用 believer。belief 是「信念」，不能指人；believe 是動詞。"
+    }
+  },
+  {
+    "id": 46,
+    "executive_english_id": 295,
+    "card_word": "compute",
+    "word": "compute",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "算力；運算資源（科技業用語）",
+    "pronunciation": {
+      "ipa_uk": "/kəmˈpjuːt/",
+      "ipa_us": "/kəmˈpjuːt/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第二音節 -pute，讀 /pjuːt/，和 computer 的前兩個音節一樣。第一音節 com- 弱讀為 /kəm/。當名詞（算力）和當動詞（計算）讀音完全相同。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：compute（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/compute"
+        },
+        {
+          "label": "Wiktionary：compute（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/compute"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "算力、運算資源：執行軟體與人工智慧模型所需的電腦處理能力（科技業用法，不可數）",
+        "en": "computer processing power or resources, especially for running software and AI models; uncountable"
+      },
+      {
+        "pos": "verb",
+        "zh": "計算：用數學方法或電腦算出數量",
+        "en": "to calculate a number or amount using mathematics or a computer"
+      }
+    ],
+    "etymology": {
+      "text_zh": "compute 在 15 世紀從法文 computer 借入，源頭是拉丁文 computāre「計算、合算」，由 com-「一起」和 putāre「估量、思考」組成。Wiktionary 說它和 count「數數」是同源的雙式詞（doublet）。當名詞「算力」使用則是很晚的事，Wiktionary 引 NPR 報導，說大約從 2006 年起才逐漸流行。",
+      "sources": [
+        {
+          "label": "Wiktionary：compute（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/compute"
+        },
+        {
+          "label": "Online Etymology Dictionary：compute（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/compute"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。名詞「算力」約從 2006 年起流行，是 Wiktionary 引用 NPR 報導的說法；Cambridge 已把「computer processing power」列為名詞義項。putāre 的拆法依一般拉丁文字源，未在 Wiktionary 本詞條逐字核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "compute power",
+        "zh": "算力（compute 當名詞放在名詞前）"
+      },
+      {
+        "phrase": "access to compute",
+        "zh": "取得算力"
+      },
+      {
+        "phrase": "a lot of / more compute",
+        "zh": "大量／更多算力（不可數，不加 s）"
+      },
+      {
+        "phrase": "compute costs",
+        "zh": "算力成本"
+      },
+      {
+        "phrase": "compute capacity",
+        "zh": "算力容量"
+      },
+      {
+        "phrase": "the right compute for the right workload",
+        "zh": "對的工作搭配對的算力（蘇姿丰原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "compute",
+        "pos": "verb / noun",
+        "zh": "計算；算力",
+        "ipa_uk": "/kəmˈpjuːt/",
+        "ipa_us": "/kəmˈpjuːt/",
+        "note_zh": ""
+      },
+      {
+        "form": "computer",
+        "pos": "noun",
+        "zh": "電腦",
+        "ipa_uk": "/kəmˈpjuː.tər/",
+        "ipa_us": "/kəmˈpjuː.t̬ɚ/",
+        "note_zh": ""
+      },
+      {
+        "form": "computing",
+        "pos": "noun",
+        "zh": "運算；計算機科學",
+        "ipa_uk": "/kəmˈpjuː.tɪŋ/",
+        "ipa_us": "/kəmˈpjuː.t̬ɪŋ/",
+        "note_zh": ""
+      },
+      {
+        "form": "computation",
+        "pos": "noun",
+        "zh": "計算；運算",
+        "ipa_uk": "/ˌkɒm.pjəˈteɪ.ʃən/",
+        "ipa_us": "/ˌkɑːm.pjəˈteɪ.ʃən/",
+        "note_zh": "重音移到 -ta-"
+      },
+      {
+        "form": "computational",
+        "pos": "adjective",
+        "zh": "運算的",
+        "ipa_uk": "/kɒm.pjəˈteɪ.ʃən.əl/",
+        "ipa_us": "/kɑːm.pjəˈteɪ.ʃən.əl/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "computing power",
+        "zh": "運算能力",
+        "diff_zh": "一般說法；compute 是科技業更短、更口語的講法。"
+      },
+      {
+        "word": "processing capacity",
+        "zh": "處理容量",
+        "diff_zh": "較正式、偏技術文件。"
+      },
+      {
+        "word": "calculate",
+        "zh": "計算",
+        "diff_zh": "對應動詞義項；calculate 較日常，compute 偏技術。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "estimate",
+        "zh": "估計",
+        "diff_zh": "大概算一下，不追求精確；compute 是精確計算。"
+      },
+      {
+        "word": "guess",
+        "zh": "猜",
+        "diff_zh": "沒有經過計算。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "LS-2026-001-Q02",
+        "speech_id": "LS-2026-001",
+        "speaker": "ls",
+        "speaker_name": "Lisa Su",
+        "speaker_zh": "蘇姿丰",
+        "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+        "date": "2026-11-18",
+        "timestamp": "17:08",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=1028s",
+        "quote": "I'm a firm believer in having the right compute for the right workload",
+        "quote_zh": "我堅信要讓對的工作負載搭配對的算力。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Training a large AI model takes a huge amount of compute.",
+        "zh": "訓練大型 AI 模型需要龐大的算力。",
+        "focus_zh": "義項 1｜不可數｜科技"
+      },
+      {
+        "en": "Small startups often struggle to get access to compute.",
+        "zh": "小型新創常常很難取得算力。",
+        "focus_zh": "搭配 access to compute｜創業"
+      },
+      {
+        "en": "Our compute costs doubled after we launched the new feature.",
+        "zh": "推出新功能後，我們的算力成本翻倍。",
+        "focus_zh": "搭配 compute costs｜職場"
+      },
+      {
+        "en": "The university is buying more compute for its research labs.",
+        "zh": "大學正在為研究室添購更多算力。",
+        "focus_zh": "搭配 more compute｜教育"
+      },
+      {
+        "en": "The app computes your monthly spending automatically.",
+        "zh": "這個應用程式會自動算出你每月的花費。",
+        "focus_zh": "義項 2｜動詞｜生活"
+      },
+      {
+        "en": "Please compute the total before you send the invoice.",
+        "zh": "寄出發票前請先算好總額。",
+        "focus_zh": "義項 2｜動詞｜辦公室"
+      },
+      {
+        "en": "A computer that runs all day uses a lot of electricity.",
+        "zh": "整天開著的電腦很耗電。",
+        "focus_zh": "字族 computer｜生活"
+      },
+      {
+        "en": "Cloud providers rent compute by the hour.",
+        "zh": "雲端業者按小時出租算力。",
+        "focus_zh": "義項 1｜商業"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "名詞 compute 不加 s",
+        "text_zh": "當「算力」講時是不可數名詞：a lot of compute、more compute，不說 many computes 或 a compute。"
+      },
+      {
+        "title_zh": "compute 和 computer 別混用",
+        "text_zh": "computer 是「電腦」這台機器；compute 是「算力」或「計算」。說「我們需要更多算力」是 We need more compute，不是 more computer。"
+      },
+      {
+        "title_zh": "名詞用法偏科技業",
+        "text_zh": "在一般場合說 computing power 比較好懂；compute 當名詞是科技、AI 業界的行話。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The lab needs much more ______ to train its next model.",
+      "options": [
+        "computer",
+        "compute",
+        "computes"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "much more 後面接不可數名詞，表示「更多算力」用 compute。computer 是可數名詞（電腦），不能用 much more computer；computes 是動詞第三人稱單數。"
+    }
+  },
+  {
+    "id": 47,
+    "executive_english_id": 296,
+    "card_word": "workload",
+    "word": "workload",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "工作量；（電腦）工作負載",
+    "pronunciation": {
+      "ipa_uk": "/ˈwɜːk.ləʊd/",
+      "ipa_us": "/ˈwɝːk.loʊd/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "重音在第一音節 work-。英式 /wɜː/ 不捲舌、美式 /wɝː/ 要捲舌。-load 英式讀 /ləʊd/、美式讀 /loʊd/。work 的母音和 word、bird 相同，不要讀成 walk 的 /ɔː/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：workload（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/workload"
+        },
+        {
+          "label": "Wiktionary：workload（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/workload"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "工作量：某人或某單位在一段時間內要完成的工作多寡",
+        "en": "the amount of work that a person or group has to do in a period of time"
+      },
+      {
+        "pos": "noun",
+        "zh": "（電腦）工作負載：系統或機器要處理的運算工作的種類與數量",
+        "en": "in computing, the type and amount of processing a system or machine has to handle"
+      }
+    ],
+    "etymology": {
+      "text_zh": "workload 是 work「工作」和 load「負荷、重擔」組成的複合字，就是「工作的重擔」。load 的來源有趣：Wiktionary 說它在中古英語原本是 lode「路、行程」，到 13 世紀才多出「負擔、載重」的意思，源頭是古英語 lād「道路、運送」。lodestar「指路星」保留了原本「路」的意思。",
+      "sources": [
+        {
+          "label": "Wiktionary：workload（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/workload"
+        },
+        {
+          "label": "Online Etymology Dictionary：workload（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/workload"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。workload 這個複合字最早出現的年代，Wiktionary 沒有列，本環境也無法開啟 Online Etymology Dictionary 核對，所以不寫年代。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a heavy / light workload",
+        "zh": "繁重／輕鬆的工作量"
+      },
+      {
+        "phrase": "manage / handle a workload",
+        "zh": "應付工作量"
+      },
+      {
+        "phrase": "reduce / share the workload",
+        "zh": "減輕／分擔工作量"
+      },
+      {
+        "phrase": "workload balancing",
+        "zh": "工作負載平衡（電腦）"
+      },
+      {
+        "phrase": "AI workloads",
+        "zh": "AI 運算工作（電腦用法常用複數）"
+      },
+      {
+        "phrase": "the right compute for the right workload",
+        "zh": "對的算力配對的工作負載（蘇姿丰原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "workload",
+        "pos": "noun",
+        "zh": "工作量；工作負載",
+        "ipa_uk": "/ˈwɜːk.ləʊd/",
+        "ipa_us": "/ˈwɝːk.loʊd/",
+        "note_zh": ""
+      },
+      {
+        "form": "work",
+        "pos": "noun / verb",
+        "zh": "工作",
+        "ipa_uk": "/wɜːk/",
+        "ipa_us": "/wɝːk/",
+        "note_zh": ""
+      },
+      {
+        "form": "load",
+        "pos": "noun / verb",
+        "zh": "負荷；裝載",
+        "ipa_uk": "/ləʊd/",
+        "ipa_us": "/loʊd/",
+        "note_zh": ""
+      },
+      {
+        "form": "overload",
+        "pos": "verb",
+        "zh": "使超載",
+        "ipa_uk": "/ˌəʊ.vəˈləʊd/",
+        "ipa_us": "/ˌoʊ.vɚˈloʊd/",
+        "note_zh": "名詞讀 /ˈəʊ.və.ləʊd/，重音移到第一音節"
+      },
+      {
+        "form": "workforce",
+        "pos": "noun",
+        "zh": "全體員工；勞動力",
+        "ipa_uk": "/ˈwɜːk.fɔːs/",
+        "ipa_us": "/ˈwɝːk.fɔːrs/",
+        "note_zh": "同樣以 work 開頭的複合字"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "burden",
+        "zh": "負擔",
+        "diff_zh": "帶「沉重、壓力」的感覺；workload 較中性，可輕可重。"
+      },
+      {
+        "word": "responsibilities",
+        "zh": "職責",
+        "diff_zh": "說的是該負責哪些事，不是工作量多寡。"
+      },
+      {
+        "word": "task load",
+        "zh": "任務負荷",
+        "diff_zh": "較技術性的說法。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "free time",
+        "zh": "空閒時間",
+        "diff_zh": "沒有工作要做的時間。"
+      },
+      {
+        "word": "downtime",
+        "zh": "休息時間；停機時間",
+        "diff_zh": "人或機器暫時沒有工作的時候。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "LS-2026-001-Q02",
+        "speech_id": "LS-2026-001",
+        "speaker": "ls",
+        "speaker_name": "Lisa Su",
+        "speaker_zh": "蘇姿丰",
+        "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+        "date": "2026-11-18",
+        "timestamp": "17:08",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=1028s",
+        "quote": "I'm a firm believer in having the right compute for the right workload",
+        "quote_zh": "我堅信要讓對的工作負載搭配對的算力。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "My workload doubles every December because of year-end reports.",
+        "zh": "每年十二月因為年終報告，我的工作量都會加倍。",
+        "focus_zh": "義項 1｜職場"
+      },
+      {
+        "en": "The new hire will help us share the workload.",
+        "zh": "新同事會幫我們分擔工作量。",
+        "focus_zh": "搭配 share the workload｜職場"
+      },
+      {
+        "en": "Teachers say their workload is heavier than ever.",
+        "zh": "老師們說他們的工作量比以前都重。",
+        "focus_zh": "搭配 a heavy workload｜教育"
+      },
+      {
+        "en": "This term I have a lighter workload, so I can join a club.",
+        "zh": "這學期課業比較輕，我可以參加社團。",
+        "focus_zh": "搭配 a light workload｜校園"
+      },
+      {
+        "en": "The server slowed down when the workload suddenly spiked.",
+        "zh": "工作負載突然暴增時，伺服器就變慢了。",
+        "focus_zh": "義項 2｜電腦"
+      },
+      {
+        "en": "Cloud platforms move workloads between data centers.",
+        "zh": "雲端平台會在資料中心之間調度運算工作。",
+        "focus_zh": "義項 2｜可數複數｜科技"
+      },
+      {
+        "en": "Tell your manager if the workload is too much to handle.",
+        "zh": "如果工作量多到應付不來，就告訴主管。",
+        "focus_zh": "搭配 handle a workload｜職場"
+      },
+      {
+        "en": "Planning meals on Sunday reduces my workload during the week.",
+        "zh": "週日先規劃好三餐，平日的負擔就輕多了。",
+        "focus_zh": "搭配 reduce the workload｜生活"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "工作量「重」用 heavy，不用 many",
+        "text_zh": "說「工作量很大」用 a heavy workload 或 a big workload；不說 many workload。workload 指一個人的工作量時是單數。"
+      },
+      {
+        "title_zh": "workload 連寫成一個字",
+        "text_zh": "不要寫成 work load 或 work-load；Cambridge 收的是一個字 workload。"
+      },
+      {
+        "title_zh": "workload 和 homework 不同",
+        "text_zh": "homework 是「回家作業」本身；workload 是「工作或課業的量」。說「這學期作業量很重」是 The workload is heavy this term。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：With two coworkers on leave, my ______ is much heavier this month.",
+      "options": [
+        "workload",
+        "workforce",
+        "workshop"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "「我的工作量」變重，用 workload。workforce 是「全體員工、勞動力」；workshop 是「工作坊、工廠」，都不能用 heavier 描述個人的工作多寡。"
+    }
+  },
+  {
+    "id": 48,
+    "executive_english_id": 297,
+    "card_word": "rebuild trust",
+    "word": "rebuild",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "重建；重新建立",
+    "pronunciation": {
+      "ipa_uk": "/ˌriːˈbɪld/",
+      "ipa_us": "/ˌriːˈbɪld/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "主重音在 -build，字首 re- 讀長音 /riː/ 並帶次重音；Cambridge 的美式詞典也列較輕的 /riˈbɪld/。build 讀 /bɪld/，u 不發音。過去式與過去分詞是 rebuilt /ˌriːˈbɪlt/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：rebuild（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/rebuild"
+        },
+        {
+          "label": "Wiktionary：rebuild（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/rebuild"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "重建：把損壞或毀掉的東西重新蓋起來",
+        "en": "to build something again after it has been damaged or destroyed"
+      },
+      {
+        "pos": "verb",
+        "zh": "重新建立（關係、信任、制度、生活）：讓受損的東西恢復到好的狀態",
+        "en": "to develop something again, such as trust, a relationship or a system, so that it works well after a problem"
+      }
+    ],
+    "etymology": {
+      "text_zh": "rebuild 是字首 re-「再一次」加上 build「建造」。build 來自古英語 byldan，Wiktionary 把它追到原始日耳曼語表示「住所、房屋」的字，再往前是原始印歐語字根 *bʰuH-「成為、生長、居住」；英文的 be、booth 也被認為和這個字根有關。",
+      "sources": [
+        {
+          "label": "Wiktionary：rebuild（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/rebuild"
+        },
+        {
+          "label": "Online Etymology Dictionary：rebuild（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/rebuild"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。be、booth 與 build 同屬 *bʰuH- 字根，是一般字源說法，未逐頁核對 Wiktionary 的 be、booth 詞條。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "rebuild trust",
+        "zh": "重建信任"
+      },
+      {
+        "phrase": "rebuild a house / city",
+        "zh": "重建房子／城市"
+      },
+      {
+        "phrase": "rebuild your life",
+        "zh": "重新振作過生活"
+      },
+      {
+        "phrase": "rebuild a relationship",
+        "zh": "修復關係"
+      },
+      {
+        "phrase": "rebuild from scratch",
+        "zh": "從零開始重建"
+      },
+      {
+        "phrase": "rebuild trust through action",
+        "zh": "用行動重建信任（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "rebuild",
+        "pos": "verb",
+        "zh": "重建",
+        "ipa_uk": "/ˌriːˈbɪld/",
+        "ipa_us": "/ˌriːˈbɪld/",
+        "note_zh": "過去式、過去分詞 rebuilt"
+      },
+      {
+        "form": "build",
+        "pos": "verb",
+        "zh": "建造",
+        "ipa_uk": "/bɪld/",
+        "ipa_us": "/bɪld/",
+        "note_zh": "過去式 built"
+      },
+      {
+        "form": "builder",
+        "pos": "noun",
+        "zh": "建造者；營造商",
+        "ipa_uk": "/ˈbɪl.dər/",
+        "ipa_us": "/ˈbɪl.dɚ/",
+        "note_zh": ""
+      },
+      {
+        "form": "building",
+        "pos": "noun",
+        "zh": "建築物",
+        "ipa_uk": "/ˈbɪl.dɪŋ/",
+        "ipa_us": "/ˈbɪl.dɪŋ/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "restore",
+        "zh": "恢復；修復",
+        "diff_zh": "讓東西回到原本的樣子，偏「修」；rebuild 偏「重新蓋起來」。"
+      },
+      {
+        "word": "reconstruct",
+        "zh": "重建；還原",
+        "diff_zh": "較正式，也常用在「還原事件經過」。"
+      },
+      {
+        "word": "repair",
+        "zh": "修理",
+        "diff_zh": "只修壞掉的部分，不必從頭來。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "destroy",
+        "zh": "摧毀",
+        "diff_zh": "把東西徹底毀掉。"
+      },
+      {
+        "word": "demolish",
+        "zh": "拆除",
+        "diff_zh": "故意把建築物拆掉。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-010-Q01",
+        "speech_id": "JH-2026-010",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+        "date": "2026-12-22",
+        "timestamp": "13:01",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=781s",
+        "quote": "we're gonna rebuild trust through action.",
+        "quote_zh": "我們要用行動重建信任。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After the earthquake, it took the town ten years to rebuild.",
+        "zh": "地震後，小鎮花了十年才重建起來。",
+        "focus_zh": "義項 1｜不及物用法"
+      },
+      {
+        "en": "The company is trying to rebuild trust with its customers.",
+        "zh": "公司正努力重建與顧客之間的信任。",
+        "focus_zh": "搭配 rebuild trust｜商務"
+      },
+      {
+        "en": "After the breakup, she slowly rebuilt her life.",
+        "zh": "分手後，她慢慢重新振作。",
+        "focus_zh": "搭配 rebuild your life｜過去式 rebuilt"
+      },
+      {
+        "en": "We decided to rebuild the website from scratch.",
+        "zh": "我們決定從零開始重做網站。",
+        "focus_zh": "搭配 rebuild from scratch｜科技"
+      },
+      {
+        "en": "The old temple was rebuilt in the 1990s.",
+        "zh": "這座老廟在 1990 年代重建。",
+        "focus_zh": "被動語態｜文化"
+      },
+      {
+        "en": "It's easier to break a promise than to rebuild a friendship.",
+        "zh": "毀約很容易，修復友誼卻很難。",
+        "focus_zh": "搭配 rebuild a relationship｜生活"
+      },
+      {
+        "en": "The coach plans to rebuild the team around young players.",
+        "zh": "教練打算以年輕球員為核心重建球隊。",
+        "focus_zh": "義項 2｜運動"
+      },
+      {
+        "en": "My laptop crashed, so I had to rebuild all my settings.",
+        "zh": "筆電當機，我只好把所有設定重新弄一次。",
+        "focus_zh": "義項 2｜口語"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "過去式是 rebuilt，不是 rebuilded",
+        "text_zh": "build 是不規則動詞（build–built–built），所以 rebuild 的過去式和過去分詞都是 rebuilt。"
+      },
+      {
+        "title_zh": "rebuild 連寫，不用連字號",
+        "text_zh": "標準寫法是 rebuild，不是 re-build；Cambridge 收的是一個字。"
+      },
+      {
+        "title_zh": "rebuild trust 不說 rebuild the trust of yourself",
+        "text_zh": "「重建別人對你的信任」常說 rebuild trust with someone 或 rebuild someone’s trust，例如 rebuild customers’ trust。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：After the fire, the family ______ their home with help from neighbors.",
+      "options": [
+        "rebuilt",
+        "rebuilded",
+        "rebuild"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "主詞 the family 加上 After the fire 說的是過去的事，要用過去式 rebuilt。rebuild 是不規則動詞，沒有 rebuilded 這個形式；原形 rebuild 不符合過去時態。"
+    }
+  },
+  {
+    "id": 49,
+    "executive_english_id": 301,
+    "card_word": "source of pride",
+    "word": "pride",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "自豪；驕傲；自尊心",
+    "pronunciation": {
+      "ipa_uk": "/praɪd/",
+      "ipa_us": "/praɪd/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "只有一個音節，母音是雙母音 /aɪ/，和 ride、wide 押韻。字尾 d 要輕輕收住，不要讀成 /praɪt/（那是 pride 和 bright 混在一起）。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：pride（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/pride"
+        },
+        {
+          "label": "Wiktionary：pride（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/pride"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "自豪、驕傲：因為自己或身邊的人做得好而感到的滿足與高興",
+        "en": "a feeling of pleasure and satisfaction because you or people close to you have done something good"
+      },
+      {
+        "pos": "noun",
+        "zh": "自尊心：對自己價值的尊重",
+        "en": "your sense of your own worth and respect for yourself"
+      },
+      {
+        "pos": "noun",
+        "zh": "傲慢：覺得自己比別人好、比別人重要（負面）",
+        "en": "the belief that you are better or more important than other people"
+      }
+    ],
+    "etymology": {
+      "text_zh": "pride 來自古英語 prȳde，是形容詞 prūd「驕傲的」（今天的 proud）衍生出來的名詞。Wiktionary 說，當動詞用的 pride oneself on 也是從名詞來的，至少從 12 世紀就有。古諾斯語 prýði「勇敢、排場」是它的同源字。",
+      "sources": [
+        {
+          "label": "Wiktionary：pride（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/pride"
+        },
+        {
+          "label": "Online Etymology Dictionary：pride（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/pride"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。本日以名詞卡「source of pride」中的 pride 當標題字。Wiktionary 對 prūd 更早的來源（可能和古法文有關）沒有定論，所以這裡不往前追。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "a source of pride",
+        "zh": "驕傲的來源；引以為傲的事"
+      },
+      {
+        "phrase": "take pride in",
+        "zh": "以……為傲；對……很用心"
+      },
+      {
+        "phrase": "with pride",
+        "zh": "自豪地"
+      },
+      {
+        "phrase": "swallow your pride",
+        "zh": "放下面子"
+      },
+      {
+        "phrase": "hurt someone’s pride",
+        "zh": "傷了某人的自尊"
+      },
+      {
+        "phrase": "my greatest source of pride is…",
+        "zh": "我最引以為傲的是……（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "pride",
+        "pos": "noun",
+        "zh": "自豪；自尊心",
+        "ipa_uk": "/praɪd/",
+        "ipa_us": "/praɪd/",
+        "note_zh": ""
+      },
+      {
+        "form": "pride oneself on",
+        "pos": "verb",
+        "zh": "以……自豪",
+        "ipa_uk": "/praɪd/",
+        "ipa_us": "/praɪd/",
+        "note_zh": "動詞片語，例如 She prides herself on being on time"
+      },
+      {
+        "form": "proud",
+        "pos": "adjective",
+        "zh": "驕傲的；自豪的",
+        "ipa_uk": "/praʊd/",
+        "ipa_us": "/praʊd/",
+        "note_zh": "注意母音是 /aʊ/"
+      },
+      {
+        "form": "proudly",
+        "pos": "adverb",
+        "zh": "自豪地",
+        "ipa_uk": "/ˈpraʊd.li/",
+        "ipa_us": "/ˈpraʊd.li/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "satisfaction",
+        "zh": "滿足感",
+        "diff_zh": "只說滿意，不一定和「自己的成就」或「面子」有關。"
+      },
+      {
+        "word": "self-respect",
+        "zh": "自尊",
+        "diff_zh": "對應義項 2，較中性、正面。"
+      },
+      {
+        "word": "arrogance",
+        "zh": "傲慢",
+        "diff_zh": "對應義項 3，一定是負面。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "shame",
+        "zh": "羞恥",
+        "diff_zh": "對自己做的事感到丟臉。"
+      },
+      {
+        "word": "humility",
+        "zh": "謙遜",
+        "diff_zh": "不覺得自己比別人好。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-010-Q03",
+        "speech_id": "JH-2026-010",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+        "date": "2026-12-22",
+        "timestamp": "24:21",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=1461s",
+        "quote": "my greatest source of pride is the machine that builds all the machines.",
+        "quote_zh": "我最引以為傲的，是那部打造所有機器的機器。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Our night market is a real source of pride for the neighborhood.",
+        "zh": "我們的夜市是這一帶真正引以為傲的地方。",
+        "focus_zh": "搭配 a source of pride｜社區"
+      },
+      {
+        "en": "She takes pride in keeping her desk neat.",
+        "zh": "她很用心把桌面整理得乾乾淨淨。",
+        "focus_zh": "搭配 take pride in｜職場"
+      },
+      {
+        "en": "My parents watched my graduation with pride.",
+        "zh": "爸媽很驕傲地看著我畢業。",
+        "focus_zh": "搭配 with pride｜家庭"
+      },
+      {
+        "en": "He had to swallow his pride and ask for directions.",
+        "zh": "他只好放下面子問路。",
+        "focus_zh": "搭配 swallow your pride｜口語"
+      },
+      {
+        "en": "Losing the final hurt the team’s pride more than anything.",
+        "zh": "輸掉決賽最傷的是球隊的自尊。",
+        "focus_zh": "義項 2｜運動"
+      },
+      {
+        "en": "Pride kept him from saying sorry.",
+        "zh": "面子讓他說不出對不起。",
+        "focus_zh": "義項 3｜負面"
+      },
+      {
+        "en": "The restaurant prides itself on using local vegetables.",
+        "zh": "這家餐廳以使用在地蔬菜自豪。",
+        "focus_zh": "動詞 pride oneself on｜餐飲"
+      },
+      {
+        "en": "There's no shame in asking for help, and no pride in pretending.",
+        "zh": "開口求助不丟臉，假裝什麼都會也不值得驕傲。",
+        "focus_zh": "對比 shame｜生活"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "pride 是名詞，proud 是形容詞",
+        "text_zh": "說「我為你驕傲」是 I’m proud of you，不是 I’m pride of you。"
+      },
+      {
+        "title_zh": "take pride in 後面接名詞或 -ing",
+        "text_zh": "take pride in your work、take pride in doing a good job；介系詞用 in，不用 of 或 on。"
+      },
+      {
+        "title_zh": "動詞 pride 一定要接反身代名詞",
+        "text_zh": "動詞用法是 pride oneself on：She prides herself on her cooking。不能只說 She prides on her cooking。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The baker takes great ______ in every loaf of bread he makes.",
+      "options": [
+        "proud",
+        "pride",
+        "proudly"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "take great ______ in 需要名詞，表示「以……為傲、很用心」，用 pride。proud 是形容詞、proudly 是副詞，都不能放在 take great 後面。"
+    }
+  },
+  {
+    "id": 50,
+    "executive_english_id": 11,
+    "card_word": "reinvent",
+    "word": "reinvent",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "重新發明；徹底重塑",
+    "pronunciation": {
+      "ipa_uk": "/ˌriː.ɪnˈvent/",
+      "ipa_us": "/ˌriː.ɪnˈvent/",
+      "kk": "riɪnˈvɛnt",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "三個音節 re-in-vent，主重音在最後的 -vent，re- 有次重音。re 和 in 之間不要連成一個音，要清楚讀出 /riː.ɪn/。現在分詞 reinventing 讀 /ˌriː.ɪnˈven.tɪŋ/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：reinvent（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/reinvent"
+        },
+        {
+          "label": "Wiktionary：reinvent（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/reinvent"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "徹底重塑：把某樣東西改得完全不一樣，像是重新發明一次",
+        "en": "to change something so much that it seems completely new"
+      },
+      {
+        "pos": "verb",
+        "zh": "重塑自我（reinvent yourself）：改變工作、形象或做事方式，讓自己煥然一新",
+        "en": "to change your job, the way you look or the way you behave so that you seem very different"
+      },
+      {
+        "pos": "verb",
+        "zh": "以既有的東西為基礎，做出新的版本",
+        "en": "to produce something new that is based on something that already exists"
+      }
+    ],
+    "etymology": {
+      "text_zh": "reinvent 是字首 re-「再」加上 invent「發明」。invent 經古法文 inventer，來自拉丁文 inventus，是 invenīre「碰到、找到、發現」的過去分詞，由 in-「在……上」和 venīre「來」組成。所以 invent 最早是「碰巧找到」，後來才變成「創造出新東西」。event、prevent、advent 都帶有同一個 venīre「來」。",
+      "sources": [
+        {
+          "label": "Wiktionary：reinvent（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/reinvent"
+        },
+        {
+          "label": "Online Etymology Dictionary：reinvent（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/reinvent"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "reinvent computing",
+        "zh": "重新定義運算"
+      },
+      {
+        "phrase": "reinvent yourself",
+        "zh": "重塑自我"
+      },
+      {
+        "phrase": "reinvent the wheel",
+        "zh": "重新發明輪子（多此一舉、白費功夫）"
+      },
+      {
+        "phrase": "reinvent the way we work",
+        "zh": "徹底改變我們的工作方式"
+      },
+      {
+        "phrase": "constantly reinvent",
+        "zh": "不斷翻新"
+      },
+      {
+        "phrase": "we're reinventing computing for the first time in 60 years",
+        "zh": "我們正在六十年來首次重造運算（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "reinvent",
+        "pos": "verb",
+        "zh": "重新發明；重塑",
+        "ipa_uk": "/ˌriː.ɪnˈvent/",
+        "ipa_us": "/ˌriː.ɪnˈvent/",
+        "note_zh": ""
+      },
+      {
+        "form": "invent",
+        "pos": "verb",
+        "zh": "發明",
+        "ipa_uk": "/ɪnˈvent/",
+        "ipa_us": "/ɪnˈvent/",
+        "note_zh": ""
+      },
+      {
+        "form": "invention",
+        "pos": "noun",
+        "zh": "發明；發明物",
+        "ipa_uk": "/ɪnˈven.ʃən/",
+        "ipa_us": "/ɪnˈven.ʃən/",
+        "note_zh": ""
+      },
+      {
+        "form": "reinvention",
+        "pos": "noun",
+        "zh": "重塑；改頭換面",
+        "ipa_uk": "/ˌriː.ɪnˈven.ʃən/",
+        "ipa_us": "/ˌriː.ɪnˈven.ʃən/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transform",
+        "zh": "徹底改變",
+        "diff_zh": "強調改變的幅度；reinvent 還多了「像重新發明一次」的意味。"
+      },
+      {
+        "word": "reshape",
+        "zh": "重塑",
+        "diff_zh": "改變形狀或結構，幅度不一定那麼大。"
+      },
+      {
+        "word": "revamp",
+        "zh": "翻新",
+        "diff_zh": "口語，多指產品、網站、菜單的改版。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "preserve",
+        "zh": "保存",
+        "diff_zh": "刻意維持原狀。"
+      },
+      {
+        "word": "copy",
+        "zh": "照抄",
+        "diff_zh": "原封不動地複製，沒有新意。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-002-q01",
+        "speech_id": "JH-2026-002",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "Cisco AI Summit 2026",
+        "date": "2026-02-07",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://singjupost.com/transcript-jensen-huangs-interview-cisco-ai-summit-2026/",
+        "quote": "So first of all, remember, we're reinventing computing for the first time in 60 years.",
+        "quote_zh": "首先請記住，我們正在六十年來首次重造運算。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "After twenty years as a banker, she reinvented herself as a chef.",
+        "zh": "當了二十年銀行員後，她轉行當廚師，整個人煥然一新。",
+        "focus_zh": "義項 2｜reinvent yourself｜過去式"
+      },
+      {
+        "en": "Don't reinvent the wheel; use the template we already have.",
+        "zh": "別白費功夫重做，用我們現成的範本就好。",
+        "focus_zh": "搭配 reinvent the wheel｜職場"
+      },
+      {
+        "en": "Streaming services reinvented the way we watch TV.",
+        "zh": "串流平台徹底改變了我們看電視的方式。",
+        "focus_zh": "義項 1｜科技"
+      },
+      {
+        "en": "The band keeps reinventing its sound with every album.",
+        "zh": "這個樂團每張專輯都在翻新曲風。",
+        "focus_zh": "搭配 constantly reinvent｜音樂"
+      },
+      {
+        "en": "The chef reinvented a classic beef noodle soup with tomatoes.",
+        "zh": "主廚用番茄重新詮釋了經典牛肉麵。",
+        "focus_zh": "義項 3｜餐飲"
+      },
+      {
+        "en": "Our school is reinventing its library as a learning space.",
+        "zh": "我們學校正把圖書館改造成學習空間。",
+        "focus_zh": "義項 1｜現在進行式｜校園"
+      },
+      {
+        "en": "His reinvention from shy student to TV host surprised everyone.",
+        "zh": "他從害羞學生變成電視主持人，讓大家都很驚訝。",
+        "focus_zh": "字族 reinvention｜生活"
+      },
+      {
+        "en": "Many small shops had to reinvent their business during the pandemic.",
+        "zh": "疫情期間，許多小店不得不徹底改變經營方式。",
+        "focus_zh": "義項 1｜商業"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "reinvent the wheel 是負面的",
+        "text_zh": "這個片語是「多此一舉、重做已經有的東西」，不是稱讚別人有創意。"
+      },
+      {
+        "title_zh": "reinvent 和 invent 不一樣",
+        "text_zh": "invent 是「發明前所未有的東西」；reinvent 是「把已經存在的東西徹底翻新」。說「愛迪生發明燈泡」用 invent，不用 reinvent。"
+      },
+      {
+        "title_zh": "reinvent yourself 要有反身代名詞",
+        "text_zh": "「重塑自我」說 reinvent yourself／herself，不能只說 He reinvented as a writer。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：We already have a working system, so there is no need to ______ the wheel.",
+      "options": [
+        "invent",
+        "reinvent",
+        "prevent"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "固定片語 reinvent the wheel 表示「多此一舉重做已有的東西」。invent the wheel 不是慣用說法；prevent 是「防止」，意思不合。"
+    }
+  },
+  {
+    "id": 51,
+    "executive_english_id": 28,
+    "card_word": "prosperity",
+    "word": "prosperity",
+    "pos": "noun",
+    "cefr": "B2",
+    "zh": "繁榮；興旺；富裕",
+    "pronunciation": {
+      "ipa_uk": "/prɒsˈper.ə.ti/",
+      "ipa_us": "/prɑːˈsper.ə.t̬i/",
+      "kk": "prɑˈspɛrətɪ",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二音節 -per-（/ˈper/），不是第一音節。英式第一音節是 /prɒs/，美式是 /prɑː/。美式 -ty 的 t 會閃音化（/t̬/），聽起來像輕的 d。動詞 prosper 的重音則在第一音節 /ˈprɒs.pər/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：prosperity（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/prosperity"
+        },
+        {
+          "label": "Wiktionary：prosperity（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/prosperity"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "繁榮、富裕：成功而且經濟寬裕的狀態",
+        "en": "the state of being successful and having a lot of money"
+      },
+      {
+        "pos": "noun",
+        "zh": "（國家、社會的）經濟繁榮",
+        "en": "a situation in which a country or community is economically successful"
+      }
+    ],
+    "etymology": {
+      "text_zh": "prosperity 經中古英語 prosperite、古法文 prosperité，來自拉丁文 prosperitās，等於 prosper「興旺」加上名詞字尾 -ity。prosper 來自拉丁文 prosperus「順利的、興旺的」。Wiktionary 把它追到原始印歐語 *speh₁-「成功、興盛」，拉丁文 spēs「希望」也出自同一個字根，所以「繁榮」和「希望」在字源上是一家人。",
+      "sources": [
+        {
+          "label": "Wiktionary：prosperity（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/prosperity"
+        },
+        {
+          "label": "Online Etymology Dictionary：prosperity（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/prosperity"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。「繁榮」與 spēs「希望」同源，依 Wiktionary prosper 詞條；這是較深層的字根推論。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "economic prosperity",
+        "zh": "經濟繁榮"
+      },
+      {
+        "phrase": "a time / period of prosperity",
+        "zh": "繁榮時期"
+      },
+      {
+        "phrase": "bring / create prosperity",
+        "zh": "帶來繁榮"
+      },
+      {
+        "phrase": "shared prosperity",
+        "zh": "共同富裕；大家一起繁榮"
+      },
+      {
+        "phrase": "peace and prosperity",
+        "zh": "和平與繁榮"
+      },
+      {
+        "phrase": "our national security and our economic prosperity",
+        "zh": "我們的國家安全與經濟繁榮（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "prosperity",
+        "pos": "noun",
+        "zh": "繁榮",
+        "ipa_uk": "/prɒsˈper.ə.ti/",
+        "ipa_us": "/prɑːˈsper.ə.t̬i/",
+        "note_zh": ""
+      },
+      {
+        "form": "prosper",
+        "pos": "verb",
+        "zh": "興旺；成功",
+        "ipa_uk": "/ˈprɒs.pər/",
+        "ipa_us": "/ˈprɑː.spɚ/",
+        "note_zh": "重音在第一音節"
+      },
+      {
+        "form": "prosperous",
+        "pos": "adjective",
+        "zh": "繁榮的；富裕的",
+        "ipa_uk": "/ˈprɒs.pər.əs/",
+        "ipa_us": "/ˈprɑː.spɚ.əs/",
+        "note_zh": "重音在第一音節"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "wealth",
+        "zh": "財富",
+        "diff_zh": "指擁有的錢與資產本身；prosperity 指整體興旺的狀態。"
+      },
+      {
+        "word": "affluence",
+        "zh": "富裕",
+        "diff_zh": "較正式，常描述生活優渥、有閒錢。"
+      },
+      {
+        "word": "success",
+        "zh": "成功",
+        "diff_zh": "範圍更廣，不一定和錢有關。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "poverty",
+        "zh": "貧窮",
+        "diff_zh": "缺錢、生活困難的狀態。"
+      },
+      {
+        "word": "recession",
+        "zh": "經濟衰退",
+        "diff_zh": "經濟活動明顯下滑的時期。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-008-Q01",
+        "speech_id": "JH-2026-008",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls（美國參議院銀行、住宅及都市事務委員會）",
+        "date": "2026-12-03",
+        "timestamp": "16:50",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "official_transcript",
+        "source_url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+        "quote": "America must win the global AI competition. This is imperative for our national security and our economic prosperity.",
+        "quote_zh": "美國必須贏得全球人工智慧競賽。這對我們的國家安全和經濟繁榮都極為必要。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The new port brought prosperity to the whole region.",
+        "zh": "新港口為整個地區帶來繁榮。",
+        "focus_zh": "搭配 bring prosperity｜地方"
+      },
+      {
+        "en": "My grandparents grew up in a time of great prosperity.",
+        "zh": "我祖父母成長在一個非常繁榮的年代。",
+        "focus_zh": "搭配 a time of prosperity｜家庭"
+      },
+      {
+        "en": "Lunar New Year greetings often wish people health and prosperity.",
+        "zh": "農曆新年的祝福語常祝人健康興旺。",
+        "focus_zh": "義項 1｜節慶"
+      },
+      {
+        "en": "Good schools are key to a city’s long-term prosperity.",
+        "zh": "好的學校是城市長期繁榮的關鍵。",
+        "focus_zh": "義項 2｜教育"
+      },
+      {
+        "en": "The country enjoyed peace and prosperity for decades.",
+        "zh": "這個國家享有數十年的和平與繁榮。",
+        "focus_zh": "搭配 peace and prosperity｜歷史"
+      },
+      {
+        "en": "Small businesses prosper when people feel confident about the future.",
+        "zh": "人們對未來有信心時，小生意就會興旺。",
+        "focus_zh": "字族 prosper｜商業"
+      },
+      {
+        "en": "They moved to a more prosperous town to find work.",
+        "zh": "他們搬到比較繁榮的城鎮找工作。",
+        "focus_zh": "字族 prosperous｜生活"
+      },
+      {
+        "en": "Leaders talk about shared prosperity, but many families still struggle.",
+        "zh": "領導人常談共同繁榮，但許多家庭仍過得辛苦。",
+        "focus_zh": "搭配 shared prosperity｜社會"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "prosperity 是不可數名詞",
+        "text_zh": "說 bring prosperity、economic prosperity，不說 a prosperity 或 prosperities。"
+      },
+      {
+        "title_zh": "名詞和動詞的重音不同",
+        "text_zh": "prosperity 重音在 -per-；prosper、prosperous 重音在第一音節 pros-。不要把 prosperity 唸成 /ˈprɒs.pə.rə.ti/。"
+      },
+      {
+        "title_zh": "prosperity 不只是「有錢」",
+        "text_zh": "它描述社會或生活整體興旺，常和 peace、growth 並列；說個人很有錢通常用 rich 或 wealthy。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The new factory created jobs and brought ______ to the small town.",
+      "options": [
+        "prosperous",
+        "prosperity",
+        "prosper"
+      ],
+      "answer_index": 1,
+      "explanation_zh": "brought ______ 需要名詞，表示「帶來繁榮」，用 prosperity。prosperous 是形容詞，prosper 是動詞，都不能直接當 brought 的受詞。"
+    }
+  },
+  {
+    "id": 52,
+    "executive_english_id": 67,
+    "card_word": "reshape",
+    "word": "reshape",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "重塑；徹底改變（組織、產業、制度）",
+    "pronunciation": {
+      "ipa_uk": "/ˌriːˈʃeɪp/",
+      "ipa_us": "/ˌriːˈʃeɪp/",
+      "kk": "riˈʃep",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "主重音在 -shape，re- 讀長音 /riː/ 帶次重音；Cambridge 的美式詞典也列較輕的 /riˈʃeɪp/。shape 的 sh 是 /ʃ/，a 讀雙母音 /eɪ/，和 tape 押韻。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：reshape（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/reshape"
+        },
+        {
+          "label": "Wiktionary：reshape（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/reshape"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "改變（組織、產業、制度）的性質或運作方式",
+        "en": "to change the character or organization of something, such as a company, an industry or a country"
+      },
+      {
+        "pos": "verb",
+        "zh": "重新塑形：把東西的形狀重新弄過或改變",
+        "en": "to give something a new or different shape"
+      }
+    ],
+    "etymology": {
+      "text_zh": "reshape 是字首 re-「再」加上 shape「形狀；塑造」。shape 來自古英語 ġesceap「形狀、受造之物、命運」；動詞則來自中古英語 shapen。Wiktionary 認為它可能可以追到原始印歐語 *(s)kep-「切、劈」，也就是把材料「削出形狀」的意思。",
+      "sources": [
+        {
+          "label": "Wiktionary：reshape（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/reshape"
+        },
+        {
+          "label": "Online Etymology Dictionary：reshape（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/reshape"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。shape 與 *(s)kep-「切、劈」的關聯，Wiktionary 標為「可能」，並非定論。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "reshape an industry",
+        "zh": "重塑一個產業"
+      },
+      {
+        "phrase": "reshape the economy / country",
+        "zh": "重塑經濟／國家"
+      },
+      {
+        "phrase": "reshape the way we…",
+        "zh": "改變我們……的方式"
+      },
+      {
+        "phrase": "be reshaped by technology",
+        "zh": "被科技重新塑造"
+      },
+      {
+        "phrase": "reshape a team / company",
+        "zh": "重整團隊／公司"
+      },
+      {
+        "phrase": "We have an opportunity to reshape…",
+        "zh": "我們有機會重塑……（黃仁勳原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "reshape",
+        "pos": "verb",
+        "zh": "重塑",
+        "ipa_uk": "/ˌriːˈʃeɪp/",
+        "ipa_us": "/ˌriːˈʃeɪp/",
+        "note_zh": ""
+      },
+      {
+        "form": "shape",
+        "pos": "noun",
+        "zh": "形狀",
+        "ipa_uk": "/ʃeɪp/",
+        "ipa_us": "/ʃeɪp/",
+        "note_zh": ""
+      },
+      {
+        "form": "shape",
+        "pos": "verb",
+        "zh": "塑造；影響",
+        "ipa_uk": "/ʃeɪp/",
+        "ipa_us": "/ʃeɪp/",
+        "note_zh": ""
+      },
+      {
+        "form": "shapeless",
+        "pos": "adjective",
+        "zh": "不成形的",
+        "ipa_uk": "/ˈʃeɪp.ləs/",
+        "ipa_us": "/ˈʃeɪp.ləs/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "transform",
+        "zh": "徹底改變",
+        "diff_zh": "幅度更大，常是「完全變成另一個樣子」。"
+      },
+      {
+        "word": "restructure",
+        "zh": "重組",
+        "diff_zh": "偏公司、組織的架構調整，常和裁員一起出現。"
+      },
+      {
+        "word": "reinvent",
+        "zh": "重新發明",
+        "diff_zh": "強調像全新創造一樣，比 reshape 更徹底。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "preserve",
+        "zh": "保留",
+        "diff_zh": "維持原有的樣子。"
+      },
+      {
+        "word": "maintain",
+        "zh": "維持",
+        "diff_zh": "讓現狀繼續下去。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "JH-2026-010-Q02",
+        "speech_id": "JH-2026-010",
+        "speaker": "jh",
+        "speaker_name": "Jensen Huang",
+        "speaker_zh": "黃仁勳",
+        "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+        "date": "2026-12-22",
+        "timestamp": "4:23",
+        "timestamp_precision": "caption_segment_start",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=263s",
+        "quote": "We have an opportunity to reshape United States so that we're a country of builders again",
+        "quote_zh": "我們有機會重塑美國，讓我們再次成為一個建造者的國家。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Online shopping has reshaped how we buy groceries.",
+        "zh": "網購改變了我們買菜的方式。",
+        "focus_zh": "搭配 reshape the way we｜生活"
+      },
+      {
+        "en": "The new mayor wants to reshape the city center.",
+        "zh": "新市長想重塑市中心。",
+        "focus_zh": "義項 1｜城市"
+      },
+      {
+        "en": "Electric cars are reshaping the auto industry.",
+        "zh": "電動車正在重塑汽車產業。",
+        "focus_zh": "搭配 reshape an industry｜產業"
+      },
+      {
+        "en": "Our company was reshaped after the merger.",
+        "zh": "合併後，我們公司經過一番重整。",
+        "focus_zh": "被動語態｜職場"
+      },
+      {
+        "en": "She reshaped the clay into a small bowl.",
+        "zh": "她把黏土重新捏成一個小碗。",
+        "focus_zh": "義項 2｜手作"
+      },
+      {
+        "en": "Remote work has reshaped what people expect from an office.",
+        "zh": "遠距工作改變了人們對辦公室的期待。",
+        "focus_zh": "義項 1｜職場"
+      },
+      {
+        "en": "One great teacher can reshape a student’s future.",
+        "zh": "一位好老師可以改變學生的未來。",
+        "focus_zh": "義項 1｜教育"
+      },
+      {
+        "en": "The coach reshaped the team around speed and defense.",
+        "zh": "教練以速度和防守為主軸重整球隊。",
+        "focus_zh": "搭配 reshape a team｜運動"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "reshape 是及物動詞",
+        "text_zh": "要接受詞：reshape the industry。不能只說 The industry reshaped；要說 The industry was reshaped 或 The industry changed。"
+      },
+      {
+        "title_zh": "reshape 連寫，不用連字號",
+        "text_zh": "標準寫法是 reshape，不寫 re-shape。"
+      },
+      {
+        "title_zh": "reshape 和 reform 不同",
+        "text_zh": "reform 多指「改革（制度、法律）」，帶有修正缺點的意思；reshape 是中性的「改變形態與運作方式」。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Artificial intelligence could ______ the way hospitals work.",
+      "options": [
+        "reshape",
+        "shapeless",
+        "shaped"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "could 後面要接原形動詞，表示「可能重塑醫院的運作方式」，用 reshape。shapeless 是形容詞；shaped 是過去式或過去分詞，不能接在 could 後面。"
+    }
+  },
+  {
+    "id": 53,
+    "executive_english_id": 101,
+    "card_word": "cusp",
+    "word": "cusp",
+    "pos": "noun",
+    "cefr": "C1",
+    "zh": "臨界點；即將轉變的時刻；尖端",
+    "pronunciation": {
+      "ipa_uk": "/kʌsp/",
+      "ipa_us": "/kʌsp/",
+      "kk": "kʌsp",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "只有一個音節，母音是短音 /ʌ/，和 cup 的母音一樣。字尾 -sp 兩個子音要連著讀，不要在中間加母音唸成 /kʌ.sə.p/。Wiktionary 另列英格蘭北部的 /kʊsp/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：cusp（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/cusp"
+        },
+        {
+          "label": "Wiktionary：cusp（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/cusp"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "noun",
+        "zh": "臨界點、交界：兩個很不一樣的狀態之間的分界，多用 on the cusp of「即將……」",
+        "en": "the point between two very different states; on the cusp of means very close to something new happening"
+      },
+      {
+        "pos": "noun",
+        "zh": "（數學、幾何、牙齒）尖端：曲線或物體上的尖點",
+        "en": "a sharp point, for example where two curves meet or on the surface of a tooth"
+      }
+    ],
+    "etymology": {
+      "text_zh": "cusp 借自拉丁文 cuspis「尖端、矛頭」。Wiktionary 說它最早用在占星術：兩個星座宮位交界的那條線就叫 cusp，所以出生在交界日子的人被說是 born on the cusp。從「交界線」再引申成「快要從一個階段跨到下一個階段」。cuspid（犬齒）是它的雙式詞。",
+      "sources": [
+        {
+          "label": "Wiktionary：cusp（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/cusp"
+        },
+        {
+          "label": "Online Etymology Dictionary：cusp（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/cusp"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "on the cusp of",
+        "zh": "即將……；在……的邊緣"
+      },
+      {
+        "phrase": "on the cusp of change / success",
+        "zh": "即將轉變／成功"
+      },
+      {
+        "phrase": "on the cusp between A and B",
+        "zh": "介於 A 和 B 之間"
+      },
+      {
+        "phrase": "born on the cusp",
+        "zh": "生在兩個星座的交界日"
+      },
+      {
+        "phrase": "We are on the cusp of hyperprogress",
+        "zh": "我們正站在超速進展的臨界點（皮查伊原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "cusp",
+        "pos": "noun",
+        "zh": "臨界點；尖端",
+        "ipa_uk": "/kʌsp/",
+        "ipa_us": "/kʌsp/",
+        "note_zh": "複數 cusps"
+      },
+      {
+        "form": "bicuspid",
+        "pos": "noun / adjective",
+        "zh": "前臼齒；有兩個尖的",
+        "ipa_uk": "/baɪˈkʌs.pɪd/",
+        "ipa_us": "/baɪˈkʌs.pɪd/",
+        "note_zh": "bi-「二」"
+      },
+      {
+        "form": "tricuspid",
+        "pos": "adjective",
+        "zh": "有三個尖的（如心臟的三尖瓣）",
+        "ipa_uk": "/traɪˈkʌs.pɪd/",
+        "ipa_us": "/traɪˈkʌs.pɪd/",
+        "note_zh": "tri-「三」"
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "brink",
+        "zh": "邊緣",
+        "diff_zh": "多用 on the brink of，常指壞事（戰爭、破產）快要發生。"
+      },
+      {
+        "word": "threshold",
+        "zh": "門檻",
+        "diff_zh": "強調跨過去的那一步，較正式。"
+      },
+      {
+        "word": "verge",
+        "zh": "邊緣",
+        "diff_zh": "on the verge of 中性，可好可壞；cusp 帶「新階段即將開始」的期待感。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "aftermath",
+        "zh": "後果；餘波",
+        "diff_zh": "事情發生之後的階段，不是之前。"
+      },
+      {
+        "word": "middle",
+        "zh": "中間",
+        "diff_zh": "已經在過程當中，不是快要開始。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SP-2026-001-q03",
+        "speech_id": "SP-2026-001",
+        "speaker": "sp",
+        "speaker_name": "Sundar Pichai",
+        "speaker_zh": "皮查伊",
+        "event": "AI Impact Summit 2026",
+        "date": "2026-02-19",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": "official_transcript",
+        "source_url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+        "quote": "We are on the cusp of hyperprogress and new discoveries that can help emerging economies leapfrog legacy gaps.",
+        "quote_zh": "我們正站在超速進展與新發現的臨界點，可幫助新興經濟體躍過舊有落差。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "My sister is on the cusp of finishing her PhD.",
+        "zh": "我姊姊快要拿到博士學位了。",
+        "focus_zh": "搭配 on the cusp of｜家庭"
+      },
+      {
+        "en": "The team was on the cusp of victory when it started to rain.",
+        "zh": "球隊眼看就要贏了，卻開始下雨。",
+        "focus_zh": "搭配 on the cusp of victory｜運動"
+      },
+      {
+        "en": "Taiwan’s food scene is on the cusp of a plant-based boom.",
+        "zh": "台灣的餐飲圈即將迎來植物性飲食熱潮。",
+        "focus_zh": "義項 1｜餐飲"
+      },
+      {
+        "en": "He was born on the cusp between Leo and Virgo.",
+        "zh": "他生在獅子座和處女座的交界日。",
+        "focus_zh": "搭配 born on the cusp｜占星"
+      },
+      {
+        "en": "At sixteen, she felt on the cusp between childhood and adulthood.",
+        "zh": "十六歲時，她覺得自己正站在童年和成年的交界。",
+        "focus_zh": "搭配 on the cusp between｜成長"
+      },
+      {
+        "en": "Scientists believe they are on the cusp of a new treatment.",
+        "zh": "科學家認為新療法就快成功了。",
+        "focus_zh": "義項 1｜醫療"
+      },
+      {
+        "en": "The dentist checked the cusps of my back teeth.",
+        "zh": "牙醫檢查了我後排牙齒的牙尖。",
+        "focus_zh": "義項 2｜牙科"
+      },
+      {
+        "en": "The startup is on the cusp of making its first profit.",
+        "zh": "這家新創即將首度獲利。",
+        "focus_zh": "義項 1｜創業"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "on the cusp of 後面接名詞或 -ing",
+        "text_zh": "on the cusp of a breakthrough、on the cusp of winning；不能直接接原形動詞，例如 on the cusp of win 是錯的。"
+      },
+      {
+        "title_zh": "介系詞用 on，不用 in 或 at",
+        "text_zh": "固定說法是 on the cusp of，不說 in the cusp of。"
+      },
+      {
+        "title_zh": "cusp 和 brink 的語氣不同",
+        "text_zh": "on the brink of 多半是壞事快要發生（on the brink of war）；on the cusp of 多用在令人期待的新階段。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：After years of research, the team is on the ______ of a major discovery.",
+      "options": [
+        "cusp",
+        "curb",
+        "cusps"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "固定片語 on the cusp of 表示「即將……」，the 後面用單數 cusp。curb 是「路緣、抑制」，不合句意；cusps 是複數，片語不用複數。"
+    }
+  },
+  {
+    "id": 54,
+    "executive_english_id": 150,
+    "card_word": "outperform",
+    "word": "outperform",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "表現優於；勝過；（投資）報酬高於",
+    "pronunciation": {
+      "ipa_uk": "/ˌaʊt.pəˈfɔːm/",
+      "ipa_us": "/ˌaʊt.pɚˈfɔːrm/",
+      "kk": "ˈaʊtpɚfɔrm",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "主重音在最後的 -form，字首 out- 有次重音。英式 -per- 弱讀 /pə/、-form 讀 /fɔːm/ 不捲舌；美式分別是 /pɚ/ 和 /fɔːrm/。卡片上的 KK 把重音標在第一音節（ˈaʊtpɚfɔrm），是 CMU 字典轉寫的結果；Cambridge 與 Wiktionary 都把主重音標在 -form。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：outperform（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/outperform"
+        },
+        {
+          "label": "Wiktionary：outperform（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/outperform"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "表現優於：在某件工作或活動上做得比同類的人或東西更好",
+        "en": "to do better than someone or something similar"
+      },
+      {
+        "pos": "verb",
+        "zh": "（投資、股票）報酬高於：賺得比其他投資或市場平均多",
+        "en": "(of shares, investments, etc.) to produce more money than other investments or the market average"
+      }
+    ],
+    "etymology": {
+      "text_zh": "outperform 是字首 out-「勝過、超出」加上 perform「表現、執行」。perform 經盎格魯法文 performer、古法文 parfornir「完成」，由 par-「徹底」和 fornir「完成、供給」組成；fornir 正是英文 furnish「供應、布置」的源頭。outrun、outgrow、outnumber 都是同樣用 out- 表示「超過對方」的組法。",
+      "sources": [
+        {
+          "label": "Wiktionary：outperform（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/outperform"
+        },
+        {
+          "label": "Online Etymology Dictionary：outperform（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/outperform"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。卡片上的 KK（ˈaʊtpɚfɔrm）與 Cambridge 的主重音位置不同；依規定 KK 照卡片保留，不另改寫，讀音以 Cambridge 的國際音標為準。perform 與 furnish 同源依 Wiktionary 的字源鏈整理。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "outperform the market",
+        "zh": "跑贏大盤"
+      },
+      {
+        "phrase": "outperform expectations",
+        "zh": "超出預期"
+      },
+      {
+        "phrase": "consistently outperform",
+        "zh": "持續勝出"
+      },
+      {
+        "phrase": "outperform rivals / competitors",
+        "zh": "勝過對手"
+      },
+      {
+        "phrase": "outperform all of your other investments",
+        "zh": "勝過你所有其他投資（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "outperform",
+        "pos": "verb",
+        "zh": "表現優於",
+        "ipa_uk": "/ˌaʊt.pəˈfɔːm/",
+        "ipa_us": "/ˌaʊt.pɚˈfɔːrm/",
+        "note_zh": ""
+      },
+      {
+        "form": "perform",
+        "pos": "verb",
+        "zh": "表現；執行；表演",
+        "ipa_uk": "/pəˈfɔːm/",
+        "ipa_us": "/pɚˈfɔːrm/",
+        "note_zh": ""
+      },
+      {
+        "form": "performance",
+        "pos": "noun",
+        "zh": "表現；績效；演出",
+        "ipa_uk": "/pəˈfɔː.məns/",
+        "ipa_us": "/pɚˈfɔːr.məns/",
+        "note_zh": ""
+      },
+      {
+        "form": "performer",
+        "pos": "noun",
+        "zh": "表演者；表現者",
+        "ipa_uk": "/pəˈfɔː.mər/",
+        "ipa_us": "/pɚˈfɔːr.mɚ/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "beat",
+        "zh": "打敗",
+        "diff_zh": "口語、直接；outperform 較正式，常用在績效、數據比較。"
+      },
+      {
+        "word": "surpass",
+        "zh": "超越",
+        "diff_zh": "偏書面，強調超過某個水準或紀錄。"
+      },
+      {
+        "word": "exceed",
+        "zh": "超過",
+        "diff_zh": "多接數字、期望、限制，例如 exceed expectations。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "underperform",
+        "zh": "表現不如預期",
+        "diff_zh": "做得比該有的水準或同類差。"
+      },
+      {
+        "word": "lag behind",
+        "zh": "落後",
+        "diff_zh": "跟不上別人。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-004-Q02",
+        "speech_id": "SA-2026-004",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "David Senra Podcast: Sam Altman on Building OpenAI & Betting on the Impossible",
+        "date": "2026-08-23",
+        "timestamp": "12:14",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "official_transcript",
+        "source_url": "https://www.davidsenra.com/episode/sam-altman",
+        "quote": "your best investment will outperform all of your other investments put together.",
+        "quote_zh": "你最好的一筆投資，表現會超過其他所有投資加起來。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Our new phone outperformed last year’s model in every test.",
+        "zh": "我們的新手機在每一項測試都勝過去年的機型。",
+        "focus_zh": "義項 1｜科技｜過去式"
+      },
+      {
+        "en": "Few fund managers outperform the market year after year.",
+        "zh": "很少基金經理人能年年跑贏大盤。",
+        "focus_zh": "搭配 outperform the market｜理財"
+      },
+      {
+        "en": "The small school consistently outperforms bigger ones in math.",
+        "zh": "這所小學校的數學成績一直勝過大學校。",
+        "focus_zh": "搭配 consistently outperform｜教育"
+      },
+      {
+        "en": "Sales this quarter outperformed expectations.",
+        "zh": "本季業績超出預期。",
+        "focus_zh": "搭配 outperform expectations｜職場"
+      },
+      {
+        "en": "In the race, the young runner outperformed the champion.",
+        "zh": "比賽中，年輕跑者表現勝過衛冕冠軍。",
+        "focus_zh": "義項 1｜運動"
+      },
+      {
+        "en": "Some cheap cameras now outperform expensive ones from ten years ago.",
+        "zh": "現在有些便宜相機的表現勝過十年前的高價機。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Tech stocks underperformed while energy stocks did well.",
+        "zh": "科技股表現落後，能源股則表現不錯。",
+        "focus_zh": "反義 underperform｜財經"
+      },
+      {
+        "en": "If you prepare well, you can outperform people with more experience.",
+        "zh": "準備充分的話，你可以勝過經驗比你多的人。",
+        "focus_zh": "義項 1｜職場"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "outperform 後面直接接受詞",
+        "text_zh": "說 outperform our rivals，不說 outperform than our rivals；than 的意思已經含在 out- 裡。"
+      },
+      {
+        "title_zh": "outperform 連寫成一個字",
+        "text_zh": "不寫 out perform 或 out-perform。"
+      },
+      {
+        "title_zh": "重音在 -form",
+        "text_zh": "雖然卡片上的 KK 標在第一音節，Cambridge 英美讀音的主重音都在 -form：/ˌaʊt.pɚˈfɔːrm/。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：Our team ______ every other branch last quarter, so we got a bonus.",
+      "options": [
+        "outperformed",
+        "outperformed than",
+        "performed out"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "outperform 是及物動詞，直接接受詞 every other branch，last quarter 是過去時間，用 outperformed。outperform 後面不加 than；performed out 不是英文說法。"
+    }
+  },
+  {
+    "id": 55,
+    "executive_english_id": 173,
+    "card_word": "transform",
+    "word": "transform",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "徹底改變；使轉型",
+    "pronunciation": {
+      "ipa_uk": "/trænsˈfɔːm/",
+      "ipa_us": "/trænsˈfɔːrm/",
+      "kk": "trænsˈfɔrm",
+      "kk_source": "CMU Pronouncing Dictionary 0.7b（2-clause BSD 授權）；ARPAbet 美式發音經對照表轉寫為 KK 音標",
+      "notes_zh": "重音在第二音節 -form。英式 /fɔːm/ 不捲舌、美式 /fɔːrm/ 捲舌。Wiktionary 另列英式 /trɑːnsˈfɔːm/ 以及名詞用法的第一音節重音 /ˈtrænsfɔːm/（數學裡的「變換」）。過去式 transformed 尾音是 /d/。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：transform（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/transform"
+        },
+        {
+          "label": "Wiktionary：transform（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/transform"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "徹底改變：讓某人或某物的外觀、性質完全不一樣，通常是變得更好",
+        "en": "to completely change the appearance or character of something or someone, especially so that it is improved"
+      },
+      {
+        "pos": "verb",
+        "zh": "（物理、化學）使轉化：把一種物質或能量變成另一種",
+        "en": "to change the physical or chemical form of a substance or energy into another"
+      }
+    ],
+    "etymology": {
+      "text_zh": "transform 經中古英語 transformen、古法文 transformer，來自拉丁文 trānsfōrmāre，由 trāns-「跨越、轉到另一邊」和 fōrma「形狀」組成，字面意思就是「把形狀換到另一邊」。transport、translate、transfer 共用 trans-；form、format、formula 共用 forma。",
+      "sources": [
+        {
+          "label": "Wiktionary：transform（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/transform"
+        },
+        {
+          "label": "Online Etymology Dictionary：transform（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/transform"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "transform how / the way…",
+        "zh": "徹底改變……的方式"
+      },
+      {
+        "phrase": "be transformed into",
+        "zh": "被變成……"
+      },
+      {
+        "phrase": "completely / totally transform",
+        "zh": "完全改變"
+      },
+      {
+        "phrase": "digital transformation",
+        "zh": "數位轉型"
+      },
+      {
+        "phrase": "transform lives",
+        "zh": "改變人生"
+      },
+      {
+        "phrase": "have so transformed how companies are doing their work",
+        "zh": "已經大大改變企業的工作方式（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "transform",
+        "pos": "verb",
+        "zh": "徹底改變",
+        "ipa_uk": "/trænsˈfɔːm/",
+        "ipa_us": "/trænsˈfɔːrm/",
+        "note_zh": ""
+      },
+      {
+        "form": "transformation",
+        "pos": "noun",
+        "zh": "轉變；轉型",
+        "ipa_uk": "/ˌtræns.fəˈmeɪ.ʃən/",
+        "ipa_us": "/ˌtræns.fɚˈmeɪ.ʃən/",
+        "note_zh": "重音移到 -ma-"
+      },
+      {
+        "form": "transformative",
+        "pos": "adjective",
+        "zh": "帶來重大改變的",
+        "ipa_uk": "/trænsˈfɔː.mə.tɪv/",
+        "ipa_us": "/trænsˈfɔːr.mə.t̬ɪv/",
+        "note_zh": ""
+      },
+      {
+        "form": "transformer",
+        "pos": "noun",
+        "zh": "變壓器；（AI）Transformer 模型",
+        "ipa_uk": "/trænsˈfɔː.mər/",
+        "ipa_us": "/trænsˈfɔːr.mɚ/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "change",
+        "zh": "改變",
+        "diff_zh": "最一般的字，可大可小；transform 是徹底、明顯的改變。"
+      },
+      {
+        "word": "convert",
+        "zh": "轉換",
+        "diff_zh": "偏「轉成另一種用途或形式」，例如 convert a garage into an office。"
+      },
+      {
+        "word": "revolutionize",
+        "zh": "徹底革新",
+        "diff_zh": "語氣更強，指整個領域被翻轉。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "preserve",
+        "zh": "保存",
+        "diff_zh": "刻意維持原樣。"
+      },
+      {
+        "word": "stagnate",
+        "zh": "停滯",
+        "diff_zh": "沒有任何進展或變化。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-002-Q01",
+        "speech_id": "SA-2026-002",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "CNBC Power Lunch",
+        "date": "2026-06-01",
+        "timestamp": null,
+        "timestamp_precision": null,
+        "source_type": null,
+        "source_url": "https://www.cnbc.com/2026/06/01/cnbc-exclusive-transcript-openai-ceo-sam-altman-speaks-with-cnbcs-david-faber-on-power-lunch-today.html",
+        "quote": "The coding models have so transformed how companies are doing their work and the efficiency and the speed of which they're able to build products. ... I think it's fair to say that coding is the magic right now.",
+        "quote_zh": "寫碼模型已經徹底改變公司做事方式，以及他們打造產品的效率與速度。……我認為可以公平地說，寫碼就是當下的魔法。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "A fresh coat of paint transformed my tiny apartment.",
+        "zh": "重新粉刷讓我的小公寓煥然一新。",
+        "focus_zh": "義項 1｜居家"
+      },
+      {
+        "en": "Smartphones have transformed how we take photos.",
+        "zh": "智慧型手機徹底改變了我們拍照的方式。",
+        "focus_zh": "搭配 transform how｜科技"
+      },
+      {
+        "en": "The old sugar factory was transformed into an art park.",
+        "zh": "老糖廠被改造成藝術園區。",
+        "focus_zh": "搭配 be transformed into｜文化"
+      },
+      {
+        "en": "Learning to swim transformed my summer holidays.",
+        "zh": "學會游泳讓我的暑假完全不一樣。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Many banks are going through a digital transformation.",
+        "zh": "許多銀行正在進行數位轉型。",
+        "focus_zh": "字族 transformation｜商業"
+      },
+      {
+        "en": "Solar panels transform sunlight into electricity.",
+        "zh": "太陽能板把陽光轉化成電力。",
+        "focus_zh": "義項 2｜科學"
+      },
+      {
+        "en": "Her coaching transformed a losing team into champions.",
+        "zh": "她的指導把一支常敗球隊變成冠軍。",
+        "focus_zh": "義項 1｜運動"
+      },
+      {
+        "en": "Volunteers say the program can transform lives.",
+        "zh": "志工說這個計畫能改變人的一生。",
+        "focus_zh": "搭配 transform lives｜公益"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "「變成」要用 into",
+        "text_zh": "說「把 A 變成 B」是 transform A into B，不是 transform A to B，也不是 transform A as B。"
+      },
+      {
+        "title_zh": "transform 偏重大改變",
+        "text_zh": "小調整用 change、adjust 就好；說 I transformed my password 聽起來很誇張，用 changed 即可。"
+      },
+      {
+        "title_zh": "transformation 的重音會移動",
+        "text_zh": "動詞 transform 重音在 -form；名詞 transformation 主重音在 -ma-：/ˌtræns.fəˈmeɪ.ʃən/。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：The city ______ the empty warehouse into a public library.",
+      "options": [
+        "transformed",
+        "transferred",
+        "transported"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "「把空倉庫改造成圖書館」是 transform A into B，用過去式 transformed。transferred 是「轉移、調動」；transported 是「運送」，都不是改變性質。"
+    }
+  },
+  {
+    "id": 56,
+    "executive_english_id": 234,
+    "card_word": "anticipate",
+    "word": "anticipate",
+    "pos": "verb",
+    "cefr": "B2",
+    "zh": "預見；預料；預先準備",
+    "pronunciation": {
+      "ipa_uk": "/ænˈtɪs.ɪ.peɪt/",
+      "ipa_us": "/ænˈtɪs.ə.peɪt/",
+      "kk": "",
+      "kk_source": "",
+      "notes_zh": "四個音節 an-ti-ci-pate，重音在第二音節 -tic-（/ˈtɪs/）。c 讀 /s/，不是 /k/。英式第三音節是 /ɪ/，美式常弱讀成 /ə/。字尾 -pate 讀 /peɪt/，和 date 押韻。",
+      "sources": [
+        {
+          "label": "Cambridge Dictionary：anticipate（2026-12-31 實際核對）",
+          "url": "https://dictionary.cambridge.org/dictionary/english/anticipate"
+        },
+        {
+          "label": "Wiktionary：anticipate（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/anticipate"
+        }
+      ],
+      "checked_on": "2026-12-31"
+    },
+    "senses": [
+      {
+        "pos": "verb",
+        "zh": "預料、預見：想像或預期某件事會發生",
+        "en": "to imagine or expect that something will happen"
+      },
+      {
+        "pos": "verb",
+        "zh": "預先準備：因為預料到某事，事先採取行動",
+        "en": "to take action in preparation for something that you think will happen"
+      },
+      {
+        "pos": "verb",
+        "zh": "期待（好事）：滿心等待某件事到來",
+        "en": "to look forward to something that will happen"
+      }
+    ],
+    "etymology": {
+      "text_zh": "anticipate 借自拉丁文 anticipātus，是 anticipāre「事先拿取」的過去分詞，由 ante-「之前」和 capere「拿、抓」組成（加了字首後寫成 -cip-）。字面意思就是「在事情來之前先把它抓住」。Wiktionary 提到 capable 也和 capere 同源；participate、capture 也有同一個字根。",
+      "sources": [
+        {
+          "label": "Wiktionary：anticipate（2026-12-31 實際核對）",
+          "url": "https://en.wiktionary.org/wiki/anticipate"
+        },
+        {
+          "label": "Online Etymology Dictionary：anticipate（2026-12-31 讀取被拒，待人工複核）",
+          "url": "https://www.etymonline.com/word/anticipate"
+        }
+      ],
+      "uncertain_zh": "2026-12-31 查證時，Cambridge Dictionary 可以正常讀取（HTTP 200），英式與美式國際音標以 Cambridge 詞條為準，並以 Wiktionary 的標音交叉核對。Cambridge 詞條不提供字源，字源改依 Wiktionary 詞條整理；Online Etymology Dictionary 對本環境的自動讀取回應 HTTP 403，沒能當天開啟，上線前建議人工再看一次。義項 3「期待（好事）」是依一般用法整理，Cambridge 本詞條的主要義項是義項 1 與 2；participate、capture 同源是一般字源說法，未逐頁核對。",
+      "checked_on": "2026-12-31"
+    },
+    "collocations": [
+      {
+        "phrase": "anticipate problems / questions",
+        "zh": "預先想到問題"
+      },
+      {
+        "phrase": "anticipate a need",
+        "zh": "預見需求"
+      },
+      {
+        "phrase": "than (we) anticipated",
+        "zh": "比（我們）預期的……"
+      },
+      {
+        "phrase": "eagerly anticipated",
+        "zh": "備受期待的"
+      },
+      {
+        "phrase": "anticipate + -ing",
+        "zh": "預料會……"
+      },
+      {
+        "phrase": "how we anticipate problems",
+        "zh": "我們如何預見問題（奧特曼原句的用法）"
+      }
+    ],
+    "word_family": [
+      {
+        "form": "anticipate",
+        "pos": "verb",
+        "zh": "預料；預先準備",
+        "ipa_uk": "/ænˈtɪs.ɪ.peɪt/",
+        "ipa_us": "/ænˈtɪs.ə.peɪt/",
+        "note_zh": ""
+      },
+      {
+        "form": "anticipation",
+        "pos": "noun",
+        "zh": "預期；期待",
+        "ipa_uk": "/ænˌtɪs.ɪˈpeɪ.ʃən/",
+        "ipa_us": "/ænˌtɪs.əˈpeɪ.ʃən/",
+        "note_zh": "主重音移到 -pa-"
+      },
+      {
+        "form": "anticipatory",
+        "pos": "adjective",
+        "zh": "預期性的；預先的",
+        "ipa_uk": "/ænˌtɪs.ɪˈpeɪ.tər.i/",
+        "ipa_us": "/ænˈtɪs.ə.pə.tɔːr.i/",
+        "note_zh": "英美重音位置不同"
+      },
+      {
+        "form": "unanticipated",
+        "pos": "adjective",
+        "zh": "未預料到的",
+        "ipa_uk": "/ˌʌn.ænˈtɪs.ɪ.peɪ.tɪd/",
+        "ipa_us": "/ˌʌn.ænˈtɪs.ə.peɪ.t̬ɪd/",
+        "note_zh": ""
+      }
+    ],
+    "synonyms": [
+      {
+        "word": "expect",
+        "zh": "預期",
+        "diff_zh": "最一般的字；anticipate 較正式，還多了「事先做準備」的意思。"
+      },
+      {
+        "word": "foresee",
+        "zh": "預見",
+        "diff_zh": "強調看得到未來，較少包含「準備」。"
+      },
+      {
+        "word": "predict",
+        "zh": "預測",
+        "diff_zh": "強調說出將會發生什麼，常根據資料。"
+      }
+    ],
+    "antonyms": [
+      {
+        "word": "overlook",
+        "zh": "忽略",
+        "diff_zh": "沒注意到該注意的事。"
+      },
+      {
+        "word": "be caught off guard",
+        "zh": "措手不及",
+        "diff_zh": "完全沒料到，來不及準備。"
+      }
+    ],
+    "celebrity_quotes": [
+      {
+        "quote_id": "SA-2026-005-Q06",
+        "speech_id": "SA-2026-005",
+        "speaker": "sa",
+        "speaker_name": "Sam Altman",
+        "speaker_zh": "奧特曼",
+        "event": "G20 Innovation Ministerial — Fireside Chat with Howard Lutnick",
+        "date": "2026-09-02",
+        "timestamp": "30:33",
+        "timestamp_precision": "caption_word_alignment",
+        "source_type": "platform_auto_captions",
+        "source_url": "https://www.youtube.com/watch?v=69bkImSpZ7Q&t=1833s",
+        "quote": "I think worry is warranted. Worry is how we anticipate problems and how we, from a matter of policy and a matter of technology, figure out how to address them.",
+        "quote_zh": "我認為擔心是有道理的。擔心讓我們預見問題，也讓我們從政策面與技術面想出解決的辦法。"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Good waiters anticipate what customers need before they ask.",
+        "zh": "好的服務生會在客人開口前就想到他們需要什麼。",
+        "focus_zh": "義項 2｜餐飲"
+      },
+      {
+        "en": "The trip took longer than we anticipated.",
+        "zh": "這趟旅程比我們預期的久。",
+        "focus_zh": "搭配 than we anticipated｜旅遊"
+      },
+      {
+        "en": "Try to anticipate the questions the interviewer might ask.",
+        "zh": "試著預先想好面試官可能會問的問題。",
+        "focus_zh": "搭配 anticipate questions｜求職"
+      },
+      {
+        "en": "We anticipate heavy traffic during the holiday weekend.",
+        "zh": "我們預料連假期間交通會很擁擠。",
+        "focus_zh": "義項 1｜生活"
+      },
+      {
+        "en": "Her eagerly anticipated new novel comes out next week.",
+        "zh": "她備受期待的新小說下週出版。",
+        "focus_zh": "搭配 eagerly anticipated｜文化"
+      },
+      {
+        "en": "Nobody anticipated losing power for two whole days.",
+        "zh": "沒有人料到會整整停電兩天。",
+        "focus_zh": "搭配 anticipate + -ing｜生活"
+      },
+      {
+        "en": "The kids waited for the fireworks with great anticipation.",
+        "zh": "孩子們滿心期待地等著看煙火。",
+        "focus_zh": "字族 anticipation｜節慶"
+      },
+      {
+        "en": "The company faced unanticipated costs after the typhoon.",
+        "zh": "颱風過後，公司面臨意料之外的成本。",
+        "focus_zh": "字族 unanticipated｜商業"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title_zh": "anticipate 後面接 -ing，不接 to",
+        "text_zh": "說 We didn’t anticipate having so many guests，不說 anticipate to have。"
+      },
+      {
+        "title_zh": "anticipate 比 expect 多了「準備」",
+        "text_zh": "只是猜會發生用 expect 就好；anticipate 常暗示「因為料到，所以先做了安排」。"
+      },
+      {
+        "title_zh": "c 讀 /s/，重音在第二音節",
+        "text_zh": "不要讀成 /ˈæn.tɪ.kɪ.peɪt/；正確是 /ænˈtɪs.ɪ.peɪt/。"
+      }
+    ],
+    "quiz": {
+      "question": "選出最適合空格的字：We didn’t ______ so many people, so we ran out of chairs.",
+      "options": [
+        "anticipate",
+        "participate",
+        "appreciate"
+      ],
+      "answer_index": 0,
+      "explanation_zh": "「沒料到會來這麼多人」用 anticipate（預料）。participate 是「參加」，後面要接 in；appreciate 是「感激、欣賞」，都不符合句意。"
+    }
   }
 ]
