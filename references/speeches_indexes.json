@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created_date": "2026-09-06",
-    "total_speeches": 56,
+    "total_speeches": 59,
     "index_types": [
       "topic_index",
       "timeline_index",
@@ -145,7 +145,7 @@
     },
     {
       "topic": "humanoid robots",
-      "count": 3,
+      "count": 4,
       "speeches": [
         {
           "id": "EM-2026-001",
@@ -167,12 +167,19 @@
           "event": "GTC 2024 Keynote",
           "date": "2024-03-18",
           "type": "keynote"
+        },
+        {
+          "id": "EM-2026-008",
+          "speaker": "elon_musk",
+          "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
         }
       ]
     },
     {
       "topic": "ai future",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "EM-2026-002",
@@ -186,6 +193,13 @@
           "speaker": "sundar_pichai",
           "event": "Bloomberg Tech Summit",
           "date": "2025-06-05",
+          "type": "interview"
+        },
+        {
+          "id": "DH-2026-001",
+          "speaker": "demis_hassabis",
+          "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+          "date": "2026-12-03",
           "type": "interview"
         }
       ]
@@ -735,7 +749,7 @@
     },
     {
       "topic": "ai development",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "EM-2026-003",
@@ -743,6 +757,13 @@
           "event": "WEF 2026 Davos - with Larry Fink",
           "date": "2026-01-22",
           "type": "panel"
+        },
+        {
+          "id": "DA-2026-001",
+          "speaker": "dario_amodei",
+          "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+          "date": "2026-12-13",
+          "type": "interview"
         }
       ]
     },
@@ -800,13 +821,20 @@
     },
     {
       "topic": "agi",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "EM-2026-005",
           "speaker": "elon_musk",
           "event": "Visionary Society Interview",
           "date": "2026-03-24",
+          "type": "interview"
+        },
+        {
+          "id": "DH-2026-001",
+          "speaker": "demis_hassabis",
+          "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+          "date": "2026-12-03",
           "type": "interview"
         }
       ]
@@ -866,7 +894,7 @@
     },
     {
       "topic": "abundance",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "EM-2026-006",
@@ -874,18 +902,32 @@
           "event": "The Economist Interview",
           "date": "2026-07-23",
           "type": "interview"
+        },
+        {
+          "id": "DA-2026-001",
+          "speaker": "dario_amodei",
+          "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+          "date": "2026-12-13",
+          "type": "interview"
         }
       ]
     },
     {
       "topic": "humanity future",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "EM-2026-006",
           "speaker": "elon_musk",
           "event": "The Economist Interview",
           "date": "2026-07-23",
+          "type": "interview"
+        },
+        {
+          "id": "EM-2026-008",
+          "speaker": "elon_musk",
+          "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
           "type": "interview"
         }
       ]
@@ -1695,13 +1737,20 @@
     },
     {
       "topic": "optimism",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "JB-2015-001",
           "speaker": "jeff_bezos",
           "event": "Liberty Science Center Genius Gala 4.0",
           "date": "2015-05-01",
+          "type": "interview"
+        },
+        {
+          "id": "EM-2026-008",
+          "speaker": "elon_musk",
+          "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
           "type": "interview"
         }
       ]
@@ -2100,7 +2149,7 @@
     },
     {
       "topic": "ai for science and health",
-      "count": 2,
+      "count": 3,
       "speeches": [
         {
           "id": "SA-2026-007",
@@ -2115,18 +2164,32 @@
           "event": "AI Impact Summit 2026 - Opening Ceremony",
           "date": "2026-02-19",
           "type": "keynote"
+        },
+        {
+          "id": "DA-2026-001",
+          "speaker": "dario_amodei",
+          "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+          "date": "2026-12-13",
+          "type": "interview"
         }
       ]
     },
     {
       "topic": "technological progress",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "SA-2026-007",
           "speaker": "sam_altman",
           "event": "Vanity Fair Fair Game: Sam Altman Sees the Future. Are We In It? (Part 1 of 2)",
           "date": "2026-10-05",
+          "type": "interview"
+        },
+        {
+          "id": "DA-2026-001",
+          "speaker": "dario_amodei",
+          "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+          "date": "2026-12-13",
           "type": "interview"
         }
       ]
@@ -2211,13 +2274,20 @@
     },
     {
       "topic": "scientific discovery",
-      "count": 1,
+      "count": 2,
       "speeches": [
         {
           "id": "SA-2026-009",
           "speaker": "sam_altman",
           "event": "Cheeky Pint: Why Sam Altman is against a single superintelligence",
           "date": "2026-10-29",
+          "type": "interview"
+        },
+        {
+          "id": "DH-2026-001",
+          "speaker": "demis_hassabis",
+          "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+          "date": "2026-12-03",
           "type": "interview"
         }
       ]
@@ -2759,6 +2829,32 @@
           "type": "interview"
         }
       ]
+    },
+    {
+      "topic": "human ingenuity",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "DH-2026-001",
+          "speaker": "demis_hassabis",
+          "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+          "date": "2026-12-03",
+          "type": "interview"
+        }
+      ]
+    },
+    {
+      "topic": "engineering execution",
+      "count": 1,
+      "speeches": [
+        {
+          "id": "EM-2026-008",
+          "speaker": "elon_musk",
+          "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+          "date": "2026-11-18",
+          "type": "interview"
+        }
+      ]
     }
   ],
   "timeline_index": [
@@ -3196,7 +3292,7 @@
     },
     {
       "month": "2026-11",
-      "count": 5,
+      "count": 6,
       "speeches": [
         {
           "id": "SN-2026-001",
@@ -3227,12 +3323,18 @@
           "speaker": "lisa_su",
           "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
           "type": "interview"
+        },
+        {
+          "id": "EM-2026-008",
+          "speaker": "elon_musk",
+          "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+          "type": "interview"
         }
       ]
     },
     {
       "month": "2026-12",
-      "count": 4,
+      "count": 6,
       "speeches": [
         {
           "id": "JH-2026-008",
@@ -3256,6 +3358,18 @@
           "id": "JH-2026-010",
           "speaker": "jensen_huang",
           "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+          "type": "interview"
+        },
+        {
+          "id": "DH-2026-001",
+          "speaker": "demis_hassabis",
+          "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+          "type": "interview"
+        },
+        {
+          "id": "DA-2026-001",
+          "speaker": "dario_amodei",
+          "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
           "type": "interview"
         }
       ]
@@ -3333,7 +3447,10 @@
           "type": "interview"
         },
         "LS-2026-001",
-        "JH-2026-010"
+        "JH-2026-010",
+        "DH-2026-001",
+        "EM-2026-008",
+        "DA-2026-001"
       ],
       "panel": [
         "EM-2026-002",
@@ -3346,7 +3463,7 @@
     },
     "counts": {
       "keynote": 10,
-      "interview": 41,
+      "interview": 44,
       "panel": 2,
       "town_hall": 2
     }
@@ -3436,7 +3553,10 @@
         "RH-2026-001",
         "AK-2026-001",
         "LS-2026-001",
-        "JH-2026-010"
+        "JH-2026-010",
+        "DH-2026-001",
+        "EM-2026-008",
+        "DA-2026-001"
       ],
       "enterprise": [
         "JH-2026-002",
@@ -3502,17 +3622,23 @@
       ],
       "robots": [
         "EM-2025-001",
-        "EM-2026-005"
+        "EM-2026-005",
+        "EM-2026-008"
       ],
       "AGI": [
-        "EM-2026-001"
+        "EM-2026-001",
+        "DH-2026-001"
       ],
       "future": [
         "EM-2026-001",
-        "EM-2026-006"
+        "EM-2026-006",
+        "DH-2026-001",
+        "EM-2026-008",
+        "DA-2026-001"
       ],
       "abundance": [
-        "EM-2026-001"
+        "EM-2026-001",
+        "DA-2026-001"
       ],
       "WEF": [
         "EM-2026-002",
@@ -3581,7 +3707,8 @@
         "SA-2026-002"
       ],
       "models": [
-        "SA-2026-003"
+        "SA-2026-003",
+        "DA-2026-001"
       ],
       "platform": [
         "SA-2026-004"
@@ -3615,7 +3742,8 @@
       ],
       "summit": [
         "SP-2026-001",
-        "LS-2026-001"
+        "LS-2026-001",
+        "EM-2026-008"
       ],
       "Acquired": [
         "MZ-2024-001"
@@ -3684,7 +3812,8 @@
         "SN-2026-002"
       ],
       "research": [
-        "YL-2026-001"
+        "YL-2026-001",
+        "DH-2026-001"
       ],
       "applied intelligence": [
         "SN-2026-002"
@@ -3708,7 +3837,7 @@
       "consumer": 1,
       "CES": 1,
       "product launch": 1,
-      "interview": 37,
+      "interview": 40,
       "enterprise": 2,
       "economics": 1,
       "GTC": 1,
@@ -3724,10 +3853,10 @@
       "geopolitics": 6,
       "podcast": 3,
       "politics": 1,
-      "robots": 2,
-      "AGI": 1,
-      "future": 2,
-      "abundance": 1,
+      "robots": 3,
+      "AGI": 2,
+      "future": 5,
+      "abundance": 2,
       "WEF": 2,
       "Davos": 2,
       "panel": 1,
@@ -3748,7 +3877,7 @@
       "developers": 1,
       "inequality": 1,
       "business": 1,
-      "models": 1,
+      "models": 2,
       "platform": 1,
       "G20": 1,
       "innovation": 1,
@@ -3759,7 +3888,7 @@
       "jobs": 1,
       "environment": 1,
       "responsible AI": 1,
-      "summit": 2,
+      "summit": 3,
       "Acquired": 1,
       "Meta strategy": 1,
       "VR/AR": 1,
@@ -3771,7 +3900,7 @@
       "life advice": 9,
       "town_hall": 1,
       "AI": 8,
-      "research": 1,
+      "research": 2,
       "applied intelligence": 1,
       "senate hearing": 2,
       "internal memo": 1
@@ -3914,6 +4043,27 @@
       "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
       "date": "2026-12-22",
       "quote": "we're gonna rebuild trust through action."
+    },
+    {
+      "id": "DH-2026-001",
+      "speaker": "demis_hassabis",
+      "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+      "date": "2026-12-03",
+      "quote": "step one, solve intelligence. Step two, use it to solve everything else."
+    },
+    {
+      "id": "EM-2026-008",
+      "speaker": "elon_musk",
+      "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+      "date": "2026-11-18",
+      "quote": "life can't just be about solving one miserable problem after another."
+    },
+    {
+      "id": "DA-2026-001",
+      "speaker": "dario_amodei",
+      "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+      "date": "2026-12-13",
+      "quote": "it's a little bit more like growing a plant than it is like designing a bridge."
     }
   ],
   "length_index": {
@@ -4019,7 +4169,7 @@
       ]
     },
     "medium": {
-      "count": 22,
+      "count": 24,
       "speeches": [
         {
           "id": "JH-2026-001",
@@ -4152,11 +4302,23 @@
           "speaker": "jensen_huang",
           "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
           "word_count": 6700
+        },
+        {
+          "id": "DH-2026-001",
+          "speaker": "demis_hassabis",
+          "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+          "word_count": 7700
+        },
+        {
+          "id": "EM-2026-008",
+          "speaker": "elon_musk",
+          "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+          "word_count": 9400
         }
       ]
     },
     "long": {
-      "count": 12,
+      "count": 13,
       "speeches": [
         {
           "id": "JH-2024-001",
@@ -4229,6 +4391,12 @@
           "speaker": "satya_nadella",
           "event": "The Pragmatic Engineer（Gergely Orosz 主持）: Software engineering after code becomes cheap with Satya Nadella",
           "word_count": 11540
+        },
+        {
+          "id": "DA-2026-001",
+          "speaker": "dario_amodei",
+          "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+          "word_count": 13500
         }
       ]
     },
@@ -4312,7 +4480,7 @@
         "space exploration",
         "economy"
       ],
-      "total_speeches": 8,
+      "total_speeches": 9,
       "entries": [
         "EM-2025-001",
         "EM-2026-001",
@@ -4321,7 +4489,8 @@
         "EM-2026-004",
         "EM-2026-005",
         "EM-2026-006",
-        "EM-2026-007"
+        "EM-2026-007",
+        "EM-2026-008"
       ]
     },
     "sam_altman": {
@@ -4535,6 +4704,36 @@
       "total_speeches": 1,
       "entries": [
         "LS-2026-001"
+      ]
+    },
+    "demis_hassabis": {
+      "name": "Demis Hassabis",
+      "title": "Co-founder and Chair, Google DeepMind; Founder and CEO, Isomorphic Labs; Chief Scientist, Alphabet",
+      "company": "Google DeepMind",
+      "topics": [
+        "agi",
+        "scientific discovery",
+        "ai future",
+        "human ingenuity"
+      ],
+      "total_speeches": 1,
+      "entries": [
+        "DH-2026-001"
+      ]
+    },
+    "dario_amodei": {
+      "name": "Dario Amodei",
+      "title": "Co-founder and CEO",
+      "company": "Anthropic",
+      "topics": [
+        "ai development",
+        "ai for science and health",
+        "abundance",
+        "technological progress"
+      ],
+      "total_speeches": 1,
+      "entries": [
+        "DA-2026-001"
       ]
     }
   }

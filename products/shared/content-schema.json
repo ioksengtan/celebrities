@@ -40,6 +40,7 @@
       "official_transcript",
       "publisher_auto_transcript",
       "platform_auto_captions",
+      "uploaded_captions",
       "broadcaster_unofficial_transcript",
       "user_provided_transcript",
       "host_page_note",

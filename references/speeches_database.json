@@ -2,7 +2,7 @@
   "metadata": {
     "created_date": "2026-09-06",
     "time_range": "2001-05 to 2026-12",
-    "total_entries": 56,
+    "total_entries": 59,
     "categories": [
       "keynote",
       "interview",
@@ -62,7 +62,8 @@
         "EM-2026-004",
         "EM-2026-005",
         "EM-2026-006",
-        "EM-2026-007"
+        "EM-2026-007",
+        "EM-2026-008"
       ]
     },
     "sam_altman": {
@@ -264,6 +265,34 @@
       ],
       "entries": [
         "LS-2026-001"
+      ]
+    },
+    "demis_hassabis": {
+      "name": "Demis Hassabis",
+      "title": "Co-founder and Chair, Google DeepMind; Founder and CEO, Isomorphic Labs; Chief Scientist, Alphabet",
+      "company": "Google DeepMind",
+      "topics": [
+        "agi",
+        "scientific discovery",
+        "ai future",
+        "human ingenuity"
+      ],
+      "entries": [
+        "DH-2026-001"
+      ]
+    },
+    "dario_amodei": {
+      "name": "Dario Amodei",
+      "title": "Co-founder and CEO",
+      "company": "Anthropic",
+      "topics": [
+        "ai development",
+        "ai for science and health",
+        "abundance",
+        "technological progress"
+      ],
+      "entries": [
+        "DA-2026-001"
       ]
     }
   },
@@ -2035,6 +2064,122 @@
       "verification_status": "transcript_text_verified",
       "imported_date": "2026-12-31",
       "notes_zh": "原始場次：No Priors 播客（Sarah Guo 與 Gavin Baker 主持）特別集，官方標題〈A Conversation with Jensen Huang: Rebuilding Trust Through Action〉。官方影片為 No Priors 官方頻道 https://www.youtube.com/watch?v=RW2ExRs1U3o ，2026年12月22日發布，片長 2356 秒（39 分 16 秒），記 39 分鐘；官方 podcast 音訊 https://traffic.megaphone.fm/PDP9010028082.mp3 存於 audio_url。date 採發布日 2026-12-22，date_kind 為 publish；錄製日期與地點不明，location 留空，date_note_zh 記「錄製日期不明」。對談者 Sarah Guo、Gavin Baker 列於 interlocutor 欄位，非本庫講者，語錄只收黃仁勳。本場沒有官方逐字稿；核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕，source_type 誠實標 platform_auto_captions。字幕全文由專案經理提供、存於倉庫外，本庫不存字幕或逐字稿全文、不建立 references/transcripts/ 檔案。另有專案經理提供的本機語音辨識稿（倉庫外，只涵蓋約前 819 秒）作交叉參考。收錄 3 則只屬黃仁勳的語錄：JH-2026-010-Q01（13:01＝781s，用行動重建信任）、JH-2026-010-Q02（4:23＝263s，讓美國再次成為建造者的國家）、JH-2026-010-Q03（24:21＝1461s，最引以為傲的是打造所有機器的機器）；三則以程式比對為自動字幕的逐字子字串（區分大小寫）、各出現 1 次，大小寫與標點照字幕原樣。時間碼為字幕段起點（非逐詞對齊），未對影片全片校聽，因此 verification_status 為 transcript_text_verified，非 fully verified。內容處理：本集開頭約 0:34–2:02 黃仁勳談個人與家庭私事，本庫的導讀、語錄與卡片不引用、不轉述這一段的內容。背景（依 JH-2026-009 所記 CNN 報導）：他曾於 2026-11-12 短暫卸下執行長職務，不到兩週後復職；本集是復職後的對談。word_count_estimate 6700 依自動字幕全文約 6,707 詞（含主持人）取整，非逐字校對後計數。入庫 2026-12-31（台北時間）。"
+    },
+    {
+      "id": "DH-2026-001",
+      "speaker": "demis_hassabis",
+      "date": "2026-12-03",
+      "event": "Demis Hassabis in Conversation with MIT President Sally Kornbluth（MIT McGovern Institute 對談）",
+      "interlocutor": "Sally Kornbluth",
+      "interlocutor_title": "MIT 校長",
+      "location": "Cambridge, Massachusetts（MIT）",
+      "type": "interview",
+      "duration_minutes": 48,
+      "topics": [
+        "agi",
+        "scientific discovery",
+        "ai future",
+        "human ingenuity"
+      ],
+      "key_quotes": [
+        "DH-2026-001-Q01",
+        "DH-2026-001-Q02",
+        "DH-2026-001-Q03"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=G7MF3xXwti8",
+      "coverage_urls": [
+        "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+      ],
+      "language": "en",
+      "word_count_estimate": 7700,
+      "product_tags": [
+        "interview",
+        "AGI",
+        "research",
+        "future"
+      ],
+      "editorial_path": "references/editorials/DH-2026-001.md",
+      "source_type": "uploaded_captions",
+      "verification_status": "transcript_text_verified",
+      "imported_date": "2026-12-31",
+      "notes_zh": "原始場次：MIT McGovern Institute for Brain Research 主辦，Google DeepMind 共同創辦人暨 Chair、Isomorphic Labs 創辦人暨執行長、Alphabet Chief Scientist、2024 年諾貝爾化學獎共同得主 Demis Hassabis，與 MIT 校長 Sally Kornbluth 台上對談；開場介紹者為 McGovern Institute 主任 Bob Desimone。官方影片為主辦方 McGovern Institute 官方頻道〈Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)〉https://www.youtube.com/watch?v=G7MF3xXwti8 。日期：MIT News 報導 https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207 （2026-12-07 刊出）載明活動於 2026-12-03 在 MIT Kresge Auditorium 舉行，因此 date 採活動日 2026-12-03；本庫的 date_kind 目前只有 publish 一種值，活動日的場次依前例（如 HL-2026-001）不設 date_kind。官方影片觀看頁顯示 2026-12-08 發布（publishDate 2026-12-08T09:57:52-08:00），發布日不是活動日。location 寫 Cambridge, Massachusetts（MIT）。片長 2894 秒（48 分 14 秒），記 48 分鐘。對談者 Sally Kornbluth 列於 interlocutor 欄位，開場介紹者 Bob Desimone 只記於此，兩人都非本庫講者，語錄只收 Demis Hassabis。本場沒有官方逐字稿；核對依據是該官方影片 YouTube 提供的上傳版英文字幕（字幕軌 en-US，列在 Available subtitles，非自動產生；觀看頁「轉錄稿」面板顯示的即是這份字幕），source_type 標 uploaded_captions（官方影片上傳字幕），不標 official_transcript 也不標 platform_auto_captions。字幕全文由專案經理提供、存於倉庫外，本庫不存字幕或逐字稿全文、不建立 references/transcripts/ 檔案。收錄 3 則只屬 Demis Hassabis 的語錄：DH-2026-001-Q01（6:33＝393s，先解開智慧、再用它解決其他一切）、DH-2026-001-Q02（16:06＝966s，或許是人類史上最重大的技術）、DH-2026-001-Q03（18:19＝1099s，相信人類聰明才智的力量）；三則由專案經理對字幕逐字核對為子字串、各出現 1 次，大小寫與標點照字幕原樣。時間碼為字幕段起點（非逐詞對齊），未對影片全片校聽，因此 verification_status 為 transcript_text_verified，非 fully verified。word_count_estimate 7700 依字幕全文約 7,728 詞（含主持人與開場介紹）取整，非逐字校對後計數。入庫 2026-12-31（台北時間）。"
+    },
+    {
+      "id": "EM-2026-008",
+      "speaker": "elon_musk",
+      "date": "2026-11-18",
+      "date_kind": "publish",
+      "date_note_zh": "TomorrowX Summit 2026 於 11 月 17–18 日舉行，確切對談日未載明",
+      "event": "Elon Musk on Why the Future Should Make You Glad to Be Alive（TomorrowX Summit 2026 對談）",
+      "interlocutor": "Gavin Baker、Antonio Gracias",
+      "interlocutor_title": "Atreides、Valor Equity Partners",
+      "location": "Austin（講者從中國以視訊遠端連線）",
+      "type": "interview",
+      "duration_minutes": 55,
+      "topics": [
+        "optimism",
+        "humanoid robots",
+        "humanity future",
+        "engineering execution"
+      ],
+      "key_quotes": [
+        "EM-2026-008-Q01",
+        "EM-2026-008-Q02",
+        "EM-2026-008-Q03"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=DY8clym2-jQ",
+      "language": "en",
+      "word_count_estimate": 9400,
+      "product_tags": [
+        "interview",
+        "robots",
+        "future",
+        "summit"
+      ],
+      "editorial_path": "references/editorials/EM-2026-008.md",
+      "source_type": "platform_auto_captions",
+      "verification_status": "transcript_text_verified",
+      "imported_date": "2026-12-31",
+      "notes_zh": "原始場次：iConnections 主辦的 TomorrowX Summit 2026，第二天 Arena Stage 的壓軸場次；Elon Musk 從中國以視訊連線，與 Gavin Baker（Atreides）和 Antonio Gracias（Valor Equity Partners）對談。官方影片為主辦方 iConnections 頻道〈Elon Musk on Why the Future Should Make You Glad to Be Alive | TomorrowX Summit〉https://www.youtube.com/watch?v=DY8clym2-jQ 。日期：YouTube 觀看頁顯示 2026-11-18 發布；活動 TomorrowX Summit 2026 於 2026-11-17 至 11-18 在 Austin 舉行，確切對談日未載明，因此機器欄位 date 採發布日 2026-11-18（非確認的對談日），date_kind 為 publish，date_note_zh 記活動日期並顯示於單場頁 meta 行（比照 LS-2026-001）。location 寫 Austin（活動地點），講者本人從中國遠端連線、不在現場。片長 3303 秒（55 分 3 秒），記 55 分鐘。對談者 Gavin Baker、Antonio Gracias 列於 interlocutor 欄位，非本庫講者，語錄只收 Elon Musk。本場沒有官方逐字稿；核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕（英文），source_type 誠實標 platform_auto_captions，不標 official_transcript。字幕全文由專案經理提供、存於倉庫外，本庫不存字幕或逐字稿全文、不建立 references/transcripts/ 檔案。收錄 3 則只屬 Elon Musk 的語錄：EM-2026-008-Q01（8:31＝511s，人生不能只是解決一個又一個惱人的問題）、EM-2026-008-Q02（35:47＝2147s，我們真的動手做實體的工作）、EM-2026-008-Q03（23:57＝1437s，實用的人形機器人非常困難）；三則由專案經理對自動字幕逐字核對為子字串、各出現 1 次，大小寫與標點照字幕原樣。時間碼為字幕段起點（非逐詞對齊），未對影片全片校聽，因此 verification_status 為 transcript_text_verified，非 fully verified。內容處理：主持人談到自己婚姻的段落、以及片尾談到其他公司人事的段落，本庫的導讀、語錄與卡片一律不引用、不轉述。word_count_estimate 9400 依自動字幕全文約 9,438 詞（含主持人）取整，非逐字校對後計數。入庫 2026-12-31（台北時間）。"
+    },
+    {
+      "id": "DA-2026-001",
+      "speaker": "dario_amodei",
+      "date": "2026-12-13",
+      "date_kind": "publish",
+      "date_note_zh": "錄製日期不明",
+      "event": "Extended Interview: Anthropic CEO Dario Amodei（CBS《60 Minutes》延長版專訪）",
+      "location": "",
+      "type": "interview",
+      "duration_minutes": 81,
+      "topics": [
+        "ai development",
+        "ai for science and health",
+        "abundance",
+        "technological progress"
+      ],
+      "key_quotes": [
+        "DA-2026-001-Q01",
+        "DA-2026-001-Q02",
+        "DA-2026-001-Q03"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "language": "en",
+      "word_count_estimate": 13500,
+      "product_tags": [
+        "interview",
+        "models",
+        "abundance",
+        "future"
+      ],
+      "editorial_path": "references/editorials/DA-2026-001.md",
+      "source_type": "platform_auto_captions",
+      "verification_status": "transcript_text_verified",
+      "imported_date": "2026-12-31",
+      "notes_zh": "原始場次：CBS《60 Minutes》延長版專訪〈Extended Interview: Anthropic CEO Dario Amodei〉，受訪者為 Anthropic 共同創辦人暨執行長 Dario Amodei。官方影片為 60 Minutes 官方頻道 https://www.youtube.com/watch?v=drOg1MMECHI ，觀看頁顯示 2026-12-13 發布，片長 4861 秒（81 分 1 秒），記 81 分鐘。date 採發布日 2026-12-13，date_kind 為 publish；錄製日期與地點不明，location 留空，date_note_zh 記「錄製日期不明」。訪問者未列入 interlocutor 欄位（本次未核對訪問者姓名）；語錄只收 Dario Amodei。本場沒有官方逐字稿；核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕，source_type 誠實標 platform_auto_captions。字幕全文由專案經理提供、存於倉庫外，本庫不存字幕或逐字稿全文、不建立 references/transcripts/ 檔案。收錄 3 則只屬 Dario Amodei 的語錄：DA-2026-001-Q01（17:54＝1074s，比較像種植物，而不像設計橋梁）、DA-2026-001-Q02（20:02＝1202s，AI 能治癒疾病、帶來物質富足）、DA-2026-001-Q03（41:11＝2471s，愈快的東西讓下一樣東西更快做出來）；三則由專案經理對自動字幕逐字核對為子字串、各出現 1 次，大小寫與標點照字幕原樣。時間碼為字幕段起點（非逐詞對齊），未對影片全片校聽，因此 verification_status 為 transcript_text_verified，非 fully verified。內容處理：開頭約 0:00–5:32 談童年與家人，不收；訪談中涉及政治人物的段落也不收語錄。word_count_estimate 13500 依自動字幕全文約 13,492 詞（含主持人）取整，非逐字校對後計數。入庫 2026-12-31（台北時間）。"
     }
   ]
 }
