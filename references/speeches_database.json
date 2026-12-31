@@ -2,14 +2,14 @@
   "metadata": {
     "created_date": "2026-09-06",
     "time_range": "2001-05 to 2026-12",
-    "total_entries": 54,
+    "total_entries": 56,
     "categories": [
       "keynote",
       "interview",
       "panel",
       "town_hall"
     ],
-    "updated_date": "2026-12-28"
+    "updated_date": "2026-12-31"
   },
   "speakers": {
     "jensen_huang": {
@@ -35,7 +35,8 @@
         "JH-2026-006",
         "JH-2026-007",
         "JH-2026-008",
-        "JH-2026-009"
+        "JH-2026-009",
+        "JH-2026-010"
       ]
     },
     "elon_musk": {
@@ -246,6 +247,23 @@
       ],
       "entries": [
         "HL-2026-001"
+      ]
+    },
+    "lisa_su": {
+      "name": "Lisa Su",
+      "title": "Chair and CEO",
+      "company": "AMD",
+      "topics": [
+        "ai infrastructure",
+        "ai demand",
+        "semiconductors",
+        "export controls",
+        "american ai stack",
+        "agentic ai",
+        "compute"
+      ],
+      "entries": [
+        "LS-2026-001"
       ]
     }
   },
@@ -1929,6 +1947,94 @@
       "notes_zh": "NVIDIA 創辦人兼執行長黃仁勳於美東時間 2026-12-21（星期一）寄給全體員工的年終信，開頭稱呼 Dear NVIDIANs，結尾為 Happy holidays, everyone。公開報導未載明信件主旨；信末祝福語為 Happy Holidays。因此 event 只寫「NVIDIA 年終員工信」。來源性質：多家主流媒體取得並交叉核對的員工內部信（非官方公開部落格文章）。NVIDIA 沒有公開發布這封信；CNN 報導寫明 The New York Times 最先報導、CNN 取得信件並節錄；Business Insider 與 GamesBeat 刊登全文，兩家全文在空白正規化後完全相同。Bloomberg 報導本環境回應 HTTP 403，未能讀取內文，只列為報導連結。所有報導網址存於 coverage_urls。GamesBeat 刊登的是信件全文，不是逐字稿，因此不設 reference_transcript_url；單場頁「原始來源」退回第一則語錄的 source_url，並依 source_link_label_zh 標為「媒體刊登全文（Business Insider）」。背景（依報導，客觀轉述）：CNN 報導黃仁勳於 2026-11-12 短暫卸下執行長職務，不到兩週後復職；CNN 報導他在 12 月初曾在國會山莊接受議員提問；CNN 頁面圖片說明寫他於 2026 年 12 月 10 日赴美國眾議院常設情報委員會接受訪談。CNN 報導信件於週一（2026-12-21）寄出。個人風波的細節不收、不轉述。type：這是書面內部信，現有類別（metadata.categories：keynote、interview、panel、town_hall）沒有對應項目，為避免單場頁顯示不精確的類別名稱，type 暫設 null，待決定書面信件的類別顯示方式。transcript_url、video_url、duration_minutes 設 null（書面信件，沒有逐字稿、影片或長度）。word_count_estimate 496：依 Business Insider 與 GamesBeat 刊登全文以空白分隔計算，含稱謂 Dear NVIDIANs 與署名 Jensen（不含兩者為 493 詞）；另一種計法為 497 詞，差異來自斷詞方式。本庫不收信件全文、不建立 references/transcripts/ 檔案，依法律顧問審查只收 3 則短句 JH-2026-009-Q02、JH-2026-009-Q04、JH-2026-009-Q06（合計 29 詞，約占全文 5.8%），英文以程式比對為兩家刊登全文的逐字子字串、各出現 1 次，source_type 為 third_party_transcript_news_checked，status 為 verified。信中談開放與安全、致歉反省與公司治理的段落只在導讀以中文概述。此為媒體取得並報導的公司內部信，NVIDIA 未在官方網站或官方部落格公開發表。入庫 2026-12-22（台北時間）。",
       "processed_date": "2026-12-22",
       "source_link_label_zh": "媒體刊登全文（Business Insider）"
+    },
+    {
+      "id": "LS-2026-001",
+      "speaker": "lisa_su",
+      "date": "2026-11-18",
+      "date_kind": "publish",
+      "date_note_zh": "TomorrowX Summit 2026 於 11 月 17–18 日舉行，確切對談日未載明",
+      "event": "Lisa Su on Nvidia, China and the American AI Stack（TomorrowX Summit 2026 對談）",
+      "interlocutor": "Dom Rizzo",
+      "interlocutor_title": "T. Rowe Price",
+      "location": "Austin",
+      "type": "interview",
+      "duration_minutes": 24,
+      "topics": [
+        "ai infrastructure",
+        "ai demand",
+        "semiconductors",
+        "export controls",
+        "american ai stack",
+        "agentic ai",
+        "compute"
+      ],
+      "key_quotes": [
+        "LS-2026-001-Q01",
+        "LS-2026-001-Q02",
+        "LS-2026-001-Q03"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=MtFNcfB4JEU",
+      "language": "en",
+      "word_count_estimate": 4500,
+      "product_tags": [
+        "interview",
+        "semiconductors",
+        "AI infrastructure",
+        "geopolitics",
+        "summit"
+      ],
+      "editorial_path": "references/editorials/LS-2026-001.md",
+      "source_type": "platform_auto_captions",
+      "verification_status": "transcript_text_verified",
+      "imported_date": "2026-12-31",
+      "notes_zh": "原始場次：iConnections 主辦的 TomorrowX Summit 2026，AMD 董事長暨執行長 Lisa Su（蘇姿丰）與 T. Rowe Price 的 Dom Rizzo 台上對談。官方影片為主辦方 iConnections 頻道〈Lisa Su on Nvidia, China and the American AI Stack | TomorrowX Summit〉https://www.youtube.com/watch?v=MtFNcfB4JEU 。日期：YouTube 觀看頁顯示 2026年11月18日發布；活動 TomorrowX Summit 2026 於 2026-11-17 至 11-18 在 Austin 舉行，確切對談日未載明，因此機器欄位 date 採發布日 2026-11-18（非確認的對談日），date_kind 為 publish，date_note_zh 記活動日期並顯示於單場頁 meta 行。location 寫 Austin：影片說明欄寫 in her hometown of Austin，她在台上也說 Austin 是她的家鄉。片長 1445 秒（24 分 5 秒），記 24 分鐘。對談者 Dom Rizzo（T. Rowe Price）列於 interlocutor 欄位，非本庫講者，語錄只收 Lisa Su。本場沒有官方逐字稿；核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕（英文 asr），source_type 誠實標 platform_auto_captions，不標 official_transcript。字幕全文由專案經理提供、存於倉庫外，本庫不存字幕或逐字稿全文、不建立 references/transcripts/ 檔案。第三方逐字稿 https://singjupost.com/transcript-lisa-su-on-nvidia-china-and-the-american-ai-stack-tomorrowx-summit/ 只能當參考，不是正式出處，未作核對依據。收錄 3 則只屬 Lisa Su 的語錄：LS-2026-001-Q01（8:16＝496s，世代性而非週期性的需求）、LS-2026-001-Q02（17:08＝1028s，對的算力配對的工作負載）、LS-2026-001-Q03（18:20＝1100s，今年是代理人工智慧之年）；三則以程式比對為自動字幕的逐字子字串（區分大小寫）、各出現 1 次，大小寫照字幕原樣、不自行補句點。Q01 派工原記 8:24（504 秒），因引文起始字 we're 在 8:16 字幕段，依 AK-2026-001 前例改採 8:16；片頭 0:07 預告剪輯的相近字幕夾有 [music] 標記，不採用。時間碼為字幕段起點（非逐詞對齊），未對影片全片校聽，因此 verification_status 為 transcript_text_verified，非 fully verified。平台自動字幕可標 verified 的依據：本庫既有 JB-2015-001-Q01、AK-2026-001-Q01 為同類先例。對談中涉及其他公司近期新聞的段落，只在導讀以中文概述她的公開說法，不收語錄。word_count_estimate 4500 依自動字幕全文約 4,496 詞（含主持人）取整，非逐字校對後計數。入庫 2026-12-31（台北時間）。"
+    },
+    {
+      "id": "JH-2026-010",
+      "speaker": "jensen_huang",
+      "date": "2026-12-22",
+      "date_kind": "publish",
+      "date_note_zh": "錄製日期不明",
+      "event": "A Conversation with Jensen Huang: Rebuilding Trust Through Action（No Priors 特別集）",
+      "interlocutor": "Sarah Guo、Gavin Baker",
+      "interlocutor_title": "No Priors 主持人",
+      "location": "",
+      "type": "interview",
+      "duration_minutes": 39,
+      "topics": [
+        "national security",
+        "export controls",
+        "corporate governance",
+        "open models",
+        "leadership",
+        "succession planning",
+        "cybersecurity",
+        "us manufacturing"
+      ],
+      "key_quotes": [
+        "JH-2026-010-Q01",
+        "JH-2026-010-Q02",
+        "JH-2026-010-Q03"
+      ],
+      "transcript_url": null,
+      "video_url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+      "audio_url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+      "language": "en",
+      "word_count_estimate": 6700,
+      "product_tags": [
+        "interview",
+        "podcast",
+        "leadership",
+        "strategy",
+        "geopolitics"
+      ],
+      "editorial_path": "references/editorials/JH-2026-010.md",
+      "source_type": "platform_auto_captions",
+      "verification_status": "transcript_text_verified",
+      "imported_date": "2026-12-31",
+      "notes_zh": "原始場次：No Priors 播客（Sarah Guo 與 Gavin Baker 主持）特別集，官方標題〈A Conversation with Jensen Huang: Rebuilding Trust Through Action〉。官方影片為 No Priors 官方頻道 https://www.youtube.com/watch?v=RW2ExRs1U3o ，2026年12月22日發布，片長 2356 秒（39 分 16 秒），記 39 分鐘；官方 podcast 音訊 https://traffic.megaphone.fm/PDP9010028082.mp3 存於 audio_url。date 採發布日 2026-12-22，date_kind 為 publish；錄製日期與地點不明，location 留空，date_note_zh 記「錄製日期不明」。對談者 Sarah Guo、Gavin Baker 列於 interlocutor 欄位，非本庫講者，語錄只收黃仁勳。本場沒有官方逐字稿；核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕，source_type 誠實標 platform_auto_captions。字幕全文由專案經理提供、存於倉庫外，本庫不存字幕或逐字稿全文、不建立 references/transcripts/ 檔案。另有專案經理提供的本機語音辨識稿（倉庫外，只涵蓋約前 819 秒）作交叉參考。收錄 3 則只屬黃仁勳的語錄：JH-2026-010-Q01（13:01＝781s，用行動重建信任）、JH-2026-010-Q02（4:23＝263s，讓美國再次成為建造者的國家）、JH-2026-010-Q03（24:21＝1461s，最引以為傲的是打造所有機器的機器）；三則以程式比對為自動字幕的逐字子字串（區分大小寫）、各出現 1 次，大小寫與標點照字幕原樣。時間碼為字幕段起點（非逐詞對齊），未對影片全片校聽，因此 verification_status 為 transcript_text_verified，非 fully verified。內容處理：本集開頭約 0:34–2:02 黃仁勳談個人與家庭私事，本庫的導讀、語錄與卡片一律不提、不引用這一段。背景（依 JH-2026-009 所記 CNN 報導）：他曾於 2026-11-12 短暫卸下執行長職務，不到兩週後復職；本集是復職後的對談。word_count_estimate 6700 依自動字幕全文約 6,707 詞（含主持人）取整，非逐字校對後計數。入庫 2026-12-31（台北時間）。"
     }
   ]
 }

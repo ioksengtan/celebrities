@@ -190,3 +190,14 @@ Hold this round (never verified on the wall): `EM-2026-005`, `SA-2026-001`.
 - 語錄共 8 則（`q01`…`q08`），`source_type` 為 `official_transcript`，`status` 為 `verified`，無時間碼。
 - 導讀：`editorials/SP-2026-001.md`；短摘要：`prod001_summary_zh_draft.json` 的 `SP-2026-001`。
 - 詞彙卡排程：金句 id 126–128、名人詞彙 id 287–291 排 2026-12-30；另更正金句卡 20 與名人詞彙 68、73、74、80、96、98。
+
+## 蘇姿丰 TomorrowX Summit 對談與黃仁勳 No Priors 特別集入庫（2026-12-31）
+
+- 新增場次 `LS-2026-001`：iConnections 主辦的 TomorrowX Summit 2026，AMD 董事長暨執行長 Lisa Su（蘇姿丰）與 T. Rowe Price 的 Dom Rizzo 台上對談。官方影片為主辦方 iConnections 頻道〈Lisa Su on Nvidia, China and the American AI Stack | TomorrowX Summit〉https://www.youtube.com/watch?v=MtFNcfB4JEU 。**日期寫法：2026-11-18 發布；活動 11 月 17–18 日在 Austin 舉行，確切對談日未載明。** `date` 採發布日、`date_kind: "publish"`，`date_note_zh` 記活動日期。`location` 寫 Austin（說明欄寫 in her hometown of Austin）。片長 1445 秒（24 分 5 秒），記 24 分鐘。對談者 Dom Rizzo 以 `interlocutor` 記錄，語錄只收 Lisa Su。
+- 新增講者 `lisa_su`（本庫新講者）：代碼 `ls`，色票淺 `#4A6B00`／深 `#B8E35A`（萊姆綠，現有色票沒有這個色相；在淺、深底色上的對比度約 5.5:1 與 12.4:1）。`products/core/core.js`、`site.css`、`keynote-lexicon.html`、`executive-english.html` 與 `word-of-the-day.html` 補 `ls`。追劇英語的 `SPEAKERS` 是劇中角色，不適用。
+- 新增場次 `JH-2026-010`：No Priors 播客（Sarah Guo 與 Gavin Baker 主持）特別集〈A Conversation with Jensen Huang: Rebuilding Trust Through Action〉，官方影片 https://www.youtube.com/watch?v=RW2ExRs1U3o （2026-12-22 發布，片長 2356 秒，記 39 分鐘），官方 podcast 音訊存於 `audio_url`。錄製日期不明。本集開頭約 0:34–2:02 談個人與家庭私事，導讀、語錄與卡片一律不提、不引用。
+- **兩場都沒有官方逐字稿**，核對依據是官方影片 YouTube 觀看頁「轉錄稿」面板的平台自動字幕（`source_type: platform_auto_captions`，`verification_status: transcript_text_verified`）。字幕全文由專案經理提供、存於倉庫外；不建立 `transcripts/` 檔案，不存字幕或逐字稿全文。LS-2026-001 的第三方逐字稿（singjupost.com）只當參考。
+- **每場收 3 則語錄**，都以程式比對為自動字幕的逐字子字串（區分大小寫）、各出現 1 次，大小寫與標點照字幕原樣、不自行補句點；`status: verified`（同類先例 `JB-2015-001-Q01`、`AK-2026-001-Q01`）。時間碼為引文起始字所在字幕段的起點：`LS-2026-001-Q01` 8:16、`Q02` 17:08、`Q03` 18:20；`JH-2026-010-Q01` 13:01、`Q02` 4:23、`Q03` 24:21。
+  - `LS-2026-001-Q01`：派工文字為大寫開頭、句末加句點，但字幕正片是小寫「we're」開頭、generational 後接「in terms of …」沒有句點，片頭預告的相近句子又夾有 [music] 標記，派工原文不是字幕子字串；改收正片原樣「we're not seeing something that looks cyclical. We're seeing something that looks generational」。派工原記 8:24（504 秒），因起始字在 8:16 字幕段，依 AK-2026-001 前例改記 8:16（496 秒）。
+- 導讀：`editorials/LS-2026-001.md`、`editorials/JH-2026-010.md`；短摘要：`prod001_summary_zh_draft.json` 的 `LS-2026-001`、`JH-2026-010`。
+- 詞彙卡：金句 id 129–134、名人詞彙 id 292–301，**本次不排程**（每日排程另案處理，未改任何 `daily_schedule.json`）。`quiz-blocks/word_bank.json` 是固定題庫，前例新增場次都沒有同步，本次也不改。

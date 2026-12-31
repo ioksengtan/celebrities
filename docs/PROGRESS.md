@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-31（蘇姿丰 TomorrowX Summit 對談 LS-2026-001、黃仁勳 No Priors 特別集 JH-2026-010 入庫）
+
+- 新增 2 場，總場次 54→56，`updated_date` 2026-12-31；`speeches_indexes.json` 的主題、時間、類型、產品標籤、語錄、長度（LS short、JH medium）與講者摘要已同步。
+- `LS-2026-001`：AMD 董事長暨執行長 Lisa Su 與 T. Rowe Price 的 Dom Rizzo 在 TomorrowX Summit 2026（Austin）對談，官方影片 https://www.youtube.com/watch?v=MtFNcfB4JEU 。2026-11-18 發布、活動 11 月 17–18 日，確切對談日未載明（`date_note_zh`）。新增講者 `lisa_su`（代碼 `ls`，色票淺 `#4A6B00`／深 `#B8E35A`）。
+- `JH-2026-010`：No Priors 特別集〈A Conversation with Jensen Huang: Rebuilding Trust Through Action〉，官方影片 https://www.youtube.com/watch?v=RW2ExRs1U3o ，2026-12-22 發布；音訊 `audio_url`。開頭約 0:34–2:02 的個人與家庭私事不收。
+- **語錄**：每場 3 則，依官方影片 YouTube 平台自動字幕程式比對為逐字子字串、各出現 1 次，`verified`，時間碼為字幕段起點，未對影片全片校聽。`LS-2026-001-Q01` 派工原文不是字幕子字串（大小寫、句點與片頭 [music] 標記），改收正片原樣，時間碼由 8:24 改為起始字所在的 8:16。
+- 詞彙卡：金句 id 129–134（Generational, Not Cyclical／The Right Compute for the Right Workload／The Year of Agents／Rebuild Trust Through Action／A Country of Builders／The Machine That Builds All the Machines）；名人詞彙 id 292–301（cyclical、generational、firm believer、compute、workload、rebuild trust、through action、builder、have an opportunity to、source of pride），例句都是該場語錄的逐字句或片段。**不排程**，未改任何 `daily_schedule.json`。
+- 未建立 `references/transcripts/` 檔案、未加入人物圖片；名人塗鴉牆（`chibi-library`）未新增 Lisa Su。
+
+---
+
 ## 2026-12-28（Sundar Pichai AI Impact Summit 致詞 SP-2026-001 導讀與語錄）
 
 - **選題**：沒有導讀也沒有語錄的場次，只剩 hold／避開／需審名單上的（以及與 EM-2026-002 同場的 EM-2026-003），所以改從「有語錄、沒有導讀」的場次挑出 `SP-2026-001`，也是 Pichai 的第一篇導讀。總場次不變（54）。
